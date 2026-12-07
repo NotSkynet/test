@@ -1,0 +1,1699 @@
+STORY DIALOGUE: NO CHAPTER GIVEN IN THE LIST
+Source: https://six.mics.dev/dialogue
+========================================================================
+Speaker codes are the game's own voice labels (e.g. J, L). A blank line
+separates exchanges. Lines with no English subtitle show the Latin American
+Spanish one, marked (ES).
+
+========================================================================
+MISSION: South Leonida Real Estate (CSC_MOM_MSEVN)
+========================================================================
+Ma? Ma?
+
+Ma! You here?
+Mami?
+
+Maybe she'll pick up the phone now.
+
+Ma?
+
+Ma? It's just me!
+
+Ma?
+
+Mia Caminos, where the fuck are you?
+
+Uhh... Ay...
+What the fuck...
+Ahh! Okay! Shh-shh-shh...
+[tongue clicking] In Spanish: Hey, get out.
+In Spanish: Come on, kid. Damn!
+Dios mío, Lucia, I thought you were dead,
+don't do that to me! What's happening?
+We're in a cage. Yeah, I can see that, Ma.
+Why'd you go back to the fuckin' house?- Because, I-
+Shit...
+
+LOC: In Spanish: What are we gonna do about Viper, man? She's tryn' to climb fast, you hear me? In Spanish: And she's got a big mouth. In Spanish: I'm telling you, this girl is hungry. You gotta give her a reality check.
+LOC: In Spanish: Not now.
+
+LOC: Jefe, I gotta be straight with you. I have done this
+LOC: a hundred times, and the only times it doesn't work, is when my client doesn't communicate with me.
+LOC: Ma!
+LOC: I'm all in on this, that's very clear. Now what I need from you, is to know what you hate, what you like,
+LOC: what you love, and I will find you, mmm... the home of your dreams.
+LOC: I'd love it if you'd shut the fuck up, and show me what you gonna show me!
+LOC: Yo, we better be impressed, puta, or this gonna be a real short trip!
+LOC: Ma, are you sure?
+LOC: No, no, this one's good. This one is real good, Lucia.
+
+Ah! No! No! No! I'm trying to help you!
+Shit!
+In the car, puta! We don't want your fuckin' help!
+
+Also, note the original molding. Wow.
+This is surreal.
+There's still some odds and ends from the current owner, but there is so much you can do so much with this space, really make it your own.
+You see, the fireplace is an original, and there are so many homes around here that don't have one, and it's cozy, and a... a discreet way of burning things, you know?
+
+If you would please, follow me to, um... the kitchen.
+Okay... you see here, um, all your kitchen things. I mean, there's a few small updates to be done, but the bones are really good, don't you think?
+Hm.
+You know, they say people spend more time in their kitchens than in their living room.
+Nice.
+Yeah... yeah.
+So what else?
+
+Okie-dokie, plenty more to see. Follow me, um... around to the left... yep, just down this hall. Note this unique arch entryway above.
+And the bedrooms... yep, come this way there. Right here, to your right.
+Umm... look, your second bedroom. Could be an office. Room for a nice, proper-sized, professional desk.
+I don't know what kind of paperwork you have in your business, but mine, woo! You know, it stacks up.
+And your full guest bathroom over here, uh... ooh, okay, it's a little, something, uh, let- let's move along.
+
+And now... Ta da! It's a great size, right? Just look at all the natural light.
+You can always board up the windows if you want more... privacy.
+Now, come see this. Just, mm, gorgeous. You see what I'm saying here?
+There is something about an ensuite, you know? Think of this, after a busy day at work,
+you get that time of solitude. You know, a big man like yourself, on demand twenty-four-seven, you can... close the door... run a bubble bath... and relax!
+
+Okay, perfect. I'm gonna get out of your hair, let you explore the space on your own time.
+But if you need anything at all, j-just, um, oops, shit, uh... come and get me, okay? I'll be right through there.
+
+OUT: This house, is new on the market...
+OUT: Out.
+
+It's a quiet neighborhood, people keep to themselves.
+Oh yeah, that's good. This is a... a good house. Real quiet, great yard.
+Hey, Ma, you holding out on me? This a great place, I'd have taken this.
+I know! So cute, right?
+
+I checked, and police response time is horrendous.
+
+Okay, so, um... straight ahead. This is an excellent option for us.
+Three units currently available. And very unique features, baths are equipped with bubble jets.
+
+Okay, so, um... to your left. This is an excellent option for us.
+Three units currently available. And very unique features, baths are equipped with bubble jets.
+
+Okay, so, um... to your right. This is an excellent option for us.
+Three units currently available. And very unique features, baths are equipped with bubble jets.
+
+Okay, so, uh... to the back, on your left. This is an excellent option for us.
+Three units currently available. And very unique features, baths are equipped with bubble jets.
+
+Okay, so, um... to the back, on your right. This is an excellent option for us.
+Three units currently available. And very unique features, baths are equipped with bubble jets.
+
+You tryin' to show me an apartment right now?
+Should we go back, boss? Or should I dig a hole?
+Oh, no, no, no! I-I got more locations. This just the first stop. Lucia, drive on.
+
+Now this I think you will really like. Straight in front of us. Corner lot. Lots of sunlight. Multiple vantage points.
+Communicate with me, please, what do you hate, what do you like, what do you love?
+
+Now this one, I think you will really like. If you can take a look to your left. Corner lot. Lots of sunlight. Multiple vantage points.
+Communicate with me, please, what do you hate, what do you like, what do you love?
+
+Now, I-I-I think you will really like this next location. Uh, to- to the right. Corner lot. Lots of sunlight. Multiple vantage points.
+Communicate with me, please, what do you hate, what do you like, what do you love?
+
+Now this I think you will really like. To the back, on your left. Corner lot. Lots of sunlight. Multiple vantage points.
+Communicate with me, please, what do you hate, what do you like, what do you love?
+
+Now this, I-I-I think you will really like. To the back, on your right. Corner lot. Lots of sunlight. Multiple vantage points.
+Communicate with me, please, what do you hate, what do you like, what do you love?
+
+You know, Mia, I do like the light, the way you say, and... love the vantage points.
+But I do hate the cop shop around the fucking corner!
+Okay! Go, go, go-go-go-go-go!
+I-I think you'll really like this next location.
+You know I'm beginning to think you're full of shit. Don't know how many more of these I got in me.
+In Spanish: Don't wear yourself out, boss.
+
+No, no, no, no, no! Ma!
+
+Back the fuck off!
+In Spanish: Fuck off!
+In Spanish: Cut that shit, motherfucker!
+Back off! We the M Guard, M7 fool!
+
+[growls]
+In Spanish: Hold her down, hold her down.
+In Spanish: Stay still, bitch!
+Look who it is.
+Mmm. Mmm. Mmm.
+Night. Night.
+Ugh!
+
+It's in the GPS, baby.
+You know what you doing, Ma?
+
+In Spanish: Show your face!
+In Spanish: It's over, Terro, give it up!
+Blast this bitch!
+Cage girl, come at me!
+In Spanish: Come here, bitch. I'mma kill your mom and make you watch it!
+
+Lucia, I'll give you the directions to the next place. This next one's great.
+
+In Spanish: Yo, who is this bitch?
+In Spanish: Come on, get serious!
+Take her out!
+Yo, drop this bitch!
+Fuck you!
+In Spanish: Motherfucker!
+
+Wait, wait, wait! Espérate. I don't think you understand what I'm telling you. I think you're a little confused. You don't under- you don't understand.
+No, you don't understand Puta! You disrespected M7 soil. You're dog meat, me entiendes? Dog fuckin' meat!
+No, no, no, 'pérate, espérate. Where we going? Hang on. Hang on. Hang on. If you just let me-
+In Spanish: Shut up. I'mma give her to Skinny.
+Who's Skinny?
+
+In Spanish: Lucia, drive to the next one. I saved the best for last! This one is a top tier destroyer, trust me.
+And if this one ain't your thing, we got plenty more back at the office, right, ma?
+Uh, yeah, sure, uh-huh.
+You know, I'm beginning to think you're full of shit. Don't know how many more of these I got in me.
+Don't wear yourself out, boss.
+
+No, no, where'd they go? Fuck!
+
+Where you going?
+
+Where's Viper?
+Go find her. I can't move for shit!
+
+MIA: I'm okay, go get her!
+MIA: I'm fine, go get that bitch!
+MIA: I'm okay, go get her ass.
+MIA: Get them, baby. All of them!
+
+Don't fuckin' try it.
+Where you going?
+You want your mama dead, keep walking.
+Back in the house now.
+
+Help!
+Hang on, Ma!
+
+Ah!
+Ah!
+
+You should listen to what I fuckin' tell you!
+In Spanish: Shut up, or I'll shut you the fuck up.
+Ma! Ma!
+Let's get the fuck out.
+In Spanish: Ahh, ah. Agh, it hurts, fuck. Ah!
+
+Come on. Pick up
+
+No, no, no, no, no! Let go of me, you big nosed bitch!
+
+Are you okay?
+Mami, get inside!
+
+Mami, can you get in the house?
+Ugh... come on!
+Agh!
+We're almost there... yeah... good boy...
+Alright, lemme help you.
+Oh shit... we'll be safe. This is a prewar house, the walls are very thick.
+Okay, here we go. Let's get you down here.
+Ugh...
+Good, good, okay. You're doing good, you're doing good.
+C'mon, we're okay. Good boy, good boy. Okay.
+
+Okay, good, get down, mami. Away from the windows.
+Baby, watch out!
+Ah!
+
+In here, where I can see you... do exactly what I say.
+
+Shut up! You get cute, pull any shit you not gonna like what happens. Me'ntendés? No talking, just drive.
+
+In Spanish: Come out of there, boss!
+In Spanish: Wow, you're afraid, eh?
+In Spanish: Piece of shit, you fucked up!
+In Spanish: Come out, girlie, we won't hurt you!
+In Spanish: Terro, where you at, man?
+In Spanish: Afraid, girlie?
+In Spanish: Come on out, I'll treat you real good!
+
+In Spanish: Fuck, there she is!
+You want this, bitch?
+In Spanish: Shoot the girl!
+In Spanish: Put a bullet in their face, dude!
+In Spanish: You're dead, bitch!
+Coming for you, mamasita!
+In Spanish: Coming for you, you fucking bitch!
+
+What are they doing to my house? Yo, take this fight outside, girl!
+
+I got her covered. Go get 'em.
+
+We good, go get her, Lucita!
+
+In Spanish: Ah, motherfucker!
+
+What the fuck... Lucia!
+Oh, she dead.
+
+Ma!
+In Spanish: Son of a bitch.
+
+Look what you did, puta.
+
+You don't know who you're fuckin' with? See, that's the fuckin' problem.
+Terro must have forgot, we're M7. In Spanish: We don't trade revenge for money.
+
+Hands up. Now, drop your shit. Real slow.
+
+Hey, baby!
+Ma, where are you?
+Baby, your mama is a genius. Meet me back at the house, I'm heading there now.
+Wait, ma. The M7 house? No.
+No, no, no, no, hey, I figured it out.
+You cannot go back to that house. I told you, you can't go back to that house.
+No, no... Hey. It's good. You'll see. Meet me there, okay? L-love you! Bye!
+No, stop! You can't go back, ma!
+Ma? 'Ay, fuck.
+
+Pick up!
+Pick up the damn phone!
+I swear to God, I'm gonna kill her.
+The fuck I say? “You can never go back here.” And what she do...
+Why isn't she picking up!
+
+No, no, no.
+
+Shit.
+Why the fuck she come back here!
+
+Oh, fuck.
+
+C'mon!
+
+OUT: Hey! Get off of her!
+OUT: Get her ass in there, before the cops show.
+OUT: Hey, hey! No, let go, let go! In Spanish: Let me go, shit! You're- you're gonna regret it! No, no, no. In Spanish: What are you doing? Fuck... Hey! Stop, shit. Please, this is fucking scary! Hey, hey!
+OUT: Go, go, go!
+
+No one's gonna give you what you want, no, no. You gotta take it!
+Winners, they don't ask for permission. Winners do! They do whatever it takes!
+Oh my God. This bullshit!
+
+FLW: 'Ey, Jefa, someone on our ass.
+FLW: Lose them!
+
+C'mon, c'mon, c'mon!
+Go, go, go!
+Shit!
+Ah, fuck.
+C'mon!
+
+Ma!
+You and me, we could negotiate, okay? Work something out, you know?
+In Spanish: For fucks sake! This bitch ever stop talking?
+Ma?
+In Spanish: Hey! Watch your fuckin' hands! Watch your hands!
+
+In Spanish: You need me, you hear? I'm a fucking asset! In Spanish: Get it through your head! I'm an asset! I can- I can help you!
+In Spanish: Shut up!
+Ah!
+Don't you fucking touch her!
+
+In Spanish: You know what, who you work for? Who you work for? Tell me! I wanna speak to your boss? Right now!
+
+Mama!
+Lucia? Lucia!
+
+Somebody help!
+C'mon, c'mon, c'mon.
+
+Help!
+I'm coming!
+
+In Spanish: Fuck, they still on us!
+Start shootin', cerote!
+
+Stay the fuck back!
+In Spanish: Fuck off, bitch!
+Bicha cerota, back the fuck up!
+
+Shit!
+She never listens! She never fuckin' listens!
+She's crazy, she's fuckin' crazy.
+
+Where you going?
+
+Gotcha!
+
+In Spanish: Thank you for hearing me out. As I was saying, your associate was not as receptive...
+In Spanish: Shut up.
+
+CAR: In the front.
+
+Lucia!
+The fuck you doing?
+You want your mama dead? Back in the car.
+Lucia, please!
+
+So sorry for the interruption. Lucia!
+Sorry, just, uh, needed stretch my legs.
+
+Again?
+You think this a fuckin joke, pendeja?
+What the hell is this?
+In Spanish: Get back in the car! Piece of shit, bitch! Back! In the car!
+I'm gonna blast this old bitch if you don't get back in the car right now!
+Baby, baby, we're almost there, what you getting out for?
+
+She has always been trouble, I could tell you stories.
+
+Three... two... you think this is a joke? One!
+
+What now?
+Tired of these fuckin' games.
+
+Keep with the directions!
+
+Wrong way!
+
+Oh my God. You stressing me out, where you going?
+
+These guys aren't looking for a tour, Lucia, stay on track.
+
+WAY: Yo, where you taking us?
+WAY: What's going on, maje?
+WAY: They're way off the GPS! You hear me? Where the fuck you taking us?
+WAY: Yo we got rerouted, it's cool!
+WAY: You got ten seconds to get back the fuck on track or I'mma blast you, you hear me?
+WAY: Do it, Lucia!
+WAY: Ten, nine, eight...
+WAY: You think he's fuckin' around?
+WAY: Seven, six, five, four...
+WAY: What are you doing?
+WAY: Three, two...
+We get rerouted again, you're done. We ain't playing.
+
+M: Pick it up a little, why you driving so slow?
+
+This the next property?
+No, no! We just, uh, checking directions. Move!
+Go!
+
+Better not be up to nothing.
+Lucia!
+A'ight, I'm out of patience.
+
+Baby, what you doing? Drive!
+We stopped again?
+You know these directions are so confusing!
+Uh-huh.
+Drive!
+
+A'ight, this pissing me off.
+You done with this, boss?
+Yeah, fuck it.
+No, wait!
+No, please!
+
+Hey, slow down!
+
+Ah!
+In Spanish: Motherfucker! You gonna pay for that!
+Sorry!
+
+Hey, easy on the gas.
+
+In Spanish: Easy bitch, this my ride.
+I know, I hate fast driving. In Spanish: Lucia, take it easy.
+
+I thought I told you to slow the fuck down, you don't need ta be driving that fast in my wheels.
+
+Slow the fuck down, I ain't gonna tell you again.
+Lucia, this a family neighborhood.
+
+Drive at a normal speed.
+
+Oh!
+It's an accident! Just an accident!
+The fuck I just say!
+Ah shit!
+Whatever damage you cause to my car, I'm taking out on your ass, got it?
+Yeah.
+Oh fuck! Ah!
+Shit!
+Lucia, I really feel you need to see an optician.
+
+In Spanish: Shit, now you got the cops on us. That your plan?
+No, no, I'll lose 'em.
+You don't, you're fuckin' dead.
+
+They getting too close.
+Puta, you did this!
+Wait, no!
+
+Again?
+No, no, you too messy.
+No, wait!
+
+Good, you lost 'em.
+Phew!
+A'ight, no more bullshit. You pull that again, you gonna eat a bullet. Both of ya'll.
+
+Psst. Lucia, help me out with the sale.
+What?
+Caminos Associates, it's in your blood.
+
+Let's go.
+I'm going.
+
+Follow them.
+Okay.
+
+Stop stalling.
+I'm moving.
+
+Where you going?
+Nowhere.
+
+Back over here.
+Okay.
+
+Over here!
+Okay.
+
+In the house.
+Okay.
+
+Hey, boss, check it out. She's running!
+Lucia!
+
+Oh my God.
+Gotta get out of here.
+This is crazy.
+Oof.
+It's never gonna work.
+What's with this décor, man.
+
+Mmm.
+Huh.
+
+Mm-hmm
+Mm.
+Huh.
+Huh.
+Huh.
+Mm.
+
+In Spanish: So?
+Mmm, I dunno.
+Then fuck this shit. In Spanish: Crew's not gonna like this, you know? We don't know who's corner this is or nothing anyway. In Spanish: Eh, wait, wait.
+
+It's a great place. Got, uh, potential, huh?
+Who ask you, bitch? We're talking here.
+
+Where were you? I was selling my ass off out there.
+
+Good job, baby. You and me, we can sell.
+
+Hey, my ma's a little out there, but for real she's, uh, you know, solid.
+In Spanish: You fuckin' with me, go wait out there! Can't you see we're talking?
+
+Lucia?
+I'm right here!
+
+You're okay, ma!
+Just stay down!
+
+Lucia?
+Right here! You're okay!
+Lucia?
+Here! Stay down, mami!
+
+You okay?
+I look okay? Verga! Piece of shit traitors!
+
+Motherfuckers! Ah!
+Fuck you all! Come and get me!
+
+Ah!
+Uh!
+Verga...
+Puta madre...
+
+Move!
+Go!
+
+Oh.
+Mm...
+Ooh...
+In Spanish: My god, my god, my god...
+
+Ah!
+In Spanish: Oh my God!
+In Spanish: Fuck!
+Please, please, please...
+Ooh!
+Goddamn it!
+In Spanish: Goddamn!
+
+You okay?
+Yeah, yeah. I'm fine. Stay here, I'll take care of the rest.
+Bring me Viper! I want her fucking head!
+Be careful!
+I got your mama. Just go.
+
+Back stabbing fucks!
+
+Fucking traitors.
+They're all fucked.
+Mierdas, I'mma skin their fuckin' eyelids.
+Gonna shit on their fucking graves.
+That fuckin' bitch.
+
+I'm okay, baby.
+I'm fine, Lucia.
+
+Where's Viper?
+I don't know! I'm looking!
+
+I got your mama. Don't worry.
+I'll cover your ma. You're good.
+
+Ah!
+Ah!
+Ooh!
+In Spanish: Oh, God, why? Why does this shit happen? I can't believe this shit. Oh my God, oh my God. Please help me. Help me, God, please!
+Oh my God!
+
+In Spanish: Goddamnit! Stop shooting my house!
+Ah! Watch the fuckin' windows, okay?
+
+V: Where you at, Viper?
+V: Yo, Vipe!
+V: You scared, girl? Where you go?
+V: Where you at, bitch?
+
+Come at me!
+What you got?
+That it?
+Let's go!
+
+In here, puta!
+
+There's more of them, I can hear them!
+Go get them, Lucia! I'm good here.
+
+In here, or your mama's dead!
+
+Ah!
+You like that sound? Get your ass in here!
+
+Mami? Ma?
+Lucia! I'm in garage down a back alley, across from Hamlet Homewares...
+In Spanish: Hey! She's on the phone!
+
+You see where they put my guns?
+In Spanish: You know what'd be funny? Get Skinny to do it!
+What's going on? Why's it gone quiet? Mama!
+Oh, shit. Who's that? That the boss?
+Let me talk to him.
+Just let me handle this, okay?
+In Spanish: You're an idiot.
+Open the fucking door.
+Look, we didn't know who you were. But now we do, like,
+we can work something out!
+
+ILO: Hey! Hey, look, we fucked up, I get it.
+ILO: But just let us out and I promise you, we will make it worth your while.
+ILO: I know you will.
+
+Hey. Ma! Yo, yo, yo, it was me!
+No! No, no, it wasn't her, listen, hey, hey! Take me! In Spanish: Take this.
+Hey, come here. Pick up here. Mami! Shit.
+What they doing? That's a kid! Yo, that's a fucking kid!
+No, no, no, no! Please, please, please, please! In Spanish: Now!
+No! No! Ay! Oh, shit! Please.
+In Spanish: Go on. Ma!
+Hey, hey, Mr. Boss man, you in the big chair.
+Doing this isn't gonna solve your problem.
+Bitch, shut the fuck up!
+And what problem is that?
+The cops! The ones that roll past your place every ten minutes?
+Making your business difficult? I can help you make that go away.
+Woah, ma!
+Yo, what the fuck?
+That neighborhood has been classified as a Tier six zone,
+which means it's cleared up for urban development.
+So, they're gonna start cleaning up stuff, you know,
+those few cops are gonna turn into fifty, then you're gonna have watchtowers,
+twenty-four hours helicopters. Basically, your street is fucked.
+In Spanish: So what you saying, woman?
+Well, seems to me like you need to relocate.
+Find yourself a real estate agent that knows the neighborhood,
+and doesn't ask any questions: I'm your girl.
+We're not leaving here, puta.
+I tried to tell your assistant this, but I guess she didn't pass it on.
+I-I have locations?
+In Spanish: Oh, shit. Calm down. Um. Okay. Lot forty-four, three blocks away,
+corner plot, three stories, three-sixty completely unencumbered views, for, uh, whatever you need them for.
+Um, and then, um, Lot forty-six, Crosstown, top of a hill.
+Three entrances and exits. It's private, but with great lookouts.
+Uh, oh, it has two hot tubs, I could go on and on and on...
+Let's take a ride.
+You gonna listen to this shit?
+I'm tired of your mouth, you don't speak for me.
+In Spanish: Got it? Got it?
+Anyone else?
+Bones, you're with me. Let's roll out.
+Her, too.
+Come on, baby.
+Alright. Okay... okay.
+Here? Oh.
+In Spanish: Let's go.
+Okay.
+
+Think you clever, calling the pigs? Say bye bye!
+What? No!
+
+Hey, ¡suéltame! Watch your hands!
+¡Cállate! You wanna die, bitch?
+Hold on, mami.
+
+Think you clever, starting shit, getting the pigs here? Your mama pays.
+What? No! Lucia!
+
+Oh, shut up bitch.
+
+Don't worry, Ma... it's all gonna be okay...
+You think it's gonna be okay?
+
+You want me to come in?
+You're good. You can go home.
+Alright, bye. Have fun!
+
+Lucia!
+
+In Spanish: Get the bitch!
+In Spanish: Take her out!
+In Spanish: You dead, bitch!
+In Spanish: This the real M7, motherfucker!
+In Spanish: No fuckin' mercy!
+In Spanish: Fuck it! Kill them all!
+In Spanish: Free pupusa if you take out the boss!
+In Spanish: Shit! Where the boss?
+In Spanish: Catch the old bitch!
+
+MIA: Ah!
+MIA: No, no, no!
+MIA: Help!
+MIA: Lucia!
+
+L: Ooh fireplace, that's kinda a 'luxury' item these days, huh? Lucky.
+
+L: It's like a real kitchen, huh? [half laugh]
+
+L: Well, I would spend a lot of time in this kitchen, that's for sure.
+L: I know, right?
+L: It's great.
+
+L: Good size though. Great potential.
+
+L: Wow. Mmhm. Mmhm. Exactly.
+
+L: Or like one of them steam showers or somethin', if bubbles aren't your thing.
+
+CAR: Shit. That's her car.
+
+Mami?
+
+Ma?
+
+We can't just leave him, Lucia, he's a client!
+
+EXT: Oh, shit!
+EXT: [panting]
+EXT: That's right! My baby don't miss!
+EXT: Woo! Woo!
+EXT: Mami, are you okay? Yeah. No, yeah.
+EXT: Ah, shit, I forgot about this guy.
+EXT: Alright, c'mon. [groaning]
+EXT: Alright.
+EXT: Okay, okay. Get off me!
+EXT: You know what?
+EXT: I'll take it.
+EXT: Huh?
+EXT: This is my house.
+EXT: What-
+EXT: What did I tell you?
+EXT: Lucia, I told you!
+EXT: What did I tell you?
+EXT: Okay, Mami, okay.
+EXT: Yeah. I told you!
+EXT: Woo! C-c-congratulations!
+EXT: You know, I- I knew this was the perfect house for you.
+EXT: I just- I just knew it!
+EXT: Oh, ooh!
+EXT: Don't worry about that!
+EXT: I have an excellent contractor I can give you.
+EXT: Oh!
+EXT: Ooh, wait, wait, wait, wait.
+EXT: I wanna show you something, it's right here.
+EXT: He's a doctor! Cute, right?
+EXT: I met him when I had that neck thing.
+EXT: What?
+EXT: You're better than a doctor now? Please, girl.
+EXT: That's the cash, boss say. Plus your fifteen.
+EXT: My gear? Thank you!
+EXT: Over here.
+EXT: Caminos Associates, for all your real estate needs!
+EXT: Caminos Associates, for...
+EXT: Ooh, oh.
+EXT: Okay, I'll leave it right there...
+EXT: Let's go... Bye, everyone!
+EXT: Ah, shit.
+EXT: Woo, so, where you heading now?
+EXT: I think it's better you don't know. Oh, um, okay.
+EXT: Anyway, how's that white boy doing? Good? Good. Real good.
+EXT: Well, I, uh, better... Hold on.
+EXT: Hello, Board of Prisons?
+EXT: Yeah, this is Mia Caminos.
+EXT: I'm calling in regards to a Lucia Caminos. Shh! No, Mami.
+EXT: Now, you listen, you little shit.
+EXT: My daughter's served her time, so she don't owe you nothing.
+EXT: No, no, no, no, no, no.
+EXT: No, no, you listen.
+EXT: No, fuck you, okay?
+EXT: I'll glad she's back in Puerto Rico,
+EXT: where you assholes can't put your filthy hands on her!
+EXT: Fuck you, adios!
+EXT: Thank you, Mami.
+EXT: Well, I gotta get this to the bank!
+EXT: Okay, be careful.
+EXT: I love you so much, baby girl.
+EXT: Oh, and if that white boy fucks up?
+EXT: I'll kick his ass.
+EXT: Okay, love you, Ma. Bye.
+
+You're really thinkin' about this sale?
+I can't tell how it's going.
+Come on, stay close.
+I-I think they like it...
+Back yard?
+Yep, right this way. You're gonna love it!
+Very spacious.
+You see, plenty of room to barbeque...
+Er, throw a party...
+Put in a pool... you know, I-
+I could see a luau party. [laughs]
+He's looking for a place to bury us, huh?
+Just chill. Chillin'.
+What's this?
+Oh, that- that's just one of those outdoor pizza ovens.
+Easy enough to lose it.
+No.
+It stays.
+I make my own dough.
+It's fuckin' delicious.
+In Spanish: Go to the car. Okay.
+Well, I think you may need some time to think it over.
+Mami, we could leave the keys with them, right?
+Wait-wait-wait... Exchange numbers, come back for a viewing.
+In Spanish: Wait! Lucia,
+I feel like we're in a good place here.
+Coño, Mami, don't rush the fucking sale!
+Uh, we can always come back.
+Yeah, maybe we can- Don't fucking move!
+In Spanish: Son of a bitch...
+So this is it, huh? This your moment?
+The homies have got restless. You got too slow, and too old.
+In Spanish: The bitches gotta pay. It's not your call!
+You've gone soft. Scared off our territory by a couple pigs.
+Believing this peseta bullshit.
+In Spanish: Are you also a traitor, Terro?
+You snitching the cops now?
+In Spanish: Talk motherfucker!
+In Spanish: Talk! So you wanna
+go to war with the Vice-Dale County Sheriff, huh?
+That's what you want?
+Okay.
+But who's gonna take you there?
+This chiquita?
+She can't move no weight.
+She can't run no operation.
+All she can run is her mouth.
+How 'bout you Viper?
+You think they think you ready?
+Like, when you go back to the rest,
+they're gonna thank you for all this?
+You think they're gonna crown your bitch ass?
+Now why don't y'all chill the fuck out,
+get back in your cars,
+and we can forget this shit ever happened...
+In Spanish: Shit! You little fuck! Come on... Oh my God!
+Oh my God! Lucia, Lucia!
+
+[growls]
+In Spanish: Hold her down, hold her down.
+In Spanish: Stay still, bitch!
+Look who it is.
+Mmm. Mmm. Mmm.
+Night. Night.
+Ugh!
+
+[tuts] Fuck.
+
+So let me get this straight... this is the same Mia who says I'm a bad influence?
+Yeah. She was actually kinda nice about you... you know, for her.
+Well, that's great. You sure you're okay? You don't need a ride?
+Nah, I'm all good. See you later.
+Okay, see ya.
+
+========================================================================
+MISSION: Spin on This (COM_DLR_COOK)
+========================================================================
+C'mon, Jay.
+I'mma go talk to 'em, see what's up, keep 'em busy. You sneak around, take a look, see if you can find the lab. Keep me on the line.
+Okay.
+
+You a funny dude, cuh.
+
+Here we go. Got a key.
+
+Yeah!
+
+Shit, shit, shit! Take 'em out!
+
+That work, too.
+
+'Ey. You gotta go.
+
+Hey! You! Get the fuck outta here!
+
+Wh... shit! The fuck was that?
+
+You a pro with it. Now let's find this fucking lab.
+
+Wait... wait, what?
+You heard me.
+I don't... I don't know.
+You don't know what?
+I... don't know what this is about, man, I just... I just work here, okay?
+Oh, you just work here?
+Ye... yeah...
+So what's that smell?
+What... what smell?
+You work here... what's that smell?
+I don't smell nothin', man...
+Really... 'Cause I think it smell like Kitty Litter up in this bitch...
+Kitty Lit- I... I don't know what you're talking about man...
+Oh, you don't know what I'm talking 'bout... You ain't never heard of that shit, huh?
+I mean... you mean Kitty Litter like the drug?
+There you go! You do know... You into that shit?
+Me? Nah, nah, I don't do that stuff, man...
+You sure? 'Cause you look like you fresh out the litter box to me...
+Seriously, I don't know what you mean, man.
+I think you do. I think you know Rocky Chavez, too.
+Ohh, now you quiet. You and Rocky Chavez tight, huh? He come out here, sprinkle a lil' meow meow on yo' cream cracker ass, and you hook him up with a spot. Ain't that right.
+I... I dunno what you're talking about man, I dunno who that is...
+Mm-mm. See, now you fucked up. Now I know you lying. Everybody know Rocky Chavez!
+Talkin' about, “Spin on this... yeah, spin on this... Spin on this... Yeah, spin on this...”
+Oh... the uh, laundry commercials?
+Come on. You don't gotta be humble. You got the connect!
+Listen, man. Look. I don't know what this is about... but I'm gonna have to ask you to leave.
+Is that right?
+Yeah. You leave right now, or I...
+Or you what? You know you ain't callin' no cops...
+Look, man, just...
+Ah, shit...
+That's right. Now, if you ain't gonna tell me what I need to know, we just gonna have to sit here and wait for my associate... Yo, Jay, how we doin'?
+
+'Ey. See if he had anything on him.
+
+Alright, get up here...
+'Ey. See if he had anything on him.
+
+Jay! Whatchu doing?
+You can't be takin yo' time, hurry up!
+
+Who the fuck?
+Yo! Light 'em up!
+
+More pulling up!
+
+Plant the bombs, man.
+We can't be waiting around.
+Plant the rest and let's go.
+
+Who the fuck are you?
+Fuck you! Get away from me!
+Fucking... stay back!
+
+I'll kill you! You think I won't?
+
+Shit, that's loud...
+
+We clear?
+Think so. How you getting on with those bombs?
+All done.
+Cool. I'mma set this last one, then we out.
+
+Watch out, bro, they bringin' out the heavy shit!
+
+Shit. They know we're here now...
+
+Yo! What's up? You try'na get your steps in?
+
+Jay. Over here.
+
+Jay.
+
+You find a way in yet?
+
+A'ight Jay, come on.
+
+'Ey. Right up ahead.
+Somebody up ahead.
+Right there, man, watch out.
+
+Rocky Chavez... can't believe it was really him.
+Sound pretty starstruck, man.
+Hey, I'm only human, dog. He look just like he do in the commercials!
+Yeah. Guess they're gonna have to get someone else for those now.
+Yeah... Never meet ya idols, young blood. Word is born...
+
+Aww, hell no, you play too much, Jay.
+
+Get 'em off us! We close to the spot!
+
+We passed the motel, it's right there.
+
+You good to go?
+
+Shit, they on me, bruh!
+Fuck!
+Shit!
+
+What'chu doin'? Let's go.
+
+Well, shit... You gotta find us another ride...
+
+Should'a left while you could!
+
+Yo, Rocky! This how you want it?
+
+You straight?
+Where you headed?
+Yo, where you goin'?
+
+You goin' ahead?
+
+We got 'em all?
+Where Rocky at? Let's look around.
+
+Jay! You got a shot on him?
+
+Hit him, bro!
+Oh, hit him? Oh shit, yeah, good idea, man.
+
+You got him!
+Wait, he still going!
+
+He down!
+
+Jay? The key?
+
+He getting away, let's go!
+
+You got him?
+Yeah.
+A'ight... Did whatchu had to... Come on, let's go.
+
+Only one way that was finna go.
+Come on, let's get out this damn river.
+
+This fool funny, bro, he think we playing!
+
+You got him?
+Yeah. End of an era, man...
+
+A'ight, I'll check him out, then.
+
+He prolly got sum'n on him for the doors.
+
+Damn. You ain't messing around.
+Well shit... come on, let's get out this damn river.
+
+Here's the key.
+
+A'ight, let's switch it up.
+
+Hey! Rocky! Where you going?
+
+'Ey, look, I can't be waitin' around, man.
+Fuck all this talkin'! Wassup!
+Fuck!
+Shit!
+
+Jay, you good?
+Yeah, got a door open. Lab's down here, by the smell of it.
+There we go. I'mma head your way.
+
+Jay, you a'ight?
+Yeah. Door's open.
+Gotchu. I'll meet up witchu in a second.
+
+Get that key, man.
+
+Had a key on him. Let's see where it go.
+
+Look, man...
+We don't got time for this.
+
+Fuck it!
+Come on, then!
+You know what?
+
+A'ight, time's up, bro.
+
+Go on ahead. I'mma sit back, case somebody show up.
+Good thinking.
+
+Yeah, this ain't no laundry, y'all!
+Spin on this, bitch!
+Smell like Kitty shit up in here! Let me help y'all with that!
+That one for Charles, bitch!
+'Ey, we been lookin for y'all for a long time!
+
+Yo, Rocky! We coming for you, bitch!
+We taking all this shit down, Rocky! We calling time on this bitch!
+Where you at, Rocky? Why ain't you standing on business out here?
+
+What the fuck is going on? Kill 'em, hurry up!
+Where the fuck did you come from?
+Who the hell are they?
+
+Shit! Shit! Is it the police?
+How'd they find us?
+Is this a raid?
+
+Jay. Check this out.
+Over here.
+You wanna see this.
+Right here.
+
+'Ey. Use what I gave you, it's top shelf.
+
+Stop, stop, stop, stop! Don't kill me! Fuck!
+
+Get out the way! Let's go!
+
+Okay.
+
+Yeah. Clear outta here.
+
+Faster.
+
+Somebody's here!
+
+There he go!
+Yeah, I see him.
+
+He down, let's go!
+
+Oh. Another way in.
+
+They know we here, so get ready.
+
+Damnit, get ready, get ready!
+
+They're close.
+
+Hey! What was that?
+
+Keep going!
+
+Ain't Ty waitin on you?
+What'chu doin'?
+Y'all gotta get a move on.
+You good?
+
+Y'all forgot something? What's goin' on?
+I don't know, man.
+
+Jay, what the fuck you doin'?
+
+What was that?
+Had to deal with someone outside.
+A'ight, cool.
+
+Yo?
+Yeah, that was me.
+
+Jay. You gon' search him?
+
+Yo, the motel's right down the road...
+See, this why I never come out my crib... Shit is fucked up out here. And what the fuck is that smell?
+I dunno, man... trees?
+Nah. Kitty Litter country.
+This place is the source, huh?
+Ground zero, baby. Lil' Rocky Chavez been busy.
+You really think it's the laundry guy behind all this?
+Hell yeah! I got the receipts, cuz. Laundry, Kitty Litter, it's all chemicals and shit. Think about it!
+So what's in this bag?
+C4 type shit, baby... we ain't finna leave nothin' but a crater out here.
+
+Yo, the motel's right down the road...
+See, this why I never come out my crib... Shit is fucked up out here. And what the fuck is that smell?
+I dunno, man... trees?
+Nah. Kitty Litter country.
+This place is the source, huh?
+Ground zero, baby. Lil' Rocky Chavez been busy.
+You really think it's the laundry guy behind all this?
+Hell yeah! You found the receipts, bruh! Laundry, Kitty Litter, it's all chemicals and shit. Think about it.
+So what's in this bag?
+C4 type shit, baby... we ain't finna leave nothin' but a crater out here.
+
+UP: That's it. Pull up outside.
+
+A'ight, let's go. C'mon.
+
+We need to hurry this shit up.
+
+CAR: Let's go. We'll meet up with Dook at the motel.
+
+Well, shit... Guess we all walkin' now...
+
+Still looking, man...
+Alright, well don't take too long, I might have to kick things up a notch on this fool...
+
+CAR: Dook, you stay in the car. You see any cannibal motherfuckers lookin' at my rims, you start blasting, a'ight?
+CAR: Bet.
+
+Dook, you chill out here. You see any cannibal motherfuckers, you start blasting, a'ight?
+Bet.
+
+I got this dude, Jay. You keep lookin round, tell me when you find it.
+Now, what was we sayin'...
+
+So what you find, Jay?
+Nothing yet.
+
+Now I got bad news for you... looks like my boy wanna do this old school.
+Wait, wait, wait... please... wait!
+Nah, you no longer required, bruh.
+
+Hey... I think I found the lab. There's a hatch down here.
+
+KEY: Hey... I think I found the lab. There's a hatch down here.
+
+KEY: Hey... I think I found the lab. There's a hatch down here.
+
+Hell yeah! That's my boy!
+
+KEY: Hell yeah! That's my boy!
+
+KEY: Hell yeah! That's my boy!
+
+Need a key though.
+
+KEY: Need a key though.
+
+Alright, get up here... let's ask our guy.
+
+KEY: Hey... I think I found the lab. There's a door down here.
+
+KEY: Hey... I think I found the lab. There's a door down here.
+
+KEY: Hell yeah! That's my boy!
+
+KEY: Hell yeah! That's my boy!
+KEY: Need a key though.
+
+Hey... I think I found the lab. There's a door down here.
+Hell yeah! That's my boy!
+Need a key though.
+Alright, get up here... let's ask our guy.
+
+Well now.
+What?
+My boy downstairs just found something real interesting.
+Oh yeah?
+Yeah... you still gon' play dumb?
+Listen to me, man, I just work here.
+Hell yeah you do. And you must be real busy with all the people who ain't staying here. Who the fuck gonna come stay up here anyway?
+Y'all gotta work on your plausible deniability, bruh, 'cause ain't no one gonna believe y'all up here renting out rooms and shit... Bitch, to who? Bigfoot?
+Okay... okay... I think we need just need to calm down.
+
+Hell yeah! Get got!
+The Kitty Litter lab, asshole. Where is it?
+Oh shit... oh shit! Just let me go! I'll tell you!
+
+It's downstairs. Here's the key.
+
+DOR: Hell yeah! Get got!
+DOR: The lab downstairs... gimme the key!
+DOR: Oh shit... oh shit! Just let me go! I'll give it to you!
+
+Here. Here you go.
+
+I said shut your mouth, cracker!
+Okay... okay...
+You think I'm playing? You think I'm playing?
+No... No, I just...
+Did I say open your mouth? Did I say open your mouth?
+Good! Now if the next thing out yo' mouth don't get me into this motherfuckin' Kitty Litter lab, I'm finna pull this trigger, you understand?
+So pipe up then, ho! You ain't got but two teeth in yo' head, they ain't getting in the way...
+Think real hard now! Only one thing I wanna hear you say!
+Speak up, bitch! We on the clock here! Tick tock, motherfucker!
+AIM: This is me takin' it easy, c'uh. I'm easy as shit right now!
+AIM: Okay... Okay... Just... don't shoot.
+AIM: Hey, man, that's up to you... you don't play dumb, I don't shoot.
+AIM: I'm not bullshitting, man! I don't know nothing about any of this!
+AIM: Oh, this ugly-ass, hillbilly-ass... Motherfucker, read the room!
+AIM: Please... I can't! I fucking can't!
+
+Just pull the trigger, man, this asshole had his chance.
+No, no, no, no, no, no!
+
+Time's up.
+A'ight. Go see if he got anything on him.
+
+DR: There's a key.
+DR: A'ight, if there's a key, there's a door... let's go find it.
+
+There's a key... maybe it's for the door downstairs.
+A'ight, let's do it.
+
+There's a key... maybe it's for the hatch downstairs.
+A'ight, let's do it.
+
+Come on, let him go, man...
+Let him go? Motherfucker, you lucky my boy here, man...
+
+Oh God... Thank you... Okay, look, fuck it... the lab's downstairs.
+Oh God... Thank you... Okay, look, fuck it... here's the key to the lab.
+
+Hmm, here we go... Man, someone can't sing for shit...
+
+LAB: Hmm, here we go... smells like shit...
+
+Yo. Got something over here.
+Smells pretty strong on the other side.
+Bet. Let's see if that key work.
+
+Still nothing?
+
+Damn. Still can't get through?
+
+ALR: You hear that? That's really Rocky Chavez, man! I'd recognize that voice anywhere. Shit, I'm starstruck, cuh...
+
+KEY: I got the key. Let's go meet him.
+
+ALR: This must be it, right? Smell like shit down here.
+
+OPN: I got the key... let's go.
+
+They down one.
+Another one down.
+Yeah! Got that ho!
+
+Who you shooting at?
+Aim, bro, damn!
+Watch your shot, man!
+LAB: We gon' need a lil' more firepower for this setup, homie.
+LAB: We gotta go heavy duty on this shit, cuh. That ain't gon' cut it.
+
+Hmm. Actually, not bad.
+A'ight. Do ya thing, then.
+
+You plant the ones up top. I got the ones down here.
+
+VAT: Don't worry 'bout that one, Jay. I'm saving it for last.
+
+I dunno, man... looks like Rocky's not home...
+
+BU: Think we're all good?
+BU: Yeah. Lemme set this last bomb, then we out.
+
+Here we go. Game time, baby.
+
+I don't think that'll cut it on these big-ass vats.
+
+NN: Got him... You had a good run, bro.
+
+Got something over here.
+Smells pretty strong on the other side.
+Bet. Let's see if that key work.
+
+Hold on, bruh, wait for Ty!
+
+Well, shit, I guess he gonna meet us there or somethin'.
+
+Figures.
+
+EXT: ♪ Spin on this, spin on this ♪
+EXT: Damn! Song catchy as fuck, man. This a sad day.
+EXT: Yeah.
+EXT: Yo, Dook! That's a wrap, we done here.
+EXT: How'd it go?
+EXT: Let's just say, them bitches didn't know we was on our Just Say No shit.
+EXT: [laughs] Okay, bet.
+
+LI: What up, Jay?
+LI: Hey, Tyrone? I'm here. At the diner.
+LI: We doin' this thing?
+LI: Yeah.
+LI: Bet!
+LI: Alright, I'll see you...
+LI: Yo, Dook! Let's go!
+LI: See you soon...
+
+Wakey wakey!
+I'm awake! I'm awake.
+You, uh, you lookin' for a room? 'Cause... we're booked out.
+Nah, but I got a bullet lookin' for a room in your ugly-ass head, if you don't tell me what I wanna know...
+
+Uh! Okay! I'm here! Okay?
+
+Uh! I'm here!
+
+Whoa, whoa, whoa, what?
+
+The Kitty Litter lab, asshole. Where is it?
+Hell yeah... what up, cracker?
+Oh shit... oh shit...
+
+Damn, son, no fuckin' 'round. A'ight. Go see if anything on him.
+
+Hell yeah, run that fade, boy!
+Hey! No, fuck, get the hell outta there! This is bullshit!
+
+Hey! No, fuck, get the hell outta there! This is bullshit!
+
+Okay... fuck! Okay! Here.
+
+Save yourself some time, next time! Bum-ass hillbilly, get outta here!
+
+Hey! Where's the fuckin' lab, dickhead?
+
+Hey! Where's the fuckin' lab, dickhead?
+Hey... look... I don't know! Okay? I don't know what you're talking about!
+
+Hey! The lab downstairs. Gimme the key.
+Hey... look... I don't have it! Okay? I don't know what you're talking about!
+
+Quit the bullshit, man, or I'm gonna take my friend here off his leash.
+Yeah, boy!
+Okay, fuck! Okay, here, here.
+
+The door for the lab, asshole... gimme the key!
+Hell yeah... what up, cracker?
+Oh shit... oh shit... don't shoot! Here, here!
+
+Damn, son, no fuckin' round. A'ight. Go see if anything on him.
+
+Hell yeah, run that fade, boy!
+Hey! No, fuck, get the hell outta there! This is bullshit!
+
+Bitch, c'mere!
+Oh shit!
+Shut the fuck up!
+You feel me nah?
+Oh fuck, oh fuck, don't kill me, don't kill me.
+
+Damn, son, no fuckin' 'round. A'ight. Go see if he got anything on him.
+
+A'ight, cuz, I'm finna wrap this shit...
+Whoa, whoa, whoa, shit... c'mon, take it easy!
+
+Okay, okay, don't shoot! It's-It's downstairs! Here... here's the key, okay?
+Save yourself some time, next time!
+
+Bum-ass hillbillly, get outta here!
+
+T: You, uh... you lookin' for a room? 'Cause... we're booked out.
+T: Nah, but I got a bullet lookin' for a room in your ugly-ass head if you don't tell me what I wanna know...
+
+There's a key.
+A'ight, if there's a key, there's a door... let's go find it.
+
+INT: Hey, what up, young blood?
+INT: Yo, where the fuck we at?
+INT: Talkin' 'bout da fuck?
+INT: I know, right?
+INT: This cannibal country, bro.
+INT: Dook, give him the bag.
+INT: A'ight, got you.
+INT: Jason, you driving.
+INT: Cool.
+INT: C'mon, let's get on with it.
+Woo!
+Hell yeah!
+This motherfu...
+Yo, Rocky, wait up!
+
+Damn, man! I can't believe I don't get to meet Rocky Chavez, man! That's half the reason I came up in this bitch.
+
+Man, this gonna be some crazy fireworks when these shits go off, bruh.
+
+Hey, bruh, you get the one's upstairs and I'll get the two down here.
+
+Yo, you see this shit? Karaoke. That motherfucker's got to be here somewhere.
+Yo, whoa, whoa, whoa, what's this? Yo, Jay, come check this out.
+
+You reckon you could get in there?
+Ohh, shit! That's him! He down there! Rocky! Fuck you, Rocky!
+Yo, he's runnin' he's runnin'. Get in. I'mma set this real quick.
+
+A'ight, this bitch about to blow, let's go!
+
+A'ight, I'm right behind you.
+
+Well shit... let's get out this damn river.
+
+Fuck!
+
+Damn! You ain't messin' around.
+R.I. Peace, big man.
+
+Rocky Chavez... Fuck, man, it really is you...
+And who the fuck are you, huh?
+Tyrone Russo. I'm a big fan, cuz. You look exactly like you do in the commercials.
+What the fuck is all this about, huh?
+You on that Kitty Litter game, dog. I can't let that shit slide.
+Oh yeah? What the fuck do you care, fanboy?
+What do I care? Yo, your product be turning customers straight zombie! It's bad for business! You a player, you get it.
+Fuck you...
+Goddamn...
+Never meet your idols, young blood. Word is born...
+
+Damn... it smell like shit in here... Where my boy Rocky at, though? Yo, Rocky! We know you here, come out!
+Fuck he at?
+That motherfucker got to be here somewhere, man.
+Yo, Rocky! Come out... we wanna talk to you, man!
+Keep singing, bruh. I know you want to.
+Where your ho-ass at?
+Shit, man... He must've slipped out.
+A'ight, Jay... c'mon, let's plant these bombs, we gotta blow this place...
+
+Fuck he at?
+He gotta be here.
+That motherfucker got to be here somewhere, man.
+Yo, Rocky! Rocky, come out... we just wanna talk to you, man!
+Keep singing, bruh. I know you want to.
+Where your ho-ass at?
+Shit, man... He must've slipped out.
+A'ight, Jay... c'mon, let's plant these bombs, we gotta blow this place...
+
+Yo, Rocky! Rocky, come out... we just wanna talk to you, man!
+VAT: Shit, man... He must've slipped out.
+VAT: A'ight, Jay... c'mon, let's plant these bombs, we gotta blow this place...
+
+B: Damn, son, no fuckin' 'round. A'ight. Go see if anything on him.
+A: Damn, son, no fuckin' 'round. A'ight.
+
+========================================================================
+MISSION: Find Donnie's Package (CTI_PIL_RD_SH)
+========================================================================
+Bottoms up!
+
+Woo! Shit! This gator as white as that blow!
+
+Woo, you far from the city, pretty boy. Go on get on outta here, you know what's good.
+
+I think you guys found something that belongs to me.
+What? Boy, you better get on.
+I will. Soon as you hand over my package.
+It's ours now!
+
+Come closer, you gonna be gator food.
+
+I been nice enough! You wanna die today?
+
+Mm-hmm. Go on back to the city where you belong.
+That's right! Get outta here! Go take a shower, pretty boy!
+
+Motherfucker, you that stupid? Okay!
+
+That's it! You dead!
+
+Oh, fuck! This dumb shit brought feds with him!
+
+END: Gators'll finish 'em off.
+
+Ay, what the fuck? Are you stupid?
+
+Hey, I think you got my shit.
+It's ours now, boy!
+
+He got a gun!
+Shoot him!
+
+Shit!
+Son of a bitch!
+Fuck!
+
+Ay! Keep movin'!
+
+Okay, fuck this guy! Get rid of 'em!
+
+Boy, you real close to the great beyond, you know that?
+
+Come on and gut shot this boy!
+
+ALT: Hey now! Hey, hey, now! We got a visitor!
+
+Yeah, uh. I had a package fall out of my plane. You see anything?
+Hmm, come to think of it, there were a few assholes out here messin' about. Took somethin' outta that thing right over there.
+You plan on gettin' it back, you watch out. Like I said. Assholes.
+That's fine. I can be an asshole too. Thanks.
+Mm-hmm.
+
+Okay... tracker... no package. Fuck.
+You see where those assholes went?
+Oh, yeah. They're at that shack downriver. Was my normal fishin' spot 'til they took it over.
+ALT: Okay... tracker... no package. Fuck.
+Sounds like someone's havin' a good time.
+
+There should be a package here. Where is it?
+Whoa, whoa, hey! I uh, I don't have anything. Now, I-I did see a few assholes out here messin' about. Took somethin' outta that thing right over there.
+
+Which way'd they go?
+The-the shack! Downriver!
+
+That's it! That's all I know!
+
+I'm-I'mma go find me a new fishin' spot.
+
+I didn't see anything!
+
+Looks like someone beat ya to it.
+
+Oh, yeah? Who's that?
+A few assholes. Out here messin' about. Was it yours?
+Yeah. Fell outta my plane. You see where they went?
+Oh, yeah. They're at that shack downriver. Was my normal fishin' spot till they took it over. You plan on gettin' it back, you watch out. Like I said. Assholes.
+That's fine. I can be an asshole too. Thanks.
+
+Woo, shit!
+
+You like that, boy? It's whiter than you are.
+
+'Ey, how much an albino gator goin' for anyway? That's like twenty fuckin' belts right there. Might have us another come up today.
+
+This ain't your land, boy. Or your air, either! You better get!
+
+Couldn't leave it alone, could ya?
+
+ALT: Kill this motherfucker!
+
+Aw fuck! We got feds!
+
+I think you guys found something that belongs to me.
+What? Boy, you better get on.
+What, you think it's free 'cause it falls out the sky? How about give me my shit or I fuck you up.
+Oh, yeah? Fuck us up then!
+
+Hey! You got somethin' that belongs to me!
+
+Don't let him get that yayo!
+
+Shit! He's after the coke!
+
+ALT: It ain't friendly out here, boy. Go back where you belong.
+
+You stupid? You tryin' to die, boy?
+
+Help you, son?
+
+ALT: Goddamn! Look at the size of this one!
+
+He a mean lookin' sucker. Gon' be a nice pair of boots. [laughs]
+
+ALT: You want a package? Here you go!
+
+Jay, what's up, man?
+Hey, man. I'm out in The Rivers, tryin' to find this package for Donnie. You know what I'm looking for?
+Yeah, he kinda fucked up, didn't he? Guy could hardly walk. It's same as any other drop: brick, lifejacket, beacon.
+Should be around there somewhere, unless someone else got there first.
+Okay, thanks.
+Still trying to get the signal for the rest of 'em, I'll let you know if I manage to pick anything up.
+
+ALT: Jay, what's up?
+ALT: Hey, man, I'm out in The Rivers, tryna find this package for Donnie. You know what I'm looking for?
+ALT: Yeah, he kinda fucked up, didn't he? Guy could hardly walk. It's same any other drop, brick, lifejacket, beacon.
+ALT: Should be around there somewhere, unless someone else got there first.
+ALT: Okay, thanks.
+ALT: Still trying to get the signal for the rest of them, I'll let you know if I manage to pick anything up.
+
+Anyone in there?
+
+DON: Donnie, I recovered that drop for you...
+DON: Okay. Now, next time I get in a plane and try reading a map, smashed outta my fuckin' mind from one of your jailbird's little parties,
+DON: maybe you oughta tell me to stop. Huh? Huh? Bring that shit over to the trailer and remember, if the flag ain't flying, Donnie is.
+DON: Cool. I think the word was "thank you", but all good.
+
+That guy.
+
+Hey guys, think you got something that's mine.
+
+The hell? Fuck are you?
+You better stop feeding my shit to those gators.
+Your shit our shit now. You believe this asshole? Some people...
+Yeah, come on. Come on, right? Yeah?
+Listen, fuckhead. Give me my shit or I take it from you.
+Come and take it, then. 'Ey, kill this asshole!
+
+The hell? Fuck are you?
+Look, guys. I just want my shit back. That's it.
+Your shit our shit now.
+Yeah, come on. Come on, right? Yeah?
+We really gotta do this? Just give me my package. I'll be on my way.
+Package? We look like fuckin' Sahara to you? Fuck outta here!
+Alright, listen. Give me my fuckin' shit or I'll take it from you.
+Is that right? You gonna take it, huh? Well, c'mon, then. C'mere, pretty boy. Come and get it then. Kill this asshole!
+
+Hey guys, think you got something that's mine.
+The hell? Fuck are you?
+Better stop feeding my shit to those gators.
+Hey your shit our shit now. Can you believe this asshole? Some people...
+Yeah, come on. Come on, right? Yeah?
+Listen, fuckhead. Gimme my shit or I take it from you.
+Come and take it then. 'Ey, kill this asshole!
+
+Hey guys, think you got something that's mine.
+The hell? Fuck are you?
+Look guys, I just want my shit back, that's it.
+Your shit our shit now.
+Yeah, come on. Come on, right? Yeah?
+We really gotta do this? Just gimme my package, I'll be on my way.
+Package? We look like fuckin' Sahara to you? Fuck outta here!
+Alright, listen. Gimme my fuckin' shit or I take it from you.
+Oh that right? You gonna take it, huh? Well, c'mon, then. C'mere, pretty boy. Come and get it then. Kill this asshole!
+
+Here you go. Have some of that.
+Watch out for that fucker. He loves this shit. Boy is wildin'!
+Think he mean now? Ooh, wait 'till he two days into a bender. He gonna be a nasty son of a bitch!
+There's more where that came from, boy!

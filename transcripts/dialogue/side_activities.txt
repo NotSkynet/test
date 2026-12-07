@@ -1,0 +1,411 @@
+SIDE CONTENT: ACTIVITIES: GYM, BASKETBALL, SHOOTING RANGE
+Source: https://six.mics.dev/dialogue
+========================================================================
+Speaker codes are the game's own voice labels (e.g. J, L). A blank line
+separates exchanges. Lines with no English subtitle show the Latin American
+Spanish one, marked (ES).
+
+========================================================================
+AC_SR_PARTNER
+========================================================================
+L: I'm gonna give this a try.
+L: Go for it.
+J: Gonna take a shot at this one.
+J: Okay.
+
+J: Alright, I'm done.
+J: Cool.
+L: Okay. I'm done.
+L: Okay.
+
+J: Whoa, where'd that come from?
+J: Well... you got it.
+J: You were aiming for that, right?
+L: Got him...
+L: How could you not...
+L: Wonder if that counts?
+
+J: I'm just gonna see how I do.
+J: Go ahead.
+L: Let me try this one real, real quick.
+L: Do your thing.
+
+L: I'm gonna get some practice in.
+L: Sounds good.
+
+L: I'm gonna try this one.
+L: Cool. I'll just hang out.
+
+L: I'm gonna do this one.
+L: Go ahead. I'll chill.
+
+L: You cool if I mess around for a bit?
+L: Yeah, go ahead.
+
+L: I'm gonna see how I do with this one.
+L: Sure, I'll be right over here.
+
+J: I'm gonna see how I get on with this one.
+J: Have fun. I'm gonna relax.
+
+J: Alright, this one.
+J: Cool. I'm gonna chill.
+
+J: Hey, Lu, mind if I take a run at this?
+J: Go for it. I'm chillin'.
+
+J: You good for a minute if I try this one?
+J: Sure, no rush.
+
+J: You cool if I try this one for a minute?
+J: Course.
+
+J: This one looks fun.
+J: Yup.
+
+J: I think I got this one.
+J: I think you do, too.
+
+J: You wanna hang out? I'm gonna shoot for a bit.
+J: Sure.
+
+J: I'm gonna brush up for a minute.
+J: Sounds good.
+
+J: You cool if I try this one?
+J: Yeah, go 'head. I'm chillin'.
+
+L: We got some time, right?
+L: Yeah, go 'head.
+
+L: You cool chillin' while I try this one?
+L: Yeah, sure.
+
+L: Cool if I do this one?
+L: All you.
+
+L: You mind if I do this one?
+L: Nah, go 'head.
+
+L: I'm gonna brush up here for a sec.
+L: Okay, cool.
+
+J: Okay. I think I'm good.
+J: Alright.
+
+J: Okay!
+J: Not bad.
+
+J: Alright. Finished.
+J: Cool.
+
+J: Alright, I'm good.
+J: Okay.
+
+J: Okay. I'm done.
+J: Alright.
+
+L: Finished.
+L: Not bad.
+
+L: That'll do.
+L: Cool.
+
+L: Alright. That's good.
+L: Alright.
+
+L: All done.
+L: Nice.
+
+L: Alright. Done.
+L: Okay.
+
+J: Hey, crushed it.
+J: Nice!
+J: Goddamn.
+J: Seriously. I'm impressed.
+J: Alright! Wow.
+J: Good shit!
+J: Atta girl!
+L: Jay, that was sick!
+L: Boom, baby!
+L: Mhm, yup.
+L: You trying to impress me or something?
+L: Showoff.
+L: My God... look like you're trying at least.
+L: Makin' it look easy.
+
+J: Skill issue.
+J: Oh. You gotta teach me that one.
+J: Maybe next time.
+J: Oof.
+J: Ooh. That's rough.
+J: Okay. Not your best.
+L: That was ass.
+L: Oh, you suck, Jay.
+L: What the fuck was that?
+L: Sorry... Maybe next time.
+L: I don't even know what the fuck that was.
+L: Yikes.
+L: There's always next time...
+
+========================================================================
+ACBBL
+========================================================================
+J: Don't choke...
+J: Oh, you gonna show off for me?
+J: I'll keep score. No pressure.
+J: I'll be over here. Judging you.
+J: Don't suck.
+L: Let's see how many you can make.
+L: I'll be over here, so you don't get distracted.
+L: Let's see what you got.
+L: Court's all yours.
+L: I'm gonna be scouting on the sidelines.
+
+When's the last time you played?
+Oof. Uh, high school?
+You never told me that.
+Yeah. I got kicked off the team.
+That tracks.
+
+J: Yup.
+J: Okay.
+J: There we go.
+J: Yeah, cash.
+J: Got it.
+J: There it is!
+J: Hmph!
+L: Woo!
+L: Yes!
+L: Nice.
+L: Ay!
+L: Okay!
+L: That's it!
+L: Woo!
+L: Yes.
+
+J: C'mon...
+J: Ugh.
+J: You serious?
+J: Just warmin' up.
+J: Goddamn it.
+J: (ES) Pf...
+L: Come on, bro.
+L: Damn it.
+L: Wow.
+L: Damn it.
+
+J: Damn. I can't even talk shit.
+J: You been practicing without me?
+J: Found your groove!
+
+J: There ya go.
+J: No problem.
+J: From downtown!
+J: That's a three.
+J: Gimme the call, Narcos.
+L: Oh!
+L: What's good? What's really fucking good?
+L: Right there!
+L: Check it out.
+L: Easy.
+
+L: Nice, Lu.
+L: Hey, not bad.
+L: Good shot.
+L: Okay, you got it.
+L: Ay!
+L: Ooh...
+J: Nice shot.
+J: Swish.
+J: Lookin' good.
+J: Woo!
+J: Nice.
+J: Okay!
+J: Wow.
+
+J: Show off!
+J: I could do that.
+J: Yeah, you spend too much time doing this.
+J: Okay. I'm impressed.
+L: Alright, Lu!
+L: Money!
+L: Downtown, baby!
+L: Someone call the Narcos.
+
+J: Nope.
+J: Awww.
+J: Points for effort.
+J: Oof.
+J: Oof...
+J: C'mon...
+L: Ooh.
+L: Damn.
+L: Shake it off.
+L: Uhh... you missed.
+L: Brick!
+L: Rough.
+L: Ooh.
+
+L: Goddamn, Lu.
+L: Killing it.
+L: I could definitely do that.
+
+J: Alright. Have fun, Lu.
+J: Do your thing. I'll see you later.
+J: Hey, you're the boss. See you later.
+L: Alright. Bye, babe.
+L: Okay, bye... Have fun.
+L: 'Kay, have fun. But not too much.
+
+========================================================================
+ACGYM
+========================================================================
+L: Alright, let's go...
+L: Okay.
+L: Let's get it going.
+L: Time to work off those donuts...
+L: Alright...
+
+L: Okay.
+
+L: Yeah, I'm done.
+
+L: Mmm. Alright.
+L: Ah shit.
+L: Yeah, I'm done.
+L: Alright, that's good.
+
+J: Just gonna get changed real quick.
+J: I'm gonna get changed.
+J: Gotta change first.
+J: Gotta get changed.
+L: Um, close your eyes while I change.
+L: Just gotta change.
+L: Let me change real fast.
+L: Oh, I gotta change.
+
+Hope you took your pre-workout.
+Why? You planning on kicking my ass?
+Maybe.
+Let's see what you got.
+
+J: I'm gonna doom scroll. Have fun.
+J: Mmm, I'm just gonna visualize my workout over here.
+J: Enjoy, babe. It's my rest day. Again.
+J: Cool, I'm gonna think about what I want for dinner.
+J: You train. I'll watch your form.
+
+J: Okay...
+J: Alright...
+J: Here we go...
+J: Let's get it.
+J: Okay, we're on.
+
+J: You taking notes?
+J: You can watch, you don't have to be sneaky.
+J: You good over there?
+J: Might add on another hour.
+J: I'm feeling pretty good over here.
+
+J: After that one, another set.
+J: Looking kinda tired to me...
+J: How 'bout you just keep going 'til I say stop?
+J: Mmm, you can go harder.
+J: Where those gains at?
+L: Breathing kinda hard, Lu...
+L: You still warming up over there?
+L: Working hard or hardly working?
+L: Don't mind me. Just enjoying the view...
+L: Looking good!
+
+J: There.
+
+J: Whew, that was a good one.
+
+J: Alright.
+J: Whew, that was a good one.
+J: Yeah, I'm dead.
+
+L: Uh, I gotta handle some stuff. You work out.
+L: You're strong. Work out for both of us.
+L: Think I pulled my hamstring. Gonna sit this one out.
+L: Go off. I'm gonna rest for a bit.
+L: Kinda want a snack instead. You have fun.
+
+L: Hoo, I'm thirsty.
+L: You should do this after me.
+L: Kinda feeling this...
+L: You see me working?
+L: Get like me, bro! Take notes!
+
+J: Okay. Let's get it.
+J: Okay, babe, let's put in some work.
+
+J: Sure am, let's hit it.
+J: Let's get after it.
+
+J: Alright, let's do it.
+J: Okay, let's go.
+J: Let's do it.
+J: This is gonna be fun.
+
+J: That's it! Nice.
+J: Killed it.
+J: Hell yeah.
+
+J: Yeah, Lu!
+J: Get it!
+J: You got this!
+
+J: Hey, shake it off.
+J: Take a breath, you're good.
+J: All good, all good.
+
+J: All set?
+J: You done?
+J: You ready?
+J: You good?
+
+J: Right behind ya.
+J: With you in a sec.
+J: Coming!
+J: Two secs, I'm coming.
+J: Go on ahead, I'm coming.
+J: Just a sec, Lu.
+
+L: Okay. Let's hit it, you ready?
+L: Okay, I'm ready, let's hit it.
+
+L: Let's get it.
+L: Way ahead of ya!
+
+L: Love it.
+L: I'm here for it.
+L: Let's do it.
+L: I won't say no.
+
+L: Yes! That's it!
+L: Oh, shit!
+L: Hell yeah. Done.
+
+L: Nice!
+L: You got it!
+L: Push it, Duval!
+
+L: Oof, mind over matter.
+L: Don't let it get to ya.
+L: Next time!
+
+L: You all set?
+L: All done?
+L: All good?
+L: We good to go?
+
+L: Be right there.
+L: On my way.
+L: Two seconds.
+L: Coming!
+L: Right behind you!
+L: Right with you!

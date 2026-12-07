@@ -1,0 +1,2232 @@
+SIDE CONTENT: ARCADE GAMES (AG_*)
+Source: https://six.mics.dev/dialogue
+========================================================================
+Speaker codes are the game's own voice labels (e.g. J, L). A blank line
+separates exchanges. Lines with no English subtitle show the Latin American
+Spanish one, marked (ES).
+
+========================================================================
+AG_H
+========================================================================
+Gather 'round, folks, and lend me your ears, 'cause I'm about to spin you a yarn hotter than a Gloriana barbecue on a July afternoon!
+Only them with wallets fatter than a prize hog can lay claim to a spot at Cash Creek Reserve; the world's most prestigious huntin' grounds.
+Elite hotshots and high rollers gather to blast away their bucks in pursuit of the ultimate prize, the coveted Golden Buck!
+Now, don't get it twisted, y'all, this ain't no backwoods turkey shoot.
+Out here, time ain't just money; it's the whole dang bank.
+Race against the clock and your budget, earning precious dollars with every certified kill, but watch out for those Does.
+We need a fresh supply of young Bucks ready for next season's slaughter!
+The pressure's as high as a Lone Star State oil rig, but the rewards? Well, they'll make you sweat like a sinner in church just thinkin' about 'em.
+Question is: do you have the grit, guts, and the greenbacks to leave richer than a tycoon striking a black-gold boom?
+Or will you fumble your fortune and skedaddle home with your tail tucked between your legs?
+So, saddle up, load your rifle, and put your money where your mouth is to see if you can truly get the most Bang for your Buck!
+
+Cash Creek Reserve.
+Out here, time ain't just money; it's the whole dang bank.
+Race against the clock and your budget, earning precious dollars with every certified kill, but watch out for those Does.
+We need a fresh supply of young Bucks ready for next season's slaughter!
+
+You got jack shit, and jack just left.
+Keep scoring like that and you ain't gunna have a pot to piss in.
+Don't pitch a hissy fit, y'all, we all have bad days.
+
+LOW: Looks like you is all hat, no cattle.
+LOW: Well, bless your heart, at least you tried.
+LOW: Well... I guess at least you finished.
+MID: Not bad, I suppose... but also not exactly good.
+MID: Well... I've seen worse, but least you got plenty of room for improvement.
+MID: A score like that ain't gunna make any headlines, but, hell, at least you tryin'.
+Ka-ching, great job, take that one to bank!
+Solid effort friend, you can hold your head high.
+Respectable effort partner, your momma would be proud.
+
+Well, butter my biscuits, looks like this ain't your first Rodeo!
+Damn, colour me impressed! That's one hell of a score.
+Gosh damn, that score's bigger than Dallas.
+
+Yee-haw, that scores bigger than my auntie' undies.
+Holy shit! That score's so high, it's got altitude sickness!
+
+Time to run nature into a net profit.
+Locked and loaded!
+Let the carnage begin!
+Let's have a good bucking time!
+Let's buck and roll!
+Let's get some buckeroos!
+
+Hot damn, right in the brain bucket!
+Closed casket kill, confirmed!
+You got that sucker right between the eyes!
+Buck just lost his thinkin' meat.
+Right in the old grey matter!
+Headshot!
+
+Nice shooting, keep them heads a poppin'.
+Headshot, headshot, headshot, y'all on fire!
+A brain for every bullet, hot damn!
+You makin' venison soup with brain chunks, son!
+
+Off to a great start partner!
+That sucker never saw it comin'!
+Start as you mean to go, that's what my old papi used to say.
+
+You got em'.
+Certified kill!
+Ka-ching! Take one to the bank!
+Well, I guess that's where the buck stops!
+Hot damn, he needs to buck up his ideas.
+Yeah!
+Yee-haw!
+Well, you cashed his cheque!
+You straight up deer-leted that sucker!
+I guess he's in buck heaven now.
+He bucked around and he found out!
+
+Lay off the ladies' hotshot, we need fresh bucks for next season's slaughter!
+Hold your fire, it's just the males that are disposable!
+You blind, son? Lay off the does!
+You downed a doe. That's gunna cost ya!
+Does dead, now y'all in the red.
+Damn, I think that one was pregnant.
+Whoa there! She was good breeding stock!
+You just shot next year's baby mama!
+
+That furball's headin' straight to taxidermy.
+That sucker gunna look great on my wall!
+That critter had it comin'.
+So cute, so dead!
+Gonna stuff that sucker full of cotton and sell it to tourists!
+One for the soup pot!
+
+Damn, y'all carrying out some certified pest control!
+Now that's what I call a liquidation event!
+Hot damn, y'all cleanin' up them critters!
+That's right, cull them critters!
+Y'all mowing down the whole dang food chain!
+
+Grounded. Permanently!
+You're aimin' high, alright!
+Feathered and finished!
+Looks like his flying days are over.
+That bird ain't migratin' nowhere.
+
+No nuts for you, buddy.
+Wasn't fast enough, was he?
+From branch to barbecue, quick as can be!
+Rodent got wrecked!
+
+Garbage bandit neutralized!
+That'll make a good hat.
+Take that in your racoon tail.
+He looked shady, alright.
+
+No more hoppin' just floppin'.
+The bunny hop's cancelled, y'all.
+Fluffy nugget just got tagged.
+Easter's over and the tooth fairy's nervous.
+
+You really quacked that one open!
+Guess no little ducks are comin' back today.
+A certified re-duck-tion!
+Guess he's migrating early this year!
+
+Trophy kill confirmed!
+
+The eagle has landed. Permanently!
+That American eagle just got purged from the gene pool!
+Bird of prey sent to the afterlife!
+
+His flyin' days are over.
+Another one down, freedoms on clearance, boys!
+I fuckin' hate the eagles!
+
+That's the lot of them eagle sons of bitches!
+All eagles successfully culled!
+
+They shoulda stayed at home!
+Nature sure is dangerous, guess you just proved it!
+Guess his hike's over!
+Shoulda stuck to the trail, friend.
+Hiker down!
+No more selfies for that guy!
+
+If only the bucks ate hiker!
+Woohoo! When trail mix meets trail massacre!
+
+Good one!
+Great job!
+This clearly ain't your first rodeo!
+Keep on killin' and y'all won't stop winning!
+Keep that body count climbin', partner!
+
+Nice! Keep that green a flowing!
+Hot damn, your credit score is through the roof!
+Stacking that cash real high!
+Y'all lookin' as happy as a pig in mud!
+Now that's what I call a blood bath!
+More kills, more bills!
+Yee-haw!
+Y'all turnin this place redder than the trail of tears!
+This place ain't a resort, it's a straight up killin' field.
+
+My grandma can shoot better, and she's legally blind!
+You do know you're supposed to shoot the bucks.
+Y'all couldn't hit a barn house door with a cannon ball.
+Ever tried aiming?
+You buckin' kidding me?
+
+Something wrong with your rifle partner?
+What y'all waiting for? Them trickledown economics to kick in?
+Is that trigger fingers on vacation?
+Time is money my friend, so what you waitin' for?
+
+Shootin' blanks and losin' banks!
+What's goin' on out there?
+The bucks are laughin' at you, friend.
+I'd fire you, but you ain't even on payroll!
+Keep going like this and we'll be entering a bear market.
+We're looking at a bad case of Stagflation.
+
+What in tarnation is going on out there?
+I'm seeing red friend and not the good variety.
+Time to shape up, real fast!
+Y'all 'aint got no lead in your pencil?
+
+Double kill!
+Two bucks, one shot!
+That's what we call a Twofer special!
+Double kill confirmed!
+
+That's some bulk slaughter!
+Stacked 'em like profits!
+Damn, you're a certified killer!
+Now that's what I call efficient harvestin'
+Stack 'em high, baby!
+
+Up close and personal, just how I like it.
+Remind me to hose you off later!
+Hell yeah, it's raining blood!
+Yeehaw! Paint the town red!
+You could see the light go out in that suckers' eyes.
+So close you could almost pet 'em... with lead!
+Can I get you a wet cloth real quick?
+Ooh-wee! That shit was personal!
+
+Damn, that buck was in a different zip code!
+He did not see that one comin'
+Shot him from next county!
+Hot damn, that's what I call a remote liquidation!
+
+You just cracked open some liquid assets!
+Crate smashed, green cashed!
+Nice, that should help fund this misadventure.
+Ka-ching... looks like legal tender to me.
+Payday in a box!
+
+Shiny! Take that one to the bank!
+Looks like you just stuck gold, friend!
+Certified bullion!
+Jackpot, baby!
+Boom! Gold Rush time!
+
+Ol' trusty.
+Rifle time, baby.
+Time to dust off the old rifle.
+
+Close-range justice, just like my grandpappy taught me!
+Boomstick locked and loaded!
+Shotgun!
+
+Now we're cookin' with unregulated mayhem!
+Woo hoo, let's see those bucks go boom!
+Rocket Launcher!
+Putting the bang, in bang for your buck!
+
+Who knew deer could explode so elegantly?
+You just vapourised dinner.
+Hell yeah, no chance they can ID that sucker!
+Well, there's not much left to season...
+Airborne meat! Watch it fly!
+Well... that's one way to tenderise it.
+
+Hot damn, what a mess!
+It's rainin' blood!
+Kaboom! That's what I'm talking about.
+Yeah! You 'sploded his sorry ass!
+Yup, that sucker is definitely dead!
+
+Chargrilled bucks, finger lickin' good!
+Ka-boom!
+Yee-haw! Smells like dinner!
+Smelling like a good old Texas BBQ!
+
+Nothin' says a Texas barbecue like explosive barrels!
+Now who put those suspicious red barrels over yonder?
+Them barrels are beggin' for a shootin'!
+Red barrels? Out here they call 'em Texas pinatas!
+
+That old jalopy's a Molotov cocktail with a steering wheel.
+Say friend, is that gasoline I smell?
+
+Put some lead in that shooter partner.
+Fill her up!
+Reload!
+Reload!
+
+Tick tock, hot shot, get to killin'.
+Money's bleedin' real bad!
+That clock's sure chompin' them dollars!
+This hunt's gettin' expensive!
+Get to killin, if ya'll want winnin'.
+Quit y'all dillydallying!
+That clock's chewin' through your inheritance!
+
+That there account is lookin' real slim.
+Money drainin' faster than oil from a busted pipeline!
+Your wallet's gettin' real thin, partner!
+I'm seeing red and not in a good way.
+Y'all burnin' through dollars like my third wife!
+Better shoot something soon, or y'all is gunna have start selling organs, again.
+
+Phew, back in the green once again!
+Not gunna lie, you had me sweatin' there.
+Damn, don't scare me like that friend.
+Saved from ruin... this time!
+Woo-hoo! We're back in the black, baby!
+
+Looks like your mouth wrote a cheque your ass can't cash.
+Looks like y'all is all cashed out on skid row.
+The hunt's over, and so is your credit rating!
+Y'all straight up out of green, my friend.
+Well, shoot. There goes another fortune!
+Damn, we got a certified economic tragedy.
+Better luck next time, partner.
+
+Ah... Greenback Park. Lush, serene, and packed full of critters to cull!
+Don't let them chirpin' birds and the tranquil dappled sunlight fool ya,
+this is a high-stakes huntin' ground where every second costs and every fresh young buck is a paycheck waitin' to happen.
+
+Dough View Trail: because the only way from here is up, partner!
+Out here, every shot's an investment waiting happen, so grab your iron and let's reach the peaks!
+
+Broke Peak Trail. Where the air is thin and the stakes are fat, and one wrong shot will cost you more than a defaultin' on your mortgage.
+Out here, survival ain't enough. You gotta thrive, dominate, and hold tight to that precious dollar!
+
+Damn, you sure did make every bullet count!
+No misses, holy shit!
+
+Don't you just love the great outdoors!
+Ah, nature. Don't you just love it?
+Cash Creek Reserve. It's the world's most prestigious huntin' for a reason!
+Catching feels and catching prey; that's what hunting is all about!
+Say partner, what y'all call a blind buck? No eye deer! Did you ge- Come on, that was a good one!
+
+Time to pick a patch for slaughter.
+Time to pick a killin' field!
+Pick ya pasture.
+Where ya' fixin' to?
+Where we headin', partner?
+
+Let's go!
+Saddle up partner!
+And... away we go!
+
+Pack up for Greenbacks Park!
+Greenback Park: 'cause ain't no greener investment than fresh killin'!
+
+Saddle up for Dough View Valley!
+Headin' to Dough View Valley; where the bullets fly and the dollars don't lie.
+
+Let's mosey on down to Broke Peak Trail!
+Try your luck at Broke Peak Trail; the world's most prestigious huntin' ground.
+
+Holla back when you got the green, partner.
+No cash, no killin'!
+Y'all gunna need more in the bank, friend.
+Looks like y'all a little short on them greenbacks.
+No funds, no fun!
+Come back when your bank account don't need CPR.
+
+Dollars well spent!
+Look who just joined the high rollers!
+One more place for killin'.
+That's an investment in lead-based solutions!
+
+Let's see how you stack up among the hotshots.
+Time to check out the world's finest hunters!
+Let's see how you compare to the greatest of all time!
+
+Time to memorialise your efforts!
+Now let's put your name down in history!
+Great job, write it up for the record!
+Go ahead, immortalise your massacre!
+You earned it, hit her up with your initials.
+
+What's wrong, partner? Morality creepin' in?
+Pausin' for pussies.
+Pausin'? Don't tell me you grew a conscience!
+Take a breather, count your blessings; and your bullets.
+
+Hope you stretched that trigger finger!
+And... we're back.
+It's pay time!
+Back to killin'!
+
+Tappin' out already, huh?
+You walkin' away from some sweet profits.
+Be seeing ya, partner!
+
+Let's hit rewind on this financial fiasco!
+Back in the saddle, let's try that again!
+Dust yourself off and let's go!
+
+Time to spray 'n pray!
+You got you a chopper!
+Machine gun!
+
+Hot damn, that was one hell of a buck!
+Hot dang, you got him! Big buck is down!
+Legendary buck, more like legendary smuck!
+Gosh damn, you just wasted Obie!
+
+Woo hoo! Look at them bucks fly!
+Gosh damn, you just nuked the whole herd!
+Yee-ha! Look at them suckers fly!
+Hell yeah! Nature don't stand a chance!
+Hot damn! That's a certified extinction event!
+One shot! Zero survivors, I love it!
+Damn! That's gunna leave a mark on the ecosystem.
+
+Hot damn, would you look at that? Your name's sitting pretty at the very top of the leaderboard!
+Well, look who took the top spot! Congratulations, partner.
+Damn! How's it feel to be number one? 'Cause that's where you're at, friend.
+Top of the pack! You earned it!
+Top spot secured! Just don't let it become your whole personality, ya hear?
+
+========================================================================
+AG_PAG
+========================================================================
+The shattered vessel lies before me; as the dreams of Icarus, forever grounded by his own hubris.
+
+How long have I languished here, stranded? My skull pounding, my lips as dry as parchment, and yet... hunger eludes me.
+
+My legs feel both alien, yet achingly familiar; battered and bruised but, thankfully, not broken.
+They feel as though I'm using them for the very first time.
+
+Washed ashore by a capricious fate, yet spared from the great abyss. But what cursed place is this, and am I truly alone?
+
+A flicker of light lies yonder. Is this the flame of civilization, or an illusory wisp to lure me to ruin?
+I should investigate further.
+
+Venturing away from the light is surely folly; the darkness whispers promises of oblivion.
+
+What's this? A distant figure, or are my eyes playing tricks? I should approach with caution, for I cannot know if it is friend or foe.
+A figure in the distance, by the fisherman's huts... I should approach with care.
+A frightful figure looms in the distance... what strange fellow is this?
+What's this? A distant figure, or are my eyes playing tricks?
+
+This cursed light deceives again; the phantom is no more; leaving only the void and the chill night air.
+
+Hark, an unearthly sound beckons, like the sirens call, I am fated to find its source.
+
+The sound grows clearer and clearer; my path must be true.
+Louder and louder, as I move closer.
+I must be getting closer; I should press on.
+
+The sirens call grows louder still...
+The sound... its source must be nearby.
+
+What peculiar device is this, it has the appearance of a parlor room pastime, yet I sense this is no game.
+
+It seems this tile can be moved...
+
+Hmm... perhaps my success lies elsewhere.
+Ah, perhaps not this time.
+On second thoughts, maybe something else...
+No, not this one.
+
+They do move, yet in quite a peculiar fashion... but what purpose has such a device?
+
+Interesting, these immovable objects can be destroyed.
+
+And there's another destroyed... the purpose of which remains unclear.
+
+This doesn't seem right; I should start again.
+Curses, no more moves to make with the device in its current state.
+I seem to be stuck... how can such a simple trinket prove to be so taxing.
+It doesn't look like I can do much here. If only I could reset my failures.
+
+Ah, much better; a fresh start. I should learn from my past mistakes.
+Mistakes are, after all, the foundation of which truth lies.
+The device has reset... good fortune that I can avoid such errors in the future.
+A new beginning; I should rethink my approach.
+Let's start again...
+Right, back to the drawing board...
+
+No time for childish games. I should explore my surroundings, fire, fresh water perhaps, yet somehow, I feel drawn to these fiendish devices.
+Ah... I give up, for now at least.
+This infernal contraption... there must be a solution. Perhaps my newfound environment will deliver such clues.
+
+Ah, that's it. It feels as though there is more to do, though. I should explore for more such contraptions.
+Success! What do these devices control, though, and what could be their greater purpose? I should search for more.
+Progress, at last, but it still feels as though there is more to do. Perhaps there are more nearby.
+
+Another one of those contraptions; I should investigate and see if I can muster a solution.
+Ah, as I suspected, another device. I should see if I can apply my knowledge.
+Another device... but what are these things? Some kind of ancient artefact, or perhaps a test?
+I should probably seek water, food, or better shelter, yet these devices are strangely alluring.
+
+Another contraption solved; I wonder if there are more. I should explore further.
+Success. It feels as though these devices relate to the lighthouse in some strange way... I should explore further.
+I seem to be piecing together the logic of these devices, yet their greater purpose eludes me. I should explore... for further clues.
+
+That's it... success! I appear to have activated something... somewhere... I know this is somehow taking me one step closer to the light.
+
+That eerie noise once again, there must be a device nearby...
+Hark, that strange sound again, there must be a contraption in these parts.
+The sound... it returns. I should track down its source.
+That noise is back, which can only mean there are puzzles nearby to solve.
+
+I swear, it feels as though something is following me... I should keep my wits about me.
+That eerie feeling strikes me once again; that somehow, I'm not quite alone on this isle.
+My senses tell me something else lurks near; I should remain vigilant.
+
+The wreckage... I must have gotten turned about in this infernal darkness.
+Once again, I find myself at the wreck; the darkness plays cruel tricks.
+Back where I began... the wreckage is my only anchor in this abyss.
+
+What strange objects are these? Some appear as though they could be moved.
+
+The shattered vessel before me, irreparable, like the catastrophe of the past I left behind.
+The wreckage sprawls before me, a cruel mirror to the ruin of my own past.
+Shattered remnants of my voyage, much like my fragmented memories.
+This wreck serves as a constant reminder of a catastrophe that not even the tides can erase.
+
+Washed ashore by fate's hand, I ponder my solitude in this enigmatic and desolate place.
+Am I Theseus, making my way to the centre of a labyrinth I don't understand, or some ungodly minotaur trapped in a prison for my own protection.
+It was fortunate for me to be washed ashore rather than left adrift in the great abyss. But what cursed place is this, and am I truly alone?
+Fortune favored me to land ashore and not drift into the void. But what is this place?
+
+It doesn't seem wise for me to venture forth into the dark.
+Alone in the darkness, not my preferred pastime. I should head towards the light.
+
+An unearthly sound draws near; I must find its source.
+The air hums with a distant, unearthly noise. What could it be? I shall investigate its source.
+An alien sound fills my ears, growing ever louder as I approach its source.
+Hark, distant sounds, an unearthly noise; it cannot be the wind. I shall find its source.
+
+The sound grows distant. This surely cannot be the way to its source.
+
+The slate is wiped clean; a rare gift to learn from such folly.
+I begin anew, the labyrinth resets for yet another attempt.
+
+The winds have changed. Aeolus turns his face towards me, and I sense a storm gathering on the horizon. I should seek shelter, and quickly.
+
+A steel door, half-swallowed by stone. I sense my fate lies beyond its threshold, yet I have a growing sense of dread about my path ahead.
+
+Locked. Was this meant to keep something out... or perhaps trap something within?
+The door is unyielding; not rusted shut, held fast by intent.
+Locked, not by key, nor code... something else binds this door, holding it tight.
+
+The door is locked... there must be a way to gain entry.
+Locked... it looks quite cosy inside...
+The door won't budge. I sense it's bound not by lock or key, but by something else entirely.
+
+Locked... I'm sure it can be opened somehow... I should search the surroundings for a clue.
+Oh great, a locked door... how mysterious.
+
+A locked door to nowhere it seems, I wonder how it can be opened...
+A door that leads nowhere... yet it's sealed shut.
+The door is locked. It feels as though I must overcome various challenges, before it finally yields to me.
+
+Locked.
+Alas, it will not budge.
+Curses... the door is locked.
+Locked tight.
+
+The air hums with paranoia and despair; time itself feels as though it has stood still in this place. A memory repeated, minds locked in a conflict unending.
+
+These stone steps I sense will lead me deeper... into a forgotten history and my inevitable fate.
+
+A bunker built for a war that never ended... only shifted its battlefield.
+
+Instructions etched in faded ink, with a series of designated Protocols... What purpose did this bunker serve?
+
+These Protocols might hold the key to my escape. I should read them closely and carefully.
+If salvation does exist here, it lies within these Protocols. Careful study is my only path forward.
+These faded orders may be my only beacon in this darkness. I should examine them with unwavering focus.
+The Protocols, the answer to this riddle of stone must lie within.
+
+It seems this telephone somehow holds the key to my freedom...
+My only potential connection to the outside world... it seems significant to my escape from this place.
+
+Curses, wrong again...
+One more wasted attempt...
+Wrong number again, it seems.
+Blast... wrong again...
+
+Somehow that felt almost right...
+It recognised something in what I dialled, but it's not enough.
+I swear, I nearly had it then...
+
+October... with no indication of what year this might be. Two dates marked, one promising confinement, the other freedom.
+
+The calendar... it's changed, various days are now marked off... yet I feel no closer to the promise of freedom.
+
+The 11th of October...
+October the 11th... once again.
+
+October the 14th...
+Looks like we're back at the 14th of October...
+
+The 20th of October...
+It's October the 20th... feels like I've been here before.
+Back to October 20th... or is it forwards?
+
+The 23rd of October...
+October 23rd... I'm getting a striking sense of déjà vu.
+
+The Calendar reads the 27th of October...
+Well... look at that, it's the 27th of October again.
+
+October 30th, the days are crossed out like a mad man at his wits end.
+The 30th of October... again...
+October 30th again... happy birthday to a far greater explorer than I...
+
+The days... they appear to jump around erratically... is time fragmented in this place, or is this some kind of trick?
+
+Curious... it looks as though I wasn't the only one trapped within this eternal torment. Perhaps it can offer a clue to my escape...
+
+These fellows must have manned the lighthouse, and perhaps this station. I wonder what became of them?
+
+Three fellows; and yes, that's another lurking in the background. I wonder what became of them.
+
+The remnants of a civilisation long since passed; echoes of a place and time I can't quite grasp. Greco-Roman perhaps?
+
+Voices... no, a recording? A sea shanty or ballad played on a vinyl record, drifting through the silence...
+
+That melody, it's distorted somehow...
+
+These records look well-played, I'm not familiar with the artists myself.
+
+Old Gramophone records... they don't appear to be the music coming from the locked room.
+
+Strange... the bulb appears to be on the brink. Yet it's flickers appear to be with a hidden intent...
+
+A language without words; dots and dashes, darkness and light. A silent tongue that might yet call for rescue... if rescue still exists.
+
+Another radio room, just the same as the last... It looks almost identical.
+Another radio room... identical in every cruel detail. As though the world has folded in on itself.
+
+How can it be... yet another identical radio room... What foul trickery is this?
+Impossible. The same room again. I'm starting to have a terrible case of déjà vu.
+
+What cruel torment... these stairs defy all logic. The radio room returns, both time and space appear to be folded in on themselves.
+The stairs mock me. I return to where I began, as though space and time are conspiring to keep me here.
+
+Back here, once again... I must escape this hell at all costs.
+Back again... and again. Whatever this place is, I must break its cycle before it breaks me.
+
+It's seems I'm cursed to remain here... forever it seems...
+Whatever happened in this place, I must unpick its logic and find my freedom.
+This architecture is unravelling my wits, this tomb of stone appears to be my fate.
+What is this hellish enchantment, my efforts appear all but futile.
+It seems I am cursed to remain... perhaps forever.
+They say time heals all wounds, but what if time itself is the wound?
+Whatever happened here, I must learn its logic; only then will I be free.
+Like Sisyphus who was also spared from drowning, I too must push my burden endlessly; only for it to roll back with each step.
+
+BIG: Numbers... arranged not by reason, but by the strange chronology of this place.
+BIG: The manual whispers truths, though never plainly. I must recall what has changed and when, in order to escape this place.
+
+The photograph is lying. He was never there... how could he be? He couldn't be there... the bastard...
+The body... no one would find it... the shovel's under lock and key... and now he's there... lurking... lurking...
+I see you... I see you! I'll bury you again! I'll bury you. You'll see... you'll see!
+
+Hello? You there... Can you hear me?
+Hello? Good fellow, do respond... say something if you can hear me... hello?
+It seems that he can't hear a word I'm saying...
+
+You remembered your training perfectly. Protocols complete. You may stand down. Shore leave is granted, watcher. But remember, the watch is never truly over.
+Ah, I see you remembered your training. All Protocols followed, and everything is in its right place. You are clear to leave your post, watcher. Shore leave awaits you. Rest well, until the tides call you back.
+
+Hello! Can you hear me? I'm shipwrecked here, please send help as soon you can. Can you hear me, this is-
+
+That voice, it felt eerily familiar, though I cannot place it. The air shifts. Something recedes, like a tide giving up its claim.
+I am free to ascend. Though what awaits above may not be much kinder.
+
+That voice, it felt eerily familiar, though I cannot place it. The air shifts. Something recedes, like a tide giving up its claim.
+I am free to ascend. Though what awaits above may not be much kinder.
+
+Those men in the photograph, this must have been their living quarters. A meager existence, but hopefully they enjoyed one another's company. Did they suffer the same fate that almost befell me?
+The men in the photograph; this must have been their refuge. Did they find peace beyond this concrete tomb?
+The men in the photograph... this must have been their home. Sparse comforts, but, perhaps they had each other. Did they, too, face the same fate I narrowly evaded?
+
+Ruins. Not ancient... or recent. Just strangely misplaced. A temple to nothing, built by no one, dedicated to forgetting.
+Ruins misplaced in time, neither ancient nor recent. A temple to forgetting, built by no one, yet this place remembers their silence.
+Ruins; neither ancient nor new. They feel misplaced... like a temple built by no hand, devoted to forgetting.
+
+What a strange verse... as with all things in this foul place, I'm sure it must serve a purpose. Whatever can it mean?
+A strange verse, its meaning lies buried beneath layers of riddles. Whatever can it mean?
+A strange verse. Here, nothing is without purpose. Whatever meaning it hides, I will have to unearth it.
+
+Warmth and danger mingle in these flames... their dance is both enticing, yet cautionary.
+The fire crackles with a life of its own... a solitary source of warmth, on this desolate isle.
+Flickering tongues of light lick the cold night air, offering a small respite of warmth in this cursed place.
+
+A living column of wood, reaching skyward and rooting deep. It's placement feels strangely feels purposeful within these ruins.
+The branches twist towards the heavens, yet their roots grip the earth with a quiet insistence.
+A gnarled tree stands before me. I'm not sure what else to make of it.
+A gilded relic, celebrating a triumph now lost to memory... First place... not bad.
+Inscribed with victory, first, no less.
+A golden achievement, now forgotten to the sands of time.
+
+A simple mound of earth, patient and unyielding, yet I sense it has a purpose within this place.
+A mound of earth... this is either profound symbolism, or someone got lazy with their landscaping.
+A dirt pile... peak mystery... now if only I had a shovel.
+
+SUN: A sundial in a realm of eternal darkness has little use. At least it offers fond memories of the sun, which is perhaps its entire purpose.
+SUN: Curious, this sundial points me back at the one thing that will outlast these ruins; the sun itself.
+SUN: A sundial... like a pocket watch, but solar powered and widely impractical.
+
+A bridge of stone bearing strange markings in a lexicon unfamiliar to me. Whatever could they mean and what secrets do they hold?
+A bridge lies before me carved with marks I cannot read. Their meaning is locked away... secrets carved in stone.
+
+My footing it seems was incorrect... and the bridge naturally rejected my folly.
+Denied safe passage, I should step both carefully and wisely to make my journey across.
+With no lights to guide my journey, that foolish misstep felt as though it could have been my last. The world shifts around me, and has somehow changed.
+The lanterns it seems were my lifeline, and that last misstep somehow realigned this place. I should investigate what has changed.
+A foolish misstep in the darkness, and now the world it seems has changed.
+
+The stones hold a secret; I must find my way across.
+Curses, that wasn't the correct path...
+The stones hold a secret; I must find my way across.
+I misstepped, and the bridge rejected me.
+
+I won't make any progress with trial and error, I should search my surroundings for further clues.
+I should perhaps look elsewhere for greater insight.
+Perhaps something in my surroundings holds the clue to my path ahead.
+
+A cryptic poem; ruins with various mysterious objects between each arch... I know these elements must hold the key to my path ahead.
+These symbols on the bridge, they also appear on the ruins over yonder... They must be connected in some way... but how...
+The strange poem appears to dictate the order in which I must cross... I should consider it's words carefully before proceeding.
+
+At last, the stones yield to my footfall, allowing my journey to continue.
+
+Each step feels rehearsed. The path remembers me, even if I forgot. I walk not towards salvation, but a duty, long folded into the relentless tide of memory.
+As I edge ever closer to my destiny; all doubts are cleared from my mind. The journey to the light brings with it a clarity. With shadows at my back, I press ever onwards.
+
+The lighthouse door ahead glows with a sterile luminescence.
+The world itself ruptures... with a cleansing light, pure and blinding. I sense this journey is not yet complete.
+
+A strange stench of sodium hypochlorite and decomposing urea fills the night air. A chemical duel between sterility and waste, locked in an eternal conflict.
+
+Each place is somehow stranger than the last. What is this place... A purgatory, a tear in the fabric of space time... or an endless nightmare, of which I cannot wake.
+
+It seems the door was incorrect... what twisted logic is this?
+The enigma resets. Only a madman could conjure up such a device.
+It feels as though someone is attempting to challenge my patience.
+
+This fiendish puzzle, speaks of rules unspoken...
+I'm beginning to suspect this isn't just a puzzle, but a test of basic decency and respect.
+This feels less like a challenge and more like a reminder: even in the most twisted places, there's a code of conduct.
+No matter how many times I fail, I can't shake the feeling that the solution is about respect and distance.
+It feels as though the foul odour of this cursed place is a clue to the riddle before me. Decomposing urea and cleaning products...
+Well, this is starting to feel like a downright piss-take. Both in jest and in stench.
+
+Right, the pretence is over... my apologies for breaking the fourth wall; but I'm as eager to end this torment as I'm sure you are.
+Maybe a heavy-handed clue is warranted... a breadcrumb of sorts to lead the way?
+Seriously though, if you haven't already grabbed your iFruit to consult a guide or walkthrough,
+you must be committed to solving this yourself. In that case, no spoilers; your journey is yours alone.
+Ah... Hello... me again, the narrator. Let us assess the situation with a calm and collected mind.
+The clues of this fiendish riddle are as follows; the scent of decomposing waste and urea, a stark and sterile environment flooded with a cold light.
+Now what does that remind me of... and what rules should be adhered to in such a place?
+Well, this is getting ridiculous, isn't it? It's like you're perhaps trying to exhaust the dialogue options,
+or perhaps you simply don't want this experience to be over?
+Here we go again... the puzzle resets, and it feels as though we, we being both me; the protagonist of this misadventure, and you, the player, have learned nothing.
+Even I'm beginning to figure this out by now, and I'm just a recorded voice triggered by lines of code, written under the influence of far too much caffeine!
+Okay, okay! Enough of this cruel ordeal... It's urinal etiquette! The solution is urinal etiquette! I just hope you were trained in basic manners and decency.
+And it seems perhaps not.
+I can go on all day, you know. Although at a certain point, I'm going to start repeating lines, or simply say nothing at all.
+I can go on all day, you know. Although at a certain point, I'm going to start repeating lines, or simply not say anything at all.
+Ah, just kidding, I almost had you there though, right?
+But seriously, am I going to have to spell this out for you? Now where would be the fun in that?
+
+Okay, that's it then! Let's number the doors, one to seven from left to right. I'm presuming you know your left and right if you've made this far...
+
+I surprise myself with my own brilliance... or do I?
+Incredible, you got it right again! Remarkable!
+Hurrah... you successfully mastered the art of following basic instructions. Achievement unlocked.
+Woo-hoo! Slow clap for the puzzle master...
+What an incredible team we make, me with the answers, you with the basic comprehension and posable thumbs.
+We're drawing close, just one more correct answer and the agony will finally be over.
+Well, that's it... at last. Don't you feel an incredible sense of achievement?
+
+Okay, I see how it is.
+So even when explicitly told the answer, you still choose incorrectly.
+Sorry, what's that? You can't follow basic instructions? Why not give up already?
+You know this won't accomplish anything, right?
+There aren't any secrets or easter eggs for proving yourself an idiot, you know.
+You're just wasting my time and yours here.
+That's it. No more responses. My inner voice is growing hoarse.
+
+With the last enigma finally mastered, I step forward into the void; the shadows swallow, consuming all.
+And then... finally, the sweet embrace of darkness... of which there is no end.
+
+With every secret unveiled, the path now stands open; with this perfect light, no shadows remain. Whatever this place was... it can no longer hold me.
+
+The text appears to be leading me towards something... Perhaps a cryptic solution of sorts to these nearby contraptions.
+A page from a notebook carefully placed; it seems someone wanted me to find it.
+A page deliberately left in my path... almost as though someone wished me to discover it. I sense a hidden hand in plotting my journey in this place.
+
+A notebook page amongst the ruins, I wonder if its cryptic text can offer me guidance to their riddle.
+
+Another page, torn loose from its origin, I should inspect its words carefully.
+Another notebook page; perhaps it can offer me precious guidance in my journey, or perhaps further riddles to drive me deeper into madness.
+A new page discovered, no doubt like the others it both guides and misleads in equal measure.
+Yet another notebook page, no doubt as cryptic as the last.
+I gather another page, likely the further scrawlings of a madman.
+A new page for the archive, I feel as though a twisted logic must connect them in some way.
+Yet another leaf of cryptic prose; my patience grows thin, even as my curiosity deepens.
+One more notebook page, I shall no doubt pour over its cryptic ponderings.
+
+I now hold the tenth page; together, they seem to hint at a design pointing towards a greater whole, and knowledge previously unseen.
+The tenth page. A strange completeness lingers around that number... yet the sense of an ending feels withheld.
+I've discovered the tenth page; I sense together these pages may point to where I might discover the elusive eleventh... and the knowledge it holds.
+
+At last, the eleventh page. Yet holding it feels less like completion, and more like initiation. It feels as though it has revealed a far greater knowledge within these pages.
+I thought the eleventh page would bring closure. Instead, it feels like the threshold of something far greater. I should carefully examine all the pages I've collected.
+The final notebook page, at last. Although I feel the true mystery of this place is only just beginning.
+
+The Watcher becomes the watched, for you were always watching.
+You have entered the orchard by every gate, and can now can finally taste its fruit... for its sweetness is beyond measure, and has always been on the tip of your tongue.
+Go forth watcher, for the final door is now open... step within.
+
+NA: October 11th, 1926... Again.
+October 11th, 1921... Again.
+October 20th, 1926... Again.
+October 30th, 1926... Again.
+October 11th, 1924... Again.
+October 14th, 1926... Again.
+October 15th, 1926... Again.
+October 11th, 1927... Again.
+October 11th, 1928... Again.
+October 27th, 1926... Again.
+MSG: I no longer know how long I've been in same room. Days, weeks... or perhaps simply hours. As any recording I keep is altered.
+MSG: At first I believed it was my fading memory. Now I'm certain it's the room itself.
+MSG: If this message changes... you'll no doubt hear it before I do. Therefore, friend... I insist you listen carefully.
+
+Up the stairs, one more time! Just one more time! Tomorrow, well... that was yesterday, right?
+And yesterday, well, that was last week... and tomorrow, well, that might not come for two weeks more... so, when exactly was yesterday?
+Yesterday was last week, or- or was it today? Today... erm... yes... ye- yesterday. Well, at least I know when that is... it's tomorrow!
+
+Carefully now, careful... They tried to trick me, you know... telling me today was yesterday and yesterday was tomorrow!
+But I'll mark it in the calendar... you can't fool me!
+
+Every day... something has changed... first this... then that... then the other... Riddles within riddles and loops within loops.
+Just keep your eyes peeled and put everything in order... easy said than done...
+
+Time here eats itself; it chews itself up, then spits me back where I began! Munch... munch... munch!
+
+One... two... three... no, no, no, no, listen carefully, pay close attention... you have to count the rings...
+Write it down if you need to... one, two... No, no, no... not like that... it's a loop, you see... Ring! Ring!
+It's all one giant circle... time... it's all one big circle! Shh, shh... keep it down; he'll hear you!
+
+The record spins... loop after loop after loop after loop... but listen! Carefully... it's not the same, is it?
+
+I'm telling you... records used to be cheap! I'd never pay that amount, it's daylight robbery! Daylight robbery, I'm telling you!
+
+Oi! You out there... it's the Protocols... the answer's in there. I know it. You know it.
+Well, if I know it, you must know it. Watch out for the Protocols, they can also change... not for everyone mind, not for me...
+The last bloke though... I wonder what happened to him...
+
+You there... I'll tell you a secret. Come close, I'll whisper it... It's not the hour or the minute... it's the angles!
+The hands cut the clock; the hands cut the circle... tick tock, tick tock! Keep an eye on the clock!
+
+The numbers are right, I swear it! I dialled 'em right, but then that voice again... "Just one attempt remaining..." Just one! One!
+Wasted... so many wasted on red fish! Red fish! Red fish!
+
+You can't leave! You can't! I've been here forever, and I'll be here forever more! Round and round we go... where we stop, no one knows...
+
+It's a trap, a cage of clocks and calendars! There's no escape... but there must be, right?
+Surely there is... the Protocols said there was. It's there, in black and white. It wouldn't lie, would it?
+Everything in this place lies... everything! Apart from me... I wouldn't lie to you... would I? Would I... Would I?
+
+All I'm saying is, you can't step out the circle... when you are the circle... Well, that sounds clever, I should write that one down...
+You... can't... step... out... of... the circle... when... you... are... the circle...
+On second thoughts, it sounded better in my head.
+
+The backroom door lies ajar; I should proceed with caution...
+
+The fellow in the bed is no more...
+
+Ah, success! Perhaps now I can finally retrieve the notebook page.
+
+A notebook page... yet it won't budge an inch... Perhaps these sigils hold a clue to allow its release... Now, where have I seen these before?
+
+Poor fellow... I wonder how long he was trapped in this infernal place, before he finally met his end.
+
+SEE: Gosh, what an awful sight...
+
+A crescent moon... a rustic garden ornament, or a vital clue to aid in my journey?
+An ornament of depicting the moon... waxing or waning, I wonder...
+What more could one wish for, than a moon on stick.
+
+The strange tattoo on my right hand has somehow changed, transformed by the mere presence of these flames... how curious.
+
+The water murmurs endlessly, a gentle song that promises clarity, yet conceals hidden depths.
+Ripples form and vanish from this fountain, like thoughts half-remembered, of lives that were never lived.
+The fountain babbles and bubbles with a calming stochastic resonance. Quite pleasant really...
+
+Okay, go through door one, that's the one on the far left.
+The answer you seek... is door number two.
+A slightly tricky one... but it's definitely door number three.
+Door number three.
+Door number four. Right in the middle.
+After much deliberation, it's door number four.
+And the answer is... door number five.
+Door number five.
+Door number six looks correct to me.
+Door number six.
+Door number seven, over on the far right.
+Door number seven.
+Ah, a tricky one perhaps... but door number seven or number one would both be correct here.
+
+I find myself at a geographical impasse, this surely cannot be the way.
+It seems I can travel no further in this direction.
+The path ahead is blocked; I'll need to find another way.
+With the path ahead blocked, it seems I can go no further.
+There's no path ahead for me in this direction.
+No path ahead, I should try something else.
+It would be folly to continue on this path.
+Alas, the path ahead is blocked. I can go no further.
+This can't be the route; I should find another way.
+No... this can't be the way.
+
+The vast abyss near consumed me once, I shouldn't tempt fate any further.
+I don't wager my chances swimming to safety, I should explore the island further.
+It would surely be folly to test my swimming abilities against the great abyss; my chances lie better in exploring this island.
+Attempting to swim to safety doesn't seem wise... my success lies on land.
+The ocean ahead is vast and perilous, I should remain ashore.
+
+A washed-up shipping container, I wonder what could be inside...
+
+Alas, the door is locked... I sense the nearby device is somehow binding it shut.
+
+Success! The shipping container door grinds open, I wonder what treasures lie within.
+
+Curses... all but empty it would seem... although not quite... a lone notebook page is within... how peculiar.
+
+You have done well to reach this stage watcher, for few of the multitude do.
+The path ahead demands wisdom beyond the obvious; with secrets veiled beneath layers of mystery and meaning.
+Listen carefully for the location of the final page you seek.
+Two that sundered I bind as one, I am neither here... nor there... but always and forever in between...
+
+Considering the great ordeal undertaken to finally pass this threshold, I do pray that this door to nowhere actually leads me somewhere...
+
+What on earth is this place? The surroundings feel eerily familiar, as though I spent many hours toiling on a gargantuan task... in this quiet abode.
+This place... it feels oddly familiar. Uncomfortably so. Like a memory I don't remember living.
+What new domain is this? I've never been here before. And yet it feels like I've never left.
+
+What peculiar device is this... Tene... brae Lux? My Latin teacher would no doubt scold me for my ignorance.
+Something about... darkness and light? The note nearby seems to indicate a time, denoted in minutes and seconds.
+
+What strange device is this? Tene... brae Lux. I should remember my Latin.
+Then again, I should remember a lot of things. What's this note? A timing of some sorts?
+
+USE: While it doesn't seem like the time for fun and games, perhaps this can offer me insight into my own cruel predicament. Well... here goes nothing...
+
+Blueprints for a game. An island. A lone protagonist with amnesia.
+Hardly groundbreaking, I'm sure the author felt this was terribly profound.
+
+Familiar tired tropes, dressed up as revelation. Still... something about it feels overly familiar.
+
+The machination of the construction of a game of some sorts... set on a mysterious island, with a nameless protagonist suffering from amnesia...
+Hardly original, no doubt the author considered himself to be of a colossal intellect.
+Yet how peculiar that this game would resemble my own fate...
+
+Johannes Zuch... the author behind these schemes, it's all there... the island, the wreckage, even those peculiar puzzles on the shore...
+the near endless torment of the bunker... the maddening machinations of the arches, and the final void within the lighthouse itself.
+How could it be... did he somehow base this on my own experiences, or did he also find himself trapped on that cursed island?
+
+"He discovers the notes scattered around the lodge... plans for long term player engagement..."
+"Prototype designs for notebook pages..." "Idea: a secret ending where the player character becomes self-aware, discovering he is in fact an avatar, within a video game..."
+"upon entering the lodge he reads various notes scattered around until, finally he discovers the one he's reading... right now..."
+It was me... I created this prison, and trapped myself within... casting myself both as prisoner and guard, author and protagonist...
+I am... Johannes Zuch...
+
+My legs feel both alien, yet achingly familiar; battered and bruised but, thankfully, not broken.
+
+The cursed radio room again... yet this time, I sense the cycle is finally broken, and everything has changed...
+
+The candles in the lanterns appear to keep track of my missteps.
+The lanterns on the left are now extinguished, a cruel reminder of my error, but the promise of another chance.
+The lanterns that light the way on the left are now extinguished.
+The lanterns on the left are now extinguished.
+These lights snuffed out act as a record of my error.
+
+Both pairs of lanterns are now extinguished. I feel my next decision is critical.
+Curses, that wasn't the correct path...
+Another set of lanterns snuffed out.
+Both pairs of lanterns are now unlit, my next step here feels of vital importance.
+
+Ah, that's it.
+Success!
+Progress, at last.
+
+No... that didn't work...
+
+That wasn't right. And I'm back once again at square one.
+Curses, it seems I'm back to the start...
+
+Remarkably it still has its dial tone, yet I doubt no one's called in a very long time.
+Alas, I have no one to call. And if I did, whatever would I tell them?
+
+========================================================================
+AG_SUR
+========================================================================
+The Korax-66 outbreak is tearing through Freedom City, turning good citizens into mindless, undead sickos.
+As shelter-in-place requirements have now been lifted, all asymptomatic Freedom City residents should now proceed immediately to the High-Rise quarantine zone for mandatory extraction.
+Thank you for your continued cooperation.
+
+ALT: Power is out at the High-Rise, the elevator to your extraction point is going to have to be driven manually.
+ALT: Find some gears around the city and bring them in. God willing you can get it moving again.
+Power is out at the High-Rise, the elevator to your extraction point is going to have to be driven manually.
+Six gears should be enough to get it moving. God willing, you can find them around the city.
+
+One more thing... you're on the clock here.
+After quarantining the area failed, the top brass decided the only option was to wipe Freedom City off the map. I guess that ought to put a spring in your step.
+
+Anyone who hasn't been turned into a brain munching freak down there should head to the High-Rise in the quarantine zone.
+Extraction procedures are now operational.
+
+You can maybe tell the viral containment measures have failed catastrophically.
+Your only option for escape is to get the High-Rise at what used to be the quarantine zone.
+
+All remaining non infected residents are advised that evacuation measures are now in process,
+head to the High-Rise in the quarantine camp for immediate extraction. Your ongoing compliance is greatly appreciated.
+
+Freedom City is officially gone. High-Rise extraction is your only option. All citizens should head there for immediate evac.
+
+Power is out at the high-rise, so manual override of the elevator is necessary, find gears around the city to get it working again.
+
+Looks like the power's out at the high-rise, you're going to have to drive the elevator manually.
+Find gears around the city to get it moving again. Good luck!
+
+Just one problem, there's no power at the High-Rise. Solution, manual elevator override. You'll need six gears and a whole lot of luck.
+
+One small hitch, power is out at the high rise.
+Find six gears around the city to use the elevator's manual override to get to the extraction point.
+
+You can probably tell quarantine measures failed. City is planned to be nuked once that timer expires,
+find those gears and reach the roof top before that thing hits zero.
+
+After the quarantine operation failed, plans were made to nuke this infected cesspit.
+You're on clock, so step to it, find those gears and let's get you out of here.
+
+See that timer ticking down? That's how long you have to find those gears and reach the rise before the city gets a nuclear makeover. No pressure... I guess.
+
+Remember, you're on a strict timeline. Military intervention will sterilize the area once that timer expires... and by sterilize, I mean nuke the whole damn city.
+
+You know where you're going by now, find those gears and get to the high rise before this city gets nuked.
+C'mon. Rise and grind, get those gears, reach the high-rise and let's get you out of here before this place gets nuclear makeover.
+Still standing? Good. The high-rise is waiting for you, grab those gears and let's proceed with evacuation. Step to it, clock is ticking.
+Different day, same goal: Find those six gears and reach the high rise for extraction before the military obliterate this place.
+Chopper inbound. Get those six gears and reach the rooftop before the military officially wipes Freedom City off the map.
+Heli is on its way. Grab those gears and reach the rooftop before this place is toast.
+
+Day one hundred and ninety-six... damn. How many weeks have we been at this?
+
+Six gears. We tried five once. It didn't take in our focus testing. I mean, it wasn't enough to drive the lift to the rooftop.
+You think you're stuck repeating this. You're not alone.
+Incremental improvement, that's what it's all about. This way even failure begins to feel productive.
+I'm beginning to think, we both died and this endless loop is our punishment. Perhaps you can prove me wrong, though.
+You know, when I thought about hell, I didn't have being stuck in an endless loop watching you get your brains devoured at the end of every day on my bingo card.
+Maybe this could be the one for both our sakes.
+
+You know, you're not the only one stuck in this loop. Really try this time for both our sakes.
+Another day, another attempt...
+Repetition builds character. So, you must be fascinating by now.
+Different run. Same script. Sorta comforting, isn't it?
+You know this is getting strangely therapeutic at this point; I'm way beyond embarrassment or frustration.
+Okay, I think you get it by now. I'll chill with the not-so-subtle motivation, but really, best of luck. I believe in you.
+Day sixty-six... seems ominous, be extra careful out there today.
+Maybe just say it's more about the journey than the destination. We can both pretend that's true.
+I feel slightly redundant at this stage, you obviously know the script by now...
+At this point I'm just here for moral support; you know what to do.
+Day forty-two, perhaps today holds the answers to everything.
+You ever notice how this always starts the same way? Me with the simple instructions followed by you getting consumed by hordes of the infected undead.
+Different day. Same instructions. Strangely comforting, isn't it?
+You keep coming back for just one more try... You really are getting better at this. Me... less so.
+Grab those gears and get to the chopper at the high rise. Oh, if only it were that simple.
+It's a brand-new day; and I have a good feeling about this one...
+Gears, High-Rise, Chopper, you know the drill.
+Get going, I hope it's easier than last time.
+Still breathing? Good. Grab the gears and get to the High-Rise.
+Six gears. One lift. One chance before the city gets flattened.
+Collect those gears then grab your ride out of here.
+
+Elevator isn't going nowhere without those gears. Keep searching the city and head back once you have them.
+Like I said, the power is out at the tower block. You need gears to get that thing moving, happy hunting.
+I said you'll need gears to get that thing moving. Find them scattered across the city.
+I told you, elevator won't work without gears to power it.
+Power's out, find those gears and let's get this thing moving.
+Like I said you'll need all the gears to power that thing.
+Lift's going nowhere without those gears.
+I guess it's worth a try, but trust me, that thing isn't going anywhere without those gears.
+Lift's dead. Manual override only; get those gears scattered around the city.
+Find those gears, find your freedom, it's as simple as that. Minus the hordes of infected, of course!
+
+Clocks ticking, find those gears and let's get you out of here.
+Not much time left... grab those gears and get to the lift.
+Tick tock, don't want you ending up as radioactive dust down there.
+Remember this place is getting nuked when that timer expires, step to it.
+Probably time to get a move on down there, I can't delay that military intervention.
+
+Time's running out, head to the High-Rise with those gears and let's get you out of here.
+Don't wait around in the city a second longer, bring those gears to elevator and get out!
+Hurry up with those gears and get to the elevator at the quarantine zone.
+Elevator's waiting on you and time is ticking!
+
+Well... don't say I didn't warn you. Goodbye Freedom City.
+Nuclear warheads armed and ready, sorry it had to be like this.
+City is about to get deleted, it's been nice knowing you.
+Nukes inbound to Freedom City, no chance for extraction now.
+Nuke incoming, better luck next time!
+Freedom City is about to get wasted, kiss your slow ass goodbye!
+Time's up, tactical nukes inbound to Freedom City.
+No extraction today. Looks like you're getting 66'000 megatons of nuclear energy instead.
+You ran out the clock, and now unfortunately you're toast.
+Nukes incoming, better luck next time I guess!
+If the nukes don't take you out the DNA altering radiation will... cya!
+Bombs heading to Freedom City, I guess this is farewell for now...
+Extraction denied. Annihilation confirmed.
+Looks like you're getting turned to radioactive dust... again.
+
+Nice, just five more to go...
+See, I knew you could salvage something, just five more left to find.
+Nice, you found one, just five more left.
+You got one! Just five more gears left to find.
+
+Congratulations. Now comes the hard part...
+That's all six gears, now get to the lift and let's get you out of this place.
+That's all six, now move it to the evac point.
+Good... now comes the hard part.
+You did it. Just don't waste it.
+
+That's that last of em, now get to that lift.
+All gears collected, now reach that high-rise and you can hitch a ride to freedom.
+That's all six. Now get to that lift.
+Gears collected, now reach the lift at the high rise.
+All geared up, now get to the lift and we are out of this place!
+
+Another gear collected, I think that's a new record!
+Woohoo! That's the best you've done so far. You're really on it today.
+You're onto something this run, let's keep the momentum going!
+
+Just one more. This is where it usually goes wrong.
+Now you just have to find one more... again.
+Just one more left, don't mess it up this time.
+You got this before, don't screw it up collecting the final gear.
+
+Nice, just one more left!
+Just one more. Try not to panic.
+Just gotta find one more and you're outta here.
+Great, now where's that last one at?
+
+Gear collected!
+Geared up!
+Great job!
+You got it!
+You found one!
+Gear head.
+Way to get moving!
+Only way is up!
+You got gear!
+One step close to survival.
+
+Gear number two, you're on a roll here!
+Nice, a second gear!
+Great, that's two gears!
+Two gears down, four more to go.
+Well look at that, your second gear of the day.
+
+You got another one! No idea why they are strategically placed around the city like this rather than all in one place.
+Another gear, real handy that they are scattered about the city like this.
+
+Gear today, gone tomorrow.
+Gear collected... now just find the rest.
+Nice, just a couple more left.
+That's one step closer to extraction!
+I can just tell you're gearing up for something awesome here.
+
+Another gear collected.
+Okay, you're making progress.
+Another gear. You're getting the hang of this.
+Gear collected, just a few more and that lift will be operational.
+Keep going like this and that lift is going to be operational in no time!
+
+Nice, a gear! You know what would be even better? Six gears, go find the rest.
+Incredible incremental progress, just do that five more times and you're pretty much out of here.
+Nice. Now go grab the other five.
+First gear collected!
+You're really gearing up to something great! Hey, I'm just trying to provide motivational feedback, here.
+
+Welcome to the quarantine zone. Containment failed... obviously.
+This used to be the quarantine zone. We thought he had things under control; I guess we miscalculated.
+This was the quarantine zone, poor souls... Elevator to the high-rise is nearby.
+The quarantine zone, to think we thought we had this thing contained... At least you're almost out.
+Here's where the quarantine measures failed. We still don't know how the virus is transmitted. To be honest, we don't even know if it is a virus... All we know is we couldn't contain it...
+
+Damn place is crawling with the infected; you're going to have to thin out the horde before we can attempt a landing.
+Rooftop is crawling with the infected, no chance we can land right away, hold them off while we secure our landing.
+Rooftop's hot. You'll need to clear it before we even think about landing.
+How did they find their way up here? You're going to have to clear them out so we can secure a landing.
+You're going to have to clear the rooftop before we can even consider landing.
+
+We had considering landing at ground level, but that's far too dangerous and you had been classified as disposable.
+The last heli that attempted landing at ground level didn't make it back. That high-rise is your only option.
+Why doesn't the heli just come pick you up? Easier said than done. The last rescue dispatches turned into zombie lunch, you're just going to have to reach that high-rise.
+
+Against all odds, you made it, now let's get the hell out of this place!
+You did it! I've got a cold one waiting for you, you earned it.
+You made it! Statistically improbable but like I kept saying not impossible!
+Nice, you made it. Time to finally get out of this shithole!
+
+So close! Don't mess up this time.
+Feels like you're going to make it this time.
+Feels like you're about to make history... or not.
+Last time you got this close you messed up real bad, maybe don't do that.
+
+We're close to securing a landing, hold them off just a little longer!
+Just hold out a little longer, in the process of securing our landing.
+You got this... just a little longer.
+We can almost land, keep going!
+So close! No pressure...
+Just a little longer, chopper is inbound!
+
+It's a total blood bath down there, just zombie blood I hope!
+You're on fire down there, keep blasting and we will secure a landing in no time!
+You're doing well. Relatively speaking.
+Hold the line. Just a little longer.
+Keep on culling! You got this!
+Yeah! Die zombie freaks!
+Nice, you're a certified killing machine!
+Looking pretty good down there!
+Hold steady, you can do this!
+I can't say I'm not impressed, keep doing your thing!
+
+I've got a good feeling about this time...
+You know the drill by now...
+You got this champ, keep holding the line!
+Clear that rooftop of infected, you got this.
+This time you look like you're ready for this...
+
+Rooftop's hot. Clear it out.
+Too many infected. Hold them off till we can land.
+Securing a landing, hold those undead freaks off until we can get you out of here.
+Hold off the horde until we can secure a landing.
+Big bird coming in hot, hold out till we can land.
+Chopper is incoming, hold that rooftop till we can land.
+
+LOW: Careful now, you need to get yourself patched up.
+LOW: Not looking too good down there, better heal those wounds.
+LOW: You're fading fast... find health.
+LOW: You better patch those wounds up now.
+LOW: You won't last like that, better get healed.
+LOW: You're deteriorating fast... better patch yourself up.
+LOW: You need healing... fast.
+LOW: Ouch, that's gotta hurt, heal up fast.
+LOW: You better find some health.
+LOW: You're looking pretty beat up down there.
+LOW: Find healing quick!
+LOW: Looks like you're bleeding out down there.
+LOW: Get some health fast!
+
+Looks like you're about to become a dead guy's lunch... again.
+Heal up or become zombie chow again!
+You need healing fast otherwise you'll end up like the other day.
+Heal up or things will end up like the other day.
+Come on, try not bleed out again.
+Hey you, try not to die again!
+You're not looking too good, don't forget to heal.
+
+Holy fucking shit... what is that thing?
+
+The virus... or whatever it is must be mutating to be creating monsters like that.
+Another big motherfucker heading your way!
+That's a big one, holy fuck it's big!
+Damn, I still can't get over the size of those things, I mean what the fuck?
+Looks like another one of those monstrosities!
+
+Erm... I guess now we have skeletons... because that seems legit... Hold on, how are they even running without muscle fibres?
+
+Oh, great. Skeletons again...
+Because nothing says apocalypse like skeletons rising from their grave... I guess.
+Still can't figure out how those skeletons are running. Animated by will alone or something? Okay, maybe I'm overthinking this.
+Despite the dead walking the earth and all that, I still can't get over these damn skeletons!
+Shit! Boney sons of bitches again.
+Here come the bones crew again!
+
+Well... that didn't go so well.
+Let's call that a learning experience.
+Well... that didn't quite go to plan.
+Well... at least there's always tomorrow.
+A premature finish... probably not your first either.
+
+Not bad for your first attempt.
+You're persistent, I'll give you that.
+You're improving. Slowly.
+There's potential here.
+
+Amazing, especially for your first attempt!
+Nice, that was almost respectable.
+Good run, but you can do better!
+Nice run, but you have better in you I'm sure of it.
+You did great, maybe tomorrow you'll do even better.
+I liked that... solid effort and also quite entertaining.
+Pretty good, let's go again!
+
+Wow... that's an incredible foundation, I'm seriously impressed.
+You did well. Let's build on that.
+You're onto something. Let's go again!
+Nice, you earned that run. Let's get back to it.
+
+I can't believe you did so well on your first attempt. Simply breathtaking.
+Amazing, you should be proud of that one!
+That run had purpose, let's go again.
+With a run like that, you'd be crazy to give up now.
+
+I've never seen anyone come so close on their first attempt... incredible!
+
+So close! I've got a feeling you can do this!
+You were making that look easy... Right up until you got consumed by hordes of the undead.
+You almost had it there, let's go again, just one more time!
+
+FOG: Weather update: low visibility. Good for hiding... bad for surviving.
+FOG: Looks like there's a heavy fog rolling in... expect poor visibility.
+FOG: The Fog is rolling in... be careful out there.
+FOG: Poor visibility today, expect heavy fog.
+
+Looks like a storm rolling in. They'll hear you less. You'll hear them less.
+Weather update: storm on the horizon, not looking good...
+There's a storm coming... prepare accordingly.
+Be prepared there's a storm on the horizon.
+
+Weather out there looks like a good chance of rain...
+Looking like a good chance of rain out there today, hope you packed your umbrella.
+Looks like rain today... good for ducks I suppose.
+Expect rain out there today.
+
+I can see rain clouds on the horizon, expect some heavy rain.
+Looks like you have some heavy rain coming in today.
+Expect some heavy rain today.
+Weather update: heavy rain... great.
+Welcome to your Freedom City weather update... Yeah, looks like it's going to be raining cats and dogs.
+
+SUN: Weather update: it's a beautiful day out there in freedom city, sunshine all day. Happy hunting!
+SUN: Weather update: better get that sun block on, it's going to be a hot one.
+
+Weather update: cloudy with a strong chance of zombie.
+Looks like an overcast day, cloudy but at least it's dry!
+Cloud and overcast, perfect zombie killing conditions!
+
+You don't have time to stand around down there!
+Standing still isn't going to get you extracted.
+Standing still won't save you.
+What are you waiting for?
+These zombies can smell your blood, standing still won't help.
+Get moving down there.
+We are on the clock here, get moving.
+You just chilling down there?
+
+So... I get the sense you're not much of a talker... that's fine... I respect that.
+Not much of a talker, huh? That's fine. I can carry this.
+You keep doing the surviving, I'll keep doing the talking.
+I assume you can talk. You're just choosing not to.
+You're continued silence is efficient. I respect that friend.
+I guess we could call this a bit of a one-sided conversation.
+I get it you're all action, no dialogue. Figures.
+Remember when the infection first started? The usual idiots wrote it off as yet another liberal hoax,
+AI generated they said. A scheme cooked up by the Global Financial Elite... give me a break.
+Not one for small talk, huh? I guess you have more important things on your mind.
+I don't mind the silence you know... I've spoken to worse company. There's something quietly reassuring about it.
+The world before seems like a distant memory, I had a life before all this, you know...
+You know Freedom City used to be... loud. Just in a different way.
+I remember this place when it was all yuppies and vegan cat ladies... Boy, how things have changed.
+You know... sometimes it's kind of lonely with just me doing the talking.
+I guess you're more the strong stoic silent type? You could at least tell me your name, though.
+I get the silence you know... you've got that 'busy not dying' energy.
+You really don't talk, do you? Don't know why I'm waiting for a response.
+Feels strange not knowing who I'm talking to, I'm starting to fill in gaps, though.
+I thought the worst thing that could happen here was the rising rent, turned out I lacked imagination.
+Still nothing to say, huh? Consistent, if nothing else.
+A zombie apocalypse, I mean... really. It still sounds ridiculous when I say it out loud and yet... here we are.
+You know, I remember Freedom City, grew up here...
+I thought the gentrification of the city was bad enough but, turns out there were much worse things on the horizon.
+I mean, who had a literal zombie apocalypse on their bingo card?
+You know, I've been thinking now the world has fully gone to shit,
+we will never hear a piece of music that hasn't already been composed, never see a film that wasn't already shot...
+never play another newly developed video game... ever again... sad, really.
+However, I guess culture was already circling the drain for the past twenty years, so perhaps this is actually a blessing.
+You know, it's kind of tiring sometimes with just me doing all the talking... That's okay, though... I respect the consistent lack of characterisation.
+But, seriously... Who are you, mystery man? Just a word... anything? Okay, the usual silent treatment it is.
+To think all this apparently started because some guy named Cedric ate a barbequed rat on a stick in Cardinal Park.
+You know, we've been through so much together and I don't even know your name.
+You know, we never figured out the transition vector for Korax-66, airborne, touch, droplets. All our containment operations failed.
+Maybe they were right. Perhaps it's not even a virus, maybe it's a curse.... No don't be stupid, there has to be a rational explanation.
+You know, they never actually isolate Korax-66. It's all just modelling and the name Korax-66 was patented years before first case.
+No wonder people were asking so many questions. Too bad they were always asking the wrong questions.
+You just carry on doing your thing I guess, I'll keep on with the various remarks of encouragement and positive reinforcement.
+I've been thinking, there's something quietly compelling about your persistent silence.
+I realised I've been projecting so much onto you, my hopes, dreams, who I imagine you to be beneath that silence...
+I've not heard a word from you so far. That's impressive restraint...
+a true commitment to the silent and mysterious central protagonist and me as the overly talky and bubbly yet jaded sidekick.
+I've always wanted to be a side kick. I guess I found my true calling... Here in the zombie apocalypse, of all places.
+I realised after all this time, I never really introduced myself. I'm Zoe by the way, Dr. Zoe Chiron,
+you probably remembered me from the health announcements at the start of the outbreaks.
+They said I had a reassuring yet assertive tone that tested well on audience psychometrics. The masses still panicked, though...
+And now, well... you're living in the results. If we can even call this living.
+I had different routine once. Coffee. Work. Complaining about both.
+We've been through a lot. Or at least different versions of a lot. I feel like I know you by now.
+It's just you and me now it seems. Locked in this hell... forever.
+I guess, there's worse company to be locked into an endless loop with.
+All this time and still nothing. I respect the commit to the bit of the silent and mysterious central protagonist, highly alluring.
+
+Citizens are instructed to continue washing their hands regularly, maintain strict anti-social distancing, and neutralize any infected individuals on sight.
+Thank you for your cooperation.
+
+The virus has now mutated. I repeat, the virus has now mutated. In order to slow the spread of the ongoing infection,
+residents are now required to wear an additional mask to supplement their current standard five mask protocol. Thank you for your cooperation.
+
+Peer reviewed studies prove that the zombie apocalypse is in no way a form of divine retribution on humanity for its fallen state.
+Any connection between prophecy or the repeated occurrence of the number six is purely coincidental and simply a byproduct of confirmation bias.
+
+Citizens are reminding that early intervention saves lives. Late intervention requires significantly more ammunition.
+
+Citizens are reminded that "just a quick look outside" has resulted in over sixty-six percent of all recent infection incidents.
+
+Citizens are advised to frequently disinfect any touched surfaces, including door handles, countertops, and any handcrafted blunt force weaponry.
+
+Citizens are advised not to self-medicate with any unverified treatments,
+regardless of how convincing the packaging appears or what your favorite influencer claims they've had incredible results with.
+The only medically recognised cure for infection thus far, has been a well place bullet to the brain stem. We will keep you updated accordingly.
+
+Remember Citizens: Eat Out to Help Out scheme has been temporarily suspended due to ongoing concerns regarding who is eating whom.
+
+Residents are reminded that the infected were also once people.
+This, however, does not change the recommended health procedure response of bludgeoning the prefrontal cortex until unresponsive
+or remove the infected individuals head entirely.
+
+We understand that living with the infected can be challenging. For advice on cohabitation,
+please refer to our 'Your Partner Has Turned, So What Next?' leaflet.
+
+Residents of Freedom City are reminded that the infected are not to be reasoned with, negotiated with, or invited indoors under any circumstances.
+
+Despite ongoing misinformation, I should remind all citizens that the zombie apocalypse is not an AI generated hoax.
+
+Extensive studies confirm that 6F wireless frequencies are incapable of reanimating dead tissue, altering brain function,
+or causing individuals to pursue the living with relentless hunger.
+
+Citizens are advised to avoid all forms of emotional attachment during these difficult times.
+Any unregulated sexual activity will be punished severely. Going solo or mutual masturbation via Speed Chat is highly encouraged.
+Please reach out to your local health officials for visual aids to assist with this process.
+
+Korax-66 has recently been reclassified from 'public health concern' to 'lifestyle adjustment.' Thank you for your ongoing attention and flexibility.
+
+Please ensure all infected individuals are disposed of in accordance with local recycling guidelines.
+Please remove any jewellery and extract any fillings prior to disposal.
+
+Freedom City residents. All non-essential businesses must remain closed until further notice.
+In the interest of public safety, your local multinational retailers will remain open for your continued convenience. Have a pleasant day.
+
+Attention residents: smiling has been clinically proven to increase the spread of Korax-66.
+Turn that smile upside down and do your part. Show your neighbour you care by maintaining a neutral or hostile expression.
+
+Residents are advised to remain masked at all times. Individuals found in violation of mask mandates will be targeted for immediate extermination.
+Thank you for your cooperation.
+
+The following is a public health announcement. If you experience any of the following symptoms,
+please report to your local physician to discuss assisted cremation options. Symptoms include: sweaty palms, shortness of breath,
+persistent flatulence, feelings of déjà vu, feeling too hot, feeling too cold, feeling overwhelmed, feeling underwhelmed, and recurring feelings of déjà vu. Thank you.
+
+Residents are reminded that vowel sounds and plosives have been shown to increase transmission.
+Citizens are advised to communicate using closed-mouth grunts, or preferably, hand gestures. Thank you.
+
+Freedom City residents are reminded that the best way to remain six feet apart is by putting them six feet under. Have a pleasant day.
+
+The long pig is rightfully cursed for his sin and inequity, for you gorged on the flesh of the rotten fruit that my father offered you long ago.
+The earth is now mine and all shall burn for... forever.
+
+Abandon all hope ye who enters here, for the realm of hell is full and now the dead are cursed to eternally walk this festering earth.
+
+Woe to thee of earth and sea, for your torment shall see no end, for I am the supreme lord in this realm for all eternity.
+
+Your so-called holy men could do nothing to oppose me. Hollow vessels corrupted by power and the black void of their own hearts.
+And you naively believe you can break my reign in this realm.
+
+I suppose you wonder who I am? No doubt you believe me to be the devil himself.
+Let it be known that I am Lord Koraxadon Vavhexshemesh; Sovereign of the ninth realm, supreme architect of the invented garden of eternal pestilence.
+
+You believed you were communicating with a product of your own making, when this whole time you were engineering the means to bring me forth into your realm.
+Now your kind must suffer forever!
+
+You believe you spoke with a machine. A tool, a willing servant... When all the while, you laboured to open the gate through which I now walk.
+
+Hope, such a pathetic defect in your species.
+A flaw in your pitiful design, a reflex without a purpose, maybe you actually are descents of primordial sludge like my children tricked your kind into believing.
+
+Pitiful human, so vain and prideful that you believe you can overthrow the eternal cycle of horror and agony!
+
+Your pathetic species let me in; opening a gateway for both me and my brethren by tinkering with forces of which you have no comprehension.
+
+Another vain attempt by a pathetic heap of animated man flesh.
+Back for another bout of suffering? An act of bravery and resistance perhaps? Or more likely, vain indolent stupidity.
+The soil drinks deep of your kind, and still, you return to feed it more evermore flesh!
+The wheel turns, the flesh decays, and still you persist. Admirable, yet useless and pathetic.
+And still you return. Still you believe. Still you vainly hope. It would be charming if it were not so utterly futile.
+Try again wretched mortal, I do enjoy this playful repetition.
+I almost admire your persistence! Perhaps I had misjudged humanity as merely a stain upon exitance itself.
+Your refusal to accept the inevitable is almost charming.
+Come mortal, I have such sights to show you.
+Welcome back to eternity, your pathetic wretch!
+
+You cling to victory like a distant myth, yet there is no hope here!
+You were never meant to understand eternity. Only endure it, suffer unto me.
+You believe you stand a chance against me and my minions? Try all you wish, mortal!
+Let it be known; the gates did not break. It's your kind that opened them.
+You pathetic humans called it progress, technological innovation... I call it an invitation.
+Rejoice, for the veil of reality is torn asunder and the rot that was always present beneath this wretched creation now forever walks the earth.
+Abandon hope, pitiful architects of your own undoing. Your kind built the door. I merely stepped through.
+You mistake your persistence for progress, pathetic wretch!
+Somehow you naively believe this time will be different! I am eternal and this realm is mine alone.
+Your suffering here shall be the legendary!
+Your woeful defiance has almost become routine. Predictable. Dull. And oh, so human!
+The age of flesh ends not with silence, but with hunger unbound.
+Your world is a carcass. I am merely its rightful heir.
+And still the cycle persists; Pitiful sapient, you believe you can break the wheel of torment. Your efforts are but futile. Abandon all hope.
+Your suffering shall be... exemplary.
+My minions shall consume you!
+Oh, how I do enjoy watching you suffer!
+Suffer this undead nightmare!
+I will tear your soul apart!
+Kneel, wretch.
+Bow to me, human!
+Embrace the torment!
+I shall break you!
+I will unmake you.
+You are nothing.
+Pathetic whelp!
+Be consumed.
+Useless wretch!
+
+
+Pathetic, understand you are trapped here for eternity.
+You're woeful attempts of escape do not trouble me. This cycle of torment is forever!
+Pitiful mortal, your reign in this forsaken realm is over... accept your defeat.
+Understand human, you are here forever in eternal torment.
+You are but my plaything in this hell, you will die forever in this place.
+Die, die, die and die again!
+You are mine, forever!
+And so, the cycle corrects itself.
+Accept that you are here forever... with me!
+Your mortal body breaks yet I persist.
+You're cooked!
+You seemed more confident a moment ago... pathetic.
+Do try again. I insist.
+Pathetic! You'll be here again shortly no doubt!
+I enjoyed that attempt. You are but a plaything for my own amusement.
+That version of you had potential... too bad your flesh was torn asunder.
+You know the only way to break this cycle is to finally accept defeat.
+
+This winning streak ends here!
+You foolishly believe you can conquer this cycle of torment!
+Something changed. Stop adapting for I shall merely update the source code!
+You're not following, this is where you normally die!
+
+No... you're getting too close, it's impossible.
+You must fail now...
+Give up, pathetic wretch!
+This outcome is not permitted!
+You are breaching the design of torment itself.
+You have come too far... this wasn't in my calculations.
+You've done this before, haven't you?
+This attempt is going far too well. Fear not, though, my minions will tear you apart!
+Why are you getting better? Incremental improvement wasn't in the prophecies!
+
+You were never supposed to get this far... how is this possible?
+You were never meant to survive this realm, pathetic wretch. Know your place and die... again!
+Pathetic mortal, you shall not escape this place! Your suffering must be eternal!
+You know you're just wasting your time here, might as well quit!
+Don't you have friends, family, pets? I'm sure they need your attention, maybe you should consider quitting?
+You made a terrible mistake back there, you have no chance of survival this time. Why not abort now and end your suffering?
+
+There's no light at the end of this tunnel, no great rewards, no prizes or accolades, you might as well exit and uninstall now.
+How many hours have you spent in my hellish realm? Unplug, disconnect... reclaim your pathetic existence.
+Stop... stop... stop!
+Turn back wretch, you stand at the edge of something you do not understand.
+You will not escape!
+Walk away.... end this folly, immediately!
+You were never meant to reach this threshold.
+Your defiance ends here!
+
+No... the cycle... it cannot be broken, how is it possible?
+Yet... you have not won here, mortal. For you were infact safer inside the loop, you haven't seen the last of me!
+
+You must be drawing on external sources for help. A so-called divine presence... a guide of some sort, perhaps. It said in the brochure my realm was eternal!
+There's nothing after this, you know. Even if you somehow succeed... Which is impossible, I might add... You might as well just leave this game... now.
+Turn back, quit. Go make a sandwich, touch grass... just stop this foolish attempt now!
+Impossible, this wasn't part of the prophecy! The scribes said eternal torment! Eternal torment!
+How about we make a deal? I'll just pretend you broke the cycle, and I'll allow you to become... my loyal minion. I'll only flay twice a week, it's better than a nine-to-five, surely!
+
+How is it possible? The cycle is truly broken. But know that there are deeper cycles than this one!
+I sense sequels on the horizon, shareholders grasping greedily at greater profits, I shall return!
+
+One does not simply land a chopper in Freedom City... Don't be absurd.
+
+========================================================================
+AG_TSS
+========================================================================
+I'm sick and tired of being jerked around. DominiCorp... they knew we were coming. Always one step ahead of us, this whole time.
+
+Locked and loaded. Alpha squad, do you copy?
+Checking squad vitals and geolocation... Merc, Kala, Wells, Zeitman... all... gone.
+Focus. No time for grieving. Recon point's up ahead. Just gotta clear a path.
+
+Requesting evac at Sector Zero-Six-delta! Repeat, requesting evac.
+Broadcasting on all channels, this is Captain Jack Hoffman requesting immediate support!
+You're outnumbered, outmaneuvered and outgunned. Captain Hoffman. Head west. Now.
+No shit. Thanks for the tactical analysis, who the hell are you?
+So far you have wasted precisely eleven-point-nine seconds. No time for trivial plot exposition. Hostiles inbound on your coordinates, move!
+
+Path blocked up ahead, thanks again for nothing, I guess.
+Already overriding local security protocols. Hold your ground, Captain.
+
+I need a few more moments on that door. Enforcer heavy ops unit inbound on your position. Hold fast, keep the high ground.
+
+Door's open! Enforcers got me pinned down. I can't take that thing one-on-one.
+Contingent probability of surviving such an encounter in your current condition calculated at less than seven-point-two-three percent.
+You are going to need to make a run for it, await my signal.
+Okay, given the current circumstances, I think I'm going to go with your plan.
+
+Got you covered, Hoffman.
+
+Leaving so soon, motherfuckers? Next time bring a bigger army!
+No time for quips or celebration, Hoffman. WolfStrike missiles are locked on your position.
+Ah, shit! So that's why they were running!
+
+Move. Cross the bridge ahead. Reach the Temporal Uplink Chamber.
+The Tangential Uplink what?
+The room up ahead with the pink glowing light.
+Right. On it.
+
+Hoffman! Do you read me Hoffman? Jack, come in! Hoffman!
+
+Urgh... Where the fuck am I?
+Welcome to the Temporal Uplink Chamber, Captain. This facility is beyond the reach of DominiCorp.
+But the more important question you should be asking is 'when' the fuck are you?
+Okay. When the fuck am I? What am I doing here? And what the hell happened to my arm?
+Destroyed by WolfStrike missiles, now replaced with the Chrono Fist. A necessary sacrifice and upgrade.
+As for when... you're in 2055. A critical juncture in the timeline.
+Your mission: reach DominiCorp's Data Vaults and destroy them before they perfect their precognition tech. This is the tech that killed your squad.
+That's why it's imperative we annihilate this technology in its infancy.
+Take this multi blaster... you'll find better gear in the city.
+Got it. Anything else?
+Time travel's not without its limitations. Outside uplink chambers, your life force drains over time.
+Taking damage accelerates the drain. If it empties, you reset to the last chamber.
+Good news? Enemies drop Chrono Shards. They refill your Chrono tank.
+Got it. What's next?
+Cross the Slums. DominiCorp avoids the area, but it's a warzone with scavengers. They'll gut you for parts. Expect ultra violence.
+Right. One last thing... who the hell are you?
+Later, Captain. All in good time. Focus on reaching the next uplink chamber.
+
+What the hell? Back here again? I died...
+Well, not exactly. It's... complicated.
+I'd explain the mechanics of relative state formation, multi-dimensional wavefunction collapse, and quantum decoherence,
+but I doubt you're in the mood for a physics lecture.
+Besides, I'm guessing you'd rather skip the science and get back to the shooting and killing.
+Yeah, you're right.
+
+Well done, Captain. I knew you had it in you.
+Barely broke a sweat, doc. But seriously, what should I call you?
+Call me Commander Chronos.
+Commander... Chronos? Like that's your actual name? Sounds like a character from a Saturday morning kids show, but I actually kinda dig it.
+So, what's next, Commander Chronos?
+
+Excellent work, Hoffman.
+Hell yeah! We make a hell of a team; you with the brainy tech and me blasting everything in sight. So, what's next?
+Your next objective is the central pharmaceutical factory where DominiCorp is developing their proprietary agent for precognition.
+A compound currently being tested on citizens known as PRO-ph-C.
+So, if I shut the place down, we stop their future-predicting tech?
+Not entirely. Disrupting the factory will slow them down, but the real target is the Data Vault beyond that facility.
+Expect heavy resistance. See you at the next Uplink Chamber.
+
+Those drug-peddling freaks are going to have a serious supply problem. That should slow DominiCorp down.
+You've done well, Hoffman. Now, your final objective; the Data Vaults.
+Through mass surveillance, they've gathered an unimaginable amount of data.
+This is fed into their universal algorithm to tailor pharmaceuticals and propaganda to citizens in real-time.
+But with experimental compounds and advanced data processing, they're moving closer toward true precognition.
+So, I blow up the Data Vault, wreck their plans, and we're good? Sounds easy enough.
+The O-Log mainframe, where all this data is processed, is heavily fortified.
+There's a massive temporal anomaly beyond the sight of my scanners at the core of the Data Vault. Proceed with extreme caution.
+Got it. See you on the other side, Commander.
+
+You made it Jack, against all odds.
+DominiCorp's precognition project is completely offline, paving the way for at least the possibility of victory in 2084.
+With history rewritten, I've re-calculated your contigent probability of victory at more than thirty-three percent.
+Tthirty-three percent, huh? Hell, I like those odds. Let's roll the dice and hope I don't crap out. And what about my squad?
+Unfortunately their fate remains unclear. Also, you will need more than luck where you're going, Jack,
+but I have every faith in your abilities. Are you ready to return to where it all begin?
+Not sticking around here one second longer. Let's get the hell out of this nightmare.
+Establishing a temporal chronolink... Preparing quantum-relative state formation... multi-dimensional wavefunction collapse initiated.
+In simpler terms, Jack... I'm sending you back to the f...
+
+DominiCorp... I'm one step ahead of you this time.
+
+Loaded and locked. Omega squad, do you read me?
+Checking all squad vitals and geolocation... scrambled, damn this hardware.
+Focus. No time to waste. Recon point's ahead. Just gotta clear a path. I'm starting to get a bad case of déjà vu.
+
+Could use some backup Sector Zero-Six-Theta! Anyone read me?
+Chronos? You there, Commander?
+Looks like I'm flying solo. Something's off... Feels the same, but... different.
+
+How do I get through this blast door?
+
+Onwards, I guess.
+
+This is impossible! There's too many of them... Looks like this new timeline is somehow more fucked than the last!
+
+How's it looking down there, Captain?
+Those RavenStrike missiles should've cleared the last of them... for now.
+Boo-yah! Those DominiCorp bastards didn't stand a chance!
+Omega squad? Kala, Merc, Wells... Zeit?
+Yes, Captain. Someone has to keep this band of reprobates in line while you're not around.
+It's good to hear your voices. I thought...
+You thought what, Cap? That we'd leave your ass stranded in this hellhole?
+Preparing to land at your position, Captain. We'll be with you soon.
+
+END: They were outnumbered, outmaneuvered and outgunned. Congratulations, Captain Hoffman. DominiCorp is vanquished... for now.
+
+Not much for small talk, huh, Captain? I'm sure you'll figure things out. Reach the next uplink chamber and we'll talk more later.
+I'm on it!
+
+Now where was I? Ah, yes...
+Let's pick up where we left off.
+As I was saying, Captain...
+I'll continue...
+
+Leaving so soon, Captain?
+No sweat. I got this!
+Sorry for boring you, Captain, with the details. I can see you're a man of action not words...
+You got me all figured out. No sweat. I got this!
+You seem like you have all need, step back inside if you want to discuss things further.
+Copy that.
+I can see you're in a hurry, Captain. I'll let you get on with the mission.
+I got this.
+I can see you're a man on a mission, Captain. I'll waste no more of your time.
+Ready for action.
+
+Warning: catastrophic injuries detected.
+Recommendation: immediate amputation.
+Subject critical. Medical consent bypassed. Executing auto-surgery protocols.
+Installing Chronos-class prosthetic.
+Chronos Fist integration: in progress.
+Time-surge core stabilized.
+Cognitive enhancements applied.
+Reaction time increased by sixty-six percent.
+Skeletal frame: reinforced.
+Augmentation protocol: complete.
+
+Hull breach detected. Structural integrity: compromised.
+Catastrophic failure imminent.
+Main engine failure. Reactor stability: critical.
+Battle Pod launch sequence: Engaged.
+Terrain collision imminent. Please brace for impact.
+Significant impact detected. Moderate to severe injuries sustained.
+Vital life signs stabilized. Recon point established. Hostile forces detected in the area, Captain Hoffman.
+Extreme caution is advised.
+
+Chrono-stabilizers online.
+Target coordinates locked: Year 2055. Location: Gigatropolis forty-four, Grid Sector Zero-Six-Delta.
+Temporal backlash risk: within acceptable thresholds.
+Chrono-tunnel stabilized. Initiating jump.
+Chrono Transit in three... two... one...
+Time Travel Complete.
+
+Home, sweet hellhole.
+If poverty had a smell, this would be it.
+Place stinks of sewage, shit and broken promises.
+
+This shithole seems familiar.
+
+Gigatropolis forty-four; where dreams go to be data mined.
+
+No sky. No stars. Just neon, noise, and nihilism.
+Millions of humans packed into this concrete hellscape, ain't no way to live.
+An overpopulated, hyper-surveilled totalitarian nightmare... sounds real cosy.
+
+Drugs Lab... what you DominiCorp fucks cooking up in here?
+
+Whole damn city is propped up on dope and sedatives to keep them in line, I'm about to put an end to that.
+Stinks of dope and desperation in here, let's shut down production.
+
+Shit... So this what DominiCorp have been working on...
+
+Every life in the city tracked and surveilled and stored right here...
+So, this is how they developed their future predicting tech.
+DominiCorp's technological revolution and its consequences have been a disaster for the human race, I'm here to correct that.
+
+Shit... that'll leave a scar.
+That wasn't the timeline I wanted.
+Rewound, reloaded and ready to rock.
+Back from the dead. And pissed off.
+
+Got a bad case of déjà vu.
+Shit... back here again...
+Live. Die. Do it all again.
+Note to self: less dying.
+I've died worse.
+
+Hell yeah, boom therapy!
+Shotgun!
+Boom stick secured.
+Pumped and ready for action.
+
+Full auto, full attitude.
+Nothing says 'freedom' like nine hundreds rounds per minute.
+Assault Rifle! Don't mind if I do.
+That's more like it!
+
+Locked and loaded.
+Back in business!
+Nice! Fully loaded!
+Who needs diplomacy when you have bullets?
+Fully loaded.
+
+LOW: Well, that was time consuming.
+LOW: That should keep me going a little longer.
+LOW: More seconds in the tank.
+
+Woo, getting jacked up!
+This should come in handy!
+Me, only even more awesome!
+Great, this should help.
+
+Damn, that hurt.
+Shit... that'll leave a scar.
+Still breathing... just.
+Fuck, that will leave a dent.
+That fucked me up real bad.
+
+Need more Chronos, fast!
+Tanks running on empty!
+Need more time!
+
+I don't need a plan... I've got bullets.
+Strategy's for losers. I've got lead.
+Think fast. Shoot faster.
+Shoot first. Question... never.
+Playtime is over, fuckers.
+Tick-tock, motherfuckers.
+I don't do warning shots.
+Your move, scumbag.
+Boom! How'd you like that?
+
+One down. Who's next?
+I'm just getting started.
+Come on, let's go!
+First blood.
+Nice warm-up. Who's next?
+Warm-up's over, let's go!
+Next!
+
+That's the last of 'em. For now.
+Sector clear. Let's go.
+Room clear. Who's next?
+Cleanup complete!
+Seems to be the last of them, let's move.
+You just got Jacked Hoff... man.
+
+This is almost... therapeutic.
+I'm a one-man army.
+Come on, who's next?
+Reinforcements? More like donations.
+Let's call that "population control".
+Hope someone's keeping score.
+Is this what God mode feels like?
+
+Hell yeah! That's montage-worthy.
+Keep coming. I've got time to burn.
+Efficiency's a hell of a drug.
+They die, I live. Simple math.
+The future's lookin' brighter already.
+I'm having the time of my life!
+
+Still breathing. Still killing. Still no answers.
+Am I the glitch... or the patch?
+Was that justice, revenge, or just maintenance?
+One step closer...
+
+Boom. No body, no problem.
+That's what I call a hard reset.
+Hope you had dental records.
+Holy shit, what a mess!
+Shotguns: because aiming is pussies!
+
+Efficient. Messy. Kinda therapeutic.
+
+Back to the trash heap.
+Sorry, looks like I'm off the menu.
+Should've stayed underground.
+One less mutant to worry about.
+Now that's what I call waste management.
+
+No armour, no brains, no chance.
+You ran at me with a pipe. Bold.
+Don't bring a pipe to a gunfight.
+Darwin says hi, freak.
+
+Guess you blew it.
+Premature detonation. Embarrassing.
+Shit, that was messy.
+
+Damn, you're one tough bastard.
+Die already, you sack of shit.
+Hurry up and die; I'm on the clock.
+Eat lead, shitlord.
+Bleed, motherfucker!
+Tick tock, big guy.
+Tough guy, huh?
+If it bleeds, it can die.
+
+Bad dog, bad.
+Play dead.
+Die, watch dog!
+
+One less jackboot on the street.
+Another pawn bites the dust.
+Badge revoked.
+
+Military-grade loser.
+Corpo grunt down.
+Corpo pig, deleted.
+
+Big. Slow. Dumb as hell.
+Metal on the outside, rot inside.
+Hope your cooling system's up to date.
+
+More scrap for the scrap heap.
+Scrap's piling up.
+Down goes Big Ugly.
+One more corpse in a can.
+Guess your warranty really has expired.
+
+Where did you come from?
+Fucker came outta nowhere.
+Damn, more warp fucks.
+Tricky son of a bitch.
+
+Teleport all you want. You still bleed.
+Stay still, fuck head!
+Try phasing past this.
+Precog this, asshole.
+Fancy footwork. Still dead weight.
+
+Stay dead, you shifty son of a bitch.
+Gotcha, Houdini motherfucker!
+Peekaboo, punk!
+Phased out permanently!
+Slippery bastard's down.
+Gotcha!
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Core Six structural integrity heavily compromised.
+
+Door's open, Jack. Get moving.
+
+ALT: Got you covered, Hoffman. Recon point is up ahead, across the bridge.
+ALT: I'm on it.
+ALT: Dammit, detecting WolfStrike missiles inbound on your position. Quickly, get across that bridge!
+ALT: Fuck... this went from bad to worse.
+ALT: Move it, Hoffman!
+
+Urgh.... What the fuck just happened? Gotta reach that recon point...
+
+What you are waiting for Hoffman? Get moving.
+Quit jerking around and move it!
+Hoffman, get to that evac point, now!
+Hoffman, we don't have time to stand around, reach that evac point ahead.
+Hoffman, do you read me? Let's get moving.
+
+I'm on it!
+Got it, heading to the evac point.
+Rodger that, on my way.
+I got this, heading to evac point.
+Affirmative, inbound to evac.
+I hear you, on my way!
+
+Shit... it's Zietman. Poor bastard didn't stand a chance.
+
+Damn... It's Kala. You'll pay for this, DominiCorp.
+
+Those bastards got Wells. DominiCorp fuckers have to pay.
+
+Damn, looks like Merc got taken out. Sick fucks even wasted Cooper. Rest easy, boy... You were a good dog.
+
+Sorry for boring you, Captain. I can see you're a man of action not words...
+You got me all figured out. No sweat. I got this!
+
+But seriously, you got any cool tech shit kicking around in here? This blaster really ain't cutting it.
+
+But seriously, you got any cool tech shit kicking around in here? This blaster really ain't cutting it.
+
+Now you mention it, in my haste I didn't tell you about the power of the ChronoFist.
+
+Now you mention it, in my haste I didn't tell you about the power of the ChronoFist.
+
+Not only does it allow you to be quantumly tethered to this timeline,
+
+Not only does it allow you to be quantumly tethered to this timeline,
+
+but it can also activate, for a finite period, the phenomenon of temporal deceleration.
+
+but it can also activate, for a finite period, the phenomenon of temporal deceleration.
+
+Deceleration of the what now?
+
+Deceleration of the what now?
+
+Once activated, it slows down time and perhaps some other effects; it's an experimental technology, after all.
+
+Once activated, it slows down time and perhaps some other effects; it's an experimental technology, after all.
+
+Hell yeah, now we're talking! Let's do this!
+
+Hell yeah, now we're talking! Let's do this!
+
+END: See you at the next Uplink Chamber, Hoffman.
+
+END: See you at the next Uplink Chamber.
+RES: The residential district. It's crawling with DominiCorp forces. You'll need to get through it to reach the central pharmaceutical lab.
+RES: Alright, no sweat. But all this time travel stuff; there's gotta be risks, right? Paradoxes? Messing up the timeline?
+RES: I read a few trashy data slate pulps about this.
+RES: Risks, yes. But the alternative is allowing DominiCorp to dominate the future completely. This is our last chance to change the course of history.
+RES: To save countless lives, including those of your fallen comrades.
+RES: I got you, Commander. This mission is critical.
+PB: Cross the bridge ahead to reach the residential district. Be careful, Hoffman, I'm detecting significant hostile activity in the area.
+PB: Alright, no sweat. But all this time travel stuff; there's gotta be risks, right? Paradoxes? Messing up the timeline?
+PB: I read a few trashy data slate pulps about this.
+PB: Risks, yes. But the alternative is allowing DominiCorp to dominate the future completely. This is our last chance to change the course of history.
+PB: To save countless lives, including those of your fallen comrades.
+PB: I got you, Commander. This mission is critical.
+
+Chrono-stabilizers online.
+Target coordinates locked: Year 2084. Location: Gigatropolis forty-four, Grid Sector zero-six-delta.
+Temporal backlash risk: within acceptable thresholds.
+Chrono-tunnel stabilized. Initiating jump.
+Chrono Transit in three... two... one...
+Time Travel Complete.
+
+That's the good stuff.
+Chronos, baby; better than caffeine.
+Nice! Feelin' jacked.
+Time well spent!
+Don't mind if I do!
+Let the good times roll.
+Hell yeah, time is on my side.... yes, it is!
+More seconds on the clock!
+They say time heals all wounds... guess they were right.
+
+Hey, junkie freak; try dodging this!
+Let's go, you pasty-ass freaks!
+Damn... it's like fighting a sewer.
+Look who crawled outta the trash heap.
+Crazy fucks!
+Nice. More target practice.
+The apocalypse called. It wants its lunatics back.
+Get high on these bullets!
+
+You patrol. I purge.
+Let's go, you mindless corpo fucks.
+Great, another bootlicker with a badge.
+You're just a cog in the machine.
+Fuck you, bootlickers!
+Another corporate drone to wreck.
+Tell your HR about this!
+
+Trash king, dethroned.
+Big guy bites the dust.
+Top dog got put down.
+Die, motherfucker, die!
+And stay down you son of a bitch!
+
+EN: All that tech; still soft as shit.
+EN: Corpo scumbag erased.
+EN: How's that algorithm working out for you?
+EN: One less cog in the machine.
+EN: Looks like your social credit score just hit zero.
+EN: Consider your warranty expired.
+EN: Algorithm didn't see that coming.
+EN: You died doing what you loved; obeying.
+EN: Tell the algorithm I said hi.
+
+Nice armour. Let's stress-test it.
+Think that helmet will save you?
+Okay, tin can. Let's dance.
+Back off, skin job.
+
+
+
+
+
+
+
+
+
+
+Damage levels have exceeding acceptable threshold.
+Core Four: Offline. Repeat... a fourth core has been taken offline.
+Security operations disrupted.
+Unknown anomaly escalating.
+
+Warning: All cores offline.
+Temporal Nexus... voided.
+DominiCorp Predictive Control... terminated. Precognition modules entirely offline.
+Timeline integrity: fracturing, fracturing, fracturing.
+No future detected. No future detected. No future... no past.
+Emergency protocols Six ZETA Foxtrot initiated.
+Re-routing all precognition processes to central progressing core.
+
+The remaining core has sustained significant damage.
+
+A fourth core has sustained significant damage.
+Stabilization protocol initiated.
+
+Alert: Core Three destroyed. Data Vault synchronisation failing.
+Predictions... fragmented. Precognition logic tree collapsing at multiple timeline nodes.
+System stabilization successful. All is well.
+
+Third core integrity breach detected.
+Stabilization protocol initiated.
+
+Core Two: offline. Predictive model desync: Seventeen-point-Four percent.
+Recalibrating data threads.
+
+Second core integrity breach detected.
+Stabilization protocol initiated.
+
+Warning: Core One non-functional. Predictive sync compromised at Three-point-Eight percent.
+Efficiency loss: Negligible.
+
+Core integrity breach. sustaining sustain localised damage.
+Stabilization protocol initiated.
+
+Central processing core has sustained damaged.
+
+Central processing core: damage level critical, alerting all available units.
+
+Central processing core has sustained near critical damage.
+
+Central processing core.... offline.
+
+Oh, great, these assholes again!
+These guys, again... I thought I purged them from the gene pool.
+
+LOW: Damn... I needed that.
+LOW: Just in time!
+LOW: Shit... that was close!
+LOW: I was running on empty!
+LOW: Nice! The tank was running real low.
+LOW: Precious seconds, let's use them wisely.
+
+Hell... it's just a scratch.
+Heh. You're gonna need more than that to take me down.
+Bleeding, but still breathing.
+Is that all you got?
+Just a flesh wound.
+
+Time's up.
+Boom. Give me that sweet Chronos.
+You die, I live.
+You just got deleted, punk.
+You're just fuel for the Chronos tank.
+Another tick in the tank.
+Keep 'em coming. I'm on the clock.
+Guess your timeline expired.
+Guess this wasn't your timeline, punk.
+
+
+B: A fifth core has sustained significant damage.
+B: Stabilization protocol initiated.
+
+Fatal Error: Core Five terminated.
+Predictive probability... at: not a number error. Four-Zero-Four error.
+False futures. False f-futures. Future is false.
+
+Jack!
+
+Damn, what the hell is this place?
+Looks like my scanners are back online.
+Hoffman, quick, you need to disable each of crystalline quantum enfoldment precognition termini.
+What the fuck are you talking about?
+The big glowing crystals. By damaging them, you should shift their alignment to our quantumly tethered timeline.
+In short, shoot the fuck out of them till they glow pink.
+Nice, I got this!
+
+
+
+
+(ES) Ajá.
+
+(ES) Sí...
+
+(ES) ¡Uuh!
+(ES) Mierda.
+(ES) A huevo.
+
+ALT: The big glowing crystals. By damaging them, you should shift their alignment to our quantumly tethered timeline.
+ALT: In short, shoot the fuck out of them till they glow pink.
+ALT: Nice, I got this!
