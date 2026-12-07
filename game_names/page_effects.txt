@@ -1,0 +1,141 @@
+PAGE: Particle effects
+Source: https://six.mics.dev/effects
+========================================================================
+GTA VI · Built from the game files
+
+Particle effects
+
+All 2,821 particle effects in the game files: smoke, fire, sparks, splashes, blood, dust and more, from 147 effect lists. Each one has its exact name, the emitters it is made of and the pictures its particles use, and 2,683 of them can be played as an animation that we rebuilt from the game's own particle settings. The groups and the readable labels are ours, see the notes below.
+
+What is a particle effect? A short animation made of many small flat pictures (particles) that the game spawns, moves and fades, for example the smoke of a fire or the sparks of a bullet hitting metal.
+
+What is an emitter? One part of an effect that sends out one kind of particle. An explosion can have one emitter for the flash, one for the smoke and one for flying debris.
+
+With picturesPlayable
+
+Loading the effects...
+
+Drag to turn, scroll or pinch to zoom
+
+0.0 s
+
+Sign in to keep watching
+
+That was a short preview. The particle player is for signed-in members: sign in with Discord (free) to watch every effect as long as you like, turn it around and use its controls.
+
+Animation rebuilt by us from the game's particle settings; the game's own renderer looks different. No lighting or shadows, and no lights, decals or trails. See how the animation is made.
+
+The 16 kinds of effects
+
+We sorted the effects by the first words of their names. Those words are short codes, and what they stand for (for example dst = destroyed, amb = ambient) is our reading, not something the files spell out.
+
+Ambient world effects (307)Effects that run by themselves around the map: steam from vents, insects, falling leaves, dust and pollen in the air, wind. Names start with ent_amb (we read: ambient), region_ or env_.
+
+Breaking and destruction (292)Objects breaking apart when they are hit, shot or destroyed: glass, wood, food, paper, plants. Names start with ent_dst (we read: destroyed), ent_brk (break), ent_sht (shot), glass_ or debris_.
+
+Water and liquids (236)Splashes, drips, puddles, spilled drinks and other liquids, and people moving through water. Names start with liquid_, water_, ped_splash, ped_water, obj_splash and similar.
+
+Vehicle engines, exhaust and damage (223)Exhaust fumes, engine smoke and fire, leaks, wreck debris, rotor wash and jet blast of cars, planes and helicopters. Names start with veh_ (vehicle).
+
+People and animals (184)Footsteps in sand and mud, breath, smoking, sweat, and animals digging or eating. Names start with ped_ (we read: pedestrian, the game's word for a person) or ent_anm (we read: played by an animation).
+
+Explosions (176)Blasts on the ground and in the air, and what is left after them. Names start with exp_ (we read: explosion), for example exp_grd (ground) and exp_air (air).
+
+Wheels and tyres (146)Tyre smoke, skids, mud and gravel thrown up by wheels, sparks from bare rims. Names start with wheel_ or rim_; wheel_fric and wheel_disp we read as friction and displacement (ground thrown aside).
+
+Crashes, bumps and scrapes (141)Dust, sparks and bits when things hit each other or scrape along. Names start with col_ (we read: collision), for example col_bang and col_scrape, or ent_col.
+
+Bullet and melee impacts (120)What you see where a bullet or a punch lands: dust, sparks, chips and splinters, different for each surface. Names start with weap_bul (we read: weapon bullet) or bul_.
+
+Muzzle flashes, shells and tracers (104)Flashes and smoke at the gun barrel, empty shells flying out, tracer lines and the trails of thrown or fired projectiles. Names start with weap_ (weapon), muz_ (muzzle) or proj_ (projectile).
+
+Fire and smoke (90)Flames, burning fuel, smoke columns and embers. Names start with fire_, light_flame, or have fire or smoke as their second word.
+
+Boats and vehicles in water (85)Bow spray, wakes and foam behind boats, and splashes when a vehicle hits water. Names start with veh_boat, veh_sub, veh_oar or veh_splash.
+
+Blood (63)Blood hits, sprays, drips and pools. Names start with blood_, or have blood as their second word (anm_blood, ped_blood...).
+
+Lights, lenses and screen effects (19)Glow around light bulbs, lens flares and drops on the camera, and full-screen effects. Names start with bulb_, light_, lens_ or focus_mode.
+
+Missions, activities and scripted moments (631)Effects made for one mission, cutscene, side activity or puzzle. Names start with scr_ (we read: script) or anm_ / sp_ followed by a short mission or activity code (csc, css, ie, nie, puz...). What each code stands for is not in the files.
+
+Other effects (4)Everything else: placeholders and effects whose name prefix we could not place.
+
+How the animation is made
+
+Animation rebuilt by us from the game's particle settings; the game's own renderer looks different. The player is our own small program. It reads the settings stored in each effect and moves flat pictures the way those settings say. The game draws its particles with lighting, shadows and many other things we do not copy. 2,683 of the 2,821 effects have at least one emitter we can draw. The player is for signed-in members; without signing in you see a short preview.
+
+Named in the game files (exact)
+
+The names of the settings: every setting carries a code made from its own name, for example ptxEmitterRule:m_spawnRateOverTimeKFP, so we know which number is the spawn rate, the life time, the speed and so on.
+
+The values over time ("keyframes"): spawn rate, life time, speed, size, acceleration, slowing down, rotation, colour and brightness, each as a curve over the life of the emitter or of the particle, with a lowest and a highest value.
+
+The effect controls ("evolutions") with their names, such as strength, speed or wetness, the settings they change and the values they change them to.
+
+Which pictures a particle uses, and the effect, emitter and particle names.
+
+Read from places in the data that we found ourselves (very likely right)
+
+How long one run of the effect lasts, whether it repeats, and when each emitter starts and stops within it (for example 0.1 s for a rifle muzzle flash, looping for a burning person).
+
+The shape of the area where particles appear and of the area that sets their direction (box, sphere or cylinder).
+
+Two on/off switches: "sends all its particles at once" and "glows" (its light is added; otherwise it is see-through). We matched them by comparing many effects: sparks, flames and flashes glow, smoke and blood do not.
+
+How many animation frames a picture has, and the first frame a particle may start on.
+
+Our guesses (labelled, may be wrong)
+
+How an area is filled: we use the sizes as full widths, an inner size as the hollow part, and turns in degrees, applied in the order X, Y, Z.
+
+Start speed = the speed value times a random point in the direction area. Slowing down is applied as smooth drag.
+
+Size: the two numbers are width and height in metres; the four "tblr" numbers stretch the picture up, down, left and right. Particles that have a "stretch with speed" setting are turned to face the way they move.
+
+Colour: each particle gets a random mix of the first two colour curves. Brightness values above 1 are made softer so very bright sparks still show some colour.
+
+Effect controls: each control adds its share of the difference between the normal curve and the curve stored for that control. Blend mode 2 keeps the larger value instead of adding. The game sets the controls while it plays; we start at 1 the fewest controls that add particles to every emitter they can, the others at 0, and you can change them. Controls the game sets from the camera (distance, view angle) are kept at 0, which is "close up".
+
+Animation frames: the files store how many frames there are but not how they are laid out in the picture. We find the grid of frames from the picture itself. The play-back rule for each frame mode is ours.
+
+Pictures: one-channel pictures are drawn white and tinted by the colour curves; glow pictures use their brightness as see-through; fire pictures are coloured with the game's own fire colour ramps (we read the ramp textures ourselves; colours brighter than white are cut at white). Smoke light maps are drawn grey, without the light they normally get.
+
+Settings that are empty in the files get a neutral value (for example 1 particle, 1 second, size 100%, white).
+
+Effects that play once are restarted by us when their last particle is gone, so you can watch them again.
+
+Plain dots: in effects where no particle has a picture in the files we read (many electric sparks, crackles, falling dust, confetti), we draw each particle as our own soft dot, so you can still see where, how many, how fast and for how long they appear. The game draws them with its own spark or light drawing or a small 3D model. Particles whose name ends in "light" are drawn glowing. The player says which emitters use a dot.
+
+The pictures on the cards are stills from our player at the busiest moment of the effect, framed by us.
+
+Not shown
+
+Lights, decals (marks left on the ground), trails, fog volumes, 3D model particles, collisions with the ground, attraction to a point, and the heat-haze (distortion) parts of explosions.
+
+Particles that only appear when the effect moves (spawned per metre travelled), wind, and settings that follow the moving object.
+
+A few settings whose names we could not match yet (they are skipped).
+
+On phones the number of particles is capped lower to keep the page smooth.
+
+What is exact and what is ours
+
+From the game files, exact: the 2,821 effect names (2,739 different names; a few effects sit in more than one list), the names of the 147 effect lists they are stored in, the 11,233 emitters of those effects with their names, and which particle each emitter sends out. All of these names are stored as plain text in the files.
+
+Pictures: the 212 sprite pictures are the game's own particle textures. Each emitter's particle points at its textures by a code number, and we looked those numbers up in the game's effects texture store. 9,197 of the 11,233 emitters have a picture here. Many pictures are sheets of animation frames, shown whole. One-channel pictures (smoke, liquids) are tinted by the game while it plays; we show them white. Glow pictures (sparks, flares) are drawn on black. Emitters without a picture use a 3D model, a light, or only textures that are not pictures (surface detail, colour ramps).
+
+Which picture we show: a particle can use several textures. We show the first colour picture, otherwise the first glow picture, otherwise the first one-channel picture. That choice is ours.
+
+Groups and labels are ours. The kinds (Fire and smoke, Wheels and tyres...) come from the name prefixes, and the readable label next to each name (for example "Steam coffee" for ent_amb_steam_coffee) is made by us from the name. Short codes that we could not read are left as they are.
+
+Animations: see the next part.
+
+Explosions with their damage and range are on Weapon stats; the weather that drives some ambient effects is on Weather & time.
+
+Source
+
+Effect lists from the game files of GTA VI (version 1.0.2.1, Xbox Series): 147 effect lists inside data.rpf, and their sprite textures in the game's effects texture store, read with our own tools and the RageForge library. Effect, emitter, particle and list names are exact, and so are the particle settings the player reads. The groups, the group texts, the readable labels, the way one-channel and glow pictures are drawn, and the animation player itself are ours.
+
+Spotted a mistake? Tell us on Discord.
+

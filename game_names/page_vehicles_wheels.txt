@@ -1,0 +1,669 @@
+PAGE: Wheels and rims
+Source: https://six.mics.dev/vehicles/wheels
+========================================================================
+GTA VI · Built from the game files
+
+Wheels and rims
+
+All 569 rim models in the game files, with the cars they come on, and the 249 colours the game lists for rims. Pick a rim and a colour to see it in 3D. The rim models, the cars and the colour values are from the game; the rim names, the groups and how each finish looks are ours, see the notes below.
+
+Sign in to see the rim in 3D
+
+The 3D view is for signed-in members. Sign in with Discord (free) to turn the rim around in the colour and finish you pick. The picture above shows the colour roughly.
+
+Colour
+
+Finish
+
+These four finish names are from the game's wheel menu. How each one looks here is our approximation.
+
+Only rims that come on a car
+
+More wheel options in the game data
+
+Besides the rim model and its colour, the game files list these wheel options. The numbers are the options we count in the game data; the row names are ours, based on the developers' own short notes stored with each list.
+
+Option | Options
+
+Paint types for rim colour 1 | 421
+
+Paint types (second list) | 59
+
+Carbon types for rims | 6
+
+Brake calipers | 11
+
+Brake caliper colours | 32
+
+Tyres | 69
+
+Tyre wear states | 6
+
+Wheel wear states | 6
+
+Rim sizes | 39
+
+Wheel widths | 31
+
+Rim offsets (width) | 6
+
+Maker wheel colour sets | 282
+
+Rim lights | 11
+
+The 294 rim names in the game text
+
+The game text has these rim names (for example in the shop). We could not find which name belongs to which rim model, so the rims above have our own labels instead.
+
+00s Classic Six Rims
+
+00s Crawler Rims
+
+00s Split Rims
+
+00s Sport Five Rims
+
+00s Square Cutout Rims
+
+00s Yosemite Rims
+
+10 Spoke Donk Rims
+
+10s Lightweight Sport Rims
+
+10s Race Sport Rims
+
+10s Rims
+
+10s SUV Rims
+
+10s Sport Multispoke Rims
+
+10s Sport Rims
+
+10s Standard Rims
+
+10s Tear Spoke Rims
+
+7 Spoke Donk Rims
+
+80s Spoked Rims
+
+80s Wire Rims
+
+90s Aero Rims
+
+90s Classic Five Rims
+
+90s Classic Rims
+
+90s Rims
+
+90s Snowflake Rims
+
+90s Sport Rims
+
+90s Telephone Rims
+
+Aero 10s Rims
+
+Aero 10s Sport Rims
+
+Aggressive 10s Rims
+
+Albany 10s Rims
+
+Albany 80s Rims
+
+Albany Classic Rims
+
+Alternate Gallivanter 10s SUV Rims
+
+Alternating Street Rims
+
+AmRims Aero Disc Rims
+
+AmRims Domed Muscle Rims
+
+AmRims Drag SPL Muscle Rims
+
+AmRims Five Star Muscle Rims
+
+Angled 10s Sport Rims
+
+Angular 10s Rims
+
+Animus 10s Rims
+
+Avalanche Off-Road Rims
+
+Baller 10s SUV Rims
+
+Beaded Off-Road Rims
+
+Beefy Five Spoke Donk Rims
+
+Beefy Star Donk Rims
+
+Benefactor 00s Rims
+
+Blade 10s Sport Rims
+
+Bollokan 10s Rims
+
+Bolted 90s Telephone Rims
+
+Bolted Donk Rims
+
+Bolted Muscle Rims
+
+Bravado 00s Classic Five Rims
+
+Bravado 00s Rims
+
+Bravado 90s Aero Rims
+
+Brigante Multispoke Donk Rims
+
+Buckingham 10s SUV Rims
+
+Cairngorn Off-Road Rims
+
+Challenger Off-Road Rims
+
+Cheetah R Rims
+
+Cheval Classic Rims
+
+Cheval Concave Domed Rims
+
+Classic 10s Rims
+
+Classic Bolted Muscle Rims
+
+Classic Donk Rims
+
+Classic Hot Rod Rims
+
+Classic Muscle Rims
+
+Classic Rims
+
+Classic Snowflake Rims
+
+Classic Street Rims
+
+Concave Classic Donk Rims
+
+Concave Domed Classic Rims
+
+Concave Muscle Rims
+
+Concave Rims
+
+Cross Spoke Rims
+
+Curved Multispoke Rims
+
+Cut Dish Race Rims
+
+Cutout 3 Spoke Donk Rims
+
+Cutout Classic Rims
+
+Cutout Muscle Rims
+
+Dash VIP Rims
+
+Davis Straight Wire Rims
+
+Deep Classic Rims
+
+Devil Dirt Hero Off-Road Rims
+
+Diamond Cut 10s SUV Rims
+
+Dinka SPL Rims
+
+Dodman Muscle Rims
+
+Dollar Rims
+
+Domed Classic Rims
+
+Domed Disk Donk Rim
+
+Domed Muscle Rims
+
+Domed Rims
+
+Double Fives Bolted Rims
+
+Double the Spokes' Donk Rims
+
+Dundreary 00s Rims
+
+Edgeline Angled Rims
+
+Edgeline Five Off-Road Rims
+
+Edgeline Five Star Off-Road Rims
+
+Edgeline Off-Road Rims
+
+Edgeline Rims
+
+Eight Cut Muscle Rims
+
+Eight Spoke 10s SUV Rims
+
+Endurance Racing Rims
+
+Etched Beefy Five Spoke Donk Rims
+
+Etched Multispoke Donk Rims
+
+Etched Punch-out Donk Rims
+
+Falling Snowflake Donk Rims
+
+Flat Designed Rims
+
+Flat Disk Donk Rim
+
+Flat Rugged Rims
+
+Flat Spoke 10s Rims
+
+Floszen Classic Race Rims
+
+Floszen Heavy Fractal Rims
+
+Flower Donk Rims
+
+Forgbilt 10 Spoke Rims
+
+Forgbilt Classic Five Rims
+
+Forgbilt Cup Hero Rims
+
+Forgbilt Deep Snowflake Rims
+
+Forgbilt Domed Turbofan Rims
+
+Forgbilt Fractal Rims
+
+Forgbilt Hidden Eight Rims
+
+Forgbilt Inset Rims
+
+Forgbilt Master Rims
+
+Forgbilt Rally Master Rims
+
+Forgbilt Spoke Race Rims
+
+Forgbilt Wheels Bolted Race Rims
+
+Forged Pincer 10s Sport Rims
+
+Fractal 10s Sport Rims
+
+Fractal Rims
+
+Fractal Twisted Donk Rims
+
+Full Pushout Rims
+
+Gallivanter 10s SUV Rims
+
+Germanic 00s Rims
+
+Gloriana Classic Green Rim
+
+Gravel Trap Rims
+
+High-end Inset Classic Five Rims
+
+High-end Rims
+
+Hippo Rims
+
+Hoop Spoke 10s SUV Rims
+
+Imponte 80s Sport Rims
+
+Imponte Sport Classic Snowflake Rims
+
+Inset 10s Classic Five Rims
+
+Inset 10s Sport Rims
+
+Inset Classic Five Rims
+
+Inset Rims
+
+Inset Spoke 10s SUV Rims
+
+Inset Twisted Donk Rims
+
+Jungle Off-Road Rims
+
+K.G Speed Chonki-Dori Rims
+
+K.G Speed Domed Turbofan Rims
+
+K.G Speed Forged Turbofan Rims
+
+K.G Speed Rounded Spoke Rims
+
+K.G Speed Slideways Rims
+
+K.G Speed Turbofan Rims
+
+Karin 00s Rims
+
+Karin 90s Rims
+
+Lightweight Open 10s Sport Rims
+
+Long Split Snowflake Rims
+
+Low-weight Rims
+
+Lozspeed Star Rims
+
+Maibatsu 90s Sport Rims
+
+Medium Pushout Rims
+
+Mercenary Muscle Rims
+
+Mil-Spec Off-Road Rims
+
+Minimal 00s Rims
+
+Minimal 90s Rims
+
+Modern Rims
+
+Modern Scooter Rims
+
+Modern Snowflake Rims
+
+Modern Telephone Rims
+
+Mudslinger Off-Road Rims
+
+Multispoke 10s Rims
+
+Multispoke 10s SUV Rims
+
+Multispoke 10s Sport Rims
+
+Multispoke Rims
+
+Muscle Five Rims
+
+Muscle Rims
+
+Nevis Off-Road Rims
+
+Notched Cross Rims
+
+Open Casket 10s Sport Rims
+
+Open Coffin Rims
+
+Open Spoke Rims
+
+Open Sports Rims
+
+Pegassi 90s Sport Rims
+
+Pincer 10s Rims
+
+Pincer 10s SUV Rims
+
+Pincer 10s Sport Rims
+
+Police Issue Rims
+
+Police Issue Steelie Rims
+
+Punch-out Donk Rims
+
+Pushout Rims
+
+Race Rims
+
+Racing Muscle Rims
+
+Random Crossed Spoke Rims
+
+Rebel Rims
+
+Rebel Rims Classic 5 Rims
+
+Rebel Rims Kilimanjaro Rims
+
+Rebel Rims Multispoke Rims
+
+Rebel Rims Rugged Off-Road Rims
+
+Rebel Rims Snowflakes
+
+Rebel Rims Telephone Steelie
+
+Retro 10s Rims
+
+Retro Rims
+
+Rounded Muscle Rims
+
+Rugged 00s Rims
+
+Rugged 10s Rims
+
+Rugged 10s SUV Rims
+
+Rugged 10s Sport Rims
+
+Rugged Muscle Rims
+
+Rugged Off-Road Rims
+
+Rugged Retro Rims
+
+Rugged Rims
+
+Rugged Snowflake Off-Road Rims
+
+SFW Endo V2 Rims
+
+SFW Gruppe Z Rims
+
+SFW Stanced EG Rims
+
+SOB Bolted Track Turbofan Rims
+
+SOB Curved Spoke Rims
+
+SOB Gigamesh Rims
+
+SOB Large Track Turbofan Rims
+
+SOB Multispoke Rims
+
+SOB Track Master Rims
+
+SOB Track Turbofan Rims
+
+Sakiyama Cheetah R Rims
+
+Sakiyama Cup Hero Rims
+
+Sakiyama Endo V1 Rims
+
+Sakiyama Endo V3 Rims
+
+Sakiyama Mesh Meister Rims
+
+Sakiyama Multispoke Race Rims
+
+Sakiyama Split Spoke Rims
+
+Sensei 10s Alloy Rims
+
+Sensei Turbofan Rims
+
+Simple Scooter Rims
+
+Six Gun Muscle Rims
+
+Small Pushout Rims
+
+Snowflake 10s SUV Rims
+
+Snowflake Rims
+
+Spade Disc Rims
+
+Spiralled Donk Rims
+
+Split 3 Spoke Donk Rims
+
+Split 7 Spoke Donk Rims
+
+Split Five Muscle Rims
+
+Split Five Spoke 10s SUV Rims
+
+Split Fives 10s Sport Rims
+
+Split Multispoke Donk Rims
+
+Split Spoke 10s Sport Rims
+
+Split Spoke Rims
+
+Split Ten 10s Rims
+
+Spoke Off-Road Rims
+
+Spoke Street Rims
+
+Spooner Muscle Rims
+
+Sport Muscle Rims
+
+Sports Rims
+
+Stamped Classic Rims
+
+Standard 10s SUV Rims
+
+Standard 10s Sport Rims
+
+Standard 80s Rims
+
+Standard 80s Sport Rims
+
+Stanier 10s Rims
+
+Star Cut Five Muscle Rims
+
+Star Cut Muscle Rims
+
+Star Five Muscle Rims
+
+Star Sports Rims
+
+Street 10s Rims
+
+Street Rims
+
+Swooping Disc Rims
+
+TORQ Deep Five Rims
+
+TORQ Driftmeister Rims
+
+TORQ Hairpin Rims
+
+TORQ Track Master Rims
+
+TORQ Turbofan Rims
+
+Telephone Muscle Rims
+
+Thick Alloy Spoke Rims
+
+Trickle Cut Muscle Rims
+
+Trickle Revolver Muscle Rims
+
+Triple Split Spoke Rims
+
+Twisted 10 Spoke Donk Rims
+
+Twisted Beefy Five Spoke Donk Rims
+
+Twisted Donk Rims
+
+Twisted Multispoke Donk Rims
+
+Two-Tone Off-Road Rims
+
+Two-Tone Rims
+
+Upper Class Donk Rims
+
+Vapid 10s SUV Rims
+
+Vapid 90s Rims
+
+Vapid 90s Sport Rims
+
+Vapid Fan Rims
+
+Vapid Sport Classic Rims
+
+Wavy 3 Spoke Donk Rims
+
+Webbed Donk Rims
+
+Webbed Off-Road Rims
+
+Webbed Rims
+
+Willard 90s Rims
+
+Zee Rims
+
+Överflöd Sport Classic Rims
+
+What is exact and what is ours
+
+From the game files, exact: the 569 rim models and their 3D shapes, which shop item uses which model (matched by their internal codes), the cars each rim comes on, the cars whose parts list names it, the traffic chance, the unique cars, and the 249 rim colours with their colour group (black, blue, red...) and shade (dark, bright, light), which are stored as coded words that we decoded.
+
+Rim names are ours. The labels such as "Street 001" or "Universal 10s sport 016" are made from the internal model names (for example rim_street_001). The groups (Street, Race, Muscle...) are the word in the model name, written our way.
+
+Shop lists: each rim item carries a list number. We name each number after the group of rims that uses it most, so a "Universal" rim can show up in the Street or High end list. The names of those lists are ours.
+
+"Comes on" means one of the game's ready-made versions of a car (one you can find in the world, or a unique car) is fitted with that rim. "Parts list of" means the car's own list of mod-shop parts names it. Most cars also take rims from the general rim lists, which are not tied to one car, so these lists are not complete. Four parts lists name almost every rim (Coquette, Gauntlet Hellfire, Guardian TX2, Boomazoom); we leave them out of each rim to keep the lists readable.
+
+Colours: the colour values are the game's, but how we turn the stored number into a screen colour is our reading, so the shade on screen may differ a little from the game. The colour names ("Blue 12") are ours: the group word is the game's, the number is our order. 8 more colour entries in the rim lists have no colour value of their own and are left out.
+
+Finishes and paint types: the game's wheel menu has the words “Brake Rotors”, “Calipers”, “Chrome”, “Gloss”, “Matte”, “Metallic”, “Paint Type”, “Rim Colors”, “Rim Layouts”, “Rim Size”, “Rim Style”, “Tire Style”, “Wheel Kits”, “Wheels”. The game files have many paint-type options for rims (see the table above), but we could not link those options to the finish names, so the four finish buttons are our approximation of how each one looks.
+
+The 3D view paints the whole rim in one colour. In the game a rim can have up to three colour areas (the game data has separate colour lists for rim parts 1, 2 and 3); which part of each model is which area is not decoded. Tyres, brakes and stickers are not shown. The thumbnails are plain silver.
+
+Car mod names and other lists are in Customization and per car in Unique cars & mods. Each car has its own page under Vehicles.
+
+Source
+
+Rim models, shop items, car builds, parts lists, traffic sets and colour lists come from the vehicle data in the game files of GTA VI (version 1.0.2.1, Xbox Series), read with our own tools and the RageForge library. Model names are matched by their hash and are exact. The rim labels, groups, list names, colour names, the screen colours and the look of the finishes are ours.
+
+Spotted a mistake? Tell us on Discord.
+

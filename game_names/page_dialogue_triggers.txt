@@ -1,0 +1,7669 @@
+PAGE: What makes people talk: speech events, ambient conversations and replies
+Source: https://six.mics.dev/dialogue/triggers
+========================================================================
+GTA VI · From the game's speech and conversation files
+
+What makes people talk: speech events, ambient conversations and replies
+
+Three game files decide when people in Leonida speak up on their own: 81 speech events (things that happen, like honking, smoking at the wheel or a rising wanted level), 17 conversation contexts (two people walking together, gang members on a corner, cops on patrol, someone on the phone) and 199 topics and responses they pick from, each with its own conditions and repeat timers. This page lists all of them. The words are the game's internal names; the grouping and the plain-English readings are ours.
+
+81speech events17contexts58variations199topics and responses
+
+How it fits together
+
+Speech events are a list of moments the audio system can react to with a line: the player crashing, honking, drinking while driving, opening the roof in the rain; the buddy commenting on the radio or flipping someone off. The file only says whether each event is switched on; the lines themselves are not in it.
+
+Conversation contexts describe situations where two people nearby may start talking. Each context has a condition (for example: both are gang members and both are outdoors) and several variations. A variation can add its own condition, a distance range between the two, and a list of topics to choose from.
+
+Topics and responses are the conversations themselves: who starts (initiator) and who answers (responder), how many lines each says (from the template name), the rule set that picks the lines, a condition, a priority and how long before it can repeat, across the whole game and for the same person. Some leave a mood behind afterwards (a "mindset" such as AGITATED_POST_CONV or WEEDHIGH_POST_CONV).
+
+No example lines are shown. We checked every name in these files against the subtitles on Dialogue and against the game text we extracted, and none of them is used as a line label or conversation id there, so there is no exact link between a topic here and a subtitle. The ambient lines are voice recordings picked by rule sets this page cannot follow yet.
+
+Speech events (81)
+
+The game's speech event list, grouped by theme (our grouping). 75 are switched on, 5 are switched off and 1 has no on/off value. All 81 have the same priority, naSETRP_Default. The line under each name is our reading of it, not game text.
+
+Driving · The buddy in the car: radio, middle finger, break-ins · The buddy on foot · Wanted level and the police · Fights and weapons · Robberies, pickups and looting · Around other people · Horses, wagons and the lasso
+
+Driving (21)
+
+Things you do in a vehicle that can get a comment.
+
+naSET_Veh_Collision on
+The vehicle hits something.
+
+naSET_Veh_Collision_Hit_Ped on
+The vehicle hits a pedestrian.
+
+naSET_Veh_Collision_High on
+A hard, high-impact crash.
+
+naSET_Veh_Collision_Player_Reaction on
+The player character reacts to a crash.
+
+naSET_Veh_Airborne on
+The vehicle leaves the ground (a jump).
+
+naSET_Veh_Disabled on
+The vehicle is wrecked or stops working.
+
+naSET_Veh_Stuck on
+The vehicle is stuck.
+
+naSET_Veh_Jacking on
+A vehicle is being jacked (someone pulled out of it).
+
+naSET_Player_Going_Wrong_Direction on
+The player is heading the wrong way.
+
+naSET_Player_On_Phone_While_Driving on
+Using the phone while driving.
+
+naSET_Veh_Offroad on
+Driving off-road.
+
+naSET_Veh_Speed on
+A comment about speed.
+
+naSET_Veh_Speed_Slow on
+Driving slowly.
+
+naSET_Veh_Speed_Fast not set
+Driving fast.
+
+naSET_Veh_Stop_Moving_Vehicle on
+About stopping a moving vehicle (the name does not say who stops it).
+
+naSET_Veh_Operate_Badly on
+Bad driving.
+
+naSET_Player_Drinking_While_Driving on
+Drinking at the wheel.
+
+naSET_Player_Smoking_While_Driving on
+Smoking at the wheel.
+
+naSET_Player_Opening_Car_Roof_While_Raining on
+Opening the car roof while it rains.
+
+naSET_Player_Honking on
+Sounding the horn.
+
+naSET_Veh_Rough_Road on
+Driving on a rough road.
+
+The buddy in the car: radio, middle finger, break-ins (10)
+
+"Buddy" is the game's own word. With two protagonists it most likely means the one riding along with you (our reading).
+
+naSET_Auto_Buddy_Vehicle on
+The buddy talks in a vehicle.
+
+naSET_Auto_Buddy_Vehicle_BreakIn on
+The buddy comments on breaking into a vehicle.
+
+naSET_Auto_Buddy_Vehicle_RadioComments on
+The buddy comments on the car radio.
+
+naSET_Auto_Buddy_Vehicle_RadioComments_ComplimentMusic on
+The buddy likes what is playing on the radio.
+
+naSET_Auto_Buddy_Vehicle_RadioComments_ChangeMusic on
+The buddy wants a different station.
+
+naSET_Auto_Buddy_Vehicle_RadioComments_TurnOnMusic on
+The buddy asks to turn the radio on.
+
+naSET_Auto_Buddy_Vehicle_RadioComments_TurnOffMusic on
+The buddy asks to turn the radio off.
+
+naSET_Auto_Buddy_WhereIsVehicle off
+The buddy asks where the vehicle is.
+
+naSET_Auto_Buddy_WhereIsVehicleFollowUp off
+A follow-up to the buddy asking where the vehicle is.
+
+naSET_Auto_Buddy_Vehicle_FlipBird on
+The buddy flips someone off from the car.
+
+The buddy on foot (4)
+
+naSET_Auto_Buddy on
+The buddy speaks up on their own (general).
+
+naSET_Auto_Buddy_On_Foot_Ambient on
+The buddy chats while you are on foot.
+
+naSET_Auto_Buddy_Idle on
+The buddy says something while nothing is happening.
+
+naSET_Auto_Buddy_Staring on
+The buddy comments on staring (the name does not say who stares).
+
+Wanted level and the police (4)
+
+naSET_Wanted_Level on
+The player is wanted by the police.
+
+naSET_Auto_Buddy_Wanted_Loitering on
+The buddy reacts when you hang around while wanted.
+
+naSET_Auto_Buddy_Remind_Lose_Law_Recognition on
+The buddy reminds you to shake off the police recognising you.
+
+naSET_Wanted_Level_Change on
+The wanted level goes up or down.
+
+Fights and weapons (17)
+
+naSET_Player_Targeting off
+The player aims at someone.
+
+naSET_Ambient_Combat_Taunt on
+People in a fight taunt each other.
+
+naSET_Player_Melee_Taunt on
+The player taunts during a fist fight.
+
+naSET_Player_Melee_Victory_Flourish on
+The player gloats after winning a fist fight.
+
+naSET_Companion_Shot_Enemy_Dialogue on
+A companion shoots an enemy.
+
+naSET_Enemy_Spotted_Dialogue on
+An enemy is spotted.
+
+naSET_Friendly_Fire_React on
+Reaction to being shot by your own side.
+
+naSET_Cower_Loop on
+Repeated lines from someone cowering in fear. (The name is stored with a trailing space.)
+
+naSET_Auto_Buddy_Combat on
+The buddy talks during a fight.
+
+naSET_Auto_Buddy_Combat_Shot_At on
+The buddy is being shot at.
+
+naSET_Auto_Buddy_Seige on
+The buddy talks during a siege (spelled "Seige" in the file).
+
+naSET_Combat_Riff on
+Random one-liners during a fight.
+
+naSET_Combat_Riff_Buddy off
+The buddy's one-liners during a fight.
+
+naSET_Combat_Callout_Buddy on
+The buddy calls out during a fight (warnings, targets).
+
+naSET_Auto_Buddy_Combat_Taunt on
+The buddy taunts enemies.
+
+naSET_Weapon_Fired_Human on
+A person fires a weapon.
+
+naSET_Auto_Buddy_Weapon_Equipped on
+The buddy reacts to a weapon being drawn.
+
+Robberies, pickups and looting (8)
+
+naSET_Player_Pickup_Dialogue on
+A line when the player picks something up.
+
+naSET_Player_Pickup_Object on
+The player picks up an object.
+
+naSET_Player_Looting_Comments on
+The player comments while looting.
+
+naSET_Auto_Buddy_Robbery on
+The buddy talks during a robbery.
+
+naSET_Auto_Buddy_Robbery_Got_Everything on
+The buddy says you have taken everything.
+
+naSET_Player_Robbery_Opened_Element on
+The player opens something during a robbery (the name only says "element").
+
+naSET_Player_Ally_Item_Interaction on
+The player interacts with an item together with an ally.
+
+naSET_Auto_Player_Exit_Robbery_Location_Thanks on
+A thank-you line when leaving a robbery location.
+
+Around other people (4)
+
+naSET_Player_Too_Far_Away on
+The player is too far away, presumably from a companion.
+
+naSET_Player_Blocking_Ped off
+The player stands in someone's way.
+
+naSET_Segue on
+A bridging line that leads back into a conversation.
+
+naSET_Player_Bump_Ped on
+The player bumps into someone.
+
+Horses, wagons and the lasso (13)
+
+The file switches all of these on. Whether GTA VI uses them is not shown by this file: the names may be carried over from an earlier Rockstar game on the same engine (our guess).
+
+naSET_Veh_Collision_Horse on
+A collision while riding a horse.
+
+naSET_Veh_Collision_Wagon on
+A collision in a wagon.
+
+naSET_Veh_Ejected_Mount on
+Thrown off a horse or other mount.
+
+naSET_Veh_Draft_Animal_Detached on
+A draft animal comes loose from what it pulls.
+
+naSET_Veh_Operate_Badly_Horse on
+Bad riding.
+
+naSET_Veh_Operate_Badly_Wagon on
+Bad wagon driving.
+
+naSET_Companion_Horse_Spur on
+A companion spurs their horse on.
+
+naSET_Companion_Horse_Slow on
+A companion slows their horse down.
+
+naSET_Ambient_Horse_Spur on
+A rider passing by spurs their horse on.
+
+naSET_Ambient_Horse_Slow on
+A rider passing by slows their horse down.
+
+naSET_Player_Mount_Horse on
+The player gets on a horse.
+
+naSET_Player_Horse_Comment on
+The player says something to or about the horse.
+
+naSET_Player_Lasso_Comment on
+The player says something while using a lasso.
+
+Conversation contexts (17)
+
+Open a context to see its full condition and its variations. The one-line summary under each name is ours; the conditions are written out from the file (see Reading the conditions).
+
+PAIRED_PED_WANDERINGTwo people walking together as a pair, not busy with a scenario and not on public transport.6 variations
+
+Qualifies if all of:
+A and B walk as a pair (either can lead)
+
+named condition PED_CAN_TRIGGER_CONVERSATIONS
+
+named condition PEDS_ARE_NORMAL_FOR_AMBIENT_CONVO
+
+not: A has scenario flag CPED_SCENARIO_CONFIG_FLAG_UsingScenario
+
+not: B has scenario flag CPED_SCENARIO_CONFIG_FLAG_UsingScenario
+
+not: A is on public transport
+
+SIMPLE_CHATS
+
+Flags
+
+CBF_UsesRandomStage CBF_DoNotSuspend
+
+Distance
+
+0–5 m apart
+
+ExtendChance
+
+0.5
+
+Topics (16)
+
+TOPIC_LISTENING_AGITATED, TOPIC_LISTENING_MEAN, TOPIC_LISTENING_CREW_FEMALE, TOPIC_LISTENING_CREW_MALE, TOPIC_LISTENING_COUPLE, TOPIC_LISTENING_GROUP, TOPIC_LISTENING_HURRIED_LOCO, TOPIC_LISTENING_NO_RESPONSE, TOPIC_LISTENING_RELAXED_WANDERING, TOPIC_BEACH_LISTENING_CREW_FEMALE, TOPIC_BEACH_LISTENING_CREW_MALE, TOPIC_BEACH_LISTENING_GROUP, TOPIC_BEACH_LISTENING_FUN_SWIM, TOPIC_BEACH_LISTENING_SWIM, TOPIC_HOMELESS_LISTENING_GROUP, TOPIC_HOMELESS_LISTENING_NO_RESPONSE
+
+Transitions (2)
+
+TRANSITION_SILENT, TRANSITION_SILENT_SWITCH
+
+Resuming (4)
+
+TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT, TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT_SWITCH, AGITATED_RESUME_SEGUE, GENERIC_RESUME_SEGUE
+
+CHAT_LISTENING_BIG_MOMENT
+
+Flags
+
+CBF_UsesRandomStage CBF_DoNotSuspend
+
+Distance
+
+0–7 m apart; at least 20 m from the player
+
+Topics (4)
+
+TOPIC_CHAT_LISTENING_BIG_ACCUSED_FEMALE, TOPIC_CHAT_LISTENING_BIG_ACCUSED_MALE, TOPIC_CHAT_LISTENING_BIG_FUNNY, TOPIC_CHAT_LISTENING_BIG_OUTRAGE
+
+Resuming (4)
+
+TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT, TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT_SWITCH, AGITATED_RESUME_SEGUE, GENERIC_RESUME_SEGUE
+
+BLATHER_CHATS
+
+Starts if
+
+all of:
+group size at most 2 (people only) (not counting the dead) in group type GROUP_FLAG_Modular
+
+not: named condition IS_PED_COUPLE
+
+Flags
+
+CBF_AudibleOnly
+
+Distance
+
+0–5 m apart
+
+Topics (6)
+
+TOPIC_BLATHERING_ANYWHERE, TOPIC_BLATHERING2_ANYWHERE, TOPIC_BLATHERING_ANYWHERE_MALETARGET, TOPIC_BLATHERING2_ANYWHERE_MALETARGET, TOPIC_BLATHERING_ANYWHERE_FEMALETARGET, TOPIC_BLATHERING2_ANYWHERE_FEMALETARGET
+
+Resuming (4)
+
+TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT, TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT_SWITCH, AGITATED_RESUME_SEGUE, GENERIC_RESUME_SEGUE
+
+BLATHER_COUPLE_CHATS
+
+Starts if
+
+all of:
+group size at most 2 (people only) (not counting the dead) in group type GROUP_FLAG_Modular
+
+named condition IS_PED_COUPLE
+
+Flags
+
+CBF_AudibleOnly
+
+Distance
+
+0–5 m apart
+
+Topics (2)
+
+TOPIC_BLATHERING1_COUPLE, TOPIC_BLATHERING2_COUPLE
+
+Resuming (4)
+
+TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT, TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT_SWITCH, AGITATED_RESUME_SEGUE, GENERIC_RESUME_SEGUE
+
+GROUP_CHATS_CONTEXTUAL
+
+Distance
+
+0–5 m apart
+
+Topics (7)
+
+TOPIC_GROUP_CHAT_WEALTHY, TOPIC_GROUP_CHAT_KEYSFUN, TOPIC_GROUP_CHAT_COOLSCENE, TOPIC_GROUP_CHAT_PARTYSCENE, TOPIC_GROUP_CHAT_HOOKUPGIRLS, TOPIC_GROUP_CHAT_HOOKUPGUYS, TOPIC_GROUP_CHAT_CONSPIRACIES
+
+Resuming (4)
+
+TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT, TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT_SWITCH, AGITATED_RESUME_SEGUE, GENERIC_RESUME_SEGUE
+
+RIFFS
+
+Flags
+
+CBF_DoNotSuspend
+
+Distance
+
+0–5 m apart
+
+Topics (2)
+
+RIFF_SOLO_HOMELESS_STIM, RIFF_DUO_HOMELESS_STIM
+
+IN_SCENARIO_EXTERIORTwo people outdoors in a scenario (standing around, sitting, smoking and so on), not working out.10 variations
+
+Qualifies if all of:
+named condition PEDS_CAN_TRIGGER_STANDARD_SCENARIO_CONVO
+
+named condition PED_CAN_TRIGGER_CONVERSATIONS
+
+named condition PEDS_ARE_NORMAL_FOR_AMBIENT_CONVO
+
+not: any of:
+A is on public transport
+
+B is on public transport
+
+A is indoors
+
+B is indoors
+
+A's scenario activity is Workout
+
+B's scenario activity is Workout
+
+SIMPLE_CHATS
+
+Flags
+
+CBF_UsesRandomStage CBF_DoNotSuspend
+
+Distance
+
+0–4.5 m apart
+
+ExtendChance
+
+0.5
+
+Topics (16)
+
+TOPIC_LISTENING_AGITATED, TOPIC_LISTENING_MEAN, TOPIC_LISTENING_CREW_FEMALE, TOPIC_LISTENING_CREW_MALE, TOPIC_LISTENING_COUPLE, TOPIC_LISTENING_GROUP, TOPIC_LISTENING_NO_RESPONSE, TOPIC_LISTENING_RELAXED_SCENARIO, TOPIC_BEACH_LISTENING_CREW_FEMALE, TOPIC_BEACH_LISTENING_CREW_MALE, TOPIC_BEACH_LISTENING_GROUP, TOPIC_BEACH_LISTENING_FUN_SWIM, TOPIC_BEACH_LISTENING_SWIM, TOPIC_HOMELESS_LISTENING_GROUP, TOPIC_HOMELESS_LISTENING_NO_RESPONSE, TOPIC_KEYS_LISTENING_GOSSIP
+
+Transitions (2)
+
+TRANSITION_SILENT, TRANSITION_SILENT_SWITCH
+
+Resuming (4)
+
+TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT, TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT_SWITCH, AGITATED_RESUME_SEGUE, GENERIC_RESUME_SEGUE
+
+CHAT_LISTENING_BIG_MOMENT
+
+Flags
+
+CBF_UsesRandomStage CBF_DoNotSuspend
+
+Distance
+
+0–4.5 m apart; at least 20 m from the player
+
+Topics (4)
+
+TOPIC_CHAT_LISTENING_BIG_ACCUSED_FEMALE, TOPIC_CHAT_LISTENING_BIG_ACCUSED_MALE, TOPIC_CHAT_LISTENING_BIG_FUNNY, TOPIC_CHAT_LISTENING_BIG_OUTRAGE
+
+Resuming (4)
+
+TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT, TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT_SWITCH, AGITATED_RESUME_SEGUE, GENERIC_RESUME_SEGUE
+
+BLATHER_CHATS
+
+Starts if
+
+all of:
+group size at most 2 (people only) (not counting the dead) in group type GROUP_FLAG_Modular
+
+not: named condition IS_PED_COUPLE
+
+Flags
+
+CBF_AudibleOnly
+
+Distance
+
+0–4.5 m apart
+
+Topics (6)
+
+TOPIC_BLATHERING_ANYWHERE, TOPIC_BLATHERING2_ANYWHERE, TOPIC_BLATHERING_ANYWHERE_MALETARGET, TOPIC_BLATHERING2_ANYWHERE_MALETARGET, TOPIC_BLATHERING_ANYWHERE_FEMALETARGET, TOPIC_BLATHERING2_ANYWHERE_FEMALETARGET
+
+Resuming (4)
+
+TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT, TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT_SWITCH, AGITATED_RESUME_SEGUE, GENERIC_RESUME_SEGUE
+
+BLATHER_COUPLE_CHATS
+
+Starts if
+
+all of:
+group size at most 2 (people only) (not counting the dead) in group type GROUP_FLAG_Modular
+
+named condition IS_PED_COUPLE
+
+Flags
+
+CBF_AudibleOnly
+
+Distance
+
+0–4.5 m apart
+
+Topics (2)
+
+TOPIC_BLATHERING1_COUPLE, TOPIC_BLATHERING2_COUPLE
+
+Resuming (4)
+
+TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT, TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT_SWITCH, AGITATED_RESUME_SEGUE, GENERIC_RESUME_SEGUE
+
+GROUP_CHATS_RANDOM
+
+Distance
+
+0–4.5 m apart
+
+Topics (5)
+
+TOPIC_RANDOM_GROUP_1, TOPIC_RANDOM_GROUP_2, TOPIC_RANDOM_GROUP_3, TOPIC_RANDOM_GROUP_4, TOPIC_RANDOM_GROUP_5
+
+Resuming (4)
+
+TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT, TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT_SWITCH, AGITATED_RESUME_SEGUE, GENERIC_RESUME_SEGUE
+
+GROUP_CHATS_CONTEXTUAL
+
+Distance
+
+0–4.5 m apart
+
+Topics (7)
+
+TOPIC_GROUP_CHAT_WEALTHY, TOPIC_GROUP_CHAT_KEYSFUN, TOPIC_GROUP_CHAT_COOLSCENE, TOPIC_GROUP_CHAT_PARTYSCENE, TOPIC_GROUP_CHAT_HOOKUPGIRLS, TOPIC_GROUP_CHAT_HOOKUPGUYS, TOPIC_GROUP_CHAT_CONSPIRACIES
+
+Resuming (4)
+
+TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT, TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT_SWITCH, AGITATED_RESUME_SEGUE, GENERIC_RESUME_SEGUE
+
+RIFFS
+
+Flags
+
+CBF_DoNotSuspend
+
+Distance
+
+0–4.5 m apart
+
+Topics (23)
+
+RIFF_SOLO_WORKOUT_CREW, RIFF_SOLO_ATV, RIFF_SOLO_CONSTRUCTION, RIFF_DUO_WORKOUT_CREW, RIFF_DUO_ATV, RIFF_DUO_CONSTRUCTION, RIFF_SOLO_ELDERLY, RIFF_DUO_ELDERLY, RIFF_SOLO_ELDERLY_WEED, RIFF_DUO_ELDERLY_WEED, RIFF_SOLO_ELDERLY_STIM, RIFF_DUO_ELDERLY_STIM, RIFF_SOLO_ELDERLY_DEPRESS, RIFF_DUO_ELDERLY_DEPRESS, RIFF_SOLO_HOMELESS, RIFF_DUO_HOMELESS, RIFF_SOLO_HOMELESS_WEED, RIFF_DUO_HOMELESS_WEED, RIFF_SOLO_HOMELESS_DEPRESS, RIFF_DUO_HOMELESS_DEPRESS, RIFF_SOLO_TWEAKER, RIFF_DUO_TWEAKER, RIFF_SOLO_KEYS_FAM
+
+SIMPLE_CHATS_STORY
+
+Starts if
+
+all of:
+A has profile tag MajorNarrativeCharacters
+
+B has profile tag MajorNarrativeCharacters
+
+Flags
+
+CBF_DoNotSuspend
+
+Distance
+
+0–4.5 m apart
+
+ExtendChance
+
+0.5
+
+Topics (10)
+
+TOPIC_LISTENING_MOTELYES, TOPIC_LISTENING_MOTELNO, TOPIC_LISTENING_DANNYYES, TOPIC_LISTENING_DANNYNO, TOPIC_LISTENING_LINDAYES, TOPIC_LISTENING_LINDANO, TOPIC_LISTENING_MOTELMEAN, TOPIC_LISTENING_JAYLAHMEAN, TOPIC_LISTENING_BAYSIDEGOSSIP, TOPIC_LISTENING_CSRELAXED
+
+Transitions (2)
+
+TRANSITION_SILENT, TRANSITION_SILENT_SWITCH
+
+Resuming (2)
+
+AGITATED_RESUME_SEGUE, GENERIC_RESUME_SEGUE
+
+GROUP_CHATS_STORY
+
+Starts if
+
+all of:
+A has profile tag MajorNarrativeCharacters
+
+B has profile tag MajorNarrativeCharacters
+
+Distance
+
+0–4.5 m apart
+
+ExtendChance
+
+0.5
+
+Topics (2)
+
+TOPIC_GROUP_CHAT_MOTELGOSSIP, TOPIC_GROUP_CHAT_MOTELPROBLEMS
+
+Transitions (2)
+
+TRANSITION_SILENT, TRANSITION_SILENT_SWITCH
+
+Resuming (2)
+
+AGITATED_RESUME_SEGUE, GENERIC_RESUME_SEGUE
+
+RIFFS_STORY
+
+Starts if
+
+all of:
+A has profile tag MajorNarrativeCharacters
+
+B has profile tag MajorNarrativeCharacters
+
+Flags
+
+CBF_DoNotSuspend
+
+Distance
+
+0–4.5 m apart
+
+Topics (8)
+
+RIFF_SOLO_MOTEL_DAY, RIFF_SOLO_MOTEL_NIGHT, RIFF_SOLO_MOTEL_OFFICE, RIFF_SOLO_MOTEL_POOL, RIFF_SOLO_BAYSIDE_DAY, RIFF_SOLO_BAYSIDE_NIGHT, RIFF_SOLO_PENTHOUSE_BALCONY, RIFF_SOLO_CS_COUPLE
+
+IN_SCENARIO_INTERIORTwo people indoors in a scenario, not both working out.8 variations
+
+Qualifies if all of:
+named condition PEDS_CAN_TRIGGER_STANDARD_SCENARIO_CONVO
+
+named condition PED_CAN_TRIGGER_CONVERSATIONS
+
+named condition PEDS_ARE_NORMAL_FOR_AMBIENT_CONVO
+
+all of:
+A is indoors
+
+B is indoors
+
+not: all of:
+A's scenario activity is Workout
+
+B's scenario activity is Workout
+
+SIMPLE_CHATS
+
+Flags
+
+CBF_UsesRandomStage CBF_DoNotSuspend
+
+Distance
+
+0–2 m apart
+
+ExtendChance
+
+0.5
+
+Topics (10)
+
+TOPIC_LISTENING_AGITATED, TOPIC_LISTENING_MEAN, TOPIC_LISTENING_CREW_FEMALE, TOPIC_LISTENING_CREW_MALE, TOPIC_LISTENING_COUPLE, TOPIC_LISTENING_GROUP, TOPIC_LISTENING_NO_RESPONSE, TOPIC_LISTENING_RELAXED_SCENARIO, TOPIC_HOMELESS_LISTENING_GROUP, TOPIC_HOMELESS_LISTENING_NO_RESPONSE
+
+Transitions (2)
+
+TRANSITION_SILENT, TRANSITION_SILENT_SWITCH
+
+Resuming (2)
+
+AGITATED_RESUME_SEGUE, GENERIC_RESUME_SEGUE
+
+CHAT_LISTENING_BIG_MOMENT
+
+Flags
+
+CBF_UsesRandomStage CBF_DoNotSuspend
+
+Distance
+
+0–4 m apart; at least 20 m from the player
+
+Topics (4)
+
+TOPIC_CHAT_LISTENING_BIG_ACCUSED_FEMALE, TOPIC_CHAT_LISTENING_BIG_ACCUSED_MALE, TOPIC_CHAT_LISTENING_BIG_FUNNY, TOPIC_CHAT_LISTENING_BIG_OUTRAGE
+
+Resuming (2)
+
+AGITATED_RESUME_SEGUE, GENERIC_RESUME_SEGUE
+
+BLATHER_CHATS
+
+Starts if
+
+all of:
+group size at most 2 (people only) (not counting the dead) in group type GROUP_FLAG_Modular
+
+not: named condition IS_PED_COUPLE
+
+not: any of:
+location is Club
+
+location is PartySpaceLow
+
+location is PartySpaceHigh
+
+A is in a business of type StripClub
+
+A is in a business of type NightClub
+
+A is in a business of type Bar
+
+Flags
+
+CBF_AudibleOnly
+
+Distance
+
+0–2 m apart
+
+Topics (6)
+
+TOPIC_BLATHERING_ANYWHERE, TOPIC_BLATHERING2_ANYWHERE, TOPIC_BLATHERING_ANYWHERE_MALETARGET, TOPIC_BLATHERING2_ANYWHERE_MALETARGET, TOPIC_BLATHERING_ANYWHERE_FEMALETARGET, TOPIC_BLATHERING2_ANYWHERE_FEMALETARGET
+
+Resuming (2)
+
+AGITATED_RESUME_SEGUE, GENERIC_RESUME_SEGUE
+
+BLATHER_COUPLE_CHATS
+
+Starts if
+
+all of:
+not: any of:
+location is Club
+
+location is PartySpaceLow
+
+location is PartySpaceHigh
+
+A is in a business of type StripClub
+
+A is in a business of type NightClub
+
+A is in a business of type Bar
+
+group size at most 2 (people only) (not counting the dead) in group type GROUP_FLAG_Modular
+
+named condition IS_PED_COUPLE
+
+Flags
+
+CBF_AudibleOnly
+
+Distance
+
+0–2 m apart
+
+Topics (2)
+
+TOPIC_BLATHERING1_COUPLE, TOPIC_BLATHERING2_COUPLE
+
+Resuming (4)
+
+TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT, TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT_SWITCH, AGITATED_RESUME_SEGUE, GENERIC_RESUME_SEGUE
+
+GROUP_CHATS_RANDOM
+
+Distance
+
+0–2 m apart
+
+Topics (5)
+
+TOPIC_RANDOM_GROUP_1, TOPIC_RANDOM_GROUP_2, TOPIC_RANDOM_GROUP_3, TOPIC_RANDOM_GROUP_4, TOPIC_RANDOM_GROUP_5
+
+Resuming (2)
+
+AGITATED_RESUME_SEGUE, GENERIC_RESUME_SEGUE
+
+GROUP_CHATS_CONTEXTUAL
+
+Distance
+
+0–2 m apart
+
+Topics (7)
+
+TOPIC_GROUP_CHAT_WEALTHY, TOPIC_GROUP_CHAT_KEYSFUN, TOPIC_GROUP_CHAT_COOLSCENE, TOPIC_GROUP_CHAT_PARTYSCENE, TOPIC_GROUP_CHAT_HOOKUPGIRLS, TOPIC_GROUP_CHAT_HOOKUPGUYS, TOPIC_GROUP_CHAT_CONSPIRACIES
+
+Resuming (2)
+
+AGITATED_RESUME_SEGUE, GENERIC_RESUME_SEGUE
+
+RIFFS
+
+Flags
+
+CBF_DoNotSuspend
+
+Distance
+
+0–5 m apart
+
+Topics (22)
+
+RIFF_SOLO_WORKOUT_CREW, RIFF_SOLO_ATV, RIFF_SOLO_CONSTRUCTION, RIFF_DUO_WORKOUT_CREW, RIFF_DUO_ATV, RIFF_DUO_CONSTRUCTION, RIFF_SOLO_ELDERLY, RIFF_DUO_ELDERLY, RIFF_SOLO_ELDERLY_WEED, RIFF_DUO_ELDERLY_WEED, RIFF_SOLO_ELDERLY_STIM, RIFF_DUO_ELDERLY_STIM, RIFF_SOLO_ELDERLY_DEPRESS, RIFF_DUO_ELDERLY_DEPRESS, RIFF_SOLO_HOMELESS, RIFF_DUO_HOMELESS, RIFF_SOLO_HOMELESS_WEED, RIFF_DUO_HOMELESS_WEED, RIFF_SOLO_HOMELESS_DEPRESS, RIFF_DUO_HOMELESS_DEPRESS, RIFF_SOLO_TWEAKER, RIFF_DUO_TWEAKER
+
+RIFFS_STORY
+
+Starts if
+
+all of:
+A has profile tag MajorNarrativeCharacters
+
+B has profile tag MajorNarrativeCharacters
+
+Flags
+
+CBF_DoNotSuspend
+
+Distance
+
+0–4.5 m apart
+
+Topics (5)
+
+RIFF_SOLO_RUSTY_ANCHOR, RIFF_SOLO_PENTHOUSE, RIFF_SOLO_PIANO_BREAK, RIFF_SOLO_MUSIC_PROD, RIFF_SOLO_MUSIC_MUTTER
+
+DANCER_IN_SCENARIO_INTERIOROne of the two is a club dancer (profile tag GC_Dancer).3 variations
+
+Qualifies if all of:
+any of:
+A has profile tag GC_Dancer
+
+B has profile tag GC_Dancer
+
+named condition PEDS_CAN_TRIGGER_STANDARD_SCENARIO_CONVO
+
+named condition PED_CAN_TRIGGER_CONVERSATIONS
+
+SIMPLE_DANCER_CHATS
+
+Flags
+
+CBF_DoNotSuspend
+
+Distance
+
+0–3 m apart
+
+ExtendChance
+
+0.5
+
+Topics (10)
+
+TOPIC_DANCER_LISTENING_NO, TOPIC_DANCER_LISTENING_YES, TOPIC_DANCER_LISTENING_MEAN, TOPIC_DANCER_LISTENING_W_BARTENDER, TOPIC_DANCER_LISTENING_W_BOUNCER, TOPIC_DANCER_LISTENING_W_BOUNCER, TOPIC_DANCER_LISTENING_W_PATRON, TOPIC_DANCER_LISTENING_GROUP_PATRON, TOPIC_PATRON_LISTENING_NO_DANCER, TOPIC_PATRON_LISTENING_RELAXED_DANCER (1 listed twice)
+
+Transitions (2)
+
+TRANSITION_SILENT, TRANSITION_SILENT_SWITCH
+
+Resuming (2)
+
+AGITATED_RESUME_SEGUE, GENERIC_RESUME_SEGUE
+
+DANCER_RIFFS
+
+Starts if
+
+all of:
+A has profile tag GC_Dancer
+
+B has profile tag GC_Dancer
+
+Flags
+
+CBF_DoNotSuspend
+
+Distance
+
+0–3 m apart
+
+Topics (20)
+
+RIFF_SOLO_ON_FLOOR, RIFF_SOLO_ON_FLOOR_BUSY, RIFF_SOLO_ON_FLOOR_SLOW, RIFF_SOLO_ON_FLOOR_N1N, RIFF_SOLO_ON_FLOOR_JOH, RIFF_SOLO_ON_FLOOR_DEL, RIFF_SOLO_ON_BREAK, RIFF_SOLO_ON_BREAK_N1N, RIFF_SOLO_ON_BREAK_JOH, RIFF_SOLO_ON_BREAK_DEL, RIFF_DUO_ON_FLOOR, RIFF_DUO_ON_FLOOR_BUSY, RIFF_DUO_ON_FLOOR_SLOW, RIFF_DUO_ON_FLOOR_N1N, RIFF_DUO_ON_FLOOR_JOH, RIFF_DUO_ON_FLOOR_DEL, RIFF_DUO_ON_BREAK, RIFF_DUO_ON_BREAK_N1N, RIFF_DUO_ON_BREAK_JOH, RIFF_DUO_ON_BREAK_DEL
+
+PATRON_RIFFS
+
+Starts if
+
+all of:
+A has profile tag GC_Dancer
+
+not: B has profile tag GC_Dancer
+
+Flags
+
+CBF_DoNotSuspend
+
+Distance
+
+0–3 m apart
+
+ExtendChance
+
+0.5
+
+Topics (6)
+
+RIFF_SOLO_PATRON, RIFF_SOLO_PATRON_BUSY, RIFF_SOLO_PATRON_SLOW, RIFF_SOLO_PATRON_N1N, RIFF_SOLO_PATRON_JOH, RIFF_SOLO_PATRON_DEL
+
+Transitions (2)
+
+TRANSITION_SILENT, TRANSITION_SILENT_SWITCH
+
+Resuming (2)
+
+AGITATED_RESUME_SEGUE, GENERIC_RESUME_SEGUE
+
+GANG_IN_SCENARIO_EXTERIORTwo gang members in a scenario outdoors.4 variations
+
+Qualifies if all of:
+A has personality Gang
+
+B has personality Gang
+
+named condition PEDS_CAN_TRIGGER_STANDARD_SCENARIO_CONVO
+
+named condition PED_CAN_TRIGGER_CONVERSATIONS
+
+not: A is indoors
+
+not: B is indoors
+
+SIMPLE_CHATS
+
+Flags
+
+CBF_UsesRandomStage CBF_DoNotSuspend
+
+Distance
+
+0–5 m apart
+
+ExtendChance
+
+0.5
+
+Topics (5)
+
+TOPIC_LISTENING_MEAN, TOPIC_LISTENING_CREW_FEMALE, TOPIC_LISTENING_CREW_MALE, TOPIC_LISTENING_GROUP, TOPIC_LISTENING_NO_RESPONSE
+
+Transitions (2)
+
+TRANSITION_SILENT, TRANSITION_SILENT_SWITCH
+
+Resuming (2)
+
+AGITATED_RESUME_SEGUE, GENERIC_RESUME_SEGUE
+
+CHAT_LISTENING_BIG_MOMENT
+
+Flags
+
+CBF_UsesRandomStage CBF_DoNotSuspend
+
+Distance
+
+0–5 m apart; at least 20 m from the player
+
+Topics (4)
+
+TOPIC_GANG_LISTENING_BIG_ACCUSED_FEMALE, TOPIC_GANG_LISTENING_BIG_ACCUSED_MALE, TOPIC_GANG_LISTENING_BIG_FUNNY, TOPIC_GANG_LISTENING_BIG_OUTRAGE
+
+Resuming (4)
+
+TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT, TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT_SWITCH, AGITATED_RESUME_SEGUE, GENERIC_RESUME_SEGUE
+
+GROUP_CHATS_GANG
+
+Distance
+
+0–5 m apart
+
+Topics (2)
+
+TOPIC_GROUP_GANG_AMBIENT, TOPIC_GROUP_GANG_COMPOUND
+
+Resuming (4)
+
+TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT, TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT_SWITCH, AGITATED_RESUME_SEGUE, GENERIC_RESUME_SEGUE
+
+RIFFS
+
+Flags
+
+CBF_DoNotSuspend
+
+Distance
+
+0–5 m apart
+
+Topics (8)
+
+RIFF_SOLO_GANG_GUARDING, RIFF_DUO_GANG_GUARDING, RIFF_SOLO_GANG_WEED, RIFF_DUO_GANG_WEED, RIFF_SOLO_GANG_STIM, RIFF_DUO_GANG_STIM, RIFF_SOLO_GANG_DEPRESS, RIFF_DUO_GANG_DEPRESS
+
+GANG_IN_SCENARIO_INTERIORTwo gang members in a scenario indoors.4 variations
+
+Qualifies if all of:
+A has personality Gang
+
+B has personality Gang
+
+named condition PEDS_CAN_TRIGGER_STANDARD_SCENARIO_CONVO
+
+named condition PED_CAN_TRIGGER_CONVERSATIONS
+
+A is indoors
+
+B is indoors
+
+SIMPLE_CHATS
+
+Flags
+
+CBF_UsesRandomStage CBF_DoNotSuspend
+
+Distance
+
+0–2 m apart
+
+ExtendChance
+
+0.5
+
+Topics (5)
+
+TOPIC_LISTENING_MEAN, TOPIC_LISTENING_CREW_FEMALE, TOPIC_LISTENING_CREW_MALE, TOPIC_LISTENING_GROUP, TOPIC_LISTENING_NO_RESPONSE
+
+Transitions (2)
+
+TRANSITION_SILENT, TRANSITION_SILENT_SWITCH
+
+Resuming (2)
+
+AGITATED_RESUME_SEGUE, GENERIC_RESUME_SEGUE
+
+CHAT_LISTENING_BIG_MOMENT
+
+Flags
+
+CBF_UsesRandomStage CBF_DoNotSuspend
+
+Distance
+
+0–5 m apart; at least 20 m from the player
+
+Topics (4)
+
+TOPIC_GANG_LISTENING_BIG_ACCUSED_FEMALE, TOPIC_GANG_LISTENING_BIG_ACCUSED_MALE, TOPIC_GANG_LISTENING_BIG_FUNNY, TOPIC_GANG_LISTENING_BIG_OUTRAGE
+
+Resuming (4)
+
+TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT, TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT_SWITCH, AGITATED_RESUME_SEGUE, GENERIC_RESUME_SEGUE
+
+GROUP_CHATS_GANG
+
+Distance
+
+0–2 m apart
+
+Topics (2)
+
+TOPIC_GROUP_GANG_AMBIENT, TOPIC_GROUP_GANG_COMPOUND
+
+Resuming (4)
+
+TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT, TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT_SWITCH, AGITATED_RESUME_SEGUE, GENERIC_RESUME_SEGUE
+
+RIFFS
+
+Flags
+
+CBF_DoNotSuspend
+
+Distance
+
+0–2 m apart
+
+Topics (2)
+
+RIFF_SOLO_GANG_GUARDING, RIFF_DUO_GANG_GUARDING
+
+GANG_PAIRED_PED_WANDERINGTwo gang members walking as a pair.3 variations
+
+Qualifies if all of:
+A has personality Gang
+
+B has personality Gang
+
+A and B walk as a pair (either can lead)
+
+named condition PED_CAN_TRIGGER_CONVERSATIONS
+
+SIMPLE_CHATS
+
+Flags
+
+CBF_UsesRandomStage CBF_DoNotSuspend
+
+Distance
+
+0–5 m apart
+
+ExtendChance
+
+0.5
+
+Topics (5)
+
+TOPIC_LISTENING_MEAN, TOPIC_LISTENING_CREW_FEMALE, TOPIC_LISTENING_CREW_MALE, TOPIC_LISTENING_GROUP, TOPIC_LISTENING_NO_RESPONSE
+
+Transitions (2)
+
+TRANSITION_SILENT, TRANSITION_SILENT_SWITCH
+
+Resuming (4)
+
+TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT, TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT_SWITCH, AGITATED_RESUME_SEGUE, GENERIC_RESUME_SEGUE
+
+CHAT_LISTENING_BIG_MOMENT
+
+Flags
+
+CBF_UsesRandomStage CBF_DoNotSuspend
+
+Distance
+
+0–5 m apart; at least 20 m from the player
+
+Topics (4)
+
+TOPIC_GANG_LISTENING_BIG_ACCUSED_FEMALE, TOPIC_GANG_LISTENING_BIG_ACCUSED_MALE, TOPIC_GANG_LISTENING_BIG_FUNNY, TOPIC_GANG_LISTENING_BIG_OUTRAGE
+
+Resuming (4)
+
+TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT, TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT_SWITCH, AGITATED_RESUME_SEGUE, GENERIC_RESUME_SEGUE
+
+GROUP_CHATS_GANG
+
+Distance
+
+0–5 m apart
+
+Topics (2)
+
+TOPIC_GROUP_GANG_AMBIENT, TOPIC_GROUP_GANG_COMPOUND
+
+Resuming (4)
+
+TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT, TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT_SWITCH, AGITATED_RESUME_SEGUE, GENERIC_RESUME_SEGUE
+
+LAW_CONVOSTwo law enforcement officers outdoors, walking as a pair or in a scenario.2 variations
+
+Qualifies if all of:
+named condition IS_LAW_ENFORCEMENT
+
+named condition IS_LAW_ENFORCEMENT_SECONDARY
+
+named condition PED_CAN_TRIGGER_CONVERSATIONS
+
+not: A is indoors
+
+not: B is indoors
+
+any of:
+A and B walk as a pair (either can lead)
+
+named condition PEDS_CAN_TRIGGER_STANDARD_SCENARIO_CONVO
+
+SIMPLE_CHATS
+
+Flags
+
+CBF_UsesRandomStage CBF_DoNotSuspend
+
+Distance
+
+0–5 m apart
+
+ExtendChance
+
+0.5
+
+Topics (5)
+
+TOPIC_LISTENING_CREW_FEMALE, TOPIC_LISTENING_CREW_MALE, TOPIC_LISTENING_MEAN, TOPIC_LISTENING_GROUP, TOPIC_LISTENING_NO_RESPONSE
+
+Transitions (2)
+
+TRANSITION_SILENT, TRANSITION_SILENT_SWITCH
+
+Resuming (2)
+
+AGITATED_RESUME_SEGUE, GENERIC_RESUME_SEGUE
+
+RIFFS
+
+Flags
+
+CBF_DoNotSuspend
+
+Distance
+
+0–5 m apart
+
+Topics (5)
+
+RIFF_SOLO_PATROL, RIFF_DUO_PATROL, RIFF_SOLO_CRIMESCENE, RIFF_DUO_CRIMESCENE, RIFF_SOLO_MILITARY
+
+MOBILE_CONVERSATIONSomeone on their own (or in a group of one) talks on the phone.4 variations
+
+Qualifies if all of:
+named condition PED_CAN_TRIGGER_CONVERSATIONS
+
+any of:
+not: A is in a group (GROUP_FLAG_Modular)
+
+group size at most 1 (people only) in group type GROUP_FLAG_Modular
+
+Flags CBF_Monologue CBF_UsesMobilePhone CBF_DoNotSuspend
+
+MOBILE_AGITATED
+
+Starts if
+
+all of:
+not: A has role Guard
+
+A's health state is HS_Healthy
+
+Topics (2)
+
+MOBILE_PHONE_AGITATED, MOBILE_PHONE_AGITATED2
+
+Resuming (1)
+
+PHONE_INTERJECT_RESUME_SEGUE
+
+MOBILE_LISTENING
+
+Starts if
+
+all of:
+not: A is in a communication area
+
+A's health state is HS_Healthy
+
+ExtendChance
+
+0.38
+
+Intro
+
+MOBILE_PHONE_LISTENING_INTRO
+
+Outro
+
+MOBILE_PHONE_LISTENING_OUTRO
+
+Topics (1)
+
+MOBILE_PHONE_LISTENING
+
+Transitions (1)
+
+TRANSITION_SILENT
+
+Resuming (1)
+
+PHONE_INTERJECT_RESUME_SEGUE
+
+MOBILE_AGITATED_FX
+
+Starts if
+
+all of:
+not: A is in a communication area
+
+A's health state is HS_Healthy
+
+ExtendChance
+
+0.38
+
+Intro
+
+MOBILE_PHONE_AGITATED_FX_INTRO
+
+Outro
+
+MOBILE_PHONE_AGITATED_FX_OUTRO
+
+Topics (1)
+
+MOBILE_PHONE_AGITATED_FX
+
+Transitions (1)
+
+TRANSITION_SILENT
+
+Resuming (1)
+
+PHONE_INTERJECT_RESUME_SEGUE
+
+MOBILE_FX
+
+Starts if
+
+all of:
+not: A is in a communication area
+
+A's health state is HS_Healthy
+
+ExtendChance
+
+0.38
+
+Intro
+
+MOBILE_PHONE_FX_INTRO
+
+Outro
+
+MOBILE_PHONE_FX_OUTRO
+
+Topics (1)
+
+MOBILE_PHONE_FX
+
+Transitions (1)
+
+TRANSITION_SILENT
+
+Resuming (1)
+
+PHONE_INTERJECT_RESUME_SEGUE
+
+MOBILE_BROWSE_PHONE_KEEP_OUTSomeone browsing their phone mutters to themselves, and keeps the phone out afterwards.1 variation
+
+Qualifies if no condition
+
+MinRepeatTime 15000 (15 s) · Flags CBF_Monologue CBF_BrowsePhone CBF_KeepPhoneOutAtEnd CBF_DoNotSuspend
+
+MOBILE_MUTTER_KEEP_OUT
+
+Distance
+
+0–10 m apart
+
+ExtendChance
+
+1
+
+Topics (12)
+
+PHONE_MUTTER_BORED, PHONE_MUTTER_AMUSED, PHONE_MUTTER_DISGUSTED, PHONE_MUTTER_WORRIED, PHONE_MUTTER_MOCK, PHONE_MUTTER_SYMPATHIZE, PHONE_MUTTER_CHORTLE, PHONE_MUTTER_INTERESTED, PHONE_MUTTER_EXCITED, PHONE_MUTTER_DISAPPOINTED, PHONE_MUTTER_IMPRESSED, PHONE_MUTTER_NOT_IMPRESSED
+
+MOBILE_BROWSE_PHONESomeone browsing their phone mutters to themselves.1 variation
+
+Qualifies if no condition
+
+MinRepeatTime 15000 (15 s) · Flags CBF_Monologue CBF_BrowsePhone CBF_DoNotSuspend
+
+MOBILE_MUTTER
+
+Distance
+
+0–10 m apart
+
+ExtendChance
+
+0.35
+
+Topics (12)
+
+PHONE_MUTTER_BORED, PHONE_MUTTER_AMUSED, PHONE_MUTTER_DISGUSTED, PHONE_MUTTER_WORRIED, PHONE_MUTTER_MOCK, PHONE_MUTTER_SYMPATHIZE, PHONE_MUTTER_CHORTLE, PHONE_MUTTER_INTERESTED, PHONE_MUTTER_EXCITED, PHONE_MUTTER_DISAPPOINTED, PHONE_MUTTER_IMPRESSED, PHONE_MUTTER_NOT_IMPRESSED
+
+PEDTYPE_DIALOGUE_CONVERSATIONSTwo people in the same communication area talk using their ped-type dialogue.1 variation
+
+Qualifies if named condition PED_CAN_TRIGGER_CONVERSATIONS
+
+PEDTYPE_ROLE_DIALOGUE
+
+Starts if
+
+all of:
+A is in a communication area
+
+A and B share a communication area
+
+Flags
+
+CBF_DoNotSuspend
+
+Distance
+
+0–20 m apart
+
+Topics (1)
+
+PEDTYPE_DIALOGUE_TOPIC
+
+Resuming (2)
+
+AGITATED_RESUME_SEGUE, GENERIC_RESUME_SEGUE
+
+BUDDY_VEHICLE_CONVERSATIONSThe buddy is in a vehicle: car banter, chosen by the mood of the moment.4 variations
+
+Qualifies if all of:
+A is the player's buddy
+
+A is in a vehicle
+
+Priority 0 · IsEnabled true · Adjectives CA_InVehicle · Flags CBF_AllowsPlayer
+
+BUDDY_VEHICLE_CONVO_LEISURE
+
+Adjectives
+
+CA_Leisure
+
+Distance
+
+0–0 m apart
+
+ExtendChance
+
+1
+
+Topics (4)
+
+VEHICLE_BANTER_LEISURE_PRAGMATIC_CONVO, VEHICLE_BANTER_LEISURE_ROMANTIC_CONVO, VEHICLE_BANTER_LEISURE_CHAOTIC_CONVO, VEHICLE_BANTER_LEISURE_COOL_CONVO
+
+BUDDY_VEHICLE_CONVO_CRIME
+
+Adjectives
+
+CA_Criminal
+
+Distance
+
+0–0 m apart
+
+ExtendChance
+
+1
+
+Topics (4)
+
+VEHICLE_BANTER_CRIME_PRAGMATIC_CONVO, VEHICLE_BANTER_CRIME_ROMANTIC_CONVO, VEHICLE_BANTER_CRIME_CHAOTIC_CONVO, VEHICLE_BANTER_CRIME_COOL_CONVO
+
+BUDDY_VEHICLE_CONVO_BLACKMAIL
+
+Adjectives
+
+CA_Blackmail
+
+Distance
+
+0–0 m apart
+
+ExtendChance
+
+1
+
+Topics (2)
+
+VEHICLE_BANTER_FLOW_PRAGMATIC_CONVO, VEHICLE_BANTER_FLOW_ROMANTIC_CONVO
+
+BUDDY_VEHICLE_CONVO_DESTRUCTIVE
+
+Adjectives
+
+CA_Destructive
+
+Distance
+
+0–0 m apart
+
+ExtendChance
+
+1
+
+Topics (2)
+
+VEHICLE_BANTER_FLOW_CHAOTIC_CONVO, VEHICLE_BANTER_FLOW_COOL_CONVO
+
+DOGWALKER_WANDERINGSomeone walking their dog talks to it.1 variation
+
+Qualifies if all of:
+A has their pet in their group
+
+named condition IS_PED_DOG_SPECIES (checked on B)
+
+Flags CBF_HasAnimalConverser CBF_DoNotSuspend
+
+CHAT_TO_DOG
+
+Distance
+
+0–5 m apart
+
+Topics (4)
+
+CHAT_DOGWALKER_WALK_WITH_DOG, CHAT_DOGWALKER_JOG_WITH_DOG, DOGWALKER_WALK_YELL_AT_DOG, DOGWALKER_BLATHERING
+
+SCENARIO_EXITSomeone leaving a scenario says a parting line.1 variation
+
+Qualifies if no condition
+
+Adjectives CA_ExitScenario · Flags CBF_ExitScenario CBF_DoNotSuspend
+
+STATIC_CHAT_EXIT
+
+Adjectives
+
+CA_ExitScenario
+
+Distance
+
+0–5 m apart
+
+Topics (3)
+
+GENERIC_EXIT_SCENARIO, LETS_HEAD_OUT_EXIT_SCENARIO, BAD_WEATHER_EXIT_SCENARIO
+
+PASSING_BY_WANDERINGTwo strangers pass each other face to face; used for warning the other one after a dispute with the player.1 variation
+
+Qualifies if all of:
+not: A and B walk as a pair (either can lead)
+
+not: A and B are in the same group (GROUP_FLAG_Ped)
+
+A faces B (within -105° to 105°)
+
+B faces A (within -105° to 105°)
+
+not: A is on public transport
+
+POST_DISPUTE
+
+Starts if
+
+A remembers DisputeEscalated about the player (within the last 20 s, at least 1 s ago)
+
+Flags
+
+CBF_DoNotSuspend
+
+Distance
+
+2–9 m apart
+
+Topics (3)
+
+POST_DISPUTE_WARN_NEUTRAL, POST_DISPUTE_WARN_MALE, POST_DISPUTE_WARN_FEMALE
+
+PUBLIC_TRANSPORTTwo people from the same group riding public transport.4 variations
+
+Qualifies if all of:
+A and B are in the same group
+
+named condition PED_CAN_TRIGGER_CONVERSATIONS
+
+named condition PEDS_ARE_NORMAL_FOR_AMBIENT_CONVO
+
+A is on public transport
+
+B is on public transport
+
+MinRepeatTime 15000 (15 s)
+
+SIMPLE_CHATS
+
+Flags
+
+CBF_UsesRandomStage CBF_DoNotSuspend
+
+Distance
+
+0–5 m apart
+
+ExtendChance
+
+0.5 then 0 (listed twice in the file)
+
+Topics (7)
+
+TOPIC_LISTENING_CREW_FEMALE, TOPIC_LISTENING_CREW_MALE, TOPIC_LISTENING_COUPLE, TOPIC_LISTENING_GROUP, TOPIC_LISTENING_NO_RESPONSE, TOPIC_HOMELESS_LISTENING_GROUP, TOPIC_HOMELESS_LISTENING_NO_RESPONSE
+
+Transitions (2)
+
+TRANSITION_SILENT, TRANSITION_SILENT_SWITCH
+
+Resuming (4)
+
+TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT, TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT_SWITCH, AGITATED_RESUME_SEGUE, GENERIC_RESUME_SEGUE
+
+CHAT_LISTENING_BIG_MOMENT
+
+Flags
+
+CBF_UsesRandomStage CBF_DoNotSuspend
+
+Distance
+
+0–7 m apart; at least 20 m from the player
+
+ExtendChance
+
+0
+
+Topics (4)
+
+TOPIC_CHAT_LISTENING_BIG_ACCUSED_FEMALE, TOPIC_CHAT_LISTENING_BIG_ACCUSED_MALE, TOPIC_CHAT_LISTENING_BIG_FUNNY, TOPIC_CHAT_LISTENING_BIG_OUTRAGE
+
+Resuming (4)
+
+TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT, TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT_SWITCH, AGITATED_RESUME_SEGUE, GENERIC_RESUME_SEGUE
+
+BLATHER_CHATS
+
+Starts if
+
+all of:
+group size at most 2 (people only) (not counting the dead) in group type GROUP_FLAG_Modular
+
+not: named condition IS_PED_COUPLE
+
+Flags
+
+CBF_AudibleOnly
+
+Distance
+
+0–5 m apart
+
+ExtendChance
+
+0
+
+Topics (6)
+
+TOPIC_BLATHERING_ANYWHERE, TOPIC_BLATHERING2_ANYWHERE, TOPIC_BLATHERING_ANYWHERE_MALETARGET, TOPIC_BLATHERING2_ANYWHERE_MALETARGET, TOPIC_BLATHERING_ANYWHERE_FEMALETARGET, TOPIC_BLATHERING2_ANYWHERE_FEMALETARGET
+
+Resuming (4)
+
+TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT, TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT_SWITCH, AGITATED_RESUME_SEGUE, GENERIC_RESUME_SEGUE
+
+BLATHER_COUPLE_CHATS
+
+Starts if
+
+all of:
+group size at most 2 (people only) (not counting the dead) in group type GROUP_FLAG_Modular
+
+named condition IS_PED_COUPLE
+
+Flags
+
+CBF_AudibleOnly
+
+Distance
+
+0–5 m apart
+
+ExtendChance
+
+0
+
+Topics (2)
+
+TOPIC_BLATHERING1_COUPLE, TOPIC_BLATHERING2_COUPLE
+
+Resuming (4)
+
+TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT, TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT_SWITCH, AGITATED_RESUME_SEGUE, GENERIC_RESUME_SEGUE
+
+Topics and responses (199)
+
+190 topics, 7 single responses (phone intros and outros, the phone resume line) and 2 transitions. The groups and their notes are ours. "Used in" lists the contexts and variations that point to each one; every one is used by at least one context. A few values appear twice in the file and are shown as they are.
+
+Listening chats (18)
+
+Short two-person chats: one talks, the other answers (or doesn't). Beach, homeless and Key Lento versions.
+
+TOPIC_LISTENING_AGITATED topic
+
+Plays if
+
+not: location is club
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+5
+
+Adjectives
+
+CA_Emotional
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set ListeningChatAgitated_Initiator
+mindset AGITATED_POST_CONV priority 2
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set ListeningChatAgitated_Responder
+
+Used in
+
+PAIRED_PED_WANDERING › SIMPLE_CHATS; IN_SCENARIO_EXTERIOR › SIMPLE_CHATS; IN_SCENARIO_INTERIOR › SIMPLE_CHATS
+
+TOPIC_LISTENING_CREW_FEMALE topic
+
+Plays if
+
+all of:
+B is female
+
+not: named condition IS_PED_COUPLE
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set ListeningChatCrewFemale_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set ListeningChatBored_Responder
+
+Used in
+
+PAIRED_PED_WANDERING › SIMPLE_CHATS; IN_SCENARIO_EXTERIOR › SIMPLE_CHATS; IN_SCENARIO_INTERIOR › SIMPLE_CHATS; GANG_IN_SCENARIO_EXTERIOR › SIMPLE_CHATS; GANG_IN_SCENARIO_INTERIOR › SIMPLE_CHATS; GANG_PAIRED_PED_WANDERING › SIMPLE_CHATS; LAW_CONVOS › SIMPLE_CHATS; PUBLIC_TRANSPORT › SIMPLE_CHATS
+
+TOPIC_BEACH_LISTENING_CREW_FEMALE topic
+
+Plays if
+
+all of:
+location is Beach
+
+B is female
+
+not: named condition IS_PED_COUPLE
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+6
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set ListeningChatBeachCrewFemale_Initiator
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+PAIRED_PED_WANDERING › SIMPLE_CHATS; IN_SCENARIO_EXTERIOR › SIMPLE_CHATS
+
+TOPIC_LISTENING_CREW_MALE topic
+
+Plays if
+
+all of:
+B is male
+
+not: named condition IS_PED_COUPLE
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set ListeningChatCrewMale_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set ListeningChatBored_Responder
+
+Used in
+
+PAIRED_PED_WANDERING › SIMPLE_CHATS; IN_SCENARIO_EXTERIOR › SIMPLE_CHATS; IN_SCENARIO_INTERIOR › SIMPLE_CHATS; GANG_IN_SCENARIO_EXTERIOR › SIMPLE_CHATS; GANG_IN_SCENARIO_INTERIOR › SIMPLE_CHATS; GANG_PAIRED_PED_WANDERING › SIMPLE_CHATS; LAW_CONVOS › SIMPLE_CHATS; PUBLIC_TRANSPORT › SIMPLE_CHATS
+
+TOPIC_BEACH_LISTENING_CREW_MALE topic
+
+Plays if
+
+all of:
+location is Beach
+
+B is male
+
+not: named condition IS_PED_COUPLE
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+6
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set ListeningChatBeachCrewMale_Initiator
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+PAIRED_PED_WANDERING › SIMPLE_CHATS; IN_SCENARIO_EXTERIOR › SIMPLE_CHATS
+
+TOPIC_LISTENING_COUPLE topic
+
+Plays if
+
+named condition IS_PED_COUPLE
+
+Repeat after
+
+global 15000 (15 s); per person 90000 (90 s)
+
+Priority
+
+7
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set ListeningChatCouple_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set ListeningChatCouple_Responder
+
+Used in
+
+PAIRED_PED_WANDERING › SIMPLE_CHATS; IN_SCENARIO_EXTERIOR › SIMPLE_CHATS; IN_SCENARIO_INTERIOR › SIMPLE_CHATS; PUBLIC_TRANSPORT › SIMPLE_CHATS
+
+TOPIC_LISTENING_GROUP topic
+
+Plays if
+
+group size at least 3 in group type GROUP_FLAG_Modular
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set ListeningChatGroup_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set ListeningChatBored_Responder
+
+Used in
+
+PAIRED_PED_WANDERING › SIMPLE_CHATS; IN_SCENARIO_EXTERIOR › SIMPLE_CHATS; IN_SCENARIO_INTERIOR › SIMPLE_CHATS; GANG_IN_SCENARIO_EXTERIOR › SIMPLE_CHATS; GANG_IN_SCENARIO_INTERIOR › SIMPLE_CHATS; GANG_PAIRED_PED_WANDERING › SIMPLE_CHATS; LAW_CONVOS › SIMPLE_CHATS; PUBLIC_TRANSPORT › SIMPLE_CHATS
+
+TOPIC_BEACH_LISTENING_GROUP topic
+
+Plays if
+
+all of:
+location is Beach
+
+group size at least 3 in group type GROUP_FLAG_Modular
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+6
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set ListeningChatBeachGroup_Initiator
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+PAIRED_PED_WANDERING › SIMPLE_CHATS; IN_SCENARIO_EXTERIOR › SIMPLE_CHATS
+
+TOPIC_BEACH_LISTENING_SWIM topic
+
+Plays if
+
+all of:
+location is Beach
+
+not: A is in the water (the ocean)
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+6
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set ListeningChatBeachSwim_Initiator
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+PAIRED_PED_WANDERING › SIMPLE_CHATS; IN_SCENARIO_EXTERIOR › SIMPLE_CHATS
+
+TOPIC_BEACH_LISTENING_FUN_SWIM topic
+
+Plays if
+
+all of:
+location is Beach
+
+A is in the water (the ocean)
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+6
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set ListeningChatBeachFunSwim_Initiator
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+PAIRED_PED_WANDERING › SIMPLE_CHATS; IN_SCENARIO_EXTERIOR › SIMPLE_CHATS
+
+TOPIC_HOMELESS_LISTENING_GROUP topic
+
+Plays if
+
+all of:
+group size at least 3 in group type GROUP_FLAG_Modular
+
+A has profile tag Homeless
+
+B has profile tag Homeless
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+10
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set ListeningHomelessChatGroup_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set ListeningChatBored_Responder
+
+Used in
+
+PAIRED_PED_WANDERING › SIMPLE_CHATS; IN_SCENARIO_EXTERIOR › SIMPLE_CHATS; IN_SCENARIO_INTERIOR › SIMPLE_CHATS; PUBLIC_TRANSPORT › SIMPLE_CHATS
+
+TOPIC_HOMELESS_LISTENING_NO_RESPONSE topic
+
+Plays if
+
+all of:
+A has profile tag Homeless
+
+B has profile tag Homeless
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+10
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set ListeningHomelessChatNoResponse_Initiator
+
+Responder
+
+Conversation_TopicTemplate_1Line_Responder (1 line)
+
+Used in
+
+PAIRED_PED_WANDERING › SIMPLE_CHATS; IN_SCENARIO_EXTERIOR › SIMPLE_CHATS; IN_SCENARIO_INTERIOR › SIMPLE_CHATS; PUBLIC_TRANSPORT › SIMPLE_CHATS
+
+TOPIC_KEYS_LISTENING_GOSSIP topic
+
+Plays if
+
+location is KeyLento
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+10
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set ListeningKeyLentoGossip_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set ListeningKeyLentoGossip_Responder
+
+Used in
+
+IN_SCENARIO_EXTERIOR › SIMPLE_CHATS
+
+TOPIC_LISTENING_HURRIED_LOCO topic
+
+Plays if
+
+A moves with speed type Brisk
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+15
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set ListeningChatHurriedLoco_Initiator
+
+Responder
+
+Conversation_TopicTemplate_1Line_Responder (1 line)
+
+Used in
+
+PAIRED_PED_WANDERING › SIMPLE_CHATS
+
+TOPIC_LISTENING_MEAN topic
+
+Plays if
+
+not: named condition IS_PED_COUPLE
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set ListeningChatMean_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set ListeningChatMean_Responder
+
+Used in
+
+PAIRED_PED_WANDERING › SIMPLE_CHATS; IN_SCENARIO_EXTERIOR › SIMPLE_CHATS; IN_SCENARIO_INTERIOR › SIMPLE_CHATS; GANG_IN_SCENARIO_EXTERIOR › SIMPLE_CHATS; GANG_IN_SCENARIO_INTERIOR › SIMPLE_CHATS; GANG_PAIRED_PED_WANDERING › SIMPLE_CHATS; LAW_CONVOS › SIMPLE_CHATS
+
+TOPIC_LISTENING_NO_RESPONSE topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set ListeningChatNoResponse_Initiator
+
+Responder
+
+Conversation_TopicTemplate_1Line_Responder (1 line)
+
+Used in
+
+PAIRED_PED_WANDERING › SIMPLE_CHATS; IN_SCENARIO_EXTERIOR › SIMPLE_CHATS; IN_SCENARIO_INTERIOR › SIMPLE_CHATS; GANG_IN_SCENARIO_EXTERIOR › SIMPLE_CHATS; GANG_IN_SCENARIO_INTERIOR › SIMPLE_CHATS; GANG_PAIRED_PED_WANDERING › SIMPLE_CHATS; LAW_CONVOS › SIMPLE_CHATS; PUBLIC_TRANSPORT › SIMPLE_CHATS
+
+TOPIC_LISTENING_RELAXED_SCENARIO topic
+
+Plays if
+
+all of:
+not: location is Club
+
+any of:
+named condition IS_RELAXING_SCENARIO
+
+named condition PED_IS_SMOKING_ANYTHING
+
+any of:
+named condition IS_RELAXING_SCENARIO (checked on B)
+
+named condition PED_IS_SMOKING_ANYTHING (checked on B)
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set ListeningChatRelaxed_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set ListeningChatRelaxed_Responder
+
+Used in
+
+IN_SCENARIO_EXTERIOR › SIMPLE_CHATS; IN_SCENARIO_INTERIOR › SIMPLE_CHATS
+
+TOPIC_LISTENING_RELAXED_WANDERING topic
+
+Plays if
+
+A moves with speed type Meander
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set ListeningChatRelaxed_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set ListeningChatRelaxed_Responder
+
+Used in
+
+PAIRED_PED_WANDERING › SIMPLE_CHATS
+
+Big moments (4)
+
+Longer seven-line chats about something big: an accusation, something funny, outrage.
+
+TOPIC_CHAT_LISTENING_BIG_ACCUSED_FEMALE topic
+
+Plays if
+
+B is female
+
+Repeat after
+
+global 20000 (20 s); per person 300000 (300 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_TopicTemplate_7Lines_Initiator (7 lines)
+rule set ListeningBigAccusedFemale_Initiator
+
+Responder
+
+Conversation_TopicTemplate_7Lines_Responder (7 lines)
+rule set ListeningBigAccusedFemale_Responder
+
+Used in
+
+PAIRED_PED_WANDERING › CHAT_LISTENING_BIG_MOMENT; IN_SCENARIO_EXTERIOR › CHAT_LISTENING_BIG_MOMENT; IN_SCENARIO_INTERIOR › CHAT_LISTENING_BIG_MOMENT; PUBLIC_TRANSPORT › CHAT_LISTENING_BIG_MOMENT
+
+TOPIC_CHAT_LISTENING_BIG_ACCUSED_MALE topic
+
+Plays if
+
+B is male
+
+Repeat after
+
+global 20000 (20 s); per person 300000 (300 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_TopicTemplate_7Lines_Initiator (7 lines)
+rule set ListeningBigAccusedMale_Initiator
+
+Responder
+
+Conversation_TopicTemplate_7Lines_Responder (7 lines)
+rule set ListeningBigAccusedMale_Responder
+
+Used in
+
+PAIRED_PED_WANDERING › CHAT_LISTENING_BIG_MOMENT; IN_SCENARIO_EXTERIOR › CHAT_LISTENING_BIG_MOMENT; IN_SCENARIO_INTERIOR › CHAT_LISTENING_BIG_MOMENT; PUBLIC_TRANSPORT › CHAT_LISTENING_BIG_MOMENT
+
+TOPIC_CHAT_LISTENING_BIG_FUNNY topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 20000 (20 s); per person 300000 (300 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_TopicTemplate_7Lines_Initiator (7 lines)
+rule set ListeningBigFunny_Initiator
+
+Responder
+
+Conversation_TopicTemplate_7Lines_Responder (7 lines)
+rule set ListeningBigFunny_Responder
+
+Used in
+
+PAIRED_PED_WANDERING › CHAT_LISTENING_BIG_MOMENT; IN_SCENARIO_EXTERIOR › CHAT_LISTENING_BIG_MOMENT; IN_SCENARIO_INTERIOR › CHAT_LISTENING_BIG_MOMENT; PUBLIC_TRANSPORT › CHAT_LISTENING_BIG_MOMENT
+
+TOPIC_CHAT_LISTENING_BIG_OUTRAGE topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 20000 (20 s); per person 300000 (300 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_TopicTemplate_7Lines_Initiator (7 lines)
+rule set ListeningBigOutrage_Initiator
+
+Responder
+
+Conversation_TopicTemplate_7Lines_Responder (7 lines)
+rule set ListeningBigOutrage_Responder
+
+Used in
+
+PAIRED_PED_WANDERING › CHAT_LISTENING_BIG_MOMENT; IN_SCENARIO_EXTERIOR › CHAT_LISTENING_BIG_MOMENT; IN_SCENARIO_INTERIOR › CHAT_LISTENING_BIG_MOMENT; PUBLIC_TRANSPORT › CHAT_LISTENING_BIG_MOMENT
+
+Group chats (12)
+
+Eight-line chats for groups: random topics, the wealthy, the Keys, the party scene, hook-ups, conspiracies.
+
+TOPIC_RANDOM_GROUP_1 topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 30000 (30 s); per person 300000 (300 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_TopicTemplate_8Lines_Initiator (8 lines)
+rule set Group1_Initiator
+
+Responder
+
+Conversation_TopicTemplate_8Lines_Responder (8 lines)
+rule set Group1_Responder
+
+Used in
+
+IN_SCENARIO_EXTERIOR › GROUP_CHATS_RANDOM; IN_SCENARIO_INTERIOR › GROUP_CHATS_RANDOM
+
+TOPIC_RANDOM_GROUP_2 topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 30000 (30 s); per person 300000 (300 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_TopicTemplate_8Lines_Initiator (8 lines)
+rule set Group2_Initiator
+
+Responder
+
+Conversation_TopicTemplate_8Lines_Responder (8 lines)
+rule set Group2_Responder
+
+Used in
+
+IN_SCENARIO_EXTERIOR › GROUP_CHATS_RANDOM; IN_SCENARIO_INTERIOR › GROUP_CHATS_RANDOM
+
+TOPIC_RANDOM_GROUP_3 topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 30000 (30 s); per person 300000 (300 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_TopicTemplate_8Lines_Initiator (8 lines)
+rule set Group3_Initiator
+
+Responder
+
+Conversation_TopicTemplate_8Lines_Responder (8 lines)
+rule set Group3_Responder
+
+Used in
+
+IN_SCENARIO_EXTERIOR › GROUP_CHATS_RANDOM; IN_SCENARIO_INTERIOR › GROUP_CHATS_RANDOM
+
+TOPIC_RANDOM_GROUP_4 topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 30000 (30 s); per person 300000 (300 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_TopicTemplate_8Lines_Initiator (8 lines)
+rule set Group4_Initiator
+
+Responder
+
+Conversation_TopicTemplate_8Lines_Responder (8 lines)
+rule set Group4_Responder
+
+Used in
+
+IN_SCENARIO_EXTERIOR › GROUP_CHATS_RANDOM; IN_SCENARIO_INTERIOR › GROUP_CHATS_RANDOM
+
+TOPIC_RANDOM_GROUP_5 topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 30000 (30 s); per person 300000 (300 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_TopicTemplate_8Lines_Initiator (8 lines)
+rule set Group5_Initiator
+
+Responder
+
+Conversation_TopicTemplate_8Lines_Responder (8 lines)
+rule set Group5_Responder
+
+Used in
+
+IN_SCENARIO_EXTERIOR › GROUP_CHATS_RANDOM; IN_SCENARIO_INTERIOR › GROUP_CHATS_RANDOM
+
+TOPIC_GROUP_CHAT_WEALTHY topic
+
+Plays if
+
+all of:
+A's affluence is AFF_RICH
+
+B's affluence is AFF_RICH
+
+Repeat after
+
+global 45000 (45 s); per person 300000 (300 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_TopicTemplate_8Lines_Initiator (8 lines)
+rule set Group_Wealthy_Initiator
+
+Responder
+
+Conversation_TopicTemplate_8Lines_Responder (8 lines)
+rule set Group_Wealthy_Responder
+
+Used in
+
+PAIRED_PED_WANDERING › GROUP_CHATS_CONTEXTUAL; IN_SCENARIO_EXTERIOR › GROUP_CHATS_CONTEXTUAL; IN_SCENARIO_INTERIOR › GROUP_CHATS_CONTEXTUAL
+
+TOPIC_GROUP_CHAT_KEYSFUN topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 45000 (45 s); per person 300000 (300 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_TopicTemplate_8Lines_Initiator (8 lines)
+rule set Group_KeysFun_Initiator
+
+Responder
+
+Conversation_TopicTemplate_8Lines_Responder (8 lines)
+rule set Group_KeysFun_Responder
+
+Used in
+
+PAIRED_PED_WANDERING › GROUP_CHATS_CONTEXTUAL; IN_SCENARIO_EXTERIOR › GROUP_CHATS_CONTEXTUAL; IN_SCENARIO_INTERIOR › GROUP_CHATS_CONTEXTUAL
+
+TOPIC_GROUP_CHAT_COOLSCENE topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 45000 (45 s); per person 300000 (300 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_TopicTemplate_8Lines_Initiator (8 lines)
+rule set Group_VC_CoolScene_Initiator
+
+Responder
+
+Conversation_TopicTemplate_8Lines_Responder (8 lines)
+rule set Group_VC_CoolScene_Responder
+
+Used in
+
+PAIRED_PED_WANDERING › GROUP_CHATS_CONTEXTUAL; IN_SCENARIO_EXTERIOR › GROUP_CHATS_CONTEXTUAL; IN_SCENARIO_INTERIOR › GROUP_CHATS_CONTEXTUAL
+
+TOPIC_GROUP_CHAT_PARTYSCENE topic
+
+Plays if
+
+not: location is Club
+
+Repeat after
+
+global 45000 (45 s); per person 300000 (300 s)
+
+Priority
+
+5
+
+Adjectives
+
+CA_Party
+
+Initiator
+
+Conversation_TopicTemplate_8Lines_Initiator (8 lines)
+rule set Group_VC_PartyScene_Initiator
+
+Responder
+
+Conversation_TopicTemplate_8Lines_Responder (8 lines)
+rule set Group_VC_PartyScene_Responder
+
+Used in
+
+PAIRED_PED_WANDERING › GROUP_CHATS_CONTEXTUAL; IN_SCENARIO_EXTERIOR › GROUP_CHATS_CONTEXTUAL; IN_SCENARIO_INTERIOR › GROUP_CHATS_CONTEXTUAL
+
+TOPIC_GROUP_CHAT_HOOKUPGIRLS topic
+
+Plays if
+
+all of:
+B is female
+
+not: named condition IS_PED_COUPLE
+
+Repeat after
+
+global 45000 (45 s); per person 300000 (300 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_TopicTemplate_8Lines_Initiator (8 lines)
+rule set Group_VC_HookupGirls_Initiator
+
+Responder
+
+Conversation_TopicTemplate_8Lines_Responder (8 lines)
+rule set Group_VC_HookupGirls_Responder
+
+Used in
+
+PAIRED_PED_WANDERING › GROUP_CHATS_CONTEXTUAL; IN_SCENARIO_EXTERIOR › GROUP_CHATS_CONTEXTUAL; IN_SCENARIO_INTERIOR › GROUP_CHATS_CONTEXTUAL
+
+TOPIC_GROUP_CHAT_HOOKUPGUYS topic
+
+Plays if
+
+all of:
+B is male
+
+not: named condition IS_PED_COUPLE
+
+Repeat after
+
+global 45000 (45 s); per person 300000 (300 s)
+
+Priority
+
+5
+
+Adjectives
+
+CA_Party
+
+Initiator
+
+Conversation_TopicTemplate_8Lines_Initiator (8 lines)
+rule set Group_VC_HookupGuys_Initiator
+
+Responder
+
+Conversation_TopicTemplate_8Lines_Responder (8 lines)
+rule set Group_VC_HookupGuys_Responder
+
+Used in
+
+PAIRED_PED_WANDERING › GROUP_CHATS_CONTEXTUAL; IN_SCENARIO_EXTERIOR › GROUP_CHATS_CONTEXTUAL; IN_SCENARIO_INTERIOR › GROUP_CHATS_CONTEXTUAL
+
+TOPIC_GROUP_CHAT_CONSPIRACIES topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 45000 (45 s); per person 300000 (300 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_TopicTemplate_8Lines_Initiator (8 lines)
+rule set Group_Conspiracies_Initiator
+
+Responder
+
+Conversation_TopicTemplate_8Lines_Responder (8 lines)
+rule set Group_Conspiracies_Responder
+
+Used in
+
+PAIRED_PED_WANDERING › GROUP_CHATS_CONTEXTUAL; IN_SCENARIO_EXTERIOR › GROUP_CHATS_CONTEXTUAL; IN_SCENARIO_INTERIOR › GROUP_CHATS_CONTEXTUAL
+
+Blathering (9)
+
+Talk that only plays when you are close enough to hear it.
+
+DOGWALKER_BLATHERING topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+25
+
+Flags
+
+CBF_AudibleOnly
+
+Initiator
+
+Conversation_TopicTemplate_2-0Lines_Initiator (2 or 0 lines)
+rule set BlatheringDogwalker
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+DOGWALKER_WANDERING › CHAT_TO_DOG
+
+TOPIC_BLATHERING_ANYWHERE topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 20000 (20 s); per person 600000 (600 s)
+
+Priority
+
+15
+
+Adjectives
+
+CA_Blather
+
+Flags
+
+CBF_AudibleOnly
+
+Initiator
+
+Conversation_TopicTemplate_2-0Lines_Initiator (2 or 0 lines)
+rule set BlatheringAnywhere
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+PAIRED_PED_WANDERING › BLATHER_CHATS; IN_SCENARIO_EXTERIOR › BLATHER_CHATS; IN_SCENARIO_INTERIOR › BLATHER_CHATS; PUBLIC_TRANSPORT › BLATHER_CHATS
+
+TOPIC_BLATHERING2_ANYWHERE topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 20000 (20 s); per person 600000 (600 s)
+
+Priority
+
+15
+
+Adjectives
+
+CA_Blather
+
+Flags
+
+CBF_AudibleOnly
+
+Initiator
+
+Conversation_TopicTemplate_2-0Lines_Initiator (2 or 0 lines)
+rule set Blathering2Anywhere
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+PAIRED_PED_WANDERING › BLATHER_CHATS; IN_SCENARIO_EXTERIOR › BLATHER_CHATS; IN_SCENARIO_INTERIOR › BLATHER_CHATS; PUBLIC_TRANSPORT › BLATHER_CHATS
+
+TOPIC_BLATHERING_ANYWHERE_MALETARGET topic
+
+Plays if
+
+B is male
+
+Repeat after
+
+global 20000 (20 s); per person 600000 (600 s)
+
+Priority
+
+15
+
+Adjectives
+
+CA_Blather
+
+Flags
+
+CBF_AudibleOnly
+
+Initiator
+
+Conversation_TopicTemplate_2-0Lines_Initiator (2 or 0 lines)
+rule set BlatheringAnywhereMaleTarget
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+PAIRED_PED_WANDERING › BLATHER_CHATS; IN_SCENARIO_EXTERIOR › BLATHER_CHATS; IN_SCENARIO_INTERIOR › BLATHER_CHATS; PUBLIC_TRANSPORT › BLATHER_CHATS
+
+TOPIC_BLATHERING2_ANYWHERE_MALETARGET topic
+
+Plays if
+
+B is male
+
+Repeat after
+
+global 20000 (20 s); per person 600000 (600 s)
+
+Priority
+
+15
+
+Adjectives
+
+CA_Blather
+
+Flags
+
+CBF_AudibleOnly
+
+Initiator
+
+Conversation_TopicTemplate_2-0Lines_Initiator (2 or 0 lines)
+rule set Blathering2AnywhereMaleTarget
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+PAIRED_PED_WANDERING › BLATHER_CHATS; IN_SCENARIO_EXTERIOR › BLATHER_CHATS; IN_SCENARIO_INTERIOR › BLATHER_CHATS; PUBLIC_TRANSPORT › BLATHER_CHATS
+
+TOPIC_BLATHERING_ANYWHERE_FEMALETARGET topic
+
+Plays if
+
+B is female
+
+Repeat after
+
+global 20000 (20 s); per person 600000 (600 s)
+
+Priority
+
+15
+
+Adjectives
+
+CA_Blather
+
+Flags
+
+CBF_AudibleOnly
+
+Initiator
+
+Conversation_TopicTemplate_2-0Lines_Initiator (2 or 0 lines)
+rule set BlatheringAnywhereFemaleTarget
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+PAIRED_PED_WANDERING › BLATHER_CHATS; IN_SCENARIO_EXTERIOR › BLATHER_CHATS; IN_SCENARIO_INTERIOR › BLATHER_CHATS; PUBLIC_TRANSPORT › BLATHER_CHATS
+
+TOPIC_BLATHERING2_ANYWHERE_FEMALETARGET topic
+
+Plays if
+
+B is female
+
+Repeat after
+
+global 20000 (20 s); per person 600000 (600 s)
+
+Priority
+
+15
+
+Adjectives
+
+CA_Blather
+
+Flags
+
+CBF_AudibleOnly
+
+Initiator
+
+Conversation_TopicTemplate_2-0Lines_Initiator (2 or 0 lines)
+rule set Blathering2AnywhereFemaleTarget
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+PAIRED_PED_WANDERING › BLATHER_CHATS; IN_SCENARIO_EXTERIOR › BLATHER_CHATS; IN_SCENARIO_INTERIOR › BLATHER_CHATS; PUBLIC_TRANSPORT › BLATHER_CHATS
+
+TOPIC_BLATHERING1_COUPLE topic
+
+Plays if
+
+no condition (empty field)
+
+Repeat after
+
+global 20000 (20 s); per person 600000 (600 s)
+
+Priority
+
+15
+
+Adjectives
+
+CA_Blather
+
+Flags
+
+CBF_AudibleOnly
+
+Initiator
+
+Conversation_TopicTemplate_2-0Lines_Initiator (2 or 0 lines)
+rule set Blathering1Couple
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+PAIRED_PED_WANDERING › BLATHER_COUPLE_CHATS; IN_SCENARIO_EXTERIOR › BLATHER_COUPLE_CHATS; IN_SCENARIO_INTERIOR › BLATHER_COUPLE_CHATS; PUBLIC_TRANSPORT › BLATHER_COUPLE_CHATS
+
+TOPIC_BLATHERING2_COUPLE topic
+
+Plays if
+
+no condition (empty field)
+
+Repeat after
+
+global 20000 (20 s); per person 600000 (600 s)
+
+Priority
+
+15
+
+Adjectives
+
+CA_Blather
+
+Flags
+
+CBF_AudibleOnly
+
+Initiator
+
+Conversation_TopicTemplate_2-0Lines_Initiator (2 or 0 lines)
+rule set Blathering2Couple
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+PAIRED_PED_WANDERING › BLATHER_COUPLE_CHATS; IN_SCENARIO_EXTERIOR › BLATHER_COUPLE_CHATS; IN_SCENARIO_INTERIOR › BLATHER_COUPLE_CHATS; PUBLIC_TRANSPORT › BLATHER_COUPLE_CHATS
+
+Riffs by type of person (25)
+
+One-liners (solo) and two-liners (duo) for gym crews, ATV riders, construction workers, the elderly, the homeless, tweakers.
+
+RIFF_SOLO_WORKOUT_CREW topic
+
+Plays if
+
+A is in a business of type gym
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set RiffWorkoutCrew
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+IN_SCENARIO_EXTERIOR › RIFFS; IN_SCENARIO_INTERIOR › RIFFS
+
+RIFF_DUO_WORKOUT_CREW topic
+
+Plays if
+
+all of:
+A is in a business of type gym
+
+B is in a business of type gym
+
+Repeat after
+
+global 20000 (20 s) then 120000 (120 s) (listed twice)
+
+Priority
+
+20
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set RiffWorkoutCrew_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set RiffWorkoutCrew_Responder
+
+Used in
+
+IN_SCENARIO_EXTERIOR › RIFFS; IN_SCENARIO_INTERIOR › RIFFS
+
+RIFF_SOLO_ATV topic
+
+Plays if
+
+location is ATVArea
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set RiffATV_Initiator
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+IN_SCENARIO_EXTERIOR › RIFFS; IN_SCENARIO_INTERIOR › RIFFS
+
+RIFF_DUO_ATV topic
+
+Plays if
+
+location is ATVArea
+
+Repeat after
+
+global 20000 (20 s) then 120000 (120 s) (listed twice)
+
+Priority
+
+20
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set RiffATV_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set RiffATV_Responder
+
+Used in
+
+IN_SCENARIO_EXTERIOR › RIFFS; IN_SCENARIO_INTERIOR › RIFFS
+
+RIFF_SOLO_ELDERLY topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set RiffElderly_Initiator
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+IN_SCENARIO_EXTERIOR › RIFFS; IN_SCENARIO_INTERIOR › RIFFS
+
+RIFF_DUO_ELDERLY topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 20000 (20 s) then 120000 (120 s) (listed twice)
+
+Priority
+
+20
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set RiffElderly_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set RiffElderly_Responder
+
+Used in
+
+IN_SCENARIO_EXTERIOR › RIFFS; IN_SCENARIO_INTERIOR › RIFFS
+
+RIFF_SOLO_ELDERLY_DEPRESS topic
+
+Plays if
+
+named condition IS_RELAXING_SCENARIO
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Adjectives
+
+CA_Depressant
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set RiffElderly_Depress_Initiator
+mindset DEPRESSANT_POST_CONV priority 2, lasts 60 s
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+IN_SCENARIO_EXTERIOR › RIFFS; IN_SCENARIO_INTERIOR › RIFFS
+
+RIFF_DUO_ELDERLY_DEPRESS topic
+
+Plays if
+
+all of:
+named condition IS_RELAXING_SCENARIO
+
+named condition IS_RELAXING_SCENARIO (checked on B)
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+20
+
+Adjectives
+
+CA_Depressant
+
+Afterwards
+
+mindset DEPRESSANT_POST_CONV priority 2, lasts 60 s
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set RiffElderly_Depress_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set RiffElderly_Depress_Responder
+
+Used in
+
+IN_SCENARIO_EXTERIOR › RIFFS; IN_SCENARIO_INTERIOR › RIFFS
+
+RIFF_SOLO_ELDERLY_STIM topic
+
+Plays if
+
+A's scenario activity is Workout
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Adjectives
+
+CA_Stim
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set RiffElderly_Stim_Initiator
+mindset STIMMED_POST_CONV priority 2, lasts 60 s
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+IN_SCENARIO_EXTERIOR › RIFFS; IN_SCENARIO_INTERIOR › RIFFS
+
+RIFF_DUO_ELDERLY_STIM topic
+
+Plays if
+
+all of:
+A's scenario activity is Workout
+
+B's scenario activity is Workout
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+20
+
+Adjectives
+
+CA_Stim
+
+Afterwards
+
+mindset STIMMED_POST_CONV priority 2, lasts 60 s
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set RiffElderly_Stim_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set RiffElderly_Stim_Responder
+
+Used in
+
+IN_SCENARIO_EXTERIOR › RIFFS; IN_SCENARIO_INTERIOR › RIFFS
+
+RIFF_SOLO_ELDERLY_WEED topic
+
+Plays if
+
+named condition PED_IS_SMOKING_ANYTHING
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Adjectives
+
+CA_Weed
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set RiffElderly_Weed_Initiator
+mindset WEEDHIGH_POST_CONV priority 2, lasts 60 s
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+IN_SCENARIO_EXTERIOR › RIFFS; IN_SCENARIO_INTERIOR › RIFFS
+
+RIFF_DUO_ELDERLY_WEED topic
+
+Plays if
+
+all of:
+named condition PED_IS_SMOKING_ANYTHING
+
+named condition PED_IS_SMOKING_ANYTHING (checked on B)
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+20
+
+Adjectives
+
+CA_Weed
+
+Afterwards
+
+mindset WEEDHIGH_POST_CONV priority 2, lasts 60 s
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set RiffElderly_Weed_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set RiffElderly_Weed_Responder
+
+Used in
+
+IN_SCENARIO_EXTERIOR › RIFFS; IN_SCENARIO_INTERIOR › RIFFS
+
+RIFF_SOLO_HOMELESS topic
+
+Plays if
+
+all of:
+A has profile tag Homeless
+
+B has profile tag Homeless
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set RiffHomeless_Initiator
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+IN_SCENARIO_EXTERIOR › RIFFS; IN_SCENARIO_INTERIOR › RIFFS
+
+RIFF_DUO_HOMELESS topic
+
+Plays if
+
+all of:
+A has profile tag Homeless
+
+B has profile tag Homeless
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+20
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set RiffHomeless_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set RiffHomeless_Responder
+
+Used in
+
+IN_SCENARIO_EXTERIOR › RIFFS; IN_SCENARIO_INTERIOR › RIFFS
+
+RIFF_SOLO_HOMELESS_DEPRESS topic
+
+Plays if
+
+all of:
+A has profile tag Homeless
+
+B has profile tag Homeless
+
+named condition IS_RELAXING_SCENARIO
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Adjectives
+
+CA_Depressant
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set RiffHomeless_Depress_Initiator
+mindset DEPRESSANT_POST_CONV priority 2, lasts 60 s
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+IN_SCENARIO_EXTERIOR › RIFFS; IN_SCENARIO_INTERIOR › RIFFS
+
+RIFF_DUO_HOMELESS_DEPRESS topic
+
+Plays if
+
+all of:
+A has profile tag Homeless
+
+B has profile tag Homeless
+
+named condition IS_RELAXING_SCENARIO
+
+named condition IS_RELAXING_SCENARIO (checked on B)
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+20
+
+Adjectives
+
+CA_Depressant
+
+Afterwards
+
+mindset DEPRESSANT_POST_CONV priority 2, lasts 60 s
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set RiffHomeless_Depress_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set RiffHomeless_Depress_Responder
+
+Used in
+
+IN_SCENARIO_EXTERIOR › RIFFS; IN_SCENARIO_INTERIOR › RIFFS
+
+RIFF_SOLO_HOMELESS_STIM topic
+
+Plays if
+
+all of:
+A has profile tag Homeless
+
+B has profile tag Homeless
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Adjectives
+
+CA_Stim
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set RiffHomeless_Stim_Initiator
+mindset STIMMED_POST_CONV priority 2, lasts 60 s
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+PAIRED_PED_WANDERING › RIFFS
+
+RIFF_DUO_HOMELESS_STIM topic
+
+Plays if
+
+all of:
+A has profile tag Homeless
+
+B has profile tag Homeless
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+20
+
+Adjectives
+
+CA_Stim
+
+Afterwards
+
+mindset STIMMED_POST_CONV priority 2, lasts 60 s
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set RiffHomeless_Stim_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set RiffHomeless_Stim_Responder
+
+Used in
+
+PAIRED_PED_WANDERING › RIFFS
+
+RIFF_SOLO_HOMELESS_WEED topic
+
+Plays if
+
+all of:
+A has profile tag Homeless
+
+B has profile tag Homeless
+
+named condition PED_IS_SMOKING_ANYTHING
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Adjectives
+
+CA_Weed
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set RiffHomeless_Weed_Initiator
+mindset WEEDHIGH_POST_CONV priority 2, lasts 60 s
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+IN_SCENARIO_EXTERIOR › RIFFS; IN_SCENARIO_INTERIOR › RIFFS
+
+RIFF_DUO_HOMELESS_WEED topic
+
+Plays if
+
+all of:
+A has profile tag Homeless
+
+B has profile tag Homeless
+
+named condition PED_IS_SMOKING_ANYTHING
+
+named condition PED_IS_SMOKING_ANYTHING (checked on B)
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+20
+
+Adjectives
+
+CA_Weed
+
+Afterwards
+
+mindset WEEDHIGH_POST_CONV priority 2, lasts 60 s
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set RiffHomeless_Weed_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set RiffHomeless_Weed_Responder
+
+Used in
+
+IN_SCENARIO_EXTERIOR › RIFFS; IN_SCENARIO_INTERIOR › RIFFS
+
+RIFF_SOLO_TWEAKER topic
+
+Plays if
+
+all of:
+A has profile tag GC_Tweaker
+
+B has profile tag GC_Tweaker
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set RiffTweaker_Initiator
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+IN_SCENARIO_EXTERIOR › RIFFS; IN_SCENARIO_INTERIOR › RIFFS
+
+RIFF_DUO_TWEAKER topic
+
+Plays if
+
+all of:
+A has profile tag GC_Tweaker
+
+B has profile tag GC_Tweaker
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+20
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set RiffTweaker_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set RiffTweaker_Responder
+
+Used in
+
+IN_SCENARIO_EXTERIOR › RIFFS; IN_SCENARIO_INTERIOR › RIFFS
+
+RIFF_SOLO_KEYS_FAM topic
+
+Plays if
+
+location is KeyLento
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+25
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set RiffKeyLentoFamiliar
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+IN_SCENARIO_EXTERIOR › RIFFS
+
+RIFF_SOLO_CONSTRUCTION topic
+
+Plays if
+
+all of:
+location is ConstructionSite
+
+A has profile tag Construction
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set RiffConstruction_Initiator
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+IN_SCENARIO_EXTERIOR › RIFFS; IN_SCENARIO_INTERIOR › RIFFS
+
+RIFF_DUO_CONSTRUCTION topic
+
+Plays if
+
+all of:
+location is ConstructionSite
+
+A has profile tag Construction
+
+B has profile tag Construction
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+20
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set RiffConstruction_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set RiffConstruction_Responder
+
+Used in
+
+IN_SCENARIO_EXTERIOR › RIFFS; IN_SCENARIO_INTERIOR › RIFFS
+
+Club dancers and patrons (35)
+
+Dancers on the floor or on a break, by club, and patrons. JOH, N1N and DEL look like club codes (Jack of Hearts is named in a condition; N1N and DEL are our guess: Nine1Nine and Delights).
+
+TOPIC_DANCER_LISTENING_NO topic
+
+Plays if
+
+all of:
+A has profile tag GC_Dancer
+
+B has profile tag GC_Dancer
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+30
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set ListeningDancerSetupNo_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set ListeningDancerSetupNo_Responder
+
+Used in
+
+DANCER_IN_SCENARIO_INTERIOR › SIMPLE_DANCER_CHATS
+
+TOPIC_DANCER_LISTENING_YES topic
+
+Plays if
+
+all of:
+A has profile tag GC_Dancer
+
+B has profile tag GC_Dancer
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+30
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set ListeningDancerSetupYes_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set ListeningDancerSetupYes_Responder
+
+Used in
+
+DANCER_IN_SCENARIO_INTERIOR › SIMPLE_DANCER_CHATS
+
+TOPIC_DANCER_LISTENING_MEAN topic
+
+Plays if
+
+all of:
+A has profile tag GC_Dancer
+
+B has profile tag GC_Dancer
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+30
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set ListeningDancerMean_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set ListeningDancerMean_Responder
+
+Used in
+
+DANCER_IN_SCENARIO_INTERIOR › SIMPLE_DANCER_CHATS
+
+TOPIC_DANCER_LISTENING_W_BARTENDER topic
+
+Plays if
+
+all of:
+A has profile tag GC_Dancer
+
+B has profile tag GC_Bartender
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+30
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set ListeningDancerToBartender_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set ListeningDancerToBartender_Responder
+
+Used in
+
+DANCER_IN_SCENARIO_INTERIOR › SIMPLE_DANCER_CHATS
+
+TOPIC_DANCER_LISTENING_W_BOUNCER topic
+
+Plays if
+
+all of:
+A has profile tag GC_Dancer
+
+B has profile tag GC_Bouncer
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+30
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set ListeningDancerToBouncer_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set ListeningDancerToBouncer_Responder
+
+Used in
+
+DANCER_IN_SCENARIO_INTERIOR › SIMPLE_DANCER_CHATS
+
+TOPIC_DANCER_LISTENING_W_PATRON topic
+
+Plays if
+
+all of:
+group size at most 2 in group type GROUP_FLAG_Modular
+
+A has profile tag GC_Dancer
+
+not: B has profile tag GC_Bartender
+
+not: B has profile tag GC_Dancer
+
+not: B has profile tag GC_Bouncer
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set ListeningChatDancerRelaxed_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set Riff_Dancer_BoredCool_Responder
+
+Used in
+
+DANCER_IN_SCENARIO_INTERIOR › SIMPLE_DANCER_CHATS
+
+TOPIC_DANCER_LISTENING_GROUP_PATRON topic
+
+Plays if
+
+all of:
+group size at least 3 in group type GROUP_FLAG_Modular
+
+A has profile tag GC_Dancer
+
+not: B has profile tag GC_Bartender
+
+not: B has profile tag GC_Bouncer
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set ListeningChatDancerGroup_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set Riff_Dancer_BoredCool_Responder
+
+Used in
+
+DANCER_IN_SCENARIO_INTERIOR › SIMPLE_DANCER_CHATS
+
+TOPIC_PATRON_LISTENING_NO_DANCER topic
+
+Plays if
+
+all of:
+group size at most 2 in group type GROUP_FLAG_Modular
+
+not: A has profile tag GC_Bartender
+
+not: A has profile tag GC_Bouncer
+
+not: B has profile tag GC_Dancer
+
+B has profile tag GC_Dancer
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set ListeningChatNoResponse_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set ListeningChatDancer_Responder
+
+Used in
+
+DANCER_IN_SCENARIO_INTERIOR › SIMPLE_DANCER_CHATS
+
+TOPIC_PATRON_LISTENING_RELAXED_DANCER topic
+
+Plays if
+
+all of:
+group size at most 2 in group type GROUP_FLAG_Modular
+
+not: A has profile tag GC_Bartender
+
+not: A has profile tag GC_Bouncer
+
+not: B has profile tag GC_Dancer
+
+B has profile tag GC_Dancer
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set ListeningChatRelaxed_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set ListeningChatDancer_Responder
+
+Used in
+
+DANCER_IN_SCENARIO_INTERIOR › SIMPLE_DANCER_CHATS
+
+RIFF_SOLO_ON_FLOOR topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set Riff_Dancer_OnFloor_Initiator
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+DANCER_IN_SCENARIO_INTERIOR › DANCER_RIFFS
+
+RIFF_DUO_ON_FLOOR topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set Riff_Dancer_OnFloor_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set Riff_Dancer_BoredCool_Responder
+
+Used in
+
+DANCER_IN_SCENARIO_INTERIOR › DANCER_RIFFS
+
+RIFF_SOLO_ON_FLOOR_BUSY topic
+
+Plays if
+
+named condition IS_DANCER_IN_BUSY_PLACE
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set Riff_Dancer_OnFloorBusy_Initiator
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+DANCER_IN_SCENARIO_INTERIOR › DANCER_RIFFS
+
+RIFF_DUO_ON_FLOOR_BUSY topic
+
+Plays if
+
+named condition IS_DANCER_IN_BUSY_PLACE
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set Riff_Dancer_OnFloorBusy_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set Riff_Dancer_BoredCool_Responder
+
+Used in
+
+DANCER_IN_SCENARIO_INTERIOR › DANCER_RIFFS
+
+RIFF_SOLO_ON_FLOOR_SLOW topic
+
+Plays if
+
+all of:
+named condition IS_JOH_DANCER
+
+map state JACKOFHEARTS is set to LowActivity
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set Riff_Dancer_OnFloorSlow_Initiator
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+DANCER_IN_SCENARIO_INTERIOR › DANCER_RIFFS
+
+RIFF_DUO_ON_FLOOR_SLOW topic
+
+Plays if
+
+all of:
+named condition IS_JOH_DANCER
+
+map state JACKOFHEARTS is set to LowActivity
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set Riff_Dancer_OnFloorSlow_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set Riff_Dancer_BoredCool_Responder
+
+Used in
+
+DANCER_IN_SCENARIO_INTERIOR › DANCER_RIFFS
+
+RIFF_SOLO_ON_FLOOR_N1N topic
+
+Plays if
+
+named condition IS_N1N_DANCER
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set Riff_Dancer_OnFloorN1N_Initiator
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+DANCER_IN_SCENARIO_INTERIOR › DANCER_RIFFS
+
+RIFF_DUO_ON_FLOOR_N1N topic
+
+Plays if
+
+named condition IS_N1N_DANCER
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set Riff_Dancer_OnFloorN1N_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set Riff_Dancer_BoredCool_Responder
+
+Used in
+
+DANCER_IN_SCENARIO_INTERIOR › DANCER_RIFFS
+
+RIFF_SOLO_ON_FLOOR_JOH topic
+
+Plays if
+
+named condition IS_JOH_DANCER
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set Riff_Dancer_OnFloorJOH_Initiator
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+DANCER_IN_SCENARIO_INTERIOR › DANCER_RIFFS
+
+RIFF_DUO_ON_FLOOR_JOH topic
+
+Plays if
+
+named condition IS_JOH_DANCER
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set Riff_Dancer_OnFloorJOH_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set Riff_Dancer_BoredCool_Responder
+
+Used in
+
+DANCER_IN_SCENARIO_INTERIOR › DANCER_RIFFS
+
+RIFF_SOLO_ON_FLOOR_DEL topic
+
+Plays if
+
+named condition IS_DEL_DANCER
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set Riff_Dancer_OnFloorDEL_Initiator
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+DANCER_IN_SCENARIO_INTERIOR › DANCER_RIFFS
+
+RIFF_DUO_ON_FLOOR_DEL topic
+
+Plays if
+
+named condition IS_DEL_DANCER
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set Riff_Dancer_OnFloorDEL_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set Riff_Dancer_BoredCool_Responder
+
+Used in
+
+DANCER_IN_SCENARIO_INTERIOR › DANCER_RIFFS
+
+RIFF_SOLO_ON_BREAK topic
+
+Plays if
+
+any of:
+A's scenario activity is Cellphone
+
+A's scenario activity is Smoking
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set Riff_Dancer_OnBreak_Initiator
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+DANCER_IN_SCENARIO_INTERIOR › DANCER_RIFFS
+
+RIFF_DUO_ON_BREAK topic
+
+Plays if
+
+all of:
+any of:
+A's scenario activity is Cellphone
+
+A's scenario activity is Smoking
+
+any of:
+B's scenario activity is Cellphone
+
+B's scenario activity is Smoking
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set Riff_Dancer_OnBreak_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set Riff_Dancer_BoredCool_Responder
+
+Used in
+
+DANCER_IN_SCENARIO_INTERIOR › DANCER_RIFFS
+
+RIFF_SOLO_ON_BREAK_N1N topic
+
+Plays if
+
+all of:
+named condition IS_N1N_DANCER
+
+any of:
+A's scenario activity is Cellphone
+
+A's scenario activity is Smoking
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set Riff_Dancer_OnBreakN1N_Initiator
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+DANCER_IN_SCENARIO_INTERIOR › DANCER_RIFFS
+
+RIFF_DUO_ON_BREAK_N1N topic
+
+Plays if
+
+all of:
+named condition IS_N1N_DANCER
+
+any of:
+A's scenario activity is Cellphone
+
+A's scenario activity is Smoking
+
+any of:
+B's scenario activity is Cellphone
+
+B's scenario activity is Smoking
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set Riff_Dancer_OnBreakN1N_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set Riff_Dancer_BoredCool_Responder
+
+Used in
+
+DANCER_IN_SCENARIO_INTERIOR › DANCER_RIFFS
+
+RIFF_SOLO_ON_BREAK_JOH topic
+
+Plays if
+
+all of:
+named condition IS_JOH_DANCER
+
+any of:
+A's scenario activity is Cellphone
+
+A's scenario activity is Smoking
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set Riff_Dancer_OnBreakJOH_Initiator
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+DANCER_IN_SCENARIO_INTERIOR › DANCER_RIFFS
+
+RIFF_DUO_ON_BREAK_JOH topic
+
+Plays if
+
+all of:
+named condition IS_JOH_DANCER
+
+any of:
+A's scenario activity is Cellphone
+
+A's scenario activity is Smoking
+
+any of:
+B's scenario activity is Cellphone
+
+B's scenario activity is Smoking
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set Riff_Dancer_OnBreakJOH_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set Riff_Dancer_BoredCool_Responder
+
+Used in
+
+DANCER_IN_SCENARIO_INTERIOR › DANCER_RIFFS
+
+RIFF_SOLO_ON_BREAK_DEL topic
+
+Plays if
+
+all of:
+named condition IS_DEL_DANCER
+
+any of:
+A's scenario activity is Cellphone
+
+A's scenario activity is Smoking
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set Riff_Dancer_OnBreakDEL_Initiator
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+DANCER_IN_SCENARIO_INTERIOR › DANCER_RIFFS
+
+RIFF_DUO_ON_BREAK_DEL topic
+
+Plays if
+
+all of:
+named condition IS_DEL_DANCER
+
+any of:
+A's scenario activity is Cellphone
+
+A's scenario activity is Smoking
+
+any of:
+B's scenario activity is Cellphone
+
+B's scenario activity is Smoking
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set Riff_Dancer_OnBreakDEL_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set Riff_Dancer_BoredCool_Responder
+
+Used in
+
+DANCER_IN_SCENARIO_INTERIOR › DANCER_RIFFS
+
+RIFF_SOLO_PATRON topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set Riff_Dancer_Patron_Initiator
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+DANCER_IN_SCENARIO_INTERIOR › PATRON_RIFFS
+
+RIFF_SOLO_PATRON_BUSY topic
+
+Plays if
+
+named condition IS_DANCER_IN_BUSY_PLACE
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set Riff_Dancer_Patron_Busy_Initiator
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+DANCER_IN_SCENARIO_INTERIOR › PATRON_RIFFS
+
+RIFF_SOLO_PATRON_SLOW topic
+
+Plays if
+
+all of:
+named condition IS_JOH_DANCER
+
+map state JACKOFHEARTS is set to LowActivity
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set Riff_Dancer_Patron_Slow_Initiator
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+DANCER_IN_SCENARIO_INTERIOR › PATRON_RIFFS
+
+RIFF_SOLO_PATRON_N1N topic
+
+Plays if
+
+named condition IS_N1N_DANCER
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set Riff_Dancer_Patron_N1N_Initiator
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+DANCER_IN_SCENARIO_INTERIOR › PATRON_RIFFS
+
+RIFF_SOLO_PATRON_JOH topic
+
+Plays if
+
+named condition IS_JOH_DANCER
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set Riff_Dancer_Patron_JOH_Initiator
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+DANCER_IN_SCENARIO_INTERIOR › PATRON_RIFFS
+
+RIFF_SOLO_PATRON_DEL topic
+
+Plays if
+
+named condition IS_DEL_DANCER
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set Riff_Dancer_Patron_DEL_Initiator
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+DANCER_IN_SCENARIO_INTERIOR › PATRON_RIFFS
+
+Gangs (14)
+
+Gang members guarding, getting high, or chatting at their compound.
+
+TOPIC_GANG_LISTENING_BIG_ACCUSED_FEMALE topic
+
+Plays if
+
+B is female
+
+Repeat after
+
+global 20000 (20 s); per person 300000 (300 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_TopicTemplate_7Lines_Initiator (7 lines)
+rule set ListeningGangBigAccusedFemale_Initiator
+
+Responder
+
+Conversation_TopicTemplate_7Lines_Responder (7 lines)
+rule set ListeningGangBigAccusedFemale_Responder
+
+Used in
+
+GANG_IN_SCENARIO_EXTERIOR › CHAT_LISTENING_BIG_MOMENT; GANG_IN_SCENARIO_INTERIOR › CHAT_LISTENING_BIG_MOMENT; GANG_PAIRED_PED_WANDERING › CHAT_LISTENING_BIG_MOMENT
+
+TOPIC_GANG_LISTENING_BIG_ACCUSED_MALE topic
+
+Plays if
+
+B is male
+
+Repeat after
+
+global 20000 (20 s); per person 300000 (300 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_TopicTemplate_7Lines_Initiator (7 lines)
+rule set ListeningGangBigAccusedMale_Initiator
+
+Responder
+
+Conversation_TopicTemplate_7Lines_Responder (7 lines)
+rule set ListeningGangBigAccusedMale_Responder
+
+Used in
+
+GANG_IN_SCENARIO_EXTERIOR › CHAT_LISTENING_BIG_MOMENT; GANG_IN_SCENARIO_INTERIOR › CHAT_LISTENING_BIG_MOMENT; GANG_PAIRED_PED_WANDERING › CHAT_LISTENING_BIG_MOMENT
+
+TOPIC_GANG_LISTENING_BIG_FUNNY topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 20000 (20 s); per person 300000 (300 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_TopicTemplate_7Lines_Initiator (7 lines)
+rule set ListeningGangBigFunny_Initiator
+
+Responder
+
+Conversation_TopicTemplate_7Lines_Responder (7 lines)
+rule set ListeningGangBigFunny_Responder
+
+Used in
+
+GANG_IN_SCENARIO_EXTERIOR › CHAT_LISTENING_BIG_MOMENT; GANG_IN_SCENARIO_INTERIOR › CHAT_LISTENING_BIG_MOMENT; GANG_PAIRED_PED_WANDERING › CHAT_LISTENING_BIG_MOMENT
+
+TOPIC_GANG_LISTENING_BIG_OUTRAGE topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 20000 (20 s); per person 300000 (300 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_TopicTemplate_7Lines_Initiator (7 lines)
+rule set ListeningGangBigOutrage_Initiator
+
+Responder
+
+Conversation_TopicTemplate_7Lines_Responder (7 lines)
+rule set ListeningGangBigOutrage_Responder
+
+Used in
+
+GANG_IN_SCENARIO_EXTERIOR › CHAT_LISTENING_BIG_MOMENT; GANG_IN_SCENARIO_INTERIOR › CHAT_LISTENING_BIG_MOMENT; GANG_PAIRED_PED_WANDERING › CHAT_LISTENING_BIG_MOMENT
+
+TOPIC_GROUP_GANG_AMBIENT topic
+
+Plays if
+
+not: A is inside a behaviour area with flag EnableCompoundChats
+
+Repeat after
+
+global 45000 (45 s); per person 300000 (300 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_TopicTemplate_8Lines_Initiator (8 lines)
+rule set Group_Gang_Ambient_Initiator
+
+Responder
+
+Conversation_TopicTemplate_8Lines_Responder (8 lines)
+rule set Group_Gang_Ambient_Responder
+
+Used in
+
+GANG_IN_SCENARIO_EXTERIOR › GROUP_CHATS_GANG; GANG_IN_SCENARIO_INTERIOR › GROUP_CHATS_GANG; GANG_PAIRED_PED_WANDERING › GROUP_CHATS_GANG
+
+TOPIC_GROUP_GANG_COMPOUND topic
+
+Plays if
+
+A is inside a behaviour area with flag EnableCompoundChats
+
+Repeat after
+
+global 45000 (45 s); per person 300000 (300 s)
+
+Priority
+
+10
+
+Initiator
+
+Conversation_TopicTemplate_8Lines_Initiator (8 lines)
+rule set Group_Gang_Compound_Initiator
+
+Responder
+
+Conversation_TopicTemplate_8Lines_Responder (8 lines)
+rule set Group_Gang_Compound_Responder
+
+Used in
+
+GANG_IN_SCENARIO_EXTERIOR › GROUP_CHATS_GANG; GANG_IN_SCENARIO_INTERIOR › GROUP_CHATS_GANG; GANG_PAIRED_PED_WANDERING › GROUP_CHATS_GANG
+
+RIFF_SOLO_GANG_GUARDING topic
+
+Plays if
+
+A's scenario uses dialogue Guarding
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+20
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set RiffGangGuarding
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+GANG_IN_SCENARIO_EXTERIOR › RIFFS; GANG_IN_SCENARIO_INTERIOR › RIFFS
+
+RIFF_DUO_GANG_GUARDING topic
+
+Plays if
+
+all of:
+A's scenario uses dialogue Guarding
+
+B's scenario uses dialogue Guarding
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+20
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set RiffGangGuarding_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set RiffGangGuarding_Responder
+
+Used in
+
+GANG_IN_SCENARIO_EXTERIOR › RIFFS; GANG_IN_SCENARIO_INTERIOR › RIFFS
+
+RIFF_SOLO_GANG_DEPRESS topic
+
+Plays if
+
+named condition IS_RELAXING_SCENARIO
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Adjectives
+
+CA_Depressant
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set RiffGang_Depress_Initiator
+mindset DEPRESSANT_POST_CONV priority 2, lasts 60 s
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+GANG_IN_SCENARIO_EXTERIOR › RIFFS
+
+RIFF_DUO_GANG_DEPRESS topic
+
+Plays if
+
+all of:
+named condition IS_RELAXING_SCENARIO
+
+named condition IS_RELAXING_SCENARIO (checked on B)
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+20
+
+Adjectives
+
+CA_Depressant
+
+Afterwards
+
+mindset DEPRESSANT_POST_CONV priority 2, lasts 60 s
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set RiffGang_Depress_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set RiffGang_Depress_Responder
+
+Used in
+
+GANG_IN_SCENARIO_EXTERIOR › RIFFS
+
+RIFF_SOLO_GANG_STIM topic
+
+Plays if
+
+A's scenario activity is Workout
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Adjectives
+
+CA_Stim
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set RiffGang_Stim_Initiator
+mindset STIMMED_POST_CONV priority 2, lasts 60 s
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+GANG_IN_SCENARIO_EXTERIOR › RIFFS
+
+RIFF_DUO_GANG_STIM topic
+
+Plays if
+
+all of:
+A's scenario activity is Workout
+
+B's scenario activity is Workout
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+20
+
+Adjectives
+
+CA_Stim
+
+Afterwards
+
+mindset STIMMED_POST_CONV priority 2, lasts 60 s
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set RiffGang_Stim_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set RiffGang_Stim_Responder
+
+Used in
+
+GANG_IN_SCENARIO_EXTERIOR › RIFFS
+
+RIFF_SOLO_GANG_WEED topic
+
+Plays if
+
+named condition PED_IS_SMOKING_ANYTHING
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Adjectives
+
+CA_Weed
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set RiffGang_Weed_Initiator
+mindset WEEDHIGH_POST_CONV priority 2, lasts 60 s
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+GANG_IN_SCENARIO_EXTERIOR › RIFFS
+
+RIFF_DUO_GANG_WEED topic
+
+Plays if
+
+all of:
+named condition PED_IS_SMOKING_ANYTHING
+
+named condition PED_IS_SMOKING_ANYTHING (checked on B)
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+20
+
+Adjectives
+
+CA_Weed
+
+Afterwards
+
+mindset WEEDHIGH_POST_CONV priority 2, lasts 60 s
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set RiffGang_Weed_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set RiffGang_Weed_Responder
+
+Used in
+
+GANG_IN_SCENARIO_EXTERIOR › RIFFS
+
+Police and military (5)
+
+Patrol, crime scene and air base riffs.
+
+RIFF_SOLO_PATROL topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+20
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set RiffCop_Patrol_Initiator
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+LAW_CONVOS › RIFFS
+
+RIFF_DUO_PATROL topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+20
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set RiffCop_Patrol_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set RiffCop_Patrol_Responder
+
+Used in
+
+LAW_CONVOS › RIFFS
+
+RIFF_SOLO_CRIMESCENE topic
+
+Plays if
+
+A has the Script flag NIE_Cops set
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+20
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set RiffCop_CrimeScene_Low_Initiator
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+LAW_CONVOS › RIFFS
+
+RIFF_DUO_CRIMESCENE topic
+
+Plays if
+
+all of:
+A has the Script flag NIE_Cops set
+
+B has the Script flag NIE_Cops set
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+20
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set RiffCop_CrimeScene_Low_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set RiffCop_CrimeScene_Low_Responder
+
+Used in
+
+LAW_CONVOS › RIFFS
+
+RIFF_SOLO_MILITARY topic
+
+Condition
+
+the player is in region REGION_MILEZERO_AIRBASE_NAME (type CityTown) (stored as Condition, not ResponseCondition)
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+20
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set RiffCop_Military_Initiator
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+LAW_CONVOS › RIFFS
+
+Story characters (29)
+
+Chats and riffs from the story variations, which need both people to have the profile tag MajorNarrativeCharacters: the motel, Bayside, the penthouse, the Rusty Anchor, Danny, Linda, Jaylah.
+
+TOPIC_LISTENING_MOTELYES topic
+
+Plays if
+
+no condition (empty field)
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+25
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set ListeningChatMotelSetupYes_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set ListeningChatYes_Responder
+
+Used in
+
+IN_SCENARIO_EXTERIOR › SIMPLE_CHATS_STORY
+
+TOPIC_LISTENING_MOTELNO topic
+
+Plays if
+
+no condition (empty field)
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+25
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set ListeningChatMotelSetupNo_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set ListeningChatNo_Responder
+
+Used in
+
+IN_SCENARIO_EXTERIOR › SIMPLE_CHATS_STORY
+
+TOPIC_LISTENING_DANNYYES topic
+
+Plays if
+
+B is the character Danny
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+25
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set ListeningChatDannyYes_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set ListeningChatYes_Responder
+
+Used in
+
+IN_SCENARIO_EXTERIOR › SIMPLE_CHATS_STORY
+
+TOPIC_LISTENING_DANNYNO topic
+
+Plays if
+
+B is the character Danny
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+25
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set ListeningChatDannyNo_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set ListeningChatNo_Responder
+
+Used in
+
+IN_SCENARIO_EXTERIOR › SIMPLE_CHATS_STORY
+
+TOPIC_LISTENING_LINDAYES topic
+
+Plays if
+
+B is the character Linda
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+25
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set ListeningChatLindaYes_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set ListeningChatYes_Responder
+
+Used in
+
+IN_SCENARIO_EXTERIOR › SIMPLE_CHATS_STORY
+
+TOPIC_LISTENING_LINDANO topic
+
+Plays if
+
+B is the character Linda
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+25
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set ListeningChatLindaNo_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set ListeningChatNo_Responder
+
+Used in
+
+IN_SCENARIO_EXTERIOR › SIMPLE_CHATS_STORY
+
+TOPIC_LISTENING_MOTELMEAN topic
+
+Plays if
+
+no condition (empty field)
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+25
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set ListeningChatMotelMean_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set ListeningChatMean_Responder
+
+Used in
+
+IN_SCENARIO_EXTERIOR › SIMPLE_CHATS_STORY
+
+TOPIC_LISTENING_JAYLAHMEAN topic
+
+Plays if
+
+no condition (empty field)
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+25
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set ListeningChatJaylahMean_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set ListeningChatMean_Responder
+
+Used in
+
+IN_SCENARIO_EXTERIOR › SIMPLE_CHATS_STORY
+
+TOPIC_LISTENING_BAYSIDEGOSSIP topic
+
+Plays if
+
+no condition (empty field)
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+25
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set ListeningChatBaysideGossip_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set ListeningChatBaysideGossip_Responder
+
+Used in
+
+IN_SCENARIO_EXTERIOR › SIMPLE_CHATS_STORY
+
+TOPIC_LISTENING_CSRELAXED topic
+
+Plays if
+
+no condition (empty field)
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+25
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set ListeningChatCSRelaxed_Initiator
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set ListeningChatRelaxed_Responder
+
+Used in
+
+IN_SCENARIO_EXTERIOR › SIMPLE_CHATS_STORY
+
+RIFF_SOLO_BAYSIDE_DAY topic
+
+Plays if
+
+any of:
+named condition IS_MORNING
+
+named condition IS_MIDDAY
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+25
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set RiffBaysideDay
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+IN_SCENARIO_EXTERIOR › RIFFS_STORY
+
+RIFF_SOLO_BAYSIDE_NIGHT topic
+
+Plays if
+
+named condition IS_NIGHT
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+25
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set RiffBaysideNight
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+IN_SCENARIO_EXTERIOR › RIFFS_STORY
+
+RIFF_SOLO_PENTHOUSE_BALCONY topic
+
+Plays if
+
+location is Penthouse
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+25
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set RiffPenthouseBalcony
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+IN_SCENARIO_EXTERIOR › RIFFS_STORY
+
+RIFF_SOLO_PENTHOUSE topic
+
+Plays if
+
+location is Penthouse
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+25
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set RiffPenthouseInside
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+IN_SCENARIO_INTERIOR › RIFFS_STORY
+
+RIFF_SOLO_PIANO_BREAK topic
+
+Plays if
+
+no condition (empty field)
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+25
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set RiffPianoBreak
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+IN_SCENARIO_INTERIOR › RIFFS_STORY
+
+RIFF_SOLO_CS_COUPLE topic
+
+Plays if
+
+no condition (empty field)
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+25
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set RiffCSCouple
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+IN_SCENARIO_EXTERIOR › RIFFS_STORY
+
+RIFF_SOLO_MUSIC_PROD topic
+
+Plays if
+
+A is sitting
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+25
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set RiffMusicProd
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+IN_SCENARIO_INTERIOR › RIFFS_STORY
+
+RIFF_SOLO_MUSIC_MUTTER topic
+
+Plays if
+
+A is sitting
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+25
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set RiffMusicMutter
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+IN_SCENARIO_INTERIOR › RIFFS_STORY
+
+TOPIC_GROUP_CHAT_MOTELGOSSIP topic
+
+Plays if
+
+no condition (empty field)
+
+Repeat after
+
+global 45000 (45 s); per person 300000 (300 s)
+
+Priority
+
+25
+
+Initiator
+
+Conversation_TopicTemplate_8Lines_Initiator (8 lines)
+rule set Group_MotelGossip_Initiator
+
+Responder
+
+Conversation_TopicTemplate_8Lines_Responder (8 lines)
+rule set Group_MotelGossip_Responder
+
+Used in
+
+IN_SCENARIO_EXTERIOR › GROUP_CHATS_STORY
+
+TOPIC_GROUP_CHAT_MOTELPROBLEMS topic
+
+Plays if
+
+no condition (empty field)
+
+Repeat after
+
+global 45000 (45 s); per person 300000 (300 s)
+
+Priority
+
+25
+
+Initiator
+
+Conversation_TopicTemplate_8Lines_Initiator (8 lines)
+rule set Group_MotelProblems_Initiator
+
+Responder
+
+Conversation_TopicTemplate_8Lines_Responder (8 lines)
+rule set Group_MotelProblems_Responder
+
+Used in
+
+IN_SCENARIO_EXTERIOR › GROUP_CHATS_STORY
+
+TRANSITION_SILENT transition
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 45000 (45 s); per person 0 (0 s)
+
+Priority
+
+5
+
+Adjectives
+
+CA_Party
+
+SwitchesDirection
+
+false
+
+Initiator
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+PAIRED_PED_WANDERING › SIMPLE_CHATS (transition); IN_SCENARIO_EXTERIOR › SIMPLE_CHATS (transition), SIMPLE_CHATS_STORY (transition), GROUP_CHATS_STORY (transition); IN_SCENARIO_INTERIOR › SIMPLE_CHATS (transition); DANCER_IN_SCENARIO_INTERIOR › SIMPLE_DANCER_CHATS (transition), PATRON_RIFFS (transition); GANG_IN_SCENARIO_EXTERIOR › SIMPLE_CHATS (transition); GANG_IN_SCENARIO_INTERIOR › SIMPLE_CHATS (transition); GANG_PAIRED_PED_WANDERING › SIMPLE_CHATS (transition); LAW_CONVOS › SIMPLE_CHATS (transition); MOBILE_CONVERSATION › MOBILE_LISTENING (transition), MOBILE_AGITATED_FX (transition), MOBILE_FX (transition); PUBLIC_TRANSPORT › SIMPLE_CHATS (transition)
+
+TRANSITION_SILENT_SWITCH transition
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 45000 (45 s); per person 0 (0 s)
+
+Priority
+
+5
+
+SwitchesDirection
+
+true
+
+Initiator
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+PAIRED_PED_WANDERING › SIMPLE_CHATS (transition); IN_SCENARIO_EXTERIOR › SIMPLE_CHATS (transition), SIMPLE_CHATS_STORY (transition), GROUP_CHATS_STORY (transition); IN_SCENARIO_INTERIOR › SIMPLE_CHATS (transition); DANCER_IN_SCENARIO_INTERIOR › SIMPLE_DANCER_CHATS (transition), PATRON_RIFFS (transition); GANG_IN_SCENARIO_EXTERIOR › SIMPLE_CHATS (transition); GANG_IN_SCENARIO_INTERIOR › SIMPLE_CHATS (transition); GANG_PAIRED_PED_WANDERING › SIMPLE_CHATS (transition); LAW_CONVOS › SIMPLE_CHATS (transition); PUBLIC_TRANSPORT › SIMPLE_CHATS (transition)
+
+AGITATED_RESUME_SEGUE topic
+
+Plays if
+
+any of:
+A remembers ReactedWithExtremeDialogue (within the last 60 s)
+
+A remembers DisputeEnded (within the last 15 s)
+
+Repeat after
+
+global 45000 (45 s); per person 0 (0 s)
+
+Priority
+
+10
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Responder (1 line)
+rule set AgitatedSegue
+
+Responder
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set AgitatedSegue
+
+Used in
+
+PAIRED_PED_WANDERING › SIMPLE_CHATS (resume), CHAT_LISTENING_BIG_MOMENT (resume), BLATHER_CHATS (resume), BLATHER_COUPLE_CHATS (resume), GROUP_CHATS_CONTEXTUAL (resume); IN_SCENARIO_EXTERIOR › SIMPLE_CHATS (resume), CHAT_LISTENING_BIG_MOMENT (resume), BLATHER_CHATS (resume), BLATHER_COUPLE_CHATS (resume), GROUP_CHATS_RANDOM (resume), GROUP_CHATS_CONTEXTUAL (resume), SIMPLE_CHATS_STORY (resume), GROUP_CHATS_STORY (resume); IN_SCENARIO_INTERIOR › SIMPLE_CHATS (resume), CHAT_LISTENING_BIG_MOMENT (resume), BLATHER_CHATS (resume), BLATHER_COUPLE_CHATS (resume), GROUP_CHATS_RANDOM (resume), GROUP_CHATS_CONTEXTUAL (resume); DANCER_IN_SCENARIO_INTERIOR › SIMPLE_DANCER_CHATS (resume), PATRON_RIFFS (resume); GANG_IN_SCENARIO_EXTERIOR › SIMPLE_CHATS (resume), CHAT_LISTENING_BIG_MOMENT (resume), GROUP_CHATS_GANG (resume); GANG_IN_SCENARIO_INTERIOR › SIMPLE_CHATS (resume), CHAT_LISTENING_BIG_MOMENT (resume), GROUP_CHATS_GANG (resume); GANG_PAIRED_PED_WANDERING › SIMPLE_CHATS (resume), CHAT_LISTENING_BIG_MOMENT (resume), GROUP_CHATS_GANG (resume); LAW_CONVOS › SIMPLE_CHATS (resume); PEDTYPE_DIALOGUE_CONVERSATIONS › PEDTYPE_ROLE_DIALOGUE (resume); PUBLIC_TRANSPORT › SIMPLE_CHATS (resume), CHAT_LISTENING_BIG_MOMENT (resume), BLATHER_CHATS (resume), BLATHER_COUPLE_CHATS (resume)
+
+GENERIC_RESUME_SEGUE topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 0 (0 s); per person 0 (0 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Responder (1 line)
+rule set GenericSegue
+
+Responder
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set GenericSegue
+
+Used in
+
+PAIRED_PED_WANDERING › SIMPLE_CHATS (resume), CHAT_LISTENING_BIG_MOMENT (resume), BLATHER_CHATS (resume), BLATHER_COUPLE_CHATS (resume), GROUP_CHATS_CONTEXTUAL (resume); IN_SCENARIO_EXTERIOR › SIMPLE_CHATS (resume), CHAT_LISTENING_BIG_MOMENT (resume), BLATHER_CHATS (resume), BLATHER_COUPLE_CHATS (resume), GROUP_CHATS_RANDOM (resume), GROUP_CHATS_CONTEXTUAL (resume), SIMPLE_CHATS_STORY (resume), GROUP_CHATS_STORY (resume); IN_SCENARIO_INTERIOR › SIMPLE_CHATS (resume), CHAT_LISTENING_BIG_MOMENT (resume), BLATHER_CHATS (resume), BLATHER_COUPLE_CHATS (resume), GROUP_CHATS_RANDOM (resume), GROUP_CHATS_CONTEXTUAL (resume); DANCER_IN_SCENARIO_INTERIOR › SIMPLE_DANCER_CHATS (resume), PATRON_RIFFS (resume); GANG_IN_SCENARIO_EXTERIOR › SIMPLE_CHATS (resume), CHAT_LISTENING_BIG_MOMENT (resume), GROUP_CHATS_GANG (resume); GANG_IN_SCENARIO_INTERIOR › SIMPLE_CHATS (resume), CHAT_LISTENING_BIG_MOMENT (resume), GROUP_CHATS_GANG (resume); GANG_PAIRED_PED_WANDERING › SIMPLE_CHATS (resume), CHAT_LISTENING_BIG_MOMENT (resume), GROUP_CHATS_GANG (resume); LAW_CONVOS › SIMPLE_CHATS (resume); PEDTYPE_DIALOGUE_CONVERSATIONS › PEDTYPE_ROLE_DIALOGUE (resume); PUBLIC_TRANSPORT › SIMPLE_CHATS (resume), CHAT_LISTENING_BIG_MOMENT (resume), BLATHER_CHATS (resume), BLATHER_COUPLE_CHATS (resume)
+
+RIFF_SOLO_RUSTY_ANCHOR topic
+
+Plays if
+
+location is RustyAnchor
+
+Repeat after
+
+global 15000 (15 s); per person 300000 (300 s)
+
+Priority
+
+25
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set RiffRustyAnchor
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+IN_SCENARIO_INTERIOR › RIFFS_STORY
+
+RIFF_SOLO_MOTEL_DAY topic
+
+Plays if
+
+not: named condition IS_NIGHT
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+20
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set RiffMotelDay
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+IN_SCENARIO_EXTERIOR › RIFFS_STORY
+
+RIFF_SOLO_MOTEL_NIGHT topic
+
+Plays if
+
+named condition IS_NIGHT
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+20
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set RiffMotelNight
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+IN_SCENARIO_EXTERIOR › RIFFS_STORY
+
+RIFF_SOLO_MOTEL_OFFICE topic
+
+Plays if
+
+location is Office
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+20
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set RiffMotelOffice
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+IN_SCENARIO_EXTERIOR › RIFFS_STORY
+
+RIFF_SOLO_MOTEL_POOL topic
+
+Plays if
+
+location is Pool
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+20
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set RiffMotelPool
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+IN_SCENARIO_EXTERIOR › RIFFS_STORY
+
+Phone calls (12)
+
+One-sided phone conversations, with intro and outro lines.
+
+PHONE_INTERJECT_RESUME_SEGUE response
+
+Plays if
+
+none
+
+Initiator
+
+Conversation_MobileTemplate_1Line_Initiator (1 line)
+rule set PhoneInterjectResumeSegue
+
+Used in
+
+MOBILE_CONVERSATION › MOBILE_AGITATED (resume), MOBILE_LISTENING (resume), MOBILE_AGITATED_FX (resume), MOBILE_FX (resume)
+
+MOBILE_PHONE_AGITATED topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 45000 (45 s); per person 300000 (300 s)
+
+Priority
+
+0
+
+Adjectives
+
+CA_Emotional
+
+Afterwards
+
+mindset AGITATED_POST_CONV priority 2
+
+Initiator
+
+Conversation_Mobile_Template_5_Lines_Plus_PostCallDialogue (5 lines)
+rule set MobilePhoneConvAgitated
+
+Used in
+
+MOBILE_CONVERSATION › MOBILE_AGITATED
+
+MOBILE_PHONE_AGITATED2 topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 45000 (45 s); per person 300000 (300 s)
+
+Priority
+
+0
+
+Adjectives
+
+CA_Emotional
+
+Afterwards
+
+mindset AGITATED_POST_CONV priority 2
+
+Initiator
+
+Conversation_Mobile_Template_5_Lines_Plus_PostCallDialogue (5 lines)
+rule set MobilePhoneConv2Agitated
+
+Used in
+
+MOBILE_CONVERSATION › MOBILE_AGITATED
+
+MOBILE_PHONE_AGITATED_FX_INTRO response
+
+Plays if
+
+none
+
+Initiator
+
+Conversation_MobileTemplate_1Line_Initiator (1 line)
+rule set MobilePhoneConvAgitatedFXIntro
+
+Used in
+
+MOBILE_CONVERSATION › MOBILE_AGITATED_FX (intro)
+
+MOBILE_PHONE_AGITATED_FX_OUTRO response
+
+Plays if
+
+none
+
+Initiator
+
+Conversation_MobileTemplate_1Line_Initiator (1 line)
+rule set MobilePhoneConvAgitatedFXOutro
+
+Used in
+
+MOBILE_CONVERSATION › MOBILE_AGITATED_FX (outro)
+
+MOBILE_PHONE_AGITATED_FX topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 45000 (45 s); per person 300000 (300 s)
+
+Priority
+
+0
+
+Adjectives
+
+CA_Emotional
+
+AllowTransitionRepeat
+
+true
+
+Afterwards
+
+mindset AGITATED_POST_CONV priority 2
+
+Initiator
+
+Conversation_MobileTemplate_5_Lines (5 lines)
+rule set MobilePhoneConvAgitatedFX
+
+Used in
+
+MOBILE_CONVERSATION › MOBILE_AGITATED_FX
+
+MOBILE_PHONE_FX_INTRO response
+
+Plays if
+
+none
+
+Initiator
+
+Conversation_MobileTemplate_1Line_Initiator (1 line)
+rule set MobilePhoneConvFXIntro
+
+Used in
+
+MOBILE_CONVERSATION › MOBILE_FX (intro)
+
+MOBILE_PHONE_FX_OUTRO response
+
+Plays if
+
+none
+
+Initiator
+
+Conversation_MobileTemplate_1Line_Initiator (1 line)
+rule set MobilePhoneConvFXOutro
+
+Used in
+
+MOBILE_CONVERSATION › MOBILE_FX (outro)
+
+MOBILE_PHONE_FX topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 45000 (45 s); per person 300000 (300 s)
+
+Priority
+
+0
+
+AllowTransitionRepeat
+
+true
+
+Initiator
+
+Conversation_MobileTemplate_5_Lines (5 lines)
+rule set MobilePhoneConvFX
+
+Used in
+
+MOBILE_CONVERSATION › MOBILE_FX
+
+MOBILE_PHONE_LISTENING_INTRO response
+
+Plays if
+
+none
+
+Initiator
+
+Conversation_MobileTemplate_1Line_Initiator (1 line)
+rule set MobilePhoneConvListeningIntro
+
+Used in
+
+MOBILE_CONVERSATION › MOBILE_LISTENING (intro)
+
+MOBILE_PHONE_LISTENING_OUTRO response
+
+Plays if
+
+none
+
+Initiator
+
+Conversation_MobileTemplate_1Line_Initiator (1 line)
+rule set MobilePhoneConvListeningOutro
+
+Used in
+
+MOBILE_CONVERSATION › MOBILE_LISTENING (outro)
+
+MOBILE_PHONE_LISTENING topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 45000 (45 s); per person 300000 (300 s)
+
+Priority
+
+0
+
+AllowTransitionRepeat
+
+true
+
+Initiator
+
+Conversation_MobileTemplate_5_Lines (5 lines)
+rule set MobilePhoneConvListening
+
+Used in
+
+MOBILE_CONVERSATION › MOBILE_LISTENING
+
+Phone mutters (12)
+
+Reactions while scrolling a phone: bored, amused, disgusted, impressed...
+
+PHONE_MUTTER_AMUSED topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_MobileTemplate_1Line_Initiator (1 line)
+rule set PhoneMutterAmused
+
+Used in
+
+MOBILE_BROWSE_PHONE_KEEP_OUT › MOBILE_MUTTER_KEEP_OUT; MOBILE_BROWSE_PHONE › MOBILE_MUTTER
+
+PHONE_MUTTER_BORED topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_MobileTemplate_1Line_Initiator (1 line)
+rule set PhoneMutterBored
+
+Used in
+
+MOBILE_BROWSE_PHONE_KEEP_OUT › MOBILE_MUTTER_KEEP_OUT; MOBILE_BROWSE_PHONE › MOBILE_MUTTER
+
+PHONE_MUTTER_DISGUSTED topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_MobileTemplate_1Line_Initiator (1 line)
+rule set PhoneMutterDisgusted
+
+Used in
+
+MOBILE_BROWSE_PHONE_KEEP_OUT › MOBILE_MUTTER_KEEP_OUT; MOBILE_BROWSE_PHONE › MOBILE_MUTTER
+
+PHONE_MUTTER_WORRIED topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_MobileTemplate_1Line_Initiator (1 line)
+rule set PhoneMutterWorried
+
+Used in
+
+MOBILE_BROWSE_PHONE_KEEP_OUT › MOBILE_MUTTER_KEEP_OUT; MOBILE_BROWSE_PHONE › MOBILE_MUTTER
+
+PHONE_MUTTER_MOCK topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_MobileTemplate_1Line_Initiator (1 line)
+rule set PhoneMutterMock
+
+Used in
+
+MOBILE_BROWSE_PHONE_KEEP_OUT › MOBILE_MUTTER_KEEP_OUT; MOBILE_BROWSE_PHONE › MOBILE_MUTTER
+
+PHONE_MUTTER_SYMPATHIZE topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_MobileTemplate_1Line_Initiator (1 line)
+rule set PhoneMutterSympathize
+
+Used in
+
+MOBILE_BROWSE_PHONE_KEEP_OUT › MOBILE_MUTTER_KEEP_OUT; MOBILE_BROWSE_PHONE › MOBILE_MUTTER
+
+PHONE_MUTTER_CHORTLE topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_MobileTemplate_1Line_Initiator (1 line)
+rule set PhoneMutterChortle
+
+Used in
+
+MOBILE_BROWSE_PHONE_KEEP_OUT › MOBILE_MUTTER_KEEP_OUT; MOBILE_BROWSE_PHONE › MOBILE_MUTTER
+
+PHONE_MUTTER_INTERESTED topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_MobileTemplate_1Line_Initiator (1 line)
+rule set PhoneMutterInterested
+
+Used in
+
+MOBILE_BROWSE_PHONE_KEEP_OUT › MOBILE_MUTTER_KEEP_OUT; MOBILE_BROWSE_PHONE › MOBILE_MUTTER
+
+PHONE_MUTTER_EXCITED topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_MobileTemplate_1Line_Initiator (1 line)
+rule set PhoneMutterExcited
+
+Used in
+
+MOBILE_BROWSE_PHONE_KEEP_OUT › MOBILE_MUTTER_KEEP_OUT; MOBILE_BROWSE_PHONE › MOBILE_MUTTER
+
+PHONE_MUTTER_DISAPPOINTED topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_MobileTemplate_1Line_Initiator (1 line)
+rule set PhoneMutterDisappointed
+
+Used in
+
+MOBILE_BROWSE_PHONE_KEEP_OUT › MOBILE_MUTTER_KEEP_OUT; MOBILE_BROWSE_PHONE › MOBILE_MUTTER
+
+PHONE_MUTTER_IMPRESSED topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_MobileTemplate_1Line_Initiator (1 line)
+rule set PhoneMutterImpressed
+
+Used in
+
+MOBILE_BROWSE_PHONE_KEEP_OUT › MOBILE_MUTTER_KEEP_OUT; MOBILE_BROWSE_PHONE › MOBILE_MUTTER
+
+PHONE_MUTTER_NOT_IMPRESSED topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+5
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set PhoneMutterNotImpressed
+
+Used in
+
+MOBILE_BROWSE_PHONE_KEEP_OUT › MOBILE_MUTTER_KEEP_OUT; MOBILE_BROWSE_PHONE › MOBILE_MUTTER
+
+Buddy car banter (12)
+
+Three-line chats in the car, picked by situation (leisure, crime, blackmail, destructive) and by the relationship tone (pragmatic, romantic, chaotic, cool).
+
+VEHICLE_BANTER_LEISURE_PRAGMATIC_CONVO topic
+
+Plays if
+
+none
+
+Adjectives
+
+CA_InVehicle CA_Leisure CA_RelPragnatic
+
+Initiator
+
+Conversation_TopicTemplate_3Lines_Initiator (3 lines)
+rule set VehicleBanterLeisurePragmatic
+
+Responder
+
+Conversation_TopicTemplate_3Lines_Responder (3 lines)
+rule set VehicleBanterLeisurePragmatic
+
+Used in
+
+BUDDY_VEHICLE_CONVERSATIONS › BUDDY_VEHICLE_CONVO_LEISURE
+
+VEHICLE_BANTER_LEISURE_ROMANTIC_CONVO topic
+
+Plays if
+
+none
+
+Adjectives
+
+CA_InVehicle CA_Leisure CA_RelRomantic
+
+Initiator
+
+Conversation_TopicTemplate_3Lines_Initiator (3 lines)
+rule set VehicleBanterLeisureRomantic
+
+Responder
+
+Conversation_TopicTemplate_3Lines_Responder (3 lines)
+rule set VehicleBanterLeisureRomantic
+
+Used in
+
+BUDDY_VEHICLE_CONVERSATIONS › BUDDY_VEHICLE_CONVO_LEISURE
+
+VEHICLE_BANTER_LEISURE_CHAOTIC_CONVO topic
+
+Plays if
+
+none
+
+Adjectives
+
+CA_InVehicle CA_Leisure CA_Chaotic
+
+Initiator
+
+Conversation_TopicTemplate_3Lines_Initiator (3 lines)
+rule set VehicleBanterLeisureChaotic
+
+Responder
+
+Conversation_TopicTemplate_3Lines_Responder (3 lines)
+rule set VehicleBanterLeisureChaotic
+
+Used in
+
+BUDDY_VEHICLE_CONVERSATIONS › BUDDY_VEHICLE_CONVO_LEISURE
+
+VEHICLE_BANTER_LEISURE_COOL_CONVO topic
+
+Plays if
+
+none
+
+Adjectives
+
+CA_InVehicle CA_Leisure CA_Cool
+
+Initiator
+
+Conversation_TopicTemplate_3Lines_Initiator (3 lines)
+rule set VehicleBanterLeisureCool
+
+Responder
+
+Conversation_TopicTemplate_3Lines_Responder (3 lines)
+rule set VehicleBanterLeisureCool
+
+Used in
+
+BUDDY_VEHICLE_CONVERSATIONS › BUDDY_VEHICLE_CONVO_LEISURE
+
+VEHICLE_BANTER_CRIME_PRAGMATIC_CONVO topic
+
+Plays if
+
+none
+
+Adjectives
+
+CA_InVehicle CA_Criminal CA_RelPragnatic
+
+Initiator
+
+Conversation_TopicTemplate_3Lines_Initiator (3 lines)
+rule set VehicleBanterCrimePragmatic
+
+Responder
+
+Conversation_TopicTemplate_3Lines_Responder (3 lines)
+rule set VehicleBanterCrimePragmatic
+
+Used in
+
+BUDDY_VEHICLE_CONVERSATIONS › BUDDY_VEHICLE_CONVO_CRIME
+
+VEHICLE_BANTER_CRIME_ROMANTIC_CONVO topic
+
+Plays if
+
+none
+
+Adjectives
+
+CA_InVehicle CA_Criminal CA_RelRomantic
+
+Initiator
+
+Conversation_TopicTemplate_3Lines_Initiator (3 lines)
+rule set VehicleBanterCrimeRomantic
+
+Responder
+
+Conversation_TopicTemplate_3Lines_Responder (3 lines)
+rule set VehicleBanterCrimeRomantic
+
+Used in
+
+BUDDY_VEHICLE_CONVERSATIONS › BUDDY_VEHICLE_CONVO_CRIME
+
+VEHICLE_BANTER_CRIME_CHAOTIC_CONVO topic
+
+Plays if
+
+none
+
+Adjectives
+
+CA_InVehicle CA_Criminal CA_Chaotic
+
+Initiator
+
+Conversation_TopicTemplate_3Lines_Initiator (3 lines)
+rule set VehicleBanterCrimeChaotic
+
+Responder
+
+Conversation_TopicTemplate_3Lines_Responder (3 lines)
+rule set VehicleBanterCrimeChaotic
+
+Used in
+
+BUDDY_VEHICLE_CONVERSATIONS › BUDDY_VEHICLE_CONVO_CRIME
+
+VEHICLE_BANTER_CRIME_COOL_CONVO topic
+
+Plays if
+
+none
+
+Adjectives
+
+CA_InVehicle CA_Criminal CA_Cool
+
+Initiator
+
+Conversation_TopicTemplate_3Lines_Initiator (3 lines)
+rule set VehicleBanterCrimeCool
+
+Responder
+
+Conversation_TopicTemplate_3Lines_Responder (3 lines)
+rule set VehicleBanterCrimeCool
+
+Used in
+
+BUDDY_VEHICLE_CONVERSATIONS › BUDDY_VEHICLE_CONVO_CRIME
+
+VEHICLE_BANTER_FLOW_PRAGMATIC_CONVO topic
+
+Plays if
+
+none
+
+Adjectives
+
+CA_InVehicle CA_Blackmail CA_RelPragnatic
+
+Initiator
+
+Conversation_TopicTemplate_3Lines_Initiator (3 lines)
+rule set VehicleBanterFlowPragmatic
+
+Responder
+
+Conversation_TopicTemplate_3Lines_Responder (3 lines)
+rule set VehicleBanterFlowPragmatic
+
+Used in
+
+BUDDY_VEHICLE_CONVERSATIONS › BUDDY_VEHICLE_CONVO_BLACKMAIL
+
+VEHICLE_BANTER_FLOW_ROMANTIC_CONVO topic
+
+Plays if
+
+none
+
+Adjectives
+
+CA_InVehicle CA_Blackmail CA_RelRomantic
+
+Initiator
+
+Conversation_TopicTemplate_3Lines_Initiator (3 lines)
+rule set VehicleBanterFlowRomantic
+
+Responder
+
+Conversation_TopicTemplate_3Lines_Responder (3 lines)
+rule set VehicleBanterFlowRomantic
+
+Used in
+
+BUDDY_VEHICLE_CONVERSATIONS › BUDDY_VEHICLE_CONVO_BLACKMAIL
+
+VEHICLE_BANTER_FLOW_CHAOTIC_CONVO topic
+
+Plays if
+
+none
+
+Adjectives
+
+CA_InVehicle CA_Destructive CA_Chaotic
+
+Initiator
+
+Conversation_TopicTemplate_3Lines_Initiator (3 lines)
+rule set VehicleBanterFlowChaotic
+
+Responder
+
+Conversation_TopicTemplate_3Lines_Responder (3 lines)
+rule set VehicleBanterFlowChaotic
+
+Used in
+
+BUDDY_VEHICLE_CONVERSATIONS › BUDDY_VEHICLE_CONVO_DESTRUCTIVE
+
+VEHICLE_BANTER_FLOW_COOL_CONVO topic
+
+Plays if
+
+none
+
+Adjectives
+
+CA_InVehicle CA_Destructive CA_Cool
+
+Initiator
+
+Conversation_TopicTemplate_3Lines_Initiator (3 lines)
+rule set VehicleBanterFlowCool
+
+Responder
+
+Conversation_TopicTemplate_3Lines_Responder (3 lines)
+rule set VehicleBanterFlowCool
+
+Used in
+
+BUDDY_VEHICLE_CONVERSATIONS › BUDDY_VEHICLE_CONVO_DESTRUCTIVE
+
+Dog walkers (3)
+
+Talking to the dog while walking or jogging.
+
+CHAT_DOGWALKER_WALK_WITH_DOG topic
+
+Plays if
+
+A moves at speed Walk
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set ChatDogwalkerWalk
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+DOGWALKER_WANDERING › CHAT_TO_DOG
+
+CHAT_DOGWALKER_JOG_WITH_DOG topic
+
+Plays if
+
+A moves at speed Run
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set ChatDogwalkerJog
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+DOGWALKER_WANDERING › CHAT_TO_DOG
+
+DOGWALKER_WALK_YELL_AT_DOG topic
+
+Plays if
+
+A moves at speed Walk
+
+Repeat after
+
+global 20000 (20 s); per person 120000 (120 s)
+
+Priority
+
+15
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set DogwalkerWalkYell
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+DOGWALKER_WANDERING › CHAT_TO_DOG
+
+Leaving a scenario (3)
+
+A parting line: generic, "let's head out", or because of bad weather.
+
+GENERIC_EXIT_SCENARIO topic
+
+Plays if
+
+all of:
+not: A and B are in the same group (GROUP_FLAG_Ped)
+
+not: named condition PED_IS_IN_BAD_WEATHER
+
+Repeat after
+
+global 5000 (5 s); per person 120000 (120 s)
+
+Priority
+
+0
+
+Initiator
+
+Conversation_TopicTemplate_4Lines_Initiator (4 lines)
+rule set GenericTailOffOutro
+
+Responder
+
+Conversation_TopicTemplate_4Lines_Responder (4 lines)
+rule set GenericTailOffOutro
+
+Used in
+
+SCENARIO_EXIT › STATIC_CHAT_EXIT
+
+LETS_HEAD_OUT_EXIT_SCENARIO topic
+
+Plays if
+
+all of:
+A and B are in the same group (GROUP_FLAG_Ped)
+
+not: named condition PED_IS_IN_BAD_WEATHER
+
+Repeat after
+
+global 5000 (5 s); per person 120000 (120 s)
+
+Priority
+
+0
+
+Initiator
+
+Conversation_TopicTemplate_3Lines_Initiator (3 lines)
+rule set LetsHeadOutOutro
+
+Responder
+
+Conversation_TopicTemplate_3Lines_Responder (3 lines)
+rule set LetsHeadOutOutro
+
+Used in
+
+SCENARIO_EXIT › STATIC_CHAT_EXIT
+
+BAD_WEATHER_EXIT_SCENARIO topic
+
+Plays if
+
+named condition PED_IS_IN_BAD_WEATHER
+
+Repeat after
+
+global 5000 (5 s); per person 120000 (120 s)
+
+Priority
+
+3
+
+Initiator
+
+Conversation_TopicTemplate_2Lines_Initiator (2 lines)
+rule set BadWeatherExitScenario
+
+Responder
+
+Conversation_TopicTemplate_2Lines_Responder (2 lines)
+rule set BadWeatherExitScenario
+
+Used in
+
+SCENARIO_EXIT › STATIC_CHAT_EXIT
+
+After a dispute with the player (3)
+
+Warning someone else about the player, by the player's gender.
+
+POST_DISPUTE_WARN_NEUTRAL topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 20000 (20 s); per person 300000 (300 s)
+
+Priority
+
+30
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set WarnAboutPlayerNeutral
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+PASSING_BY_WANDERING › POST_DISPUTE
+
+POST_DISPUTE_WARN_MALE topic
+
+Plays if
+
+the last player who annoyed them was male
+
+Repeat after
+
+global 20000 (20 s); per person 300000 (300 s)
+
+Priority
+
+30
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set WarnAboutPlayerMale
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+PASSING_BY_WANDERING › POST_DISPUTE
+
+POST_DISPUTE_WARN_FEMALE topic
+
+Plays if
+
+the last player who annoyed them was female
+
+Repeat after
+
+global 20000 (20 s); per person 300000 (300 s)
+
+Priority
+
+30
+
+Initiator
+
+Conversation_TopicTemplate_1Line_Initiator (1 line)
+rule set WarnAboutPlayerFemale
+
+Responder
+
+Conversation_TopicTemplate_0Line (0 lines)
+
+Used in
+
+PASSING_BY_WANDERING › POST_DISPUTE
+
+Segues, transitions and interjections (2)
+
+Bridging lines to pick a conversation back up after an interruption, and silent switches between topics.
+
+TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT topic
+
+Plays if
+
+all of:
+any of:
+A and the player are at least 5 m apart
+
+all of:
+the player is moving away from A
+
+A and the player are at least 3 m apart
+
+any of:
+B remembers DefusedByPlayer about the player (within the last 40 s, at least 0.1 s ago)
+
+B remembers GreetedByPlayer about the player (within the last 40 s, at least 0.1 s ago)
+
+B remembers InteractionEnded about the player (within the last 40 s, at least 0.2 s ago)
+
+B remembers SpokenToByPlayer about the player (within the last 40 s, at least 0.2 s ago)
+
+not: any of:
+B remembers DisputeEscalated about the player (within the last 40 s, at least 0.2 s ago)
+
+B remembers ReactedWithExtremeDialogue (within the last 40 s, at least 0.2 s ago)
+
+Repeat after
+
+global 10000 (10 s); per person 30000 (30 s)
+
+Priority
+
+35
+
+Initiator
+
+Conversation_TopicTemplate_3Lines_Wait_Initiator (3 lines)
+rule set GroupInteractionEndedTeaseResumeInterject_Initiator
+
+Responder
+
+Conversation_TopicTemplate_3Lines_Responder (3 lines)
+rule set GroupInteractionEndedTease_Responder
+
+Used in
+
+PAIRED_PED_WANDERING › SIMPLE_CHATS (resume), CHAT_LISTENING_BIG_MOMENT (resume), BLATHER_CHATS (resume), BLATHER_COUPLE_CHATS (resume), GROUP_CHATS_CONTEXTUAL (resume); IN_SCENARIO_EXTERIOR › SIMPLE_CHATS (resume), CHAT_LISTENING_BIG_MOMENT (resume), BLATHER_CHATS (resume), BLATHER_COUPLE_CHATS (resume), GROUP_CHATS_RANDOM (resume), GROUP_CHATS_CONTEXTUAL (resume); IN_SCENARIO_INTERIOR › BLATHER_COUPLE_CHATS (resume); GANG_IN_SCENARIO_EXTERIOR › CHAT_LISTENING_BIG_MOMENT (resume), GROUP_CHATS_GANG (resume); GANG_IN_SCENARIO_INTERIOR › CHAT_LISTENING_BIG_MOMENT (resume), GROUP_CHATS_GANG (resume); GANG_PAIRED_PED_WANDERING › SIMPLE_CHATS (resume), CHAT_LISTENING_BIG_MOMENT (resume), GROUP_CHATS_GANG (resume); PUBLIC_TRANSPORT › SIMPLE_CHATS (resume), CHAT_LISTENING_BIG_MOMENT (resume), BLATHER_CHATS (resume), BLATHER_COUPLE_CHATS (resume)
+
+TEASE_COMMENT_GROUP_CONVERSATION_RESUMING_INTERJECT_SWITCH topic
+
+Plays if
+
+all of:
+any of:
+A and the player are at least 5 m apart
+
+all of:
+the player is moving away from A
+
+A and the player are at least 3 m apart
+
+any of:
+A remembers DefusedByPlayer about the player (within the last 40 s, at least 0.1 s ago)
+
+A remembers GreetedByPlayer about the player (within the last 40 s, at least 0.1 s ago)
+
+A remembers InteractionEnded about the player (within the last 40 s, at least 0.2 s ago)
+
+A remembers SpokenToByPlayer about the player (within the last 40 s, at least 0.2 s ago)
+
+not: any of:
+A remembers DisputeEscalated about the player (within the last 40 s, at least 0.2 s ago)
+
+A remembers ReactedWithExtremeDialogue (within the last 40 s, at least 0.2 s ago)
+
+Repeat after
+
+global 10000 (10 s); per person 30000 (30 s)
+
+Priority
+
+35
+
+Initiator
+
+Conversation_TopicTemplate_3Lines_Responder (3 lines)
+rule set GroupInteractionEndedTease_Responder
+
+Responder
+
+Conversation_TopicTemplate_3Lines_Wait_Initiator (3 lines)
+rule set GroupInteractionEndedTeaseResumeInterject_Initiator
+
+Used in
+
+PAIRED_PED_WANDERING › SIMPLE_CHATS (resume), CHAT_LISTENING_BIG_MOMENT (resume), BLATHER_CHATS (resume), BLATHER_COUPLE_CHATS (resume), GROUP_CHATS_CONTEXTUAL (resume); IN_SCENARIO_EXTERIOR › SIMPLE_CHATS (resume), CHAT_LISTENING_BIG_MOMENT (resume), BLATHER_CHATS (resume), BLATHER_COUPLE_CHATS (resume), GROUP_CHATS_RANDOM (resume), GROUP_CHATS_CONTEXTUAL (resume); IN_SCENARIO_INTERIOR › BLATHER_COUPLE_CHATS (resume); GANG_IN_SCENARIO_EXTERIOR › CHAT_LISTENING_BIG_MOMENT (resume), GROUP_CHATS_GANG (resume); GANG_IN_SCENARIO_INTERIOR › CHAT_LISTENING_BIG_MOMENT (resume), GROUP_CHATS_GANG (resume); GANG_PAIRED_PED_WANDERING › SIMPLE_CHATS (resume), CHAT_LISTENING_BIG_MOMENT (resume), GROUP_CHATS_GANG (resume); PUBLIC_TRANSPORT › SIMPLE_CHATS (resume), CHAT_LISTENING_BIG_MOMENT (resume), BLATHER_CHATS (resume), BLATHER_COUPLE_CHATS (resume)
+
+Ped type dialogue (1)
+
+Two people in the same communication area using their own type's lines.
+
+PEDTYPE_DIALOGUE_TOPIC topic
+
+Plays if
+
+no condition
+
+Repeat after
+
+global 20000 (20 s); per person 300000 (300 s)
+
+Priority
+
+0
+
+Initiator
+
+Convo_PedtypeDialogue_Initiator
+
+Responder
+
+Convo_PedtypeDialogue_Responder
+
+Used in
+
+PEDTYPE_DIALOGUE_CONVERSATIONS › PEDTYPE_ROLE_DIALOGUE
+
+Reading the conditions
+
+The conditions are trees of game condition types (CAIConditionAnd, CAIConditionIsInInterior, AICondition__Ped__HasProfileTag and so on). We write each type out in words and keep its values (tags, locations, flags) as the game names them. The wording, and these conventions, are ours:
+
+A, B
+
+The two people in the conversation: A is PrimaryEntity (the one who starts), B is SecondaryEntity. When a condition names no person it applies to A.
+
+the player
+
+TertiaryEntity. The file confirms this where it writes PlayerPed.
+
+named condition
+
+A condition defined in another file by name (for example PED_CAN_TRIGGER_CONVERSATIONS or IS_PED_COUPLE). We have not found those definitions, so only the names are shown.
+
+rule set
+
+The SpeechRuleSet that picks the actual voice lines. The rules are in other files we have not extracted.
+
+times
+
+Repeat times are stored as plain numbers. We read them as milliseconds (other fields here are named …MS) and also show them in seconds.
+
+distances
+
+Read as metres (our assumption; the file gives no unit).
+
+flags
+
+Hover a flag for our reading of its name: CBF_UsesRandomStage starts at a random point; CBF_DoNotSuspend is not paused; CBF_AudibleOnly only plays when in earshot; CBF_Monologue one speaker; CBF_UsesMobilePhone on the phone; CBF_BrowsePhone looking at the phone; CBF_KeepPhoneOutAtEnd phone stays out at the end; CBF_AllowsPlayer the player can take part; CBF_HasAnimalConverser one side is an animal; CBF_ExitScenario when leaving a scenario.
+
+Source
+
+Speech event names and switches, conversation contexts, variations, topics, responses, conditions, distances, chances, priorities, repeat times, templates, rule sets and mindsets come from the speech event list (naSpeechEventTypeBatchRequestParams), the conversation list (CConversationList) and the conversation dictionary (CConversationDictionary) in the game files of GTA VI (version 1.0.2.1, Xbox Series). The two conversation files were stored across several data chunks and joined back together by us; the joins are clean. The theme groups, the plain-English descriptions, the wording of the conditions, the units and the line counts are ours. Subtitled dialogue is on Dialogue.
+
+Spotted a mistake? Tell us on Discord.
+

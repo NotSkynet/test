@@ -1,0 +1,159 @@
+PAGE: GTA VI radio stations
+Source: https://six.mics.dev/radio/stations
+========================================================================
+GTA VI · Radio
+
+GTA VI radio stations
+
+21 radio stations plus club sets and a mixtape, 832 songs in all, with their hosts and full tracklists from Rockstar's credits.
+
+Open the Radio page Every song A-Z
+
+Stations
+
+Afrobank FM
+
+31 songs
+
+Burna Boy, Jay Donaldson
+
+Back Country Radio
+
+24 songs
+
+Morgan Wallen, Lana Del Rey, Jeremy Dufrene
+
+Circoloco Records Radio
+
+27 songs
+
+Seth Troxler, Antonio Carbonaro
+
+Cocoteo FM
+
+30 songs
+
+Bad Bunny, RaiNao
+
+Dirty South Classics
+
+39 songs
+
+Trina, Trick Daddy, Gucci Mane
+
+Emotion 98.3
+
+35 songs
+
+Doug Stanhope
+
+Flash FM
+
+80 songs
+
+Robyn, Alex Consani
+
+Gloriana Blues Radio
+
+23 songs
+
+Buddy Guy, Keith Richards
+
+Honey FM
+
+52 songs
+
+Chilli, T-Boz
+
+Kaleidoscope FM
+
+18 songs
+
+Jeremy Irons
+
+Leonida Jazz Radio
+
+36 songs
+
+Randy Brecker, Stanley Clarke, Yussef Dayes
+
+Radio La Ola
+
+25 songs
+
+Emilio Estefan, Gloria Estefan
+
+Radio On-U
+
+16 songs
+
+Adrian Sherwood
+
+Stockyard FM
+
+37 songs
+
+The Dare, PinkPantheress
+
+Symphony FM
+
+16 songs
+
+Yuja Wang
+
+The Chamber 106.6
+
+22 songs
+
+Kerry King, Tom Araya, Brian Posehn
+
+The Vault Radio
+
+23 songs
+
+DJ Pretzel
+
+V-Rock
+
+70 songs
+
+Lindsey Buckingham, Michael McDonald
+
+Vice City FM
+
+71 songs
+
+"Weird Al" Yankovic, Brigitte Nielsen
+
+Vice City Rap Radio
+
+25 songs
+
+JT, DJ Stevie J, Charlamagne tha God, Ivy Rivera
+
+Worldwide FM
+
+41 songs
+
+Gilles Peterson
+
+Bodega the DJ
+
+45 songs · club set
+
+DJ Stevie J
+
+24 songs · club set
+
+The Sniper of La Perle
+
+22 songs · mixtape
+
+Kodak Black (hosted by), Michaël Brun (presented by)
+
+Source
+
+Songs, artists and hosts: the soundtrack list on Rockstar's GTA VI credits page, in the order it gives. Lengths are from the game files (version 1.0.2.1, Xbox Series), shown where we found the song among the game's radio tracks, mostly by an exact match of the hash of its internal name.
+
+Spotted a mistake? Tell us on Discord.
+

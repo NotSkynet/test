@@ -1,0 +1,65 @@
+PAGE: Animations
+Source: https://six.mics.dev/animations
+========================================================================
+GTA VI · Built from the game files
+
+Animations
+
+Every animation dictionary in GTA VI: 60,778 names, holding 310,878 animation clips. Each name describes what the animations do, part by part, separated by @: ambient@scenarios@lean@railing@… is someone leaning on a railing, gameplay@vehicles@boat@in_seat@fishing@… is fishing from a boat. Search by any word, pick a category, or click a part of a name to open everything under it. 47,753 of them can be played in 3D on Lucia, Jason or a simple mannequin, all on the game's own skeleton.
+
+All categoriesambient@scenarios (15,973)gameplay@vehicles (12,666)gameplay@locomotion (8,273)gameplay@ai_combat (3,208)gameplay@combat (3,135)gameplay@interaction_prop (2,716)gameplay@creatures (2,690)ambient@ai_react (2,431)gameplay@interaction_ped (1,769)ambient@iteminteraction (1,593)gameplay@traversal (1,207)gameplay@sports (703)gameplay@melee (592)scripted@non_interactive_events (581)gameplay@cover (446)mega_gameplay@combat (358)gameplay@gestures (349)gameplay@grapple (339)gameplay@behaviors (311)gameplay@ai_getup (219)gameplay@inventory (205)scripted@businesses (116)gameplay@interaction_doors (108)face@face_human (106)face@face_creatures (76)scripted@general_approaches (52)recordings@scripted (38)gameplay_creatures@land (32)mega_male_generic@normal (32)gameplay@flinch (27)mega_female_type@body_type (27)mega_male_type@body_type (27)scripted@cameras (27)recordings@script (25)standard_poses@creatures (23)gameplay_creatures@air (22)gameplay@grab (20)mega_male_generic@combat (20)Playable in 3D60,778 dictionaries
+
+Loading the list…
+
+Drag to turn, scroll or pinch to zoom
+
+0.0 s
+
+Sign in to keep watching
+
+That was a short preview. The 3D player is for signed-in members: sign in with Discord (free) to play every animation as long as you like, turn it around and use its controls.
+
+How to read the names
+
+ambient@scenarios (15,973): what people do on their own around the world: sitting, leaning, smoking, drinking, dancing, sunbathing, working out. Variants for male and female, body sizes, entries, idles and exits.
+
+gameplay@vehicles (12,666): getting in and out, driving, steering, crashes and reactions, per vehicle type and seat.
+
+gameplay@locomotion (8,273): walking, running, stumbling and moods.
+
+gameplay@combat, ai_combat, melee, cover: shooting, reloading, recoil, fist fights and cover.
+
+gameplay@creatures and ambient@scenarios@creatures: the animals.
+
+ambient@ai_react: how people react to what happens around them.
+
+scripted@…: animations made for missions, businesses and events.
+
+The clip count is how many animation clips the dictionary holds. Top-level groups: gameplay (38,994), ambient (20,000), scripted (782), mega_gameplay (361), face (182), mega_male_generic (68), gameplay_creatures (65), recordings (63), mega_male_type (53), mega_female_type (51), interaction_ped (26), standard_poses (26).
+
+The dictionary names and clip counts are the game's own. The categories are just the first two parts of the names, and the descriptions on this page are ours. A few names appear in more than one dictionary file; they are listed once.
+
+How the 3D player works
+
+From the game files: the skeleton (the bone names, which bone hangs on which, and their rest positions) comes from the shared human skeleton in the game's character files, and the movement of each bone over time is read from the clip itself. Bones are matched by the code the game stores for each bone name.
+
+Lucia and Jason: their head, hands, feet and one of their outfits from the game (the same pieces as Customization), with the game's own skin weights: how much each bone pulls each point of the model, read from the model files. Lucia uses the female skeleton and Jason the male one; a clip made for the other body still plays, slightly off. Choosing the character for a clip from the words male / female in its name is ours.
+
+Not in the models: hair (the game draws hair with a separate system we have not decoded, so they wear caps), cloth physics (clothes that the game moves with their own bones follow the nearest body bones instead, our rule) and facial movement.
+
+Ours: the mannequin (sticks and balls, with a simple head), the floor, the lighting and the camera.
+
+Preview images: the picture of each playable dictionary is one frame of its idle clip (or its first clip), rendered by us with this player on Lucia or Jason. Dictionaries the player cannot show have no picture.
+
+Simplified by us: the movement is sampled 15 times per second and frames that can be rebuilt by blending their neighbours are left out, so very small twitches can be smoothed. Fingers, arms, legs, spine, neck and head move; face, clothing and helper bones do not. Walks and runs play on the spot: the game moves the whole character separately.
+
+Not shown: props (cigarettes, phones, glasses), chairs and vehicles, other people in two-person animations, and facial expressions. Animations made for animals are not playable: animals have their own skeletons, and we only have the human one. Clips that move no body bones (camera, facial or prop clips) are left out.
+
+The player is for signed-in members; without signing in you see a short preview.
+
+Source
+
+The clip dictionaries in anim.rpf and the human skeleton in packs.rpf of GTA VI (version 1.0.2.1, Xbox Series), read with open-source tools (Leonida's animation reader, run as a tool). The bone movement and the skin weights are the game's, sampled and repacked by us; the mannequin and the player are ours. Lucia and Jason come from the character files in packs.rpf, read with our own tools on top of RageForge.
+
+Spotted a mistake? Tell us on Discord.
+

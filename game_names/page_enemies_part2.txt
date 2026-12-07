@@ -1,0 +1,8744 @@
+PAGE: Enemies & NPC combat
+Source: https://six.mics.dev/enemies
+(part 2, continued)
+========================================================================
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0.01
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.3
+
+Disarmed when shot: chance
+
+0.3
+
+Cover confidence
+
+Default
+
+Combat intent
+
+StandardPedAggressive
+
+Melee style
+
+ST3_Enemy_Heavy
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Stops a fist fight when the target runs off QuitWhenTargetFleesInteractionFight
+
+Enable shoot one handed gun out of hand EnableShootOneHandedGunOutOfHand
+
+Disable moving through doorway speed adjustment DisableMovingThroughDoorwaySpeedAdjustment
+
+All 29 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 40
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0.01
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.3
+
+CrouchChance | 0.1
+
+DisarmWhenShotChance | 0.3
+
+EscalateToMeleeWeaponWhenLosingFightChance | 0.75
+
+EscalateToNonBladeMeleeWeaponAgainstUnarmedTargetChance | 0.5
+
+EscalateToWeaponTargetDownedAllyChance | 0.2
+
+HeliSpeedModifier | 1
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 3.5
+
+StumbleOnShotAtChance | 0.5
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 0.8
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+ST3_ENEMY_LIGHT
+
+Story & bosses
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×1
+
+Accuracy profile
+
+DefaultAccuracyProfile_Max
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0.01
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.3
+
+Disarmed when shot: chance
+
+0.3
+
+Cover confidence
+
+Default
+
+Combat intent
+
+StandardPedAggressive
+
+Melee style
+
+ST3_Enemy_Light
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Stops a fist fight when the target runs off QuitWhenTargetFleesInteractionFight
+
+Enable shoot one handed gun out of hand EnableShootOneHandedGunOutOfHand
+
+Disable moving through doorway speed adjustment DisableMovingThroughDoorwaySpeedAdjustment
+
+All 29 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 40
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0.01
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.3
+
+CrouchChance | 0.1
+
+DisarmWhenShotChance | 0.3
+
+EscalateToMeleeWeaponWhenLosingFightChance | 0.5
+
+EscalateToNonBladeMeleeWeaponAgainstUnarmedTargetChance | 0.5
+
+EscalateToWeaponTargetDownedAllyChance | 0.2
+
+HeliSpeedModifier | 1
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 3.5
+
+StumbleOnShotAtChance | 0.5
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 0.8
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+Story_BodyBuilder
+
+Story & bosses
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×1
+
+Accuracy profile
+
+DefaultAccuracyProfile_Max
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0.01
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.3
+
+Disarmed when shot: chance
+
+0.2
+
+Cover confidence
+
+Default
+
+Melee style
+
+Default_Weak
+
+Used by personalities
+
+3 of 297
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Stops a fist fight when the target runs off QuitWhenTargetFleesInteractionFight
+
+Enable shoot one handed gun out of hand EnableShootOneHandedGunOutOfHand
+
+Does not flee from a melee-armed target when it has no melee weapon DisableFleeFromMeleeArmedTargetIfNotMeleeArmed
+
+Is intimidated when disarmed IntimidatedWhenDisarmed
+
+All 25 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 40
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0.01
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.3
+
+CrouchChance | 0.1
+
+DisarmWhenShotChance | 0.2
+
+HeliSpeedModifier | 1
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 3.5
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 0.8
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+Dirty_Cop
+
+Police & law
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×1
+
+Accuracy profile
+
+MediumEnemy
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0.01
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.3
+
+Disarmed when shot: chance
+
+0.2
+
+Cover confidence
+
+Default
+
+Used by personalities
+
+2 of 297
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Stops a fist fight when the target runs off QuitWhenTargetFleesInteractionFight
+
+Disable shoot last gun out of hand DisableShootLastGunOutOfHand
+
+Does not flee from a melee-armed target when it has no melee weapon DisableFleeFromMeleeArmedTargetIfNotMeleeArmed
+
+Takes position at its vehicle after a chase TakePositionAtVehicleAfterPursuit
+
+Drive-bys also at low speed and close range ForceAllowLowSpeedCloseRangeDrivebys
+
+Drive-bys at targets on moving trains ForceAllowTargetOnMovingTrainDrivebys
+
+All 26 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 40
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0.01
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.3
+
+CrouchChance | 0.1
+
+DisarmWhenShotChance | 0.2
+
+HeliSpeedModifier | 1
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 3.5
+
+StumbleOnShotAtChance | 0.5
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 5
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+Law
+
+Police & law
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×2
+
+Accuracy profile
+
+LawAccuracy
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.1
+
+Cover confidence
+
+Cautious
+
+Combat intent
+
+Law
+
+Combat style
+
+BaseModPoliceBeat
+
+Also:
+
+Takes position at its vehicle after a chase TakePositionAtVehicleAfterPursuit
+
+Chases on foot CanChaseTargetOnFoot
+
+Can charge at the target CanCharge
+
+Drags injured allies to safety WillDragInjuredPedsToSafety
+
+Can arrest CanArrest
+
+Fights armed people even when unarmed CanFightArmedPedsWhenNotArmed
+
+Can use the radio CanUseRadio
+
+Disable shoot last gun out of hand DisableShootLastGunOutOfHand
+
+Shoots tyres in drive-bys ForceAllowDrivebyShootTires
+
+No drive-bys at targets on foot DisableDrivebyTargetOnFoot
+
+Does not flee from a melee-armed target when it has no melee weapon DisableFleeFromMeleeArmedTargetIfNotMeleeArmed
+
+Drive-bys also at low speed and close range ForceAllowLowSpeedCloseRangeDrivebys
+
+Drive-bys at targets on moving trains ForceAllowTargetOnMovingTrainDrivebys
+
+All 35 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 30
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.1
+
+ConsiderRecentChargeAsActiveTimeout | 15
+
+CrouchChance | 0.1
+
+DistanceToChaseOnFootTargetUsingVehicle | 60
+
+DistanceToConsiderDismount | 50
+
+HeliSpeedModifier | 1
+
+MaxDrivebyShootingDistance | 40
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenChargesAtSameTarget | 12
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeForSamePedToChargeAgain | 15
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinTimeInCombatBeforeCharge | 6
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+PinnedDownHeavilySuppressedAmount | 75
+
+ShootOutTireSuccessChance | 0.6
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 8
+
+StumbleOnShotAtChance | 0.5
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 6
+
+TimeToShootAtInjuredTarget | 0.5
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+Law_Heli_Combat
+
+Police & law
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×2
+
+Accuracy profile
+
+LawAccuracy
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.1
+
+Cover confidence
+
+Cautious
+
+Combat intent
+
+Law
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Takes position at its vehicle after a chase TakePositionAtVehicleAfterPursuit
+
+Chases on foot CanChaseTargetOnFoot
+
+Can charge at the target CanCharge
+
+Drags injured allies to safety WillDragInjuredPedsToSafety
+
+Can arrest CanArrest
+
+Fights armed people even when unarmed CanFightArmedPedsWhenNotArmed
+
+Can use the radio CanUseRadio
+
+Flees when its rotor smokes FleeIfRotorSmoking
+
+Evades in helicopter combat CanEvadeInHeliCombat
+
+Helicopter does not flee from gunshots DisableHeliFleeFromGunshots
+
+Disable shoot last gun out of hand DisableShootLastGunOutOfHand
+
+Does not flee from a melee-armed target when it has no melee weapon DisableFleeFromMeleeArmedTargetIfNotMeleeArmed
+
+All 34 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 30
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.1
+
+ConsiderRecentChargeAsActiveTimeout | 15
+
+CrouchChance | 0.1
+
+DistanceToConsiderDismount | 50
+
+HeliSpeedModifier | 1
+
+MaxDrivebyShootingDistance | 120
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenChargesAtSameTarget | 12
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeForSamePedToChargeAgain | 15
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinTimeInCombatBeforeCharge | 6
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 8
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 6
+
+TimeToShootAtInjuredTarget | 0.5
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+VehicleAncillaryDamageFleeThrehold | 0.5
+
+VehicleCriticalDamageFleeThrehold | 0.25
+
+VehicleMinorDamageFleeThrehold | 0.5
+
+WeaponPickupChance | 1
+
+Law_Heli_Combat_Missiles
+
+Police & law
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×2
+
+Accuracy profile
+
+LawAccuracy
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.1
+
+Cover confidence
+
+Cautious
+
+Combat intent
+
+Law
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Takes position at its vehicle after a chase TakePositionAtVehicleAfterPursuit
+
+Chases on foot CanChaseTargetOnFoot
+
+Can charge at the target CanCharge
+
+Drags injured allies to safety WillDragInjuredPedsToSafety
+
+Can arrest CanArrest
+
+Fights armed people even when unarmed CanFightArmedPedsWhenNotArmed
+
+Can use the radio CanUseRadio
+
+Fights as a lone helicopter pilot CanCombatAsLoneHeliPilot
+
+Flees when its rotor smokes FleeIfRotorSmoking
+
+Evades in helicopter combat CanEvadeInHeliCombat
+
+Helicopter does not flee from gunshots DisableHeliFleeFromGunshots
+
+Uses attack-helicopter tactics UseAttackHeliBehaviours
+
+Disable shoot last gun out of hand DisableShootLastGunOutOfHand
+
+Does not flee from a melee-armed target when it has no melee weapon DisableFleeFromMeleeArmedTargetIfNotMeleeArmed
+
+All 34 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 30
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.1
+
+ConsiderRecentChargeAsActiveTimeout | 15
+
+CrouchChance | 0.1
+
+DistanceToConsiderDismount | 50
+
+HeliSpeedModifier | 1
+
+MaxDrivebyShootingDistance | 120
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenChargesAtSameTarget | 12
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeForSamePedToChargeAgain | 15
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinTimeInCombatBeforeCharge | 6
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 8
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 6
+
+TimeToShootAtInjuredTarget | 0.5
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+VehicleAncillaryDamageFleeThrehold | 0.5
+
+VehicleCriticalDamageFleeThrehold | 0.25
+
+VehicleMinorDamageFleeThrehold | 0.5
+
+WeaponPickupChance | 1
+
+Law_Surveil
+
+Police & law
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×2
+
+Accuracy profile
+
+LawAccuracy
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.1
+
+Cover confidence
+
+Cautious
+
+Combat intent
+
+Law
+
+Also:
+
+Takes position at its vehicle after a chase TakePositionAtVehicleAfterPursuit
+
+Chases on foot CanChaseTargetOnFoot
+
+Flees when its vehicle is damaged FleeIfVehicleDamaged
+
+Can charge at the target CanCharge
+
+Drags injured allies to safety WillDragInjuredPedsToSafety
+
+Can arrest CanArrest
+
+Fights armed people even when unarmed CanFightArmedPedsWhenNotArmed
+
+Can use the radio CanUseRadio
+
+Fights as a lone helicopter pilot CanCombatAsLoneHeliPilot
+
+Evades in helicopter combat CanEvadeInHeliCombat
+
+Flees when the target hurts any passenger FleeIfAnyPassengerDamagedByTarget
+
+Disable shoot last gun out of hand DisableShootLastGunOutOfHand
+
+Helicopter flees from rapid gunfire HeliFleeFromRapidGunShots
+
+Does not flee from a melee-armed target when it has no melee weapon DisableFleeFromMeleeArmedTargetIfNotMeleeArmed
+
+Lacks these common ones:
+
+Can shoot from boats CanShootFromBoat
+
+All 34 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 30
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.1
+
+ConsiderRecentChargeAsActiveTimeout | 15
+
+CrouchChance | 0.1
+
+DistanceToConsiderDismount | 50
+
+HeliSpeedModifier | 0.6
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenChargesAtSameTarget | 12
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeForSamePedToChargeAgain | 15
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinTimeInCombatBeforeCharge | 6
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+MountedChasingProfile | None
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 8
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 6
+
+TimeToShootAtInjuredTarget | 0.5
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+VehicleAncillaryDamageFleeThrehold | 0.5
+
+VehicleCriticalDamageFleeThrehold | 0.25
+
+VehicleMinorDamageFleeThrehold | 0.5
+
+WeaponPickupChance | 1
+
+Law_Swat
+
+Police & law
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×2
+
+Accuracy profile
+
+LawAccuracy
+
+Max shooting distance
+
+120 m
+
+Weapon accuracy
+
+0.45
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.1
+
+Cover confidence
+
+Bold
+
+Combat intent
+
+Law
+
+Combat style
+
+BaseModPoliceSwat
+
+Used by personalities
+
+1 of 297
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Takes position at its vehicle after a chase TakePositionAtVehicleAfterPursuit
+
+Chases on foot CanChaseTargetOnFoot
+
+Can charge at the target CanCharge
+
+Drags injured allies to safety WillDragInjuredPedsToSafety
+
+Fights armed people even when unarmed CanFightArmedPedsWhenNotArmed
+
+Can use the radio CanUseRadio
+
+Can arrest CanArrest
+
+Disable shoot last gun out of hand DisableShootLastGunOutOfHand
+
+No drive-bys at targets on foot DisableDrivebyTargetOnFoot
+
+Does not chase in vehicles DisableVehiclePursuit
+
+Does not flee from a melee-armed target when it has no melee weapon DisableFleeFromMeleeArmedTargetIfNotMeleeArmed
+
+Drive-bys also at low speed and close range ForceAllowLowSpeedCloseRangeDrivebys
+
+Drive-bys at targets on moving trains ForceAllowTargetOnMovingTrainDrivebys
+
+All 36 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 30
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.1
+
+ConsiderRecentChargeAsActiveTimeout | 15
+
+CrouchChance | 0.1
+
+DistanceToConsiderDismount | 50
+
+HeliSpeedModifier | 1
+
+MaxDrivebyShootingDistance | 40
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenChargesAtSameTarget | 12
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeForSamePedToChargeAgain | 15
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinTimeInCombatBeforeCharge | 6
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+PinnedDownHeavilySuppressedAmount | -1
+
+PinnedDownModeratelySuppressedAmount | -1
+
+PinnedDownModeratelySuppressedTime | 5
+
+ShootOutTireSuccessChance | 0.7
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 8
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 6
+
+TimeToShootAtInjuredTarget | 0.5
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponAccuracy | 0.45
+
+WeaponPickupChance | 1
+
+Law_Swat_Rappel
+
+Police & law
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×2
+
+Accuracy profile
+
+LawAccuracy
+
+Max shooting distance
+
+120 m
+
+Weapon accuracy
+
+0.45
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.1
+
+Cover confidence
+
+Bold
+
+Combat intent
+
+Law
+
+Combat style
+
+BaseModPoliceSwat
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Takes position at its vehicle after a chase TakePositionAtVehicleAfterPursuit
+
+Chases on foot CanChaseTargetOnFoot
+
+Can charge at the target CanCharge
+
+Drags injured allies to safety WillDragInjuredPedsToSafety
+
+Fights armed people even when unarmed CanFightArmedPedsWhenNotArmed
+
+Can use the radio CanUseRadio
+
+Can arrest CanArrest
+
+Helicopter does not flee from gunshots DisableHeliFleeFromGunshots
+
+Disable shoot last gun out of hand DisableShootLastGunOutOfHand
+
+Does not flee from a melee-armed target when it has no melee weapon DisableFleeFromMeleeArmedTargetIfNotMeleeArmed
+
+Drive-bys also at low speed and close range ForceAllowLowSpeedCloseRangeDrivebys
+
+Drive-bys at targets on moving trains ForceAllowTargetOnMovingTrainDrivebys
+
+All 36 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 30
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.1
+
+ConsiderRecentChargeAsActiveTimeout | 15
+
+CrouchChance | 0.1
+
+DistanceToConsiderDismount | 50
+
+HeliSpeedModifier | 1
+
+MaxDrivebyShootingDistance | 120
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenChargesAtSameTarget | 12
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeForSamePedToChargeAgain | 15
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinTimeInCombatBeforeCharge | 6
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+PinnedDownHeavilySuppressedAmount | -1
+
+PinnedDownModeratelySuppressedAmount | -1
+
+PinnedDownModeratelySuppressedTime | 5
+
+ShootOutTireSuccessChance | 0.7
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 8
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 6
+
+TimeToShootAtInjuredTarget | 0.5
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponAccuracy | 0.45
+
+WeaponPickupChance | 1
+
+Police
+
+Police & law
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×2
+
+Accuracy profile
+
+LawAccuracy
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.1
+
+Cover confidence
+
+Cautious
+
+Combat intent
+
+Law
+
+Combat style
+
+BaseModPoliceBeat
+
+Melee style
+
+Police_standard
+
+Combat speed
+
+CS_Fast
+
+Used by personalities
+
+3 of 297
+
+Also:
+
+Takes position at its vehicle after a chase TakePositionAtVehicleAfterPursuit
+
+Chases on foot CanChaseTargetOnFoot
+
+Can charge at the target CanCharge
+
+Drags injured allies to safety WillDragInjuredPedsToSafety
+
+Fights armed people even when unarmed CanFightArmedPedsWhenNotArmed
+
+Prefers not to tackle PreferNotToTackle
+
+Can use the radio CanUseRadio
+
+Can arrest CanArrest
+
+Can be overwhelmed CanBeOverwhelmed
+
+Disable shoot last gun out of hand DisableShootLastGunOutOfHand
+
+Shoots tyres in drive-bys ForceAllowDrivebyShootTires
+
+No drive-bys at targets on foot DisableDrivebyTargetOnFoot
+
+Does not flee from a melee-armed target when it has no melee weapon DisableFleeFromMeleeArmedTargetIfNotMeleeArmed
+
+Drive-bys also at low speed and close range ForceAllowLowSpeedCloseRangeDrivebys
+
+Drive-bys at targets on moving trains ForceAllowTargetOnMovingTrainDrivebys
+
+All 35 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 30
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.1
+
+ConsiderRecentChargeAsActiveTimeout | 15
+
+CrouchChance | 0.1
+
+DistanceToChaseOnFootTargetUsingVehicle | 60
+
+DistanceToConsiderDismount | 50
+
+HeliSpeedModifier | 1
+
+MaxDrivebyShootingDistance | 40
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenChargesAtSameTarget | 12
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeForSamePedToChargeAgain | 15
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinTimeInCombatBeforeCharge | 6
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+PinnedDownHeavilySuppressedAmount | 75
+
+ShootOutTireSuccessChance | 0.6
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 8
+
+StumbleOnShotAtChance | 0.5
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 6
+
+TimeToShootAtInjuredTarget | 0.5
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+Police_Ambient
+
+Police & law
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×2
+
+Accuracy profile
+
+LawAccuracy
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.1
+
+Cover confidence
+
+Cautious
+
+Combat intent
+
+Law
+
+Combat style
+
+BaseModPoliceBeat
+
+Melee style
+
+Police_standard
+
+Combat speed
+
+CS_Fast
+
+Used by personalities
+
+1 of 297
+
+Also:
+
+Takes position at its vehicle after a chase TakePositionAtVehicleAfterPursuit
+
+Chases on foot CanChaseTargetOnFoot
+
+Can charge at the target CanCharge
+
+Drags injured allies to safety WillDragInjuredPedsToSafety
+
+Fights armed people even when unarmed CanFightArmedPedsWhenNotArmed
+
+Prefers not to tackle PreferNotToTackle
+
+Can use the radio CanUseRadio
+
+Can arrest CanArrest
+
+Can be overwhelmed CanBeOverwhelmed
+
+Disable shoot last gun out of hand DisableShootLastGunOutOfHand
+
+Shoots tyres in drive-bys ForceAllowDrivebyShootTires
+
+No drive-bys at targets on foot DisableDrivebyTargetOnFoot
+
+Does not flee from a melee-armed target when it has no melee weapon DisableFleeFromMeleeArmedTargetIfNotMeleeArmed
+
+Drive-bys also at low speed and close range ForceAllowLowSpeedCloseRangeDrivebys
+
+Drive-bys at targets on moving trains ForceAllowTargetOnMovingTrainDrivebys
+
+All 35 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 30
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.1
+
+ConsiderRecentChargeAsActiveTimeout | 15
+
+CrouchChance | 0.1
+
+DistanceToChaseOnFootTargetUsingVehicle | 60
+
+DistanceToConsiderDismount | 50
+
+HeliSpeedModifier | 1
+
+MaxDrivebyShootingDistance | 40
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenChargesAtSameTarget | 12
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeForSamePedToChargeAgain | 15
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinTimeInCombatBeforeCharge | 6
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+PinnedDownHeavilySuppressedAmount | 75
+
+ShootOutTireSuccessChance | 0.6
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 8
+
+StumbleOnShotAtChance | 0.5
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 6
+
+TimeToShootAtInjuredTarget | 0.5
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+Police_Ambient_Schlubby
+
+Police & law
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×2
+
+Accuracy profile
+
+LawAccuracy
+
+Max shooting distance
+
+120 m
+
+Weapon accuracy
+
+0.2
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.1
+
+Cover confidence
+
+Cautious
+
+Combat intent
+
+Law
+
+Combat style
+
+BaseModPoliceBeat_Schlubby
+
+Melee style
+
+Police_standard
+
+Combat speed
+
+CS_Fast
+
+Used by personalities
+
+1 of 297
+
+Also:
+
+Takes position at its vehicle after a chase TakePositionAtVehicleAfterPursuit
+
+Chases on foot CanChaseTargetOnFoot
+
+Can charge at the target CanCharge
+
+Drags injured allies to safety WillDragInjuredPedsToSafety
+
+Fights armed people even when unarmed CanFightArmedPedsWhenNotArmed
+
+Prefers not to tackle PreferNotToTackle
+
+Can use the radio CanUseRadio
+
+Can arrest CanArrest
+
+Can be overwhelmed CanBeOverwhelmed
+
+Disable shoot last gun out of hand DisableShootLastGunOutOfHand
+
+Shoots tyres in drive-bys ForceAllowDrivebyShootTires
+
+No drive-bys at targets on foot DisableDrivebyTargetOnFoot
+
+Does not flee from a melee-armed target when it has no melee weapon DisableFleeFromMeleeArmedTargetIfNotMeleeArmed
+
+Drive-bys also at low speed and close range ForceAllowLowSpeedCloseRangeDrivebys
+
+Drive-bys at targets on moving trains ForceAllowTargetOnMovingTrainDrivebys
+
+All 36 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 30
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.1
+
+ConsiderRecentChargeAsActiveTimeout | 15
+
+CrouchChance | 0.1
+
+DistanceToChaseOnFootTargetUsingVehicle | 60
+
+DistanceToConsiderDismount | 50
+
+HeliSpeedModifier | 1
+
+MaxDrivebyShootingDistance | 40
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenChargesAtSameTarget | 12
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeForSamePedToChargeAgain | 15
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinTimeInCombatBeforeCharge | 6
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+PinnedDownHeavilySuppressedAmount | 75
+
+ShootOutTireSuccessChance | 0.6
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 0
+
+StumbleOnShotAtChance | 0.6
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 6
+
+TimeToShootAtInjuredTarget | 0.5
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponAccuracy | 0.2
+
+WeaponPickupChance | 1
+
+Police_Tactical
+
+Police & law
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×2
+
+Accuracy profile
+
+LawAccuracy
+
+Max shooting distance
+
+120 m
+
+Weapon accuracy
+
+0.4
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.1
+
+Cover confidence
+
+Bold
+
+Combat intent
+
+Law
+
+Combat style
+
+BaseModPoliceTactical
+
+Melee style
+
+Police_standard
+
+Used by personalities
+
+1 of 297
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Takes position at its vehicle after a chase TakePositionAtVehicleAfterPursuit
+
+Chases on foot CanChaseTargetOnFoot
+
+Can charge at the target CanCharge
+
+Drags injured allies to safety WillDragInjuredPedsToSafety
+
+Fights armed people even when unarmed CanFightArmedPedsWhenNotArmed
+
+Prefers not to tackle PreferNotToTackle
+
+Can use the radio CanUseRadio
+
+Can arrest CanArrest
+
+Disable shoot last gun out of hand DisableShootLastGunOutOfHand
+
+No drive-bys at targets on foot DisableDrivebyTargetOnFoot
+
+Does not flee from a melee-armed target when it has no melee weapon DisableFleeFromMeleeArmedTargetIfNotMeleeArmed
+
+Drive-bys also at low speed and close range ForceAllowLowSpeedCloseRangeDrivebys
+
+Drive-bys at targets on moving trains ForceAllowTargetOnMovingTrainDrivebys
+
+All 36 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 30
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.1
+
+ConsiderRecentChargeAsActiveTimeout | 15
+
+CrouchChance | 0.1
+
+DistanceToChaseOnFootTargetUsingVehicle | 60
+
+DistanceToConsiderDismount | 50
+
+HeliSpeedModifier | 1
+
+MaxDrivebyShootingDistance | 40
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenChargesAtSameTarget | 12
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeForSamePedToChargeAgain | 15
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinTimeInCombatBeforeCharge | 6
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+PinnedDownHeavilySuppressedAmount | 75
+
+PinnedDownHeavilySuppressedTime | 1
+
+ShootOutTireSuccessChance | 0.6
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 8
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 6
+
+TimeToShootAtInjuredTarget | 0.5
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponAccuracy | 0.4
+
+WeaponPickupChance | 1
+
+Roadblock
+
+Police & law
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×2
+
+Accuracy profile
+
+LawAccuracy
+
+Max shooting distance
+
+100 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.1
+
+Cover confidence
+
+Cautious
+
+Combat intent
+
+Law
+
+Combat style
+
+BaseModPoliceBeat
+
+Combat speed
+
+CS_Fast
+
+Also:
+
+Takes position at its vehicle after a chase TakePositionAtVehicleAfterPursuit
+
+Chases on foot CanChaseTargetOnFoot
+
+Can charge at the target CanCharge
+
+Drags injured allies to safety WillDragInjuredPedsToSafety
+
+Fights armed people even when unarmed CanFightArmedPedsWhenNotArmed
+
+Prefers not to tackle PreferNotToTackle
+
+Can use the radio CanUseRadio
+
+Can arrest CanArrest
+
+Can be overwhelmed CanBeOverwhelmed
+
+Disable shoot last gun out of hand DisableShootLastGunOutOfHand
+
+Shoots tyres in drive-bys ForceAllowDrivebyShootTires
+
+No drive-bys at targets on foot DisableDrivebyTargetOnFoot
+
+Does not flee from a melee-armed target when it has no melee weapon DisableFleeFromMeleeArmedTargetIfNotMeleeArmed
+
+Drive-bys also at low speed and close range ForceAllowLowSpeedCloseRangeDrivebys
+
+Drive-bys at targets on moving trains ForceAllowTargetOnMovingTrainDrivebys
+
+All 34 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 30
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.1
+
+ConsiderRecentChargeAsActiveTimeout | 15
+
+CrouchChance | 0.1
+
+DistanceToChaseOnFootTargetUsingVehicle | 60
+
+DistanceToConsiderDismount | 50
+
+HeliSpeedModifier | 1
+
+MaxShootingDistance | 100
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenChargesAtSameTarget | 12
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeForSamePedToChargeAgain | 15
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinTimeInCombatBeforeCharge | 6
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+PinnedDownHeavilySuppressedAmount | 75
+
+ShootOutTireSuccessChance | 0.4
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 8
+
+StumbleOnShotAtChance | 0.5
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 6
+
+TimeToShootAtInjuredTarget | 0.5
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+Roadblock_Swat
+
+Police & law
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×2
+
+Accuracy profile
+
+LawAccuracy
+
+Max shooting distance
+
+100 m
+
+Weapon accuracy
+
+0.45
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.1
+
+Cover confidence
+
+Bold
+
+Combat intent
+
+Law
+
+Combat style
+
+BaseModPoliceSwat
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Takes position at its vehicle after a chase TakePositionAtVehicleAfterPursuit
+
+Chases on foot CanChaseTargetOnFoot
+
+Can charge at the target CanCharge
+
+Drags injured allies to safety WillDragInjuredPedsToSafety
+
+Fights armed people even when unarmed CanFightArmedPedsWhenNotArmed
+
+Can use the radio CanUseRadio
+
+Can arrest CanArrest
+
+Disable shoot last gun out of hand DisableShootLastGunOutOfHand
+
+No drive-bys at targets on foot DisableDrivebyTargetOnFoot
+
+Does not flee from a melee-armed target when it has no melee weapon DisableFleeFromMeleeArmedTargetIfNotMeleeArmed
+
+Drive-bys also at low speed and close range ForceAllowLowSpeedCloseRangeDrivebys
+
+Drive-bys at targets on moving trains ForceAllowTargetOnMovingTrainDrivebys
+
+All 35 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 30
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.1
+
+ConsiderRecentChargeAsActiveTimeout | 15
+
+CrouchChance | 0.1
+
+DistanceToConsiderDismount | 50
+
+HeliSpeedModifier | 1
+
+MaxShootingDistance | 100
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenChargesAtSameTarget | 12
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeForSamePedToChargeAgain | 15
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinTimeInCombatBeforeCharge | 6
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+PinnedDownHeavilySuppressedAmount | -1
+
+PinnedDownModeratelySuppressedAmount | -1
+
+PinnedDownModeratelySuppressedTime | 5
+
+ShootOutTireSuccessChance | 0.75
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 8
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 6
+
+TimeToShootAtInjuredTarget | 0.5
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponAccuracy | 0.45
+
+WeaponPickupChance | 1
+
+Roadblock_Tactical
+
+Police & law
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×2
+
+Accuracy profile
+
+LawAccuracy
+
+Max shooting distance
+
+100 m
+
+Weapon accuracy
+
+0.4
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.1
+
+Cover confidence
+
+Bold
+
+Combat intent
+
+Law
+
+Combat style
+
+BaseModPoliceTactical
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Takes position at its vehicle after a chase TakePositionAtVehicleAfterPursuit
+
+Chases on foot CanChaseTargetOnFoot
+
+Can charge at the target CanCharge
+
+Drags injured allies to safety WillDragInjuredPedsToSafety
+
+Fights armed people even when unarmed CanFightArmedPedsWhenNotArmed
+
+Prefers not to tackle PreferNotToTackle
+
+Can use the radio CanUseRadio
+
+Can arrest CanArrest
+
+Disable shoot last gun out of hand DisableShootLastGunOutOfHand
+
+No drive-bys at targets on foot DisableDrivebyTargetOnFoot
+
+Does not flee from a melee-armed target when it has no melee weapon DisableFleeFromMeleeArmedTargetIfNotMeleeArmed
+
+Drive-bys also at low speed and close range ForceAllowLowSpeedCloseRangeDrivebys
+
+Drive-bys at targets on moving trains ForceAllowTargetOnMovingTrainDrivebys
+
+All 35 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 30
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.1
+
+ConsiderRecentChargeAsActiveTimeout | 15
+
+CrouchChance | 0.1
+
+DistanceToChaseOnFootTargetUsingVehicle | 60
+
+DistanceToConsiderDismount | 50
+
+HeliSpeedModifier | 1
+
+MaxShootingDistance | 100
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenChargesAtSameTarget | 12
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeForSamePedToChargeAgain | 15
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinTimeInCombatBeforeCharge | 6
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+PinnedDownHeavilySuppressedAmount | 75
+
+PinnedDownHeavilySuppressedTime | 3
+
+ShootOutTireSuccessChance | 0.65
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 8
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 6
+
+TimeToShootAtInjuredTarget | 0.5
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponAccuracy | 0.4
+
+WeaponPickupChance | 1
+
+MILITARY
+
+Military
+
+Combat ability
+
+Professional
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×2.25
+
+Accuracy profile
+
+MilitaryAccuracy
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0
+
+Cover confidence
+
+Bold
+
+Combat intent
+
+Law
+
+Combat style
+
+BaseModMilitary
+
+Used by personalities
+
+7 of 297
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Takes position at its vehicle after a chase TakePositionAtVehicleAfterPursuit
+
+Chases on foot CanChaseTargetOnFoot
+
+Can charge at the target CanCharge
+
+Drags injured allies to safety WillDragInjuredPedsToSafety
+
+Fights armed people even when unarmed CanFightArmedPedsWhenNotArmed
+
+Can use the radio CanUseRadio
+
+Helicopter does not flee from gunshots DisableHeliFleeFromGunshots
+
+Disable shoot last gun out of hand DisableShootLastGunOutOfHand
+
+Does not flee from a melee-armed target when it has no melee weapon DisableFleeFromMeleeArmedTargetIfNotMeleeArmed
+
+Drive-bys also at low speed and close range ForceAllowLowSpeedCloseRangeDrivebys
+
+Drive-bys at targets on moving trains ForceAllowTargetOnMovingTrainDrivebys
+
+All 34 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 30
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0
+
+ConsiderRecentChargeAsActiveTimeout | 15
+
+CrouchChance | 0.1
+
+DistanceToConsiderDismount | 50
+
+HeliSpeedModifier | 1
+
+MaxDrivebyShootingDistance | 50
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenChargesAtSameTarget | 8
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeForSamePedToChargeAgain | 12
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinTimeInCombatBeforeCharge | 5
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+PinnedDownHeavilySuppressedAmount | -1
+
+PinnedDownModeratelySuppressedAmount | -1
+
+ShootOutTireSuccessChance | 0.8
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 8
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 6
+
+TimeToShootAtInjuredTarget | 0.5
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+GANG_3AMCLUB
+
+Gangs
+
+Combat ability
+
+Poor
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×1
+
+Accuracy profile
+
+MediumEnemy
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0.01
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.3
+
+Disarmed when shot: chance
+
+0.3
+
+Cover confidence
+
+Bold
+
+Combat intent
+
+GangCompoundDefault
+
+Combat style
+
+BaseModGang
+
+Melee style
+
+Gang_Medium
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Stops a fist fight when the target runs off QuitWhenTargetFleesInteractionFight
+
+Moves to a set place before looking for cover MoveToLocationBeforeCoverSearch
+
+Disable shoot last gun out of hand DisableShootLastGunOutOfHand
+
+Does not flee from a melee-armed target when it has no melee weapon DisableFleeFromMeleeArmedTargetIfNotMeleeArmed
+
+Disable moving through doorway speed adjustment DisableMovingThroughDoorwaySpeedAdjustment
+
+All 34 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 40
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0.01
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.3
+
+CrouchChance | 0.1
+
+DisarmWhenShotChance | 0.3
+
+EscalateToGunFailedPullTargetFromVehicleChance | 1
+
+EscalateToGunPullTargetFromVehicleTimedOutChance | 1
+
+EscalateToMeleeWeaponWhenLosingFightChance | 1
+
+EscalateToMeleeWeaponWhenMeleeAttackedChance | 0.33
+
+EscalateToNonBladeMeleeWeaponAgainstUnarmedTargetChance | 0.5
+
+EscalateToWeaponTargetDownedAllyChance | 0.2
+
+HeliSpeedModifier | 1
+
+MaxDistanceFromAimAtPointToTargetToAllowFiring | 4
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 5
+
+StumbleOnShotAtChance | 0.7
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 0.8
+
+TimeToShootAtInjuredTarget | 1.5
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+GANG_AVERAGE
+
+Gangs
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×1
+
+Accuracy profile
+
+MediumEnemy
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0.01
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.3
+
+Cover confidence
+
+Bold
+
+Combat intent
+
+GangCompoundDefault
+
+Combat style
+
+BaseModGang
+
+Used by personalities
+
+1 of 297
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Stops a fist fight when the target runs off QuitWhenTargetFleesInteractionFight
+
+Does not flee from a melee-armed target when it has no melee weapon DisableFleeFromMeleeArmedTargetIfNotMeleeArmed
+
+Disable moving through doorway speed adjustment DisableMovingThroughDoorwaySpeedAdjustment
+
+All 32 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 40
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0.01
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.3
+
+CrouchChance | 0.1
+
+EscalateToGunFailedPullTargetFromVehicleChance | 1
+
+EscalateToGunPullTargetFromVehicleTimedOutChance | 1
+
+EscalateToMeleeWeaponWhenLosingFightChance | 1
+
+EscalateToMeleeWeaponWhenMeleeAttackedChance | 0.33
+
+EscalateToNonBladeMeleeWeaponAgainstUnarmedTargetChance | 0.5
+
+EscalateToWeaponTargetDownedAllyChance | 0.2
+
+HeliSpeedModifier | 1
+
+MaxDistanceFromAimAtPointToTargetToAllowFiring | 4
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 3.5
+
+StumbleOnShotAtChance | 0.7
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 0.8
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+GANG_FAP
+
+Gangs
+
+Combat ability
+
+Professional
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×1
+
+Accuracy profile
+
+MediumEnemy
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0.01
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.3
+
+Disarmed when shot: chance
+
+0.3
+
+Cover confidence
+
+Bold
+
+Combat intent
+
+GangCompoundDefault
+
+Combat style
+
+BaseModGang
+
+Melee style
+
+Gang_Medium
+
+Used by personalities
+
+2 of 297
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Stops a fist fight when the target runs off QuitWhenTargetFleesInteractionFight
+
+Can execute a downed target CanExecuteTarget
+
+Always fights AlwaysFight
+
+Disable shoot last gun out of hand DisableShootLastGunOutOfHand
+
+Waits for a siege before fleeing WaitToFleeUntilSiege
+
+Does not flee from a melee-armed target when it has no melee weapon DisableFleeFromMeleeArmedTargetIfNotMeleeArmed
+
+All 34 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 40
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0.01
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.3
+
+CrouchChance | 0.1
+
+DisarmWhenShotChance | 0.3
+
+EscalateToGunFailedPullTargetFromVehicleChance | 1
+
+EscalateToGunPullTargetFromVehicleTimedOutChance | 1
+
+EscalateToMeleeWeaponWhenLosingFightChance | 1
+
+EscalateToMeleeWeaponWhenMeleeAttackedChance | 0.33
+
+EscalateToNonBladeMeleeWeaponAgainstUnarmedTargetChance | 0.5
+
+EscalateToWeaponTargetDownedAllyChance | 0.2
+
+HeliSpeedModifier | 1
+
+MaxDistanceFromAimAtPointToTargetToAllowFiring | 4
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 5
+
+StumbleOnShotAtChance | 0.7
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 1.5
+
+TimeToShootAtInjuredTarget | 1.5
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+GANG_FINALCHAPTER
+
+Gangs
+
+Combat ability
+
+Professional
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Aggressive
+
+Shoot-rate multiplier
+
+×1
+
+Accuracy profile
+
+HardEnemy
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0.01
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.3
+
+Disarmed when shot: chance
+
+0.3
+
+Cover confidence
+
+Bold
+
+Combat intent
+
+GangCompoundDefault
+
+Combat style
+
+BaseModGang
+
+Melee style
+
+Gang_Hard
+
+Used by personalities
+
+2 of 297
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Stops a fist fight when the target runs off QuitWhenTargetFleesInteractionFight
+
+Disable shoot last gun out of hand DisableShootLastGunOutOfHand
+
+Does not flee from a melee-armed target when it has no melee weapon DisableFleeFromMeleeArmedTargetIfNotMeleeArmed
+
+All 34 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 40
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0.01
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.3
+
+CrouchChance | 0.1
+
+DisarmWhenShotChance | 0.3
+
+EscalateToGunFailedPullTargetFromVehicleChance | 1
+
+EscalateToGunPullTargetFromVehicleTimedOutChance | 1
+
+EscalateToMeleeWeaponWhenLosingFightChance | 1
+
+EscalateToMeleeWeaponWhenMeleeAttackedChance | 0.33
+
+EscalateToNonBladeMeleeWeaponAgainstUnarmedTargetChance | 0.5
+
+EscalateToWeaponTargetDownedAllyChance | 0.2
+
+HeliSpeedModifier | 1
+
+MaxDistanceFromAimAtPointToTargetToAllowFiring | 4
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 5
+
+StumbleOnShotAtChance | 0.7
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 1.5
+
+TimeToShootAtInjuredTarget | 1.5
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+GANG_GUARDIA
+
+Gangs
+
+Combat ability
+
+Average
+
+Attack range
+
+Near
+
+Firing pattern
+
+Aggressive
+
+Shoot-rate multiplier
+
+×1
+
+Accuracy profile
+
+HardEnemy
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0.01
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.3
+
+Disarmed when shot: chance
+
+0.3
+
+Cover confidence
+
+Bold
+
+Combat intent
+
+GangCompoundDefault
+
+Combat style
+
+BaseModGang
+
+Melee style
+
+Gang_Hard
+
+Used by personalities
+
+2 of 297
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Stops a fist fight when the target runs off QuitWhenTargetFleesInteractionFight
+
+Always fights AlwaysFight
+
+Disable shoot last gun out of hand DisableShootLastGunOutOfHand
+
+Does not flee from a melee-armed target when it has no melee weapon DisableFleeFromMeleeArmedTargetIfNotMeleeArmed
+
+Disable moving through doorway speed adjustment DisableMovingThroughDoorwaySpeedAdjustment
+
+All 34 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 40
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0.01
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.3
+
+CrouchChance | 0.1
+
+DisarmWhenShotChance | 0.3
+
+EscalateToGunFailedPullTargetFromVehicleChance | 1
+
+EscalateToGunPullTargetFromVehicleTimedOutChance | 1
+
+EscalateToMeleeWeaponWhenLosingFightChance | 1
+
+EscalateToMeleeWeaponWhenMeleeAttackedChance | 0.33
+
+EscalateToNonBladeMeleeWeaponAgainstUnarmedTargetChance | 0.5
+
+EscalateToWeaponTargetDownedAllyChance | 0.2
+
+HeliSpeedModifier | 1
+
+MaxDistanceFromAimAtPointToTargetToAllowFiring | 4
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 5
+
+StumbleOnShotAtChance | 0.7
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 0.8
+
+TimeToShootAtInjuredTarget | 1.5
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+GANG_KINGFISHERS
+
+Gangs
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Aggressive
+
+Shoot-rate multiplier
+
+×1
+
+Accuracy profile
+
+HardEnemy
+
+Max shooting distance
+
+120 m
+
+Weapon accuracy
+
+0.35
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0.01
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.3
+
+Disarmed when shot: chance
+
+0.3
+
+Cover confidence
+
+Bold
+
+Combat intent
+
+GangCompoundDefault
+
+Combat style
+
+BaseModGang
+
+Melee style
+
+Gang_Hard
+
+Used by personalities
+
+3 of 297
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Stops a fist fight when the target runs off QuitWhenTargetFleesInteractionFight
+
+Disable shoot last gun out of hand DisableShootLastGunOutOfHand
+
+Does not flee from a melee-armed target when it has no melee weapon DisableFleeFromMeleeArmedTargetIfNotMeleeArmed
+
+Disable moving through doorway speed adjustment DisableMovingThroughDoorwaySpeedAdjustment
+
+All 35 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 40
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0.01
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.3
+
+CrouchChance | 0.1
+
+DisarmWhenShotChance | 0.3
+
+EscalateToGunFailedPullTargetFromVehicleChance | 1
+
+EscalateToGunPullTargetFromVehicleTimedOutChance | 1
+
+EscalateToMeleeWeaponWhenLosingFightChance | 1
+
+EscalateToMeleeWeaponWhenMeleeAttackedChance | 0.33
+
+EscalateToNonBladeMeleeWeaponAgainstUnarmedTargetChance | 0.5
+
+EscalateToWeaponTargetDownedAllyChance | 0.2
+
+HeliSpeedModifier | 1
+
+MaxDistanceFromAimAtPointToTargetToAllowFiring | 4
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 5
+
+StumbleOnShotAtChance | 0.7
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 0.8
+
+TimeToShootAtInjuredTarget | 1.5
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponAccuracy | 0.35
+
+WeaponPickupChance | 1
+
+GANG_KOLTANDASSOC
+
+Gangs
+
+Combat ability
+
+Poor
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×1
+
+Accuracy profile
+
+MediumEnemy
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0.01
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.3
+
+Disarmed when shot: chance
+
+0.3
+
+Cover confidence
+
+Bold
+
+Combat intent
+
+GangCompoundDefault
+
+Combat style
+
+BaseModGang
+
+Melee style
+
+Gang_Medium
+
+Used by personalities
+
+2 of 297
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Stops a fist fight when the target runs off QuitWhenTargetFleesInteractionFight
+
+Disable shoot last gun out of hand DisableShootLastGunOutOfHand
+
+Does not flee from a melee-armed target when it has no melee weapon DisableFleeFromMeleeArmedTargetIfNotMeleeArmed
+
+Disable moving through doorway speed adjustment DisableMovingThroughDoorwaySpeedAdjustment
+
+All 35 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 40
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0.01
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.3
+
+CrouchChance | 0.1
+
+DisarmWhenShotChance | 0.3
+
+EscalateToGunFailedPullTargetFromVehicleChance | 1
+
+EscalateToGunPullTargetFromVehicleTimedOutChance | 1
+
+EscalateToMeleeWeaponWhenLosingFightChance | 1
+
+EscalateToMeleeWeaponWhenMeleeAttackedChance | 0.33
+
+EscalateToNonBladeMeleeWeaponAgainstUnarmedTargetChance | 0.5
+
+EscalateToWeaponTargetDownedAllyChance | 0.3
+
+HeliSpeedModifier | 1
+
+MaxDistanceFromAimAtPointToTargetToAllowFiring | 4
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+PinnedDownHeavilySuppressedAmount | 75
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 5
+
+StumbleOnShotAtChance | 0.7
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 0.8
+
+TimeToShootAtInjuredTarget | 1.5
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+GANG_M7MARA
+
+Gangs
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Aggressive
+
+Shoot-rate multiplier
+
+×1
+
+Accuracy profile
+
+HardEnemy
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0.01
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.3
+
+Disarmed when shot: chance
+
+0.3
+
+Cover confidence
+
+Bold
+
+Combat intent
+
+GangCompoundDefault
+
+Combat style
+
+BaseModGang
+
+Melee style
+
+Gang_Hard
+
+Used by personalities
+
+2 of 297
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Stops a fist fight when the target runs off QuitWhenTargetFleesInteractionFight
+
+Can charge at the target CanCharge
+
+May charge out of its defensive area PermitChargeBeyondDefensiveArea
+
+Disable shoot last gun out of hand DisableShootLastGunOutOfHand
+
+Does not flee from a melee-armed target when it has no melee weapon DisableFleeFromMeleeArmedTargetIfNotMeleeArmed
+
+Disable moving through doorway speed adjustment DisableMovingThroughDoorwaySpeedAdjustment
+
+All 38 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 40
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0.01
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.3
+
+ConsiderRecentChargeAsActiveTimeout | 30
+
+CrouchChance | 0.1
+
+DisarmWhenShotChance | 0.3
+
+EscalateToGunFailedPullTargetFromVehicleChance | 1
+
+EscalateToGunPullTargetFromVehicleTimedOutChance | 1
+
+EscalateToMeleeWeaponWhenLosingFightChance | 1
+
+EscalateToMeleeWeaponWhenMeleeAttackedChance | 0.33
+
+EscalateToNonBladeMeleeWeaponAgainstUnarmedTargetChance | 0.5
+
+EscalateToWeaponTargetDownedAllyChance | 0.2
+
+HeliSpeedModifier | 1
+
+MaxDistanceFromAimAtPointToTargetToAllowFiring | 4
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenChargesAtSameTarget | 20
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeForSamePedToChargeAgain | 30
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinTimeInCombatBeforeCharge | 5
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 5
+
+StumbleOnShotAtChance | 0.7
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 0.8
+
+TimeToShootAtInjuredTarget | 1.5
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+GANG_MAFIA
+
+Gangs
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Aggressive
+
+Shoot-rate multiplier
+
+×1
+
+Accuracy profile
+
+HardEnemy
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0.01
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.3
+
+Disarmed when shot: chance
+
+0.3
+
+Cover confidence
+
+Bold
+
+Combat intent
+
+DeescalateToMeleeAgainstNearbyNotArmed
+
+Combat style
+
+BaseModGang
+
+Melee style
+
+Gang_Hard
+
+Used by personalities
+
+2 of 297
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Stops a fist fight when the target runs off QuitWhenTargetFleesInteractionFight
+
+Disable shoot last gun out of hand DisableShootLastGunOutOfHand
+
+Waits for a breach before fleeing WaitToFleeUntilBreach
+
+Does not flee from a melee-armed target when it has no melee weapon DisableFleeFromMeleeArmedTargetIfNotMeleeArmed
+
+Disable moving through doorway speed adjustment DisableMovingThroughDoorwaySpeedAdjustment
+
+All 34 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 40
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0.01
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.3
+
+CrouchChance | 0.1
+
+DisarmWhenShotChance | 0.3
+
+EscalateToGunFailedPullTargetFromVehicleChance | 1
+
+EscalateToGunPullTargetFromVehicleTimedOutChance | 1
+
+EscalateToMeleeWeaponWhenLosingFightChance | 1
+
+EscalateToMeleeWeaponWhenMeleeAttackedChance | 0.33
+
+EscalateToNonBladeMeleeWeaponAgainstUnarmedTargetChance | 0.5
+
+EscalateToWeaponTargetDownedAllyChance | 0.2
+
+HeliSpeedModifier | 1
+
+MaxDistanceFromAimAtPointToTargetToAllowFiring | 4
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 5
+
+StumbleOnShotAtChance | 0.7
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 0.8
+
+TimeToShootAtInjuredTarget | 1.5
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+GANG_POLILLANEGRA
+
+Gangs
+
+Combat ability
+
+Professional
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Aggressive
+
+Shoot-rate multiplier
+
+×1
+
+Accuracy profile
+
+HardEnemy
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0.01
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.3
+
+Disarmed when shot: chance
+
+0.3
+
+Cover confidence
+
+Bold
+
+Combat intent
+
+GangCompoundDefault
+
+Combat style
+
+BaseModGangTactical
+
+Melee style
+
+Gang_Hard
+
+Used by personalities
+
+2 of 297
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Stops a fist fight when the target runs off QuitWhenTargetFleesInteractionFight
+
+Can execute a downed target CanExecuteTarget
+
+Always fights AlwaysFight
+
+Disable shoot last gun out of hand DisableShootLastGunOutOfHand
+
+Does not flee from a melee-armed target when it has no melee weapon DisableFleeFromMeleeArmedTargetIfNotMeleeArmed
+
+All 33 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 40
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0.01
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.3
+
+CrouchChance | 0.1
+
+DisarmWhenShotChance | 0.3
+
+EscalateToGunFailedPullTargetFromVehicleChance | 1
+
+EscalateToGunPullTargetFromVehicleTimedOutChance | 1
+
+EscalateToMeleeWeaponWhenLosingFightChance | 1
+
+EscalateToMeleeWeaponWhenMeleeAttackedChance | 0.33
+
+EscalateToNonBladeMeleeWeaponAgainstUnarmedTargetChance | 0.5
+
+EscalateToWeaponTargetDownedAllyChance | 0.2
+
+HeliSpeedModifier | 1
+
+MaxDistanceFromAimAtPointToTargetToAllowFiring | 4
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 7
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 1.5
+
+TimeToShootAtInjuredTarget | 1.5
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+GANG_PTT
+
+Gangs
+
+Combat ability
+
+Poor
+
+Attack range
+
+Near
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×1
+
+Accuracy profile
+
+MediumEnemy
+
+Max shooting distance
+
+120 m
+
+Weapon accuracy
+
+0.35
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0.01
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.3
+
+Disarmed when shot: chance
+
+0.3
+
+Cover confidence
+
+Bold
+
+Combat intent
+
+GangCompoundDefault
+
+Combat style
+
+BaseModGang
+
+Melee style
+
+Gang_Medium
+
+Used by personalities
+
+2 of 297
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Stops a fist fight when the target runs off QuitWhenTargetFleesInteractionFight
+
+Disable shoot last gun out of hand DisableShootLastGunOutOfHand
+
+Does not flee from a melee-armed target when it has no melee weapon DisableFleeFromMeleeArmedTargetIfNotMeleeArmed
+
+Disable moving through doorway speed adjustment DisableMovingThroughDoorwaySpeedAdjustment
+
+All 35 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 40
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0.01
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.3
+
+CrouchChance | 0.1
+
+DisarmWhenShotChance | 0.3
+
+EscalateToGunFailedPullTargetFromVehicleChance | 1
+
+EscalateToGunPullTargetFromVehicleTimedOutChance | 1
+
+EscalateToMeleeWeaponWhenLosingFightChance | 1
+
+EscalateToMeleeWeaponWhenMeleeAttackedChance | 0.33
+
+EscalateToNonBladeMeleeWeaponAgainstUnarmedTargetChance | 0.5
+
+EscalateToWeaponTargetDownedAllyChance | 0.2
+
+HeliSpeedModifier | 1
+
+MaxDistanceFromAimAtPointToTargetToAllowFiring | 4
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 5
+
+StumbleOnShotAtChance | 0.7
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 0.8
+
+TimeToShootAtInjuredTarget | 1.5
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponAccuracy | 0.35
+
+WeaponPickupChance | 1
+
+GANG_RUSSIANMAFIA
+
+Gangs
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Aggressive
+
+Shoot-rate multiplier
+
+×1
+
+Accuracy profile
+
+HardEnemy
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0.01
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.3
+
+Disarmed when shot: chance
+
+0.3
+
+Cover confidence
+
+Bold
+
+Combat intent
+
+DeescalateToMeleeAgainstNearbyNotArmed
+
+Combat style
+
+BaseModGang
+
+Melee style
+
+Gang_Hard
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Stops a fist fight when the target runs off QuitWhenTargetFleesInteractionFight
+
+Disable shoot last gun out of hand DisableShootLastGunOutOfHand
+
+Waits for a breach before fleeing WaitToFleeUntilBreach
+
+Does not flee from a melee-armed target when it has no melee weapon DisableFleeFromMeleeArmedTargetIfNotMeleeArmed
+
+Disable moving through doorway speed adjustment DisableMovingThroughDoorwaySpeedAdjustment
+
+All 34 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 40
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0.01
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.3
+
+CrouchChance | 0.1
+
+DisarmWhenShotChance | 0.3
+
+EscalateToGunFailedPullTargetFromVehicleChance | 1
+
+EscalateToGunPullTargetFromVehicleTimedOutChance | 1
+
+EscalateToMeleeWeaponWhenLosingFightChance | 1
+
+EscalateToMeleeWeaponWhenMeleeAttackedChance | 0.33
+
+EscalateToNonBladeMeleeWeaponAgainstUnarmedTargetChance | 0.5
+
+EscalateToWeaponTargetDownedAllyChance | 0.2
+
+HeliSpeedModifier | 1
+
+MaxDistanceFromAimAtPointToTargetToAllowFiring | 4
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 5
+
+StumbleOnShotAtChance | 0.7
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 0.8
+
+TimeToShootAtInjuredTarget | 1.5
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+GANG_SAN4SAN
+
+Gangs
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Aggressive
+
+Shoot-rate multiplier
+
+×1
+
+Accuracy profile
+
+HardEnemy
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0.01
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.3
+
+Disarmed when shot: chance
+
+0.3
+
+Cover confidence
+
+Bold
+
+Combat intent
+
+GangCompoundDefault
+
+Combat style
+
+BaseModGang
+
+Melee style
+
+Gang_Hard
+
+Combat speed
+
+CS_Fast
+
+Used by personalities
+
+2 of 297
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Stops a fist fight when the target runs off QuitWhenTargetFleesInteractionFight
+
+Disable shoot last gun out of hand DisableShootLastGunOutOfHand
+
+Does not flee from a melee-armed target when it has no melee weapon DisableFleeFromMeleeArmedTargetIfNotMeleeArmed
+
+Disable moving through doorway speed adjustment DisableMovingThroughDoorwaySpeedAdjustment
+
+All 35 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 40
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0.01
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.3
+
+CrouchChance | 0.1
+
+DisarmWhenShotChance | 0.3
+
+EscalateToGunFailedPullTargetFromVehicleChance | 1
+
+EscalateToGunPullTargetFromVehicleTimedOutChance | 1
+
+EscalateToMeleeWeaponWhenLosingFightChance | 1
+
+EscalateToMeleeWeaponWhenMeleeAttackedChance | 0.33
+
+EscalateToNonBladeMeleeWeaponAgainstUnarmedTargetChance | 0.5
+
+EscalateToWeaponTargetDownedAllyChance | 0.2
+
+HeliSpeedModifier | 1
+
+MaxDistanceFromAimAtPointToTargetToAllowFiring | 4
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+PinnedDownHeavilySuppressedAmount | 75
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 5
+
+StumbleOnShotAtChance | 0.7
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 0.8
+
+TimeToShootAtInjuredTarget | 1.5
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+GANG_STANDARD
+
+Gangs
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×1
+
+Accuracy profile
+
+MediumEnemy
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0.01
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.3
+
+Disarmed when shot: chance
+
+0.3
+
+Cover confidence
+
+Bold
+
+Combat intent
+
+GangCompoundDefault
+
+Combat style
+
+BaseModGang
+
+Melee style
+
+Gang_Medium
+
+Used by personalities
+
+11 of 297
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Stops a fist fight when the target runs off QuitWhenTargetFleesInteractionFight
+
+Enable shoot one handed gun out of hand EnableShootOneHandedGunOutOfHand
+
+Does not flee from a melee-armed target when it has no melee weapon DisableFleeFromMeleeArmedTargetIfNotMeleeArmed
+
+Disable moving through doorway speed adjustment DisableMovingThroughDoorwaySpeedAdjustment
+
+All 33 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 40
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0.01
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.3
+
+CrouchChance | 0.1
+
+DisarmWhenShotChance | 0.3
+
+EscalateToGunFailedPullTargetFromVehicleChance | 1
+
+EscalateToGunPullTargetFromVehicleTimedOutChance | 1
+
+EscalateToMeleeWeaponWhenLosingFightChance | 1
+
+EscalateToMeleeWeaponWhenMeleeAttackedChance | 0.33
+
+EscalateToNonBladeMeleeWeaponAgainstUnarmedTargetChance | 0.5
+
+EscalateToWeaponTargetDownedAllyChance | 0.2
+
+HeliSpeedModifier | 1
+
+MaxDistanceFromAimAtPointToTargetToAllowFiring | 4
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 3.5
+
+StumbleOnShotAtChance | 0.7
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 0.8
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+GANG_STRONG
+
+Gangs
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Aggressive
+
+Shoot-rate multiplier
+
+×1
+
+Accuracy profile
+
+HardEnemy
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0.01
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.3
+
+Cover confidence
+
+Bold
+
+Combat intent
+
+GangCompoundDefault
+
+Combat style
+
+BaseModGang
+
+Melee style
+
+Gang_Hard
+
+Used by personalities
+
+1 of 297
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Stops a fist fight when the target runs off QuitWhenTargetFleesInteractionFight
+
+Does not flee from a melee-armed target when it has no melee weapon DisableFleeFromMeleeArmedTargetIfNotMeleeArmed
+
+Disable moving through doorway speed adjustment DisableMovingThroughDoorwaySpeedAdjustment
+
+All 32 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 40
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0.01
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.3
+
+CrouchChance | 0.1
+
+EscalateToGunFailedPullTargetFromVehicleChance | 1
+
+EscalateToGunPullTargetFromVehicleTimedOutChance | 1
+
+EscalateToMeleeWeaponWhenLosingFightChance | 1
+
+EscalateToMeleeWeaponWhenMeleeAttackedChance | 0.33
+
+EscalateToNonBladeMeleeWeaponAgainstUnarmedTargetChance | 0.5
+
+EscalateToWeaponTargetDownedAllyChance | 0.2
+
+HeliSpeedModifier | 1
+
+MaxDistanceFromAimAtPointToTargetToAllowFiring | 4
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 3.5
+
+StumbleOnShotAtChance | 0.7
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 0.8
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+GANG_WEAK
+
+Gangs
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×1
+
+Accuracy profile
+
+EasyEnemy
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0.01
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.3
+
+Cover confidence
+
+Bold
+
+Combat intent
+
+GangCompoundDefault
+
+Combat style
+
+BaseModGang
+
+Melee style
+
+Gang_Easy
+
+Used by personalities
+
+1 of 297
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Stops a fist fight when the target runs off QuitWhenTargetFleesInteractionFight
+
+Does not flee from a melee-armed target when it has no melee weapon DisableFleeFromMeleeArmedTargetIfNotMeleeArmed
+
+Disable moving through doorway speed adjustment DisableMovingThroughDoorwaySpeedAdjustment
+
+All 31 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 40
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0.01
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.3
+
+CrouchChance | 0.1
+
+EscalateToGunFailedPullTargetFromVehicleChance | 1
+
+EscalateToGunPullTargetFromVehicleTimedOutChance | 1
+
+EscalateToMeleeWeaponWhenLosingFightChance | 0.5
+
+EscalateToNonBladeMeleeWeaponAgainstUnarmedTargetChance | 0.5
+
+EscalateToWeaponTargetDownedAllyChance | 0.2
+
+HeliSpeedModifier | 1
+
+MaxDistanceFromAimAtPointToTargetToAllowFiring | 4
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 3.5
+
+StumbleOnShotAtChance | 0.7
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 0.8
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+BOUNCER_STRONG
+
+Guards & bouncers
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×1
+
+Accuracy profile
+
+DefaultAccuracyProfile_Max
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0.01
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.3
+
+Disarmed when shot: chance
+
+0.3
+
+Cover confidence
+
+Bold
+
+Combat intent
+
+GangCompoundDefault
+
+Melee style
+
+Aggressive_Average
+
+Used by personalities
+
+1 of 297
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Stops a fist fight when the target runs off QuitWhenTargetFleesInteractionFight
+
+Waits for a breach before fleeing WaitToFleeUntilBreach
+
+Does not flee from a melee-armed target when it has no melee weapon DisableFleeFromMeleeArmedTargetIfNotMeleeArmed
+
+Disable moving through doorway speed adjustment DisableMovingThroughDoorwaySpeedAdjustment
+
+May flee when it is an ambient boat owner AllowFleeAsAmbientBoatOwner
+
+Ambient only: flees when the target is in another interior FleeIfAmbientAndInDifferentInteriorThanTarget
+
+No victory reaction after failing to pull the target from a vehicle DisableVictoryAfterFailedPullTargetFromVehicle
+
+All 26 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 40
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0.01
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.3
+
+CrouchChance | 0.1
+
+DisarmWhenShotChance | 0.3
+
+HeliSpeedModifier | 1
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 3.5
+
+StumbleOnShotAtChance | 0.5
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 0.8
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+GUARD
+
+Guards & bouncers
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×1
+
+Accuracy profile
+
+DefaultAccuracyProfile_Max
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0.01
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.3
+
+Cover confidence
+
+Cautious
+
+Used by personalities
+
+2 of 297
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Stops a fist fight when the target runs off QuitWhenTargetFleesInteractionFight
+
+Can use the radio CanUseRadio
+
+Can be overwhelmed CanBeOverwhelmed
+
+Disable shoot last gun out of hand DisableShootLastGunOutOfHand
+
+Does not flee from a melee-armed target when it has no melee weapon DisableFleeFromMeleeArmedTargetIfNotMeleeArmed
+
+No victory reaction after failing to pull the target from a vehicle DisableVictoryAfterFailedPullTargetFromVehicle
+
+All 25 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 40
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0.01
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.3
+
+CrouchChance | 0.1
+
+HeliSpeedModifier | 1
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 5
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 5
+
+TimeToShootAtInjuredTarget | 0.5
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+GUARD_AMATEUR
+
+Guards & bouncers
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×1
+
+Accuracy profile
+
+DefaultAccuracyProfile_Max
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0.01
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.3
+
+Disarmed when shot: chance
+
+0.9
+
+Cover confidence
+
+Cautious
+
+Combat style
+
+BaseModGuard
+
+Used by personalities
+
+2 of 297
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Stops a fist fight when the target runs off QuitWhenTargetFleesInteractionFight
+
+Can use the radio CanUseRadio
+
+Can be overwhelmed CanBeOverwhelmed
+
+Enable shoot one handed gun out of hand EnableShootOneHandedGunOutOfHand
+
+Does not flee from a melee-armed target when it has no melee weapon DisableFleeFromMeleeArmedTargetIfNotMeleeArmed
+
+No victory reaction after failing to pull the target from a vehicle DisableVictoryAfterFailedPullTargetFromVehicle
+
+Is intimidated when disarmed IntimidatedWhenDisarmed
+
+All 30 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 40
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0.01
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.3
+
+CrouchChance | 0.1
+
+DisarmWhenShotChance | 0.9
+
+EscalateToMeleeWeaponWhenLosingFightChance | 1
+
+EscalateToMeleeWeaponWhenMeleeAttackedChance | 0.33
+
+EscalateToNonBladeMeleeWeaponAgainstUnarmedTargetChance | 0.5
+
+EscalateToWeaponTargetDownedAllyChance | 0.2
+
+HeliSpeedModifier | 1
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 5
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 5
+
+TimeToShootAtInjuredTarget | 0.5
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+GUARD_PRO
+
+Guards & bouncers
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×1
+
+Accuracy profile
+
+DefaultAccuracyProfile_Max
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0.01
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.3
+
+Disarmed when shot: chance
+
+0.6
+
+Cover confidence
+
+Cautious
+
+Combat style
+
+BaseModGuardPro
+
+Used by personalities
+
+2 of 297
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Stops a fist fight when the target runs off QuitWhenTargetFleesInteractionFight
+
+Can use the radio CanUseRadio
+
+Can be overwhelmed CanBeOverwhelmed
+
+Enable shoot one handed gun out of hand EnableShootOneHandedGunOutOfHand
+
+Does not flee from a melee-armed target when it has no melee weapon DisableFleeFromMeleeArmedTargetIfNotMeleeArmed
+
+Can arrest CanArrest
+
+No victory reaction after failing to pull the target from a vehicle DisableVictoryAfterFailedPullTargetFromVehicle
+
+Is intimidated when disarmed IntimidatedWhenDisarmed
+
+All 30 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 40
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0.01
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.3
+
+CrouchChance | 0.1
+
+DisarmWhenShotChance | 0.6
+
+EscalateToMeleeWeaponWhenLosingFightChance | 1
+
+EscalateToMeleeWeaponWhenMeleeAttackedChance | 0.33
+
+EscalateToNonBladeMeleeWeaponAgainstUnarmedTargetChance | 0.5
+
+EscalateToWeaponTargetDownedAllyChance | 0.2
+
+HeliSpeedModifier | 1
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 5
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 5
+
+TimeToShootAtInjuredTarget | 0.5
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+GUARD_TACTICAL
+
+Guards & bouncers
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×2
+
+Accuracy profile
+
+LawAccuracy
+
+Max shooting distance
+
+120 m
+
+Weapon accuracy
+
+0.4
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.1
+
+Disarmed when shot: chance
+
+0.3
+
+Cover confidence
+
+Bold
+
+Combat style
+
+BaseModGuardTactical
+
+Used by personalities
+
+1 of 297
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Can charge at the target CanCharge
+
+Stops a fist fight when the target runs off QuitWhenTargetFleesInteractionFight
+
+Fights armed people even when unarmed CanFightArmedPedsWhenNotArmed
+
+Prefers not to tackle PreferNotToTackle
+
+Can use the radio CanUseRadio
+
+Enable shoot one handed gun out of hand EnableShootOneHandedGunOutOfHand
+
+Does not flee from a melee-armed target when it has no melee weapon DisableFleeFromMeleeArmedTargetIfNotMeleeArmed
+
+Can arrest CanArrest
+
+No victory reaction after failing to pull the target from a vehicle DisableVictoryAfterFailedPullTargetFromVehicle
+
+Is intimidated when disarmed IntimidatedWhenDisarmed
+
+All 38 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 30
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.1
+
+ConsiderRecentChargeAsActiveTimeout | 15
+
+CrouchChance | 0.1
+
+DisarmWhenShotChance | 0.3
+
+DistanceToChaseOnFootTargetUsingVehicle | 60
+
+DistanceToConsiderDismount | 50
+
+EscalateToMeleeWeaponWhenLosingFightChance | 1
+
+EscalateToMeleeWeaponWhenMeleeAttackedChance | 0.33
+
+EscalateToNonBladeMeleeWeaponAgainstUnarmedTargetChance | 0.5
+
+EscalateToWeaponTargetDownedAllyChance | 0.2
+
+HeliSpeedModifier | 1
+
+MaxDrivebyShootingDistance | 40
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenChargesAtSameTarget | 12
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeForSamePedToChargeAgain | 15
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinTimeInCombatBeforeCharge | 6
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 8
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 6
+
+TimeToShootAtInjuredTarget | 0.5
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponAccuracy | 0.4
+
+WeaponPickupChance | 1
+
+COMBAT_ANIMAL
+
+Animals
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst single shot
+
+Shoot-rate multiplier
+
+×1
+
+Accuracy profile
+
+DefaultAccuracyProfile_Max
+
+Max shooting distance
+
+60 m
+
+Weapon accuracy
+
+0.2
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Used by personalities
+
+28 of 297
+
+Also:
+
+Fights armed people even when unarmed CanFightArmedPedsWhenNotArmed
+
+Does not flee from a melee-armed target when it has no melee weapon DisableFleeFromMeleeArmedTargetIfNotMeleeArmed
+
+Lacks these common ones:
+
+Uses cover UseCover
+
+Uses vehicles UseVehicle
+
+Fires faster at close range UseProximityFiringRate
+
+Does not chase when mounted DisableChaseOnMount
+
+Can shoot from boats CanShootFromBoat
+
+Keeps a minimum distance from the target MaintainMinDistanceToTarget
+
+Uses enemy accuracy scaling UseEnemyAccuracyScaling
+
+All 19 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 40
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0
+
+BulletImpactDetectionRange | 8
+
+BulletReactionChance | 1
+
+CrouchChance | 0.1
+
+HeliSpeedModifier | 1
+
+MaxShootingDistance | 60
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinimumDistanceToTarget | 7
+
+MountSpeedModifier | 1
+
+SpeedToFleeInVehicle | 40
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 5
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponAccuracy | 0.2
+
+AGGRO_MIX
+
+Civilians & ambient
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×1
+
+Accuracy profile
+
+DefaultAccuracyProfile_Max
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0.01
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.3
+
+Disarmed when shot: chance
+
+0.3
+
+Cover confidence
+
+Bold
+
+Combat intent
+
+GangCompoundDefault
+
+Melee style
+
+Aggressive_Average
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Stops a fist fight when the target runs off QuitWhenTargetFleesInteractionFight
+
+Waits for a breach before fleeing WaitToFleeUntilBreach
+
+Does not flee from a melee-armed target when it has no melee weapon DisableFleeFromMeleeArmedTargetIfNotMeleeArmed
+
+Disable moving through doorway speed adjustment DisableMovingThroughDoorwaySpeedAdjustment
+
+May flee when it is an ambient boat owner AllowFleeAsAmbientBoatOwner
+
+Ambient only: flees when the target is in another interior FleeIfAmbientAndInDifferentInteriorThanTarget
+
+No victory reaction after failing to pull the target from a vehicle DisableVictoryAfterFailedPullTargetFromVehicle
+
+All 29 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 40
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0.01
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.3
+
+CrouchChance | 0.1
+
+DisarmWhenShotChance | 0.3
+
+EscalateToMeleeWeaponWhenLosingFightChance | 0.75
+
+EscalateToNonBladeMeleeWeaponAgainstUnarmedTargetChance | 0.5
+
+EscalateToWeaponTargetDownedAllyChance | 0.3
+
+HeliSpeedModifier | 1
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 3.5
+
+StumbleOnShotAtChance | 0.5
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 0.8
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+AGGRO_STRONG
+
+Civilians & ambient
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×1
+
+Accuracy profile
+
+DefaultAccuracyProfile_Max
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0.01
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.3
+
+Disarmed when shot: chance
+
+0.3
+
+Cover confidence
+
+Bold
+
+Combat intent
+
+GangCompoundDefault
+
+Melee style
+
+Aggressive_Average
+
+Used by personalities
+
+11 of 297
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Stops a fist fight when the target runs off QuitWhenTargetFleesInteractionFight
+
+Waits for a breach before fleeing WaitToFleeUntilBreach
+
+Does not flee from a melee-armed target when it has no melee weapon DisableFleeFromMeleeArmedTargetIfNotMeleeArmed
+
+Disable moving through doorway speed adjustment DisableMovingThroughDoorwaySpeedAdjustment
+
+May flee when it is an ambient boat owner AllowFleeAsAmbientBoatOwner
+
+Ambient only: flees when the target is in another interior FleeIfAmbientAndInDifferentInteriorThanTarget
+
+No victory reaction after failing to pull the target from a vehicle DisableVictoryAfterFailedPullTargetFromVehicle
+
+All 29 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 40
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0.01
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.3
+
+CrouchChance | 0.1
+
+DisarmWhenShotChance | 0.3
+
+EscalateToMeleeWeaponWhenLosingFightChance | 0.75
+
+EscalateToNonBladeMeleeWeaponAgainstUnarmedTargetChance | 0.5
+
+EscalateToWeaponTargetDownedAllyChance | 0.3
+
+HeliSpeedModifier | 1
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 3.5
+
+StumbleOnShotAtChance | 0.5
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 0.8
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+AGGRO_UNTRAINED
+
+Civilians & ambient
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×1
+
+Accuracy profile
+
+DefaultAccuracyProfile_Max
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0.01
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.3
+
+Disarmed when shot: chance
+
+0.3
+
+Cover confidence
+
+Default
+
+Melee style
+
+Aggressive_Untrained
+
+Used by personalities
+
+8 of 297
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Stops a fist fight when the target runs off QuitWhenTargetFleesInteractionFight
+
+Enable shoot one handed gun out of hand EnableShootOneHandedGunOutOfHand
+
+Disable moving through doorway speed adjustment DisableMovingThroughDoorwaySpeedAdjustment
+
+May flee when it is an ambient boat owner AllowFleeAsAmbientBoatOwner
+
+Ambient only: flees when the target is in another interior FleeIfAmbientAndInDifferentInteriorThanTarget
+
+Is intimidated when disarmed IntimidatedWhenDisarmed
+
+No victory reaction after failing to pull the target from a vehicle DisableVictoryAfterFailedPullTargetFromVehicle
+
+All 28 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 40
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0.01
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.3
+
+CrouchChance | 0.1
+
+DisarmWhenShotChance | 0.3
+
+EscalateToMeleeWeaponWhenLosingFightChance | 0.75
+
+EscalateToNonBladeMeleeWeaponAgainstUnarmedTargetChance | 0.5
+
+EscalateToWeaponTargetDownedAllyChance | 0.3
+
+HeliSpeedModifier | 1
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 3.5
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 0.8
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+AVERAGE_MELEE_STANDARD_PED_AGGRESSIVE
+
+Civilians & ambient
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×1
+
+Accuracy profile
+
+DefaultAccuracyProfile_Max
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0.01
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.3
+
+Disarmed when shot: chance
+
+0.3
+
+Cover confidence
+
+Default
+
+Combat intent
+
+StandardPedAggressive
+
+Melee style
+
+Aggressive_Untrained
+
+Used by personalities
+
+5 of 297
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Stops a fist fight when the target runs off QuitWhenTargetFleesInteractionFight
+
+Enable shoot one handed gun out of hand EnableShootOneHandedGunOutOfHand
+
+Disable moving through doorway speed adjustment DisableMovingThroughDoorwaySpeedAdjustment
+
+May flee when it is an ambient boat owner AllowFleeAsAmbientBoatOwner
+
+Ambient only: flees when the target is in another interior FleeIfAmbientAndInDifferentInteriorThanTarget
+
+Is intimidated when disarmed IntimidatedWhenDisarmed
+
+No victory reaction after failing to pull the target from a vehicle DisableVictoryAfterFailedPullTargetFromVehicle
+
+All 30 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 40
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0.01
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.3
+
+CrouchChance | 0.1
+
+DisarmWhenShotChance | 0.3
+
+EscalateToMeleeWeaponWhenLosingFightChance | 0.5
+
+EscalateToMeleeWeaponWhenMeleeAttackedChance | 0.5
+
+EscalateToNonBladeMeleeWeaponAgainstUnarmedTargetChance | 0.5
+
+EscalateToWeaponTargetDownedAllyChance | 0.3
+
+HeliSpeedModifier | 1
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 3.5
+
+StumbleOnShotAtChance | 0.5
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 0.8
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+CRIMINAL_PED
+
+Civilians & ambient
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×1
+
+Accuracy profile
+
+MediumEnemy
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0.01
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.3
+
+Disarmed when shot: chance
+
+0.3
+
+Cover confidence
+
+Default
+
+Combat style
+
+BaseModGang
+
+Used by personalities
+
+5 of 297
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Stops a fist fight when the target runs off QuitWhenTargetFleesInteractionFight
+
+Enable shoot one handed gun out of hand EnableShootOneHandedGunOutOfHand
+
+Does not flee from a melee-armed target when it has no melee weapon DisableFleeFromMeleeArmedTargetIfNotMeleeArmed
+
+Disable moving through doorway speed adjustment DisableMovingThroughDoorwaySpeedAdjustment
+
+All 29 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 40
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0.01
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.3
+
+CrouchChance | 0.1
+
+DisarmWhenShotChance | 0.3
+
+EscalateToMeleeWeaponWhenLosingFightChance | 0.75
+
+EscalateToNonBladeMeleeWeaponAgainstUnarmedTargetChance | 0.5
+
+EscalateToWeaponTargetDownedAllyChance | 0.2
+
+HeliSpeedModifier | 1
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 3.5
+
+StumbleOnShotAtChance | 0.5
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 0.8
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+DEFAULT
+
+Civilians & ambient
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×1
+
+Accuracy profile
+
+DefaultAccuracyProfile_Max
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0.01
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.3
+
+Disarmed when shot: chance
+
+0.3
+
+Cover confidence
+
+Default
+
+Melee style
+
+Default_Weak
+
+Used by personalities
+
+6 of 297
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Stops a fist fight when the target runs off QuitWhenTargetFleesInteractionFight
+
+Enable shoot one handed gun out of hand EnableShootOneHandedGunOutOfHand
+
+May flee when it is an ambient boat owner AllowFleeAsAmbientBoatOwner
+
+Ambient only: flees when the target is in another interior FleeIfAmbientAndInDifferentInteriorThanTarget
+
+Is intimidated when disarmed IntimidatedWhenDisarmed
+
+All 27 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 40
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0.01
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.3
+
+CrouchChance | 0.1
+
+DisarmWhenShotChance | 0.3
+
+EscalateToMeleeWeaponWhenLosingFightChance | 0.5
+
+EscalateToNonBladeMeleeWeaponAgainstUnarmedTargetChance | 0.5
+
+HeliSpeedModifier | 1
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 3.5
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 0.8
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+GYM_BRO
+
+Civilians & ambient
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×1
+
+Accuracy profile
+
+DefaultAccuracyProfile_Max
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0.01
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.3
+
+Disarmed when shot: chance
+
+0.3
+
+Cover confidence
+
+Default
+
+Combat intent
+
+StandardPedAggressive
+
+Melee style
+
+Average_gym_bro
+
+Used by personalities
+
+1 of 297
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Stops a fist fight when the target runs off QuitWhenTargetFleesInteractionFight
+
+Enable shoot one handed gun out of hand EnableShootOneHandedGunOutOfHand
+
+Disable moving through doorway speed adjustment DisableMovingThroughDoorwaySpeedAdjustment
+
+May flee when it is an ambient boat owner AllowFleeAsAmbientBoatOwner
+
+Ambient only: flees when the target is in another interior FleeIfAmbientAndInDifferentInteriorThanTarget
+
+Is intimidated when disarmed IntimidatedWhenDisarmed
+
+No victory reaction after failing to pull the target from a vehicle DisableVictoryAfterFailedPullTargetFromVehicle
+
+All 30 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 40
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0.01
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.3
+
+CrouchChance | 0.1
+
+DisarmWhenShotChance | 0.3
+
+EscalateToMeleeWeaponWhenLosingFightChance | 0.75
+
+EscalateToMeleeWeaponWhenMeleeAttackedChance | 0.5
+
+EscalateToNonBladeMeleeWeaponAgainstUnarmedTargetChance | 0.5
+
+EscalateToWeaponTargetDownedAllyChance | 0.2
+
+HeliSpeedModifier | 1
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 3.5
+
+StumbleOnShotAtChance | 0.5
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 0.8
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+SHOUTER
+
+Civilians & ambient
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×1
+
+Accuracy profile
+
+DefaultAccuracyProfile_Max
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0.01
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.3
+
+Disarmed when shot: chance
+
+1
+
+Cover confidence
+
+Default
+
+Melee style
+
+Default_Weak
+
+Used by personalities
+
+37 of 297
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Stops a fist fight when the target runs off QuitWhenTargetFleesInteractionFight
+
+Enable shoot one handed gun out of hand EnableShootOneHandedGunOutOfHand
+
+May flee when it is an ambient boat owner AllowFleeAsAmbientBoatOwner
+
+Ambient only: flees when the target is in another interior FleeIfAmbientAndInDifferentInteriorThanTarget
+
+Is intimidated when disarmed IntimidatedWhenDisarmed
+
+All 27 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 40
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0.01
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.3
+
+CrouchChance | 0.1
+
+DisarmWhenShotChance | 1
+
+EscalateToMeleeWeaponWhenLosingFightChance | 0.5
+
+EscalateToNonBladeMeleeWeaponAgainstUnarmedTargetChance | 0.5
+
+HeliSpeedModifier | 1
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 3.5
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 0.8
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+SHOVER
+
+Civilians & ambient
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×1
+
+Accuracy profile
+
+DefaultAccuracyProfile_Max
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0.01
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.3
+
+Disarmed when shot: chance
+
+0.5
+
+Cover confidence
+
+Default
+
+Melee style
+
+Default_Weak
+
+Used by personalities
+
+13 of 297
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Stops a fist fight when the target runs off QuitWhenTargetFleesInteractionFight
+
+Enable shoot one handed gun out of hand EnableShootOneHandedGunOutOfHand
+
+May flee when it is an ambient boat owner AllowFleeAsAmbientBoatOwner
+
+Ambient only: flees when the target is in another interior FleeIfAmbientAndInDifferentInteriorThanTarget
+
+Is intimidated when disarmed IntimidatedWhenDisarmed
+
+All 27 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 40
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0.01
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.3
+
+CrouchChance | 0.1
+
+DisarmWhenShotChance | 0.5
+
+EscalateToMeleeWeaponWhenLosingFightChance | 0.5
+
+EscalateToNonBladeMeleeWeaponAgainstUnarmedTargetChance | 0.5
+
+HeliSpeedModifier | 1
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 3.5
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 0.8
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+SKETCHY_PED_AGGRESSIVE
+
+Civilians & ambient
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×1
+
+Accuracy profile
+
+DefaultAccuracyProfile_Max
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0.01
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.3
+
+Disarmed when shot: chance
+
+0.3
+
+Cover confidence
+
+Default
+
+Melee style
+
+Aggressive_Mix
+
+Used by personalities
+
+5 of 297
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Stops a fist fight when the target runs off QuitWhenTargetFleesInteractionFight
+
+Enable shoot one handed gun out of hand EnableShootOneHandedGunOutOfHand
+
+Disable moving through doorway speed adjustment DisableMovingThroughDoorwaySpeedAdjustment
+
+May flee when it is an ambient boat owner AllowFleeAsAmbientBoatOwner
+
+Ambient only: flees when the target is in another interior FleeIfAmbientAndInDifferentInteriorThanTarget
+
+Is intimidated when disarmed IntimidatedWhenDisarmed
+
+No victory reaction after failing to pull the target from a vehicle DisableVictoryAfterFailedPullTargetFromVehicle
+
+All 29 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 40
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0.01
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.3
+
+CrouchChance | 0.1
+
+DisarmWhenShotChance | 0.3
+
+EscalateToMeleeWeaponWhenLosingFightChance | 0.5
+
+EscalateToMeleeWeaponWhenMeleeAttackedChance | 0.5
+
+EscalateToNonBladeMeleeWeaponAgainstUnarmedTargetChance | 0.5
+
+EscalateToWeaponTargetDownedAllyChance | 0.3
+
+HeliSpeedModifier | 1
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 3.5
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 0.8
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+STANDARD_PED_AGGRESSIVE
+
+Civilians & ambient
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×1
+
+Accuracy profile
+
+DefaultAccuracyProfile_Max
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0.01
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.3
+
+Disarmed when shot: chance
+
+0.3
+
+Cover confidence
+
+Default
+
+Combat intent
+
+StandardPedAggressive
+
+Melee style
+
+Default_Base
+
+Used by personalities
+
+53 of 297
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Stops a fist fight when the target runs off QuitWhenTargetFleesInteractionFight
+
+Enable shoot one handed gun out of hand EnableShootOneHandedGunOutOfHand
+
+Disable moving through doorway speed adjustment DisableMovingThroughDoorwaySpeedAdjustment
+
+May flee when it is an ambient boat owner AllowFleeAsAmbientBoatOwner
+
+Ambient only: flees when the target is in another interior FleeIfAmbientAndInDifferentInteriorThanTarget
+
+Is intimidated when disarmed IntimidatedWhenDisarmed
+
+No victory reaction after failing to pull the target from a vehicle DisableVictoryAfterFailedPullTargetFromVehicle
+
+All 30 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 40
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0.01
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.3
+
+CrouchChance | 0.1
+
+DisarmWhenShotChance | 0.3
+
+EscalateToMeleeWeaponWhenLosingFightChance | 0.75
+
+EscalateToMeleeWeaponWhenMeleeAttackedChance | 0.5
+
+EscalateToNonBladeMeleeWeaponAgainstUnarmedTargetChance | 0.5
+
+EscalateToWeaponTargetDownedAllyChance | 0.3
+
+HeliSpeedModifier | 1
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 3.5
+
+StumbleOnShotAtChance | 0.5
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 0.8
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+STRONG_MELEE_STANDARD_PED_AGGRESSIVE
+
+Civilians & ambient
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×1
+
+Accuracy profile
+
+DefaultAccuracyProfile_Max
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0.01
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.3
+
+Disarmed when shot: chance
+
+0.3
+
+Cover confidence
+
+Default
+
+Combat intent
+
+StandardPedAggressive
+
+Melee style
+
+Aggressive_Average
+
+Used by personalities
+
+3 of 297
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Stops a fist fight when the target runs off QuitWhenTargetFleesInteractionFight
+
+Enable shoot one handed gun out of hand EnableShootOneHandedGunOutOfHand
+
+Disable moving through doorway speed adjustment DisableMovingThroughDoorwaySpeedAdjustment
+
+May flee when it is an ambient boat owner AllowFleeAsAmbientBoatOwner
+
+Ambient only: flees when the target is in another interior FleeIfAmbientAndInDifferentInteriorThanTarget
+
+Is intimidated when disarmed IntimidatedWhenDisarmed
+
+No victory reaction after failing to pull the target from a vehicle DisableVictoryAfterFailedPullTargetFromVehicle
+
+All 29 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 40
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0.01
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.3
+
+CrouchChance | 0.1
+
+DisarmWhenShotChance | 0.3
+
+EscalateToMeleeWeaponWhenLosingFightChance | 0.75
+
+EscalateToNonBladeMeleeWeaponAgainstUnarmedTargetChance | 0.5
+
+EscalateToWeaponTargetDownedAllyChance | 0.3
+
+HeliSpeedModifier | 1
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 3.5
+
+StumbleOnShotAtChance | 0.5
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 0.8
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+TIMID
+
+Civilians & ambient
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×1
+
+Accuracy profile
+
+DefaultAccuracyProfile_Max
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0.01
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.3
+
+Disarmed when shot: chance
+
+1
+
+Cover confidence
+
+Default
+
+Melee style
+
+Default_Weak
+
+Used by personalities
+
+46 of 297
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Stops a fist fight when the target runs off QuitWhenTargetFleesInteractionFight
+
+Enable shoot one handed gun out of hand EnableShootOneHandedGunOutOfHand
+
+May flee when it is an ambient boat owner AllowFleeAsAmbientBoatOwner
+
+Ambient only: flees when the target is in another interior FleeIfAmbientAndInDifferentInteriorThanTarget
+
+Is intimidated when disarmed IntimidatedWhenDisarmed
+
+All 27 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 40
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0.01
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.3
+
+CrouchChance | 0.1
+
+DisarmWhenShotChance | 1
+
+EscalateToMeleeWeaponWhenLosingFightChance | 0.5
+
+EscalateToNonBladeMeleeWeaponAgainstUnarmedTargetChance | 0.5
+
+HeliSpeedModifier | 1
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 3.5
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 0.8
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+TRIGGER_HAPPY_SHOPKEEPER
+
+Civilians & ambient
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Aggressive
+
+Shoot-rate multiplier
+
+×1
+
+Accuracy profile
+
+HardEnemy
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0.01
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.3
+
+Disarmed when shot: chance
+
+0.3
+
+Cover confidence
+
+Default
+
+Combat intent
+
+StandardPedAggressive
+
+Melee style
+
+Default_Base
+
+Used by personalities
+
+1 of 297
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Stops a fist fight when the target runs off QuitWhenTargetFleesInteractionFight
+
+Enable shoot one handed gun out of hand EnableShootOneHandedGunOutOfHand
+
+Disable moving through doorway speed adjustment DisableMovingThroughDoorwaySpeedAdjustment
+
+Is intimidated when disarmed IntimidatedWhenDisarmed
+
+All 30 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 40
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0.01
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.3
+
+CrouchChance | 0.1
+
+DisarmWhenShotChance | 0.3
+
+EscalateToMeleeWeaponWhenLosingFightChance | 0.75
+
+EscalateToMeleeWeaponWhenMeleeAttackedChance | 0.5
+
+EscalateToNonBladeMeleeWeaponAgainstUnarmedTargetChance | 0.5
+
+EscalateToWeaponTargetDownedAllyChance | 0.3
+
+HeliSpeedModifier | 1
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 2
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 3.5
+
+StumbleOnShotAtChance | 0.5
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 0.8
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+WEAK_MELEE_STANDARD_PED_AGGRESSIVE
+
+Civilians & ambient
+
+Combat ability
+
+Average
+
+Attack range
+
+Medium
+
+Firing pattern
+
+Burst fire
+
+Shoot-rate multiplier
+
+×1
+
+Accuracy profile
+
+DefaultAccuracyProfile_Max
+
+Max shooting distance
+
+120 m
+
+Crouch chance
+
+0.1
+
+Blind-fire chance
+
+0.01
+
+Charge trigger time, near
+
+2.25 s
+
+Charge trigger time, far
+
+6 s
+
+Last one standing: flee chance
+
+0.3
+
+Disarmed when shot: chance
+
+0.3
+
+Cover confidence
+
+Default
+
+Combat intent
+
+StandardPedAggressive
+
+Melee style
+
+Aggressive_Untrained
+
+Used by personalities
+
+1 of 297
+
+Also:
+
+Shoots from vehicles (drive-bys) DoDrivebys
+
+Stops a fist fight when the target runs off QuitWhenTargetFleesInteractionFight
+
+Enable shoot one handed gun out of hand EnableShootOneHandedGunOutOfHand
+
+Disable moving through doorway speed adjustment DisableMovingThroughDoorwaySpeedAdjustment
+
+May flee when it is an ambient boat owner AllowFleeAsAmbientBoatOwner
+
+Ambient only: flees when the target is in another interior FleeIfAmbientAndInDifferentInteriorThanTarget
+
+Is intimidated when disarmed IntimidatedWhenDisarmed
+
+No victory reaction after failing to pull the target from a vehicle DisableVictoryAfterFailedPullTargetFromVehicle
+
+All 29 combat values
+
+AccuracyOffsetModifier | 1
+
+AttackWindowDistanceForCover | 40
+
+AutomobileSpeedModifier | 1
+
+BlindFireChance | 0.01
+
+BulletImpactDetectionRange | 6
+
+BulletReactionChance | 1
+
+ChanceOfLastManFleeFromCombat | 0.3
+
+CrouchChance | 0.1
+
+DisarmWhenShotChance | 0.3
+
+EscalateToMeleeWeaponWhenLosingFightChance | 0.75
+
+EscalateToNonBladeMeleeWeaponAgainstUnarmedTargetChance | 0.5
+
+EscalateToWeaponTargetDownedAllyChance | 0.3
+
+HeliSpeedModifier | 1
+
+MaxShootingDistance | 120
+
+MaxWeaponPickupDistance | 15
+
+MinDistanceFromTargetForLastManFlee | 15
+
+MinTimeBetweenProjectileThrows | 4
+
+MinTimeInBestCoverForAltCoverUse | -1
+
+MinimumDistanceToTarget | 7
+
+MinimumInCoverDistanceToTarget | 4
+
+MountSpeedModifier | 1
+
+SpeedToFleeInVehicle | 40
+
+StartStandAndFireDistance | 3.5
+
+StumbleOnShotAtChance | 0.5
+
+TimeBetweenPeeks | 10
+
+TimeToInvalidateInjuredTarget | 0.8
+
+TriggerChargeTime_Far | 6
+
+TriggerChargeTime_Near | 2.25
+
+WeaponPickupChance | 1
+
+Accuracy modifiers
+
+The game's two accuracy modifier sets, Default and COMPANION (allies). Each value multiplies an NPC's chance to hit in that situation; rows where the two sets differ are tinted. The accuracy profiles named on the combat cards (LawAccuracy, HardEnemy…) are not defined in the files we exported. The short descriptions are our wording of the game's names.
+
+Situation | Default | Companion
+
+PLAYER_RECOIL_CROUCHED_MODIFIER | 1 | 1
+
+PLAYER_RECOIL_STEALTH_MODIFIER | 1 | 1
+
+Player blind fire (min)
+PLAYER_BLIND_FIRE_MODIFIER_MIN | 2 | 2
+
+Player blind fire (max)
+PLAYER_BLIND_FIRE_MODIFIER_MAX | 4 | 4
+
+Player recently hurt
+PLAYER_RECENTLY_DAMAGED_MODIFIER | 0.3 | 0.3
+
+Player recently flashbanged
+PLAYER_RECENTLY_FLASHBANGED_MODIFIER | 5 | 5
+
+PLAYER_KILL_CAM_MODIFIER | 0.5 | 0.5
+
+PLAYER_MIN_FOOT_SPEED | 2.5 | 3
+
+PLAYER_MAX_FOOT_SPEED | 5 | 5
+
+MIN_HORSE_SPEED_FOR_PENALTY | 3.5 | 3.5
+
+MAX_HORSE_SPEED_FOR_PENALTY | 9 | 9
+
+PLAYER_EXTRA_HORSE_SPEED | 11.5 | 11.5
+
+Overall multiplier
+AI_GLOBAL_MODIFIER | 1 | 1
+
+Target in cover (scaled by how exposed)
+AI_TARGET_IN_COVER_MODIFIER_SCALED_BY_EXPOSURE | 0.5 | 0.5
+
+Target visible on screen
+AI_TARGET_VISIBLE_ON_SCREEN_MODIFIER | 1 | 1.25
+
+Target not visible on screen
+AI_TARGET_NOT_VISIBLE_ON_SCREEN_MODIFIER | 0.3 | 0.2
+
+Shooter visible on screen
+AI_SHOOTER_VISIBLE_ON_SCREEN_MODIFIER | 1 | 1.15
+
+Shooter not visible on screen
+AI_SHOOTER_NOT_VISIBLE_ON_SCREEN_MODIFIER | 0.5 | 0.4
+
+AI_SHOOTER_ON_HORSE_MODIFIER | 0.75 | 1
+
+Blind fire
+AI_BLIND_FIRE_MODIFIER | 0.3 | 0.3
+
+Distance for the biggest close-range boost
+AI_DISTANCE_FOR_MAX_ACCURACY_BOOST | 4 | 5
+
+Distance where the close-range boost ends
+AI_DISTANCE_FOR_MIN_ACCURACY_BOOST | 12 | 18
+
+Professional with a pistol vs. other NPCs
+AI_PROFESSIONAL_PISTOL_VS_AI_MODIFIER | 2.5 | 2.5
+
+Shooter's gun hand hurt
+AI_CRIPPLED_DOMINANT_HAND_MODIFIER | 0 | 0
+
+Shooter's gun arm hurt
+AI_CRIPPLED_DOMINANT_ARM_MODIFIER | 0.5 | 0.5
+
+Shooter's other hand hurt
+AI_CRIPPLED_OFF_HAND_MODIFIER | 0.5 | 0.5
+
+Shooter's other arm hurt
+AI_CRIPPLED_OFF_ARM_MODIFIER | 0.5 | 0.5
+
+Shooter hurt in the head
+AI_CRIPPLED_HEAD_MODIFIER | 0.25 | 0.25
+
+Covering fire
+AI_COVER_FIRE_MODIFIER | 0.1 | 0.1
+
+AI_COVER_FIRE_MODIFIER_RANGE | 30 | 30
+
+AI_COVER_FIRE_MODIFIER_DURATION_MS | 5000 | 5000
+
+After bullets fly nearby
+AI_BULLET_EVENT_MODIFIER | 0.75 | 0.5
+
+AI_BULLET_EVENT_MODIFIER_DURATION_MS | 3000 | 5000
+
+AI_TARGET_IN_COMBAT_ROLL_MODIFIER_DURATION_MS | 2200 | 2200
+
+Target running
+AI_TARGET_RUNNING_PED_MODIFIER | 0.7 | 0.7
+
+AI_TARGET_RUNNING_HORSE_MODIFIER | 0.4 | 0.4
+
+AI_TARGET_MAX_SPEED_HORSE_MODIFIER | 0.15 | 0.15
+
+Target moving away
+AI_TARGET_MOVEMENT_AWAY_MODIFIER | 0.4 | 0.6
+
+Target moving towards the shooter
+AI_TARGET_MOVEMENT_TOWARDS_MODIFIER | 0.8 | 0.8
+
+Target moving sideways
+AI_TARGET_MOVEMENT_LATERAL_MODIFIER | 0.5 | 0.5
+
+Target out of cover for (s) before it counts
+AI_TARGET_LOITERING_TIME_OUT_OF_COVER | 6 | 3
+
+Target not shooting for (s) before it counts
+AI_TARGET_LOITERING_TIME_NOT_SHOOTING | 6 | 3
+
+AI_TARGET_LOITERING_TIME_COMBAT_LOITERING | 6 | 3
+
+AI_TARGET_LOITERING_TIME_SINCE_HIT_REACT | 3 | 3
+
+AI_TARGET_LOITERING_MAX_RAMP_TIME | 6 | 6
+
+Target standing around: min boost
+AI_TARGET_LOITERING_MIN_RAMP_ACCURACY_BOOST | 1.5 | 1.5
+
+Target standing around: max boost
+AI_TARGET_LOITERING_MAX_RAMP_ACCURACY_BOOST | 4 | 4
+
+AI_TARGET_HOGTIE_ACCURACY_BOOST | 3 | 3
+
+AI_TARGET_MAX_ACCURACY_BOOST_OUTPUT_ACCURACY | 0.5 | 0.5
+
+AI_TARGET_RECENTLY_IN_COVER_MODIFIER_TIME | 2 | 2
+
+AI_TARGET_RECENTLY_IN_COVER_MODIFIER | 0.5 | 0.5
+
+Pistol penalty starts at
+AI_DISTANCE_FOR_MIN_SHORTARM_ACCURACY_PENALTY | 30 | 30
+
+Pistol penalty full at
+AI_DISTANCE_FOR_MAX_SHORTARM_ACCURACY_PENALTY | 50 | 50
+
+Pistol penalty at long range
+AI_DISTANCE_SHORTARM_ACCURACY_PENALTY | 0.75 | 0.75
+
+AI_COMBAT_STYLE_LOW_ACCURACY_FLOOR | 0.1 | 0.1
+
+AI_TARGET_PLAYER_FREE_AIM_ON_TRANSPORT_MODIFIER | 1 | 1
+
+AI_TARGET_TIME_TO_KEEP_FRESH_COMBAT_PENALTY_MS | 2500 | 2500
+
+AI_TARGET_MAX_TIME_SINCE_ON_SCREEN_COMBAT_THRESHOLD | 30000 | 30000
+
+Lowest accuracy allowed
+
+Floors the game keeps in these situations.
+
+Situation | Default | Companion
+
+Target coming out of cover
+AI_TARGET_COMING_OUT_OF_COVER_MODIFIER | 0.01 | 0.01
+
+Target in a combat roll
+AI_TARGET_IN_COMBAT_ROLL_MODIFIER | 0.2 | 0.2
+
+Target in cover
+AI_TARGET_IN_COVER_MODIFIER | 0.2 | 0.2
+
+Target in the air
+AI_TARGET_IN_AIR_MODIFIER | 0.3 | 0.3
+
+Target driving fast
+AI_TARGET_DRIVING_AT_SPEED_MODIFIER | 0.3 | 0.3
+
+Target grappling someone
+AI_TARGET_GRAPPLING_PED | 0.1 | 0.1
+
+Damage modifiers
+
+Global rules for critical hits, headshots and glancing blows. Chances are 0–1, multipliers apply to the weapon's damage; hit radii look like metres (our assumption). The descriptions are our wording.
+
+Rule | Value
+
+Base chance of a critical hit
+fBaseCritHitChance | 0.001
+
+Headshot crit bonus
+fHeadshotCritHitBonus | 0.5
+
+Heart-shot crit bonus
+fHeartCritHitBonus | 0.3
+
+Heart-shot damage multiplier
+fHeartDamageCoeff | 2
+
+Spine-shot damage multiplier
+fSpineDamageCoeff | 1.25
+
+Spine-shot crit bonus
+fSpineCritHitBonus | 0.1
+
+Throat-shot damage multiplier
+fThroatDamageCoeff | 4
+
+Critical-hit damage multiplier
+fCriticalHitDamageCoefficient | 1.4
+
+Glancing-blow damage multiplier
+fGlancingBlowDamageCoefficient | 0.83
+
+Glancing-blow damage multiplier, NPC shooting the player
+fGlancingBlowDamageCoefficientOnPlayerFromAI | 0.5
+
+Max chance a headshot only grazes
+fMaxHeadshotGlancingProb | 0.1
+
+Min crit chance when shot from behind
+fMinShotFromBehindCritHitChance | 0.6
+
+All other damage values (40)
+
+"Lots of enemies" means at least
+iLotsOfEnemies | 6
+
+Critical-hit bonus when there are lots of enemies
+fLotsOfEnemiesCritHitBonus | 0.2
+
+"Few enemies" means at most
+iFewEnemies | 2
+
+Glancing-blow bonus when there are few enemies
+fFewEnemiesGlancingBlowBonus | 0.35
+
+Close-range distance for a crit bonus
+fCritHitDist | 7.5
+
+Crit bonus inside that distance
+fCritHitDistBonus | 0.55
+
+Distance beyond which glancing blows get likelier
+fGlancingBlowDist | 20
+
+Glancing-blow bonus beyond it
+fGlancingBlowDistBonus | 0.15
+
+fCoweringPedGlancingBlowMinDist | 12
+
+fCritLocationCritHitBonus | 0.1
+
+Heart hit radius
+fShotInTheHeartDist | 0.055
+
+Max distance for a heart crit
+fMaxHeartCriticalDistance | 22
+
+fHeartBehindAngle | 0.78
+
+fHeartHitInFrontAngle | 2.2
+
+Spine hit radius
+fShotInTheSpineDist | 0.001
+
+Max distance for a spine crit
+fMaxSpineCriticalDistance | 12
+
+fSpineBehindAngle | 0.78
+
+fSpineHitInFrontAngle | 2.2
+
+fBrainAboveHeadBoneDist | 0.12
+
+Brain hit radius
+fShotInTheBrainDist | 0.15
+
+Throat hit radius
+fShotInTheThroatDist | 0.0325
+
+Glancing-blow bonus on arms and legs
+fExtremityGlancingBlowBonus | 0.83
+
+fCriticalHitImpactCoefficient | 1
+
+fGlancingBlowImpactCoefficient | 1
+
+fMaxShotFromBehindGlancingChance | 0
+
+fIntenseCombatGlobalDamageFromPlayerCoefficient | 1
+
+fIntenseCombatGlobalDamageFromAIToPlayerCoefficient | 1
+
+fFocusNeutralPoint | 0.24
+
+fFocusScaleForHitType | 0.45
+
+Flanked-in-cover distance
+fPlayerCoverFlankedPenaltyDistance | 10
+
+Damage multiplier when the player is flanked in cover
+fPlayerCoverFlankedPenaltyCoeff | 1.6
+
+fPlayerInCoverDamageModifierTime | 2
+
+fPlayerInCoverDamageModifierCoeff | 1
+
+Player in cover, damage multiplier (player vs. player)
+fPlayerInCoverDamageModifierPVPCoeff | 0.75
+
+Seconds in the open before that applies
+fPlayerStandingInOpenTime | 4
+
+Damage multiplier for a player standing in the open
+fPlayerStandingInOpenModifierCoeff | 1.25
+
+fPlayerAdvacingAtEnemyMinSpeed | 1
+
+fPlayerAdvacingAtEnemyMinDotProduct | 0.866
+
+Player advancing on enemies: damage boost
+fPlayerAdvacingAtEnemyDamageBoostCoeff | 1.2
+
+Player advancing on enemies: damage taken
+fPlayerAdvacingAtEnemyDamageReductionCoeff | 0.8
+
+Personalities (297)
+
+Every ambient person has a personality that names its combat profile, its bravery type and a temperament set with a flee chance and a fight chance. The game stores the personality names only as hashes: we could match 51 of them to names (a hash match, so a few may be coincidences, and the letter case is not known); the other 246 stay unnamed and are left out. All 297 combat-profile links resolve, and the "used by" counts on the combat profiles above include every one.
+
+Personality | Combat profile | Bravery | Flee chance | Fight chance | Set
+
+aggro_dog | COMBAT_ANIMAL | Animal | 0 | 0 | 1
+
+air_head | TIMID | — | 0.5 | 0 | 2
+
+chicken | COMBAT_ANIMAL | Animal | 0 | 0 | 1
+
+construction_timid | TIMID | DEFAULT | 0.5 | 0 | 2
+
+convince_legends_ped | CONVINCE_LEGENDS_PED | Gang | 0.25 | 0 | 8
+
+criminal_timid | CRIMINAL_PED | DEFAULT | 0.25 | 0 | 8
+
+criminal_timid_worker | DEFAULT | — | 0.25 | 0 | 8
+
+default_jason | Jason | DEFAULT | 0.5 | 0 | 2
+
+default_lucia | Lucia | DEFAULT | 0.5 | 0 | 2
+
+dirty_cop | Dirty_Cop | — | 0.5 | 0 | 2
+
+dj_timid | TIMID | DEFAULT | 0.35 | 0 | 12
+
+fishing_timid | TIMID | DEFAULT | 0.5 | 0 | 2
+
+gang_3amclub | GANG_STANDARD | Gang | 0.25 | 0 | 8
+
+gang_fap | GANG_FAP | Gang | 0.25 | 0 | 8
+
+gang_finalchapter | GANG_FINALCHAPTER | Gang | 0.25 | 0 | 8
+
+gang_guardia | GANG_GUARDIA | Gang | 0.25 | 0 | 8
+
+gang_kingfishers | GANG_KINGFISHERS | Gang | 0.25 | 0 | 8
+
+gang_koltandassoc | GANG_KOLTANDASSOC | Gang | 0.25 | 0 | 8
+
+gang_m7mara | GANG_M7MARA | Gang | 0.25 | 0 | 8
+
+gang_mafia | GANG_MAFIA | DEFAULT | 0.25 | 0 | 8
+
+gang_polillanegra | GANG_POLILLANEGRA | Gang | 0.25 | 0 | 8
+
+gang_ptt | GANG_PTT | Gang | 0.25 | 0 | 8
+
+gang_san4san | GANG_SAN4SAN | Gang | 0.25 | 0 | 8
+
+goth_timid | TIMID | — | 0.6 | 0 | 3
+
+gym_bro | GYM_BRO | — | 0.35 | 0.1 | 6
+
+hipster_timid | TIMID | — | 0.5 | 0 | 2
+
+influencer_timid | TIMID | — | 0.5 | 0 | 2
+
+jogger_timid | TIMID | DEFAULT | 0.5 | 0 | 2
+
+law_police | Police | — | 0.35 | 0 | 5
+
+military | MILITARY | MILITARY | 0 | 1 | 7
+
+nerd_timid | TIMID | — | 0.6 | 0 | 3
+
+party_tourist_timid | TIMID | — | 0.6 | 0 | 3
+
+player_jason | Player_Jason | DEFAULT | 0.5 | 0 | 2
+
+player_lucia | Player_Lucia | DEFAULT | 0.5 | 0 | 2
+
+police_dog | COMBAT_ANIMAL | Animal | 0 | 0 | 1
+
+prisoner_timid | TIMID | DEFAULT | 0.25 | 0 | 8
+
+redneck_timid | DEFAULT | DEFAULT | 0.5 | 0 | 2
+
+service_timid | TIMID | DEFAULT | 0.75 | 0 | 16
+
+shopkeeper_calm | TIMID | DEFAULT | 0.7 | 0 | 17
+
+shopkeeper_criminal | STANDARD_PED_AGGRESSIVE | Gang | 0 | 0 | 9
+
+shopkeeper_timid | TIMID | DEFAULT | 0.75 | 0 | 15
+
+standard_alligator | COMBAT_ANIMAL | Animal | 0 | 0 | 1
+
+standard_animal | COMBAT_ANIMAL | Animal | 0 | 0 | 1
+
+standard_bird | COMBAT_ANIMAL | Animal | 0 | 0 | 1
+
+standard_dog | COMBAT_ANIMAL | Animal | 0 | 0 | 1
+
+standard_horse | COMBAT_ANIMAL | Animal | 0 | 0 | 1
+
+standard_livestock | COMBAT_ANIMAL | Animal | 0 | 0 | 1
+
+standard_wild_animal | COMBAT_ANIMAL | Animal | 0 | 0 | 1
+
+stripper_timid | TIMID | DEFAULT | 0.6 | 0 | 3
+
+surfer_timid | TIMID | — | 0.5 | 0 | 2
+
+tourist_timid | TIMID | — | 0.6 | 0 | 3
+
+Temperament sets (19)
+
+The 19 sets are unnamed in the game files, so the numbers 1–19 are ours (file order). Only the two named values are shown; the sets hold 13 more values whose names we do not know. Linking a personality to a set by the hash it stores is our reading of the data.
+
+Set | Flee chance | Fight chance | Personalities using it
+
+1 | 0 | 0 | 28
+
+2 | 0.5 | 0 | 81
+
+3 | 0.6 | 0 | 19
+
+4 | 0.35 | 0.5 | 14
+
+5 | 0.35 | 0 | 56
+
+6 | 0.35 | 0.1 | 24
+
+7 | 0 | 1 | 3
+
+8 | 0.25 | 0 | 44
+
+9 | 0 | 0 | 1
+
+10 | 0.35 | 0.25 | 6
+
+11 | 0.35 | 0.25 | 3
+
+12 | 0.35 | 0 | 9
+
+13 | 0 | 1 | 1
+
+14 | 0.35 | 0 | 1
+
+15 | 0.75 | 0 | 1
+
+16 | 0.75 | 0 | 2
+
+17 | 0.7 | 0 | 1
+
+18 | 0.35 | 0.05 | 1
+
+19 | 0.35 | 0.05 | 2
+
+Source
+
+Loadouts, shared sets, combat profiles, accuracy and damage modifiers and personalities come from the game files of GTA VI (version 1.0.2.1, Xbox Series). The loadout and combat files were split across storage chunks and stitched back together by us; every record was checked for a name and its parts. The faction groups, the plain-English labels, the weapon and mission links, the temperament set numbers and the layout are ours. Weapon details are on Weapons and Weapon stats; gangs are described on Gangs.
+
+Flagged while building this page:
+
+KoltMeleeLarge: typed as one weapon but holds a random list (shown as listed)
+
+3 shared-set names are referenced but not defined in the file: GuardiaLongarm, GuardiaLongarmAuto, GuardiaLongarmNoShotgun
+
+Spotted a mistake? Tell us on Discord.
+

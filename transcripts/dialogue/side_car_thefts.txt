@@ -1,0 +1,2419 @@
+SIDE CONTENT: CAR THEFTS AND DELIVERIES (CTI_*)
+Source: https://six.mics.dev/dialogue
+========================================================================
+Speaker codes are the game's own voice labels (e.g. J, L). A blank line
+separates exchanges. Lines with no English subtitle show the Latin American
+Spanish one, marked (ES).
+
+========================================================================
+CTI_SHOW_LINK
+========================================================================
+BL: There it is...
+
+What the hell?
+Security!
+Somebody better do their god damn job!
+What is happening?
+Shit, shit, shit!
+What do I do? What do I do?
+This ain't it, fam!
+You serious right now?
+
+J: I'm here for the Mamba.
+J: What? You're not the detail guy.
+J: Nah, I'm the new owner.
+J: The fuck you are!
+L: I want the Mamba!
+L: What? You're not the import model!
+L: Nope. I'm the new owner.
+L: The fuck you are!
+
+Say something! You're freaking me out!
+
+J: Hey, whoa! Who the hell are you?
+L: Whoa, whoa! What the hell is this?
+
+J: Give me the Mamba or I beat your ass.
+J: Pfft, I ain't giving you shit!
+L: Give me the Mamba before I beat your ass.
+L: Pfft, I ain't giving you shit!
+
+Hey! No help in the house unless permitted! Get back outside!
+
+J: There it is...
+L: That's the car...
+
+J: Oh God! Not my super-hot bitch! She was the one!
+J: I want the Mamba!
+J: Oh God! Oh God! It's out front! By the garages!
+L: Oh God! Not my super-hot bitch! She was the one!
+L: Gimme the Mamba!
+L: Oh God! Oh God! It's out front! By the garages!
+
+Time to catch these hands!
+
+L: Hey, hitting this mansion in Leaf Links.
+L: Okay, okay, okay. The car is a Mamba GT. I'll send a pic.
+L: The owner is some dipshit tech bro I met at NINE1NINE. The key cloner won't work on this one, it's a classic car. You'll have to find the key.
+L: Oh, and watch out for his private security detail.
+L: Okay.
+
+Oh shit! Oh shit! Security! Help!
+
+No. You sound stupid. My digital real estate portfolio is cookin', bruh. Straight stewin'! Get at me!
+Yes! Yes, I do! I have a digital mansion and it's fire! Better than anything you got IRL. It's stacked with digital cars, digital bitches, digital food...
+
+I don't care, I don't care. AudaCity is one hundred! You only think it's a scam, 'cause you old, bruh.
+Okay, look, I'mma let you pop off, 'cause you're my pops. But you ain't finna change my mind...
+
+J: Whoa, what the hell?
+J: I want the Mamba. You think it's worth dying for?
+J: Fuck no! The keys are right there and the car's out front! Just fuck off.
+
+J: Stay here and shut the fuck up.
+
+J: Uhh, who the fuck're you?
+J: I want the Mamba.
+J: What? You're not the detail guy.
+J: Nah, I'm the new owner.
+J: The fuck you are!
+L: Uhh, who the fuck're you?
+L: I'm here for the Mamba.
+L: What? You're not the import model!
+L: Nope. I'm the new owner.
+L: The fuck you are!
+
+J: I'm here for the Mamba.
+J: What? You cappin' right now, bruh?
+J: Just tell me where the car is!
+J: Tsk... man! This is so freakin' garbage! Ugh, it's out front! Fuck!
+L: I want the Mamba.
+L: What? You cappin' right now, bruh?
+L: Just tell me where the god damn car is!
+L: Tsk... man! This is so freakin' garbage! Ugh, it's out front! Fuck!
+
+L: Whoa, what the hell?
+L: You think that Mamba's worth dying for?
+L: Fuck no! The keys are right there and the car's out front! Just fuck off.
+
+Yo, yo, yo! Okay! It's out front! Chill!
+
+L: Bitch shut the fuck up! Don't fuckin' move.
+
+Nah, nah, nah fam, Papa Audacity is not a scam. You just can't see it. You gotta let 'em cook, feel me?
+No, no way... you're salty, bro. You can't tell me nothin'! I bought a guap of DacityCoin. I'm obsidian, bro!
+
+J: Gimme the keys to the Mamba!
+J: Stop! Stop! The keys are right there and the car's out front! Just fuck off.
+L: Where are the keys to the Mamba?
+L: Stop! Stop! The keys are right there and the car's out front! Just fuck off.
+
+Ooh! You better drop my keys!
+
+I'm not playin', fam!
+
+J: I want the Mamba!
+J: It's out front! Just fuck off.
+L: Gimme the Mamba!
+L: Stop! Stop! It's out front! Just fuck off.
+
+Chill!
+C'mon, fam!
+I'm finna piss myself! Stop!
+Yo, this ain't it, chief!
+Will you just leave?
+I got like twelve doors in this bitch, can you just go through one of them?
+Bruh!
+Yo, yo, yo!
+
+Code red! Security! Code red!
+Somebody help!
+Security! The fuck am I paying you for?
+Help me!
+The castle has been stormed!
+Shoot on sight! Shoot. On. Sight!
+Don't let 'em take my baby!
+The top dog's under attack!
+
+J: Yo, hitting that mansion in Leaf Links.
+J: Okay, okay, okay. The car is a Mamba GT. I'll send a pic.
+J: The owner is some dipshit tech bro I met at NINE1NINE. The key cloner won't work on this one, it's a classic car. You'll have to find the key.
+J: Oh, and watch out for his private security detail.
+J: Got it.
+
+L: There it is...
+J: There's the car...
+
+J: Right. I need the key...
+L: Duh. I need the key...
+
+L: Alright, we find the owner, we find the keys...
+J: Okay, find the owner, find the keys...
+
+L: Keys probably aren't outside.
+J: Keys probably aren't out here.
+
+J: Shit, they saw us.
+L: Damn, they saw us.
+
+J: I bet that's the guy. Keys are probably in there.
+L: That must be the guy. I bet the keys are in there.
+
+L: Shut the fuck up!
+J: Hey. Shut up.
+
+If you're here to rob me, all my assets are digital!
+TBH, I don't like that you're trying to hold me hosto right now.
+What do you want? My girl? 'Cause you can have her!
+
+L: Fuck him up, Jay!
+L: Get him!
+L: Whoop his ass!
+J: Get him, Lu!
+J: Fuck him up!
+J: You got it!
+
+L: Jay, watch the girl!
+J: Watch his girl, Lu.
+
+Okay, okay! I'll take the L!
+
+L: Dumbass! You good, Jay?
+L: Yeah.
+J: Fuckin' idiot! You good, Lu?
+J: Yeah.
+
+J: I'm here for the Mamba.
+J: What? You cappin' right now, bruh?
+J: Just tell me where the car is!
+J: Tsk... man! This is so freakin' garbage! Ugh, it's out front! Fuck! The keys are right there!
+L: I want the Mamba.
+L: What? You cappin' right now, bruh?
+L: Just tell me where the god damn car is!
+L: Tsk... man! This is so freakin' garbage! Ugh, it's out front! Fuck! The keys are right there!
+
+Yo, yo, yo! Okay! It's out front! Chill! The keys are right there!
+
+J: Oh God! Not my super-hot bitch! She was the one!
+J: I want the Mamba!
+J: Oh God! Oh God! It's out front! By the garages! The keys are right there!
+L: Oh God! Not my super-hot bitch! She was the one!
+L: Gimme the Mamba!
+L: Oh God! Oh God! It's out front! By the garages! The keys are right there!
+
+J: Whoa, what the fuck?
+J: I want the Mamba!
+J: It's-it's out front, by the garages.
+L: Whoa, what the fuck?
+L: Gimme the Mamba!
+L: It's-it's out front, by the garages.
+
+L: Thanks, bitch.
+J: Thanks, bro.
+
+L: Got 'em?
+L: Yeah, let's get outta here.
+J: You got 'em?
+J: Yep, let's get outta here.
+
+J: This is nice.
+L: Oh, I like this.
+
+L: Hey! Wait!
+J: Lu! Wait!
+
+ALT: Security! The castle's been breached!
+
+I don't think so!
+Oh hell no, fam!
+Not in my castle!
+You done fucked up, bruh!
+Not today!
+
+L: Fuckin' cops. We gotta lose 'em.
+J: Damn. We gotta lose these cops.
+
+L: Randy can get that out.
+L: Car's still running.
+L: I'm sure Randy will still take it.
+J: I'm sure it's alright.
+J: Eh, it's just cosmetic.
+J: Could be worse.
+
+PFM: Damn, I lowkey kinda like this car.
+PFM: Yeah, they don't make 'em like this anymore.
+PFM: Yep. Get this to Randy. Then that Thrax, baby.
+PFM: Yeah. Wonder what the hell we're gonna have to do for that.
+
+========================================================================
+CTI_CBN_VAULT
+========================================================================
+J: This is the café Yasmani told us about.
+
+J: This is the café Yasmani told us about.
+
+J: Wanna hang out, see if that cash truck comes by?
+
+J: Wanna hang out, see if that cash truck comes by?
+
+J: Sure.
+
+J: Sure.
+
+BL: You're on the vault, let's move.
+BL: The vault! Go, go, go!
+BL: Go hit the vault!
+
+BL: You gonna sit? Could be a minute.
+BL: Sit with me.
+BL: C'mon, we don't know when it's gonna be here, let's chill.
+
+Pff... You wanna call it?
+Give it another minute... If we're gonna make some real money right now, getting into this vault is how we do it...
+Yeah okay... I am kinda done with the registers...
+
+J: Hey. There it is.
+L: Shit, there it is.
+
+BJ: Take a seat. Might be a while.
+BJ: C'mon. Join me.
+BJ: You gonna sit? Could be a long wait.
+
+BJ: Okay. They're pulling over. Park up.
+
+BL: C'mon. Let's follow him.
+
+BJ: Okay! Hit the vault!
+BJ: The vault, let's go!
+BJ: You take the vault!
+
+BL: Alright, it's pulling over. Park up.
+
+BJ: Guard's heading inside. Let's follow him.
+BL: Guard's going in. Let's follow him.
+
+BJ: Alright, let's follow him.
+
+BJ: Shit... I really wanted that vault. I'll text Yasmani. Let him know.
+BL: Fuck. I wanted that vault. I'm gonna text Yasmani, let him know what happened.
+
+BJ: Okay... How d'you wanna do this?
+BJ: So Yasmani said these trucks are on a delivery schedule at the bank. It's a pretty tight window.
+BJ: The vault stays closed until the van pulls up, so this is pretty much the only way in.
+BJ: 'Kay. And we tail the guard inside?
+BJ: Yeah. Response time'll be fast. We'll have to move quick if we wanna beat 'em out of there.
+BJ: Okay... Why don't you post up outside the vault, keep watch, I'll pass you the bags.
+BJ: Sure. Don't forget the deposit boxes.
+BJ: Not my first bank vault, Jay.
+BJ: No it is not.
+
+J: Okay... Keep your eyes peeled I guess.
+J: Yup...
+L: Alright... Be on the look out...
+L: Yup...
+
+L: This is the cafe that Yasmani told us about.
+
+L: This is the cafe that Yasmani told us about.
+
+L: Wanna chill here? See if that cash truck comes by?
+
+L: Wanna chill here? See if that armored truck comes by?
+
+L: Sounds good.
+
+L: Sounds good.
+
+BJ: Lu, we're gonna lose this thing.
+BJ: We not going after the truck?
+BL: Jay, let's go, let's get after it.
+BL: Jay, the truck! Drive!
+
+BJ: Okay. Let's get after it. You drive.
+BL: Alright. Let's get after it. You drive.
+
+BJ: Okay, so we shouldn't get too close. The guys who drive these things are gonna be twitchy.
+BL: Right, make sure we give 'em some space. They're gonna be on the lookout for anyone tailing 'em.
+
+BL: Okay... You wanna walk it through?
+BL: Sure. Yasmani said the vault's only gonna open when the truck pulls up for the delivery. So we gotta time it.
+BL: Alright. So the guard goes through to the vault and we tail him?
+BL: Yep. Hey, maybe if we move fast and light we can get in, get out, but it's gonna be tight.
+BL: Alright. I'll take the vault, you keep watch outside the door. I'll throw you the bags.
+BL: Sounds good. Don't forget the deposit boxes.
+BL: You done this before or something?
+BL: Once. Went pretty well.
+
+BJ: Fuck. They spotted us.
+BL: Shit. They saw us.
+
+BJ: Give 'em space. We're too close.
+BL: We're too close. They're gonna see us.
+
+BJ: Shit, don't lose the truck.
+BL: Don't lose the truck.
+
+BJ: Got it. Good shit. Text Yasmani. Tell 'em we're good.
+BL: Done! That was slick. Text Yasmani. Let him know.
+
+BJ: Lu! This is our shot, we gotta get back in there.
+BJ: C'mon! We can't come back to this...
+BL: Jay, this is it! We gotta get in there!
+BL: Hey, we leave now, we don't get another shot at this!
+
+BJ: Lu! We're not done in there!
+BJ: C'mon! We gotta finish the job!
+BL: Jay, we didn't finish!
+BL: We gotta do this right, c'mon!
+
+BJ: Cops aren't here yet! Let's go!
+BJ: No cops yet, let's move!
+BL: Okay, no cops yet! Let's go!
+BL: Cops didn't get here yet! Let's move!
+
+BJ: Cops are here! Get ready!
+BJ: That's a lot of cops! Get ready!
+BJ: Cops got it surrounded! You ready?
+BL: Cops are here! Buckle up!
+BL: Okay, we got every cop in the city outside! Get ready!
+BL: Cops got the place surrounded! You ready?
+
+BJ: This place is cute.
+BL: Hey, sorry I'm late.
+
+BJ: Well that was a waste of time...
+BL: Fuck. Well that's a few hours I'm never getting back...
+
+BJ: Okay... The door to the vault's right behind the desk, on the right. You ready?
+BL: Alright... The vault's through the door there, behind the desk. Ready?
+
+BJ: Let's head through...
+BJ: This is our window. We doing this?
+BJ: C'mon. Now or never.
+BL: Okay, let's get in there.
+BL: You ready? This is our shot.
+BL: C'mon. We gotta pull the trigger.
+
+BJ: Hey. Cash truck. You see it? We could follow it, see if it stops at a bank. Hit the vault...
+BJ: Check it out. Cash truck. If they stop at a bank the vault's gonna be open... Could follow it if you want.
+BJ: Hey look. Cash truck. We could follow it. If it stops at a bank they're gonna have the vault open...
+BL: Hey. You see the cash truck? We could follow it. If it it's going to the bank, we could hit the vault...
+BL: Heads up. Cash truck. Could be stopping off at a bank... If we follow it, we could hit the vault.
+BL: You wanna follow the cash truck over there? If it's going to a bank, we could hit the vault...
+
+BJ: Hey. Armored truck. You see it? We could follow it, see if it stops at a bank. Hit the vault...
+BJ: Check it out. Armored truck. If they stop at a bank the vault's gonna be open... Could follow it if you want.
+BJ: Hey look. Armored truck. We could follow it. If it stops at a bank they're gonna have the vault open...
+BL: Hey. You see the armored truck? We could follow it. If it it's going to bank, we could hit the vault...
+BL: Heads up. armored truck. Could be stopping off at a bank... If we follow it, we could hit the vault.
+BL: You wanna follow the armored truck over there? If it's going to a bank, we could hit the vault...
+
+BJ: Hey. Cash truck. Maybe we take a look what's inside...
+BJ: Check it out. Cash truck. We could hit it if you want...
+BJ: Hey look. Cash truck. You thinking what I'm thinking?
+BL: Hey. You see the cash truck? It's right there...
+BL: Heads up. Cash truck. Could be an easy payday.
+BL: Ooh. You wanna hit the cash truck over there?
+
+BJ: Hey. Armored truck. Maybe we take a look what's inside...
+BJ: Check it out. Armored truck. We could hit it if you want...
+BJ: Hey look. Armored truck. You thinking what I'm thinking?
+BL: Hey. You see the armored truck? It's right there...
+BL: Heads up. Armored truck. Could be an easy payday.
+BL: Ooh. You wanna hit the armored truck over there?
+
+BJ: There's the truck.
+BJ: That's the truck. Just like Yasmani said.
+BJ: Right on time. There's the truck.
+BL: There. The truck.
+BL: Thank you Yasmani... There's the truck.
+BL: Bingo. There's the truck.
+
+========================================================================
+Annis Hellion (CTI_MECH_BDOG)
+========================================================================
+What's goin' on, girl? Sum'n wrong?
+
+Pudding, what the hell? You s'posed to be guardin' this place! You're fired!
+
+Off my property! Now!
+
+What the hell's goin' on?
+
+Must'a found whatever you was lookin' for, huh?
+
+Who's touchin' my Goddamn car?
+
+What the hell are you doin' back here?
+
+Okay! This what you want?
+
+Leave!
+
+BJ: Oh, it wants to play.
+
+J: Well, look at you.
+L: Someone's friendly.
+
+L: You want the ball?
+L: Then you gotta stay quiet.
+J: Ball? You want it?
+J: Then you gotta be quiet.
+
+L: Go fetch.
+J: Go get it.
+
+BL: Aww, it wants to play fetch.
+
+Pudding, you bitch! Didn't I tell you stop all that barkin'?
+
+BJ: There we go.
+BL: Should be good.
+
+J: It's all good, I was just leaving.
+L: Hey, it's all good, I'm leaving.
+
+J: Get back in the house, lady!
+
+Shit! My car!
+
+Pudding! No!
+You motherfucker!
+
+L: Lady, get back in the house!
+
+J: You're kinda cool, you know that?
+L: Such a good dog.
+
+J: Surprised you aren't roadkill yet.
+L: Who's a dumbass? You're a dumbass.
+
+R: Motherfucker, do you know who my brother is?
+R: I say one word and the Kolt's on your ass, like that!
+
+R: Then hurry up and do it. And don't let me see you round here again.
+
+Cut that shit out!
+
+BL: It's a Hellion. Won't be too hard to find.
+
+BJ: Alright, let's get what we came for.
+BL: Alright, let's finish this up.
+
+BJ: Right on the driveway. Made it pretty easy for us.
+BL: Oh, we lucked out. It's right on the driveway.
+
+BL: Oh. There it is.
+BJ: There it is.
+
+BL: That was almost fun, I guess.
+BJ: Not the worst way that coulda went.
+
+BL: Good teamwork.
+BJ: Go team.
+
+BL: Kinda figured that would happen.
+BJ: Welp. If that's how it had to go...
+
+BL: Well, that got outta hand.
+BJ: I mean, hey, shit happens. What are you gonna do?
+
+BJ: Hellion's pretty easy to spot.
+
+BL: Let's hurry up and so we can go.
+BJ: Let's get what we came for.
+
+J: You know what the Hellion looks like, right?
+J: Of course.
+L: It's a Hellion. Won't be too hard to find.
+
+J: That Kolt lady Mo told us about lives on Orchard Avenue, right?
+J: That truck he was looking for should be close.
+L: Mo said that Kolt lady lives around here, right?
+L: The truck he was looking for should be pretty close by.
+
+========================================================================
+Western Nightblade (CTI_MECH_CLBH)
+========================================================================
+BJ: That's the Final Chapter spot Mo told us about.
+BJ: Bike he was looking for shouldn't be too far.
+BL: That's the clubhouse Mo told us about.
+BL: Bike should be close by.
+
+BJ: Nightblade. Not a bad bike.
+BL: Nightblade. Solid bike.
+
+BJ: Few ways we could do this. I'll follow your lead.
+BL: I see a few ways we could do this.
+
+BJ: Think they got it in the warehouse?
+BL: It's probably in the warehouse.
+
+SBJ: Nightblade's what we're looking for.
+SBL: Okay, let's find this Nightblade.
+
+SBJ: Let's do it, I got you covered.
+SBL: Think I see a few ways in.
+
+SBJ: We could check the warehouse. Lotta space for a bike.
+SBL: Think it's in the warehouse?
+
+BL: Ah, here we go.
+BJ: Here we go. Let's grab it.
+
+BL: Went better than I thought it would.
+BJ: Kinda surprised that wasn't worse.
+
+BL: I thought that was gonna be a shitshow.
+BJ: Surprised that didn't go left.
+
+BL: That was a mess.
+BJ: Oh, man. Put that in the rear view.
+
+BL: That was a mess.
+BL: Yeah, but it was our mess.
+BJ: Pretty intense.
+
+========================================================================
+CTI_MECH_GOOD
+========================================================================
+Well, shit!
+
+You think they're gonna talk, though? It's LHP.
+Anybody'll talk if you push 'em hard enough.
+Yeah.
+Now that I think about it, though...
+We need to deal with that fuckin' train 'fore we do anything.
+Who knows what kinda Satanic shit's goin' down on them tracks.
+That's what I always say. Trains are just Satan's delivery service.
+Deliverin' occult knowledge to children, and the elderly.
+And the public's eatin' that shit up.
+Saw a commercial with a train it, almost shot my Goddamn TV.
+Let me not get you too worked up, though.
+Not after what happened last time.
+Don't you start with that shit.
+Aww, man. We had a time that day.
+Yeah, yeah.
+Hey, I don't care what anybody says, I coulda done it.
+Your drunk ass couldn't find your way out of a toilet bowl
+and you thought you could do a flip off this Goddamn balcony?
+I ain't never seen nobody tumble that hard.
+I needed a couple more beers and I woulda been set.
+Motherfucker, a couple more beers and you woulda been dead.
+END: Whatever, man, I'll be back.
+END: Where you goin'?
+END: Fuck are you, my parole officer?
+END: I'm just askin'. Makin' sure you don't go flyin' off again.
+END: Fuck you. I'm grabbin' a beer. Maybe I'll take a shit for good luck. Who knows?
+END: Well, when you're done with that, grab me one, too.
+
+Need to get us some movin' targets, though.
+Like another bird?
+Nah. I'm thinkin' Leonida Highway Patrol.
+I can get behind that.
+Grab one of 'em 'fore they start their lil' rituals.
+Give 'em a head start, take that motherfucker down.
+Throw a few steaks on the grill after? That's a good Sunday if you ask me.
+We let him live long enough, he'd probably lead us back to his hive.
+Hmm. That's a good point.
+
+BJ: Lookin' for a Vamos, right?
+BJ: Yeah.
+BL: You know what we're looking for, right?
+BL: Yeah, a Vamos.
+
+BJ: We could check the garage.
+BL: Might be in the garage.
+SBJ: How 'bout the garage?
+SBL: What about the garage?
+
+BJ: What's with these numbers? Kinda weird.
+BL: They sure got a favorite number.
+SBJ: What do you think these numbers mean?
+SBL: The hell's with all these numbers?
+
+BL: Here we go.
+BJ: There it is.
+
+BL: That road sign thing's gotta be some kinda kink.
+BJ: They're lucky we didn't do worse.
+BJ: Yeah, we coulda stole a few stop signs.
+
+BL: Feel like I lost brain cells just being there.
+BJ: We did 'em a favor. The less they're on the road, the better.
+
+BL: Idiots.
+BJ: Assholes.
+
+BL: Just being there pissed me off.
+BJ: Somethin' about those assholes...
+
+BJ: Think we found that MyWays spot Moses told us about.
+BJ: Guessin' that car he wants is pretty close.
+BL: Definitely looks like the place Moses told us about.
+BL: That car he's lookin' for should be close by.
+
+L: Save it, alright? I'm just passin' through.
+J: Put your dick away, alright? I'm just passin' through.
+
+Trespassin' on my Goddamn land is what you're doin'. So get the fuck on.
+I don't care what you're doin', this is private property! So get on!
+
+L: Go shove a stop sign up your ass, okay? And stay outta my way.
+J: Do me a favor, shove a stop sign up your ass and stay outta my way.
+
+I'll die however the hell I want, motherfucker! You don't control me!
+
+L: Tell me the code for the garage! Or do we gotta do this a different way?
+J: What's the code for the garage? And don't pick now to get brave.
+
+Fuck. Calm down, alright? It's- it's two-seven-two-seven. Now hurry up and get outta here!
+Do what you want, I ain't tellin' you shit!
+
+BJ: Car's gotta be in here. Looks like we need a code, though.
+BJ: See if you can find anything in the house. I'll wait here and keep watch.
+BL: Car's in here if I had to guess. Need a code, though.
+BL: You check the house. I'll keep watch out here.
+
+BJ: I'll keep watch. You go ahead.
+BL: You go ahead. I'll keep watch.
+
+Good practice, huh?
+
+TRL: What the hell are you doin' here?
+
+A: Where the hell you come from?
+
+OUT: Hey! What you doin'?
+
+A: Hey! You lost?
+
+CAR: Hey! Motherfucker's stealin' my shit!
+
+A: Shit! The Vamos!
+
+The hell? Who did that?
+We shoot back around here, motherfucker!
+A: Hey! You better try that shit somewhere else!
+A: I don't do no warnin' shots!
+
+The hell are you doin'?
+A: Somethin' you lookin' for, motherfucker?
+
+J: You think you can step foot on my property and start pushin' me around?
+J: Yeah.
+L: You think you can step foot on my property and start pushin' me around?
+L: Yeah.
+
+J: Car's gotta be in here. Looks like we need a code, though.
+J: See if you can find anything in the house. I'll wait here and keep watch.
+L: Car's in here if I had to guess. Need a code, though.
+L: See if you can find anything in the house. I'll wait here and keep watch.
+
+SBL: It's a Vamos we're looking for.
+SBJ: Remember, it's a Vamos we're looking for.
+
+========================================================================
+CTI_MECH_HOGA
+========================================================================
+BL: Think we're close to where that guy lives. The one Moses told us about.
+BL: The truck he's looking for shouldn't be too far.
+BJ: We're close to where that guy lives, right? The one Moses told us about?
+BJ: Truck should be around here somewhere.
+
+BJ: Yosemite, right?
+BJ: Yeah.
+BL: Yosemite, wasn't it?
+BL: Yeah.
+
+BJ: Wait. Let's see what's going on.
+BL: Hold up. Let's see what's going on.
+SBJ: Let's sit tight. See what's going on.
+SBL: Wait. Let's see what's happening.
+
+BJ: Wonder where he's headed.
+BJ: Some kind of impound. Police, maybe.
+BL: Where you think he's headed?
+BL: Tow yard, if I had to guess.
+SBJ: Probably headed for a tow yard, or something.
+SBJ: Sure isn't going back to the dealership.
+SBL: We gotta find out where he's headed.
+SBL: Tow yard, I'm guessin'.
+
+BL: Not too bad, I guess.
+BJ: Too easy.
+
+BL: Went well enough.
+BJ: Easy enough.
+
+BL: Fuck that guy.
+BJ: Can't lie, that was pretty fun.
+
+BL: Damn. That was somethin'.
+BJ: Didn't know it was gonna go that way, but oh well.
+
+J: Hey, you don't gotta tow this, man, I'll figure it out.
+L: Hey, you don't have to tow anything. I'll take care of it.
+
+J: You really gotta do this shit? You're worse than the meter maids.
+L: What's next? You gonna pull a parking ticket outta your ass?
+
+J: Take it easy, man. Just giving you shit.
+L: Relax, man. I was joking. Kinda.
+
+J: It's the truck I want. Not you. So go.
+L: I'm not wasting my time here, alright?
+
+Can I help you?
+
+R: Yeah, I bet. But I got a job to do.
+
+R: Just let me do my job, alright?
+
+R: You're costin' me money, alright? I'm not doin' this with you.
+
+L: You keep it up and I'm not gonna be so nice about this.
+J: Ask yourself if you really wanna piss me off.
+R: Who you think you're talkin' to right now? Huh?
+
+Hey, all yours, okay? Just take it!
+Oh, please. You think this is the first time someone's pulled a gun on me?
+
+END: Alright. All set.
+
+Hey! The hell are you doing?
+Stop that!
+What the fuck is wrong with you?
+
+I'm callin' the police, you hear me?
+
+VEH: Get the hell outta there! Stop messin' around!
+TOW: Hey! Get out! Don't you fuckin' dare!
+
+MIN: Stop fuckin' with me!
+MAJ: Fuck! Just get outta here!
+
+How 'bout you do that when I'm not on the clock. Sound good?
+
+Can you stay outta this?
+
+========================================================================
+BF Bandito (CTI_MECH_MUDR)
+========================================================================
+BJ: Mo said those guys race around this part of the swamp, right?
+BJ: We could get that off-roader he's looking for.
+BL: Those guys Moses told us about race around here, right?
+BL: We could snag that off-roader he's looking for.
+
+BJ: One of 'em should have the Bandito he wanted.
+BL: It's a Bandito he wanted, right?
+BL: Yeah.
+
+BJ: We could sit tight 'til they come back around. Make sure they have it.
+BL: We could wait 'til they come back around. See if they have it.
+
+BJ: We should try to be quick. Don't want 'em takin' too many laps.
+BL: We gotta be quick. Who knows when they're gonna split off.
+SBJ: Gotta make sure they don't break off or anything.
+SBL: We gotta move fast. Make sure they don't stray too far.
+
+BL: There they are. And there's the Bandito.
+BJ: There they are. I see the Bandito too.
+
+BL: They got off easy, if you ask me.
+BJ: Fuckin' swamp.
+
+BL: That was easy enough.
+BJ: Pretty clean.
+
+BL: Shit. That was kinda wild.
+BJ: We gotta do it like that every time.
+
+BL: The hell was that?
+BL: Shit. I don't even know.
+BJ: Kinda went a little crazy back there.
+BJ: Yeah. Maybe the swamp air's getting to us.
+
+L: Hey! Wait! I need your help!
+
+AT: Stop! What the fuck?
+
+SAN: Wait! No!
+BFI: Shit! Run, this motherfucker's crazy!
+
+OF: What the hell? Move!
+
+The fuck are you doin' that for?
+
+Ah, fuck!
+
+That's on you! Stay outta the way!
+
+Woo!
+Yeah! Get some!
+Hit the gas, come on!
+
+Next time we gotta get Chandler to come with us.
+But shit, with the way he is, we gotta hogtie that motherfucker and throw him in the trunk.
+I got some rope. We could do it.
+Those tweaks I made lookin' like they paid off.
+Shit.
+That was a good one.
+
+R: What is it? What's wrong?
+
+L: Hold the fuck up!
+
+R: The hell you talkin' 'bout? Fuck off!
+
+J: Hold on! Help me out!
+
+J: Stop! Now!
+
+L: Wait! It's an emergency.
+J: Hold on, bro! Need some help.
+
+L: Stop driving! Now!
+J: Get the fuck off the throttle!
+
+Yo! Cops! Just keep goin', they can't catch all of us!
+
+The fuck you doin' You don't see us racin'?
+
+L: How's the race going?
+J: Havin' a good race?
+
+L: Wow, you really stopped. You're dumber than I thought.
+J: Surprised you stopped. You're dumber than I thought.
+R: Yeah, yeah, what do you want?
+
+R: What the fuck you want?
+
+VE: Get outta the way!
+
+Fuck this. Come on.
+
+JAY: That Bandito. Gotta hold on to it.
+LU: I want the Bandito.
+RE: Alright, alright, just... don't kill me!
+
+========================================================================
+Karin Futo (CTI_MECH_STOL)
+========================================================================
+J: Routine inspection. Won't be too long.
+L: Here for an inspection. Won't be long.
+
+J: Just worry about the hundred dollars I'm giving you.
+L: You just made a hundred dollars, relax.
+
+BJ: Train tracks, shipping containers...
+BJ: That car Moses was looking should be locked up around here.
+
+BJ: It's a Futo we're lookin' for, right?
+BJ: Yeah.
+BL: Futo, right?
+BL: Yeah.
+SBJ: It's a Futo we're lookin' for. Shouldn't be too hard.
+SBL: Looking for a Futo, right?
+SBL: Yeah.
+
+BJ: Hmm. Might have eyes on us.
+BL: Hmm. Might have an audience.
+SBJ: You wanna do this quiet, or what?
+SBL: They kinda got this thing locked down.
+
+BJ: If we can't get in from here, how 'bout the roof?
+BL: If we can't get in from here, I mean, we could try the roof.
+SBJ: Think we could get in from the roof?
+SBL: Maybe the roof?
+
+BL: Here we go.
+BJ: Ah, here we go.
+
+BL: Well that was boring.
+BJ: That was too easy.
+
+BL: We did good. Wish it always went like that.
+BJ: Pretty clean, all said and done.
+
+BL: Now that's how you fuck some shit up.
+BJ: That was wild.
+
+BL: That almost went left. Least we got the truck.
+BJ: Well. Least we got what we needed.
+
+BL: South side of Draper Island.
+BL: That car Moses was looking for should be in a storage unit around here.
+
+========================================================================
+CTI_PIL_RD_BG
+========================================================================
+Woo!
+[laughs] Yo, stop hoggin' it!
+Will you relax? There's plenty for both of us! Mm, goddamn, this is some good shit!
+Can't believe we found this out here!
+I can. It's Leonida. This shit basically grows on trees. [laughs]
+Right, hey, it's part of a balanced diet.
+
+Hey, hey! What the fuck're you doin'?
+
+No coke... shit...
+
+========================================================================
+CTI_PTFR
+========================================================================
+BJ: I think we're near the spot Moses told us about.
+BJ: You think we should grab that car?
+
+BL: We getting this for Moses or what?
+BJ: What's up Lu? We doing this...?
+
+BL: We doing this?
+BJ: What's up, Lu? We gonna get this car or not?
+
+BL: Jay. We gonna find that stash, or what?
+BJ: What's up, Lu? We gonna find that stash?
+
+BL: C'mon, Jay. What're you waiting for?
+BJ: What're you waitin' for, Lu?
+
+BL: C'mon, Jay. Let's get this over with.
+BJ: Lu. Lets get this over with.
+
+BL: What's going on?
+BJ: What's going on, Lu?
+
+BL: So... We getting this for Yasmani, or what?
+BJ: Hey. We getting this for Yasmani, or what?
+
+BL: Jay. We going after this van?
+BJ: We goin' after this van, Lu?
+
+BL: We gonna hit this place, or what?
+BJ: We hittin' this place, or what?
+
+BL: There it is.
+BJ: That's it.
+
+BL: Jay... Right here!
+BJ: Right here, Lu. We got it.
+
+BL: Hey, right here.
+BJ: Right here, Lu.
+
+BL: Check it out, Jay.
+BJ: Hey Lu, check it out.
+
+BL: There's the van.
+BJ: Look. Van's right there.
+
+BL: Alright. Let's get it back to Moses.
+BJ: Okay, back to Moses.
+
+BL: Okay, back to Randy.
+BJ: C'mon. Let's get it back to Randy.
+
+BL: Yo! Look.
+BJ: Hey, Lu. Look.
+
+BL: Let's try to be quiet.
+BJ: We should keep things quiet.
+
+BL: Shit. We should try to find the keycode.
+BJ: Damn. Keycode's gotta be around here.
+
+BL: Fuck. There's a dog.
+BJ: Shit. There's a dog.
+
+BL: Try not to let anyone see.
+BJ: Don't let anyone see.
+
+BL: Jay. Inside.
+BJ: Inside, Lu.
+
+BL: Might wanna check around back.
+BJ: Probably around the back.
+
+BL: It's locked.
+BJ: Locked.
+
+BL: Jay, look!
+BJ: Lu, check it out!
+
+BL: Alright. Let's looks after this thing.
+BJ: 'Kay. Let's try not to crash it too much.
+
+BL: Damn.
+BJ: Shit.
+
+BL: Let's be chill.
+BJ: Let's keep our heads down.
+
+BL: Seriously?
+BJ: For real?
+
+BL: Hey, we're near the spot Moses told us about.
+BL: You wanna grab that car?
+
+BJ: That car Randy wants is out here.
+BJ: Wanna see if we can find it?
+BL: I think that car Randy wants is out this way.
+BL: You wanna try to find it?
+
+BJ: I think we're by that spot Dunk told us about.
+BJ: Should we hit it?
+BL: That spot Dunk told us about is around here.
+BL: You wanna hit it?
+
+BJ: That place Dook told us about is around here.
+BJ: Should we check it out?
+BL: We're close to that place Dook told us about.
+BL: Wanna check it out?
+
+BJ: You know what, Lu? That spot Tyrone told us about is around here.
+BJ: You wanna hit it?
+BL: Oh, Jay. That spot Tyrone told us about is around here.
+BL: Should we hit it?
+
+BJ: Hey, that place Dunk told us about is around here.
+BJ: Should we hit it?
+BL: That place Dunk told us about is near here.
+BL: Wanna hit it?
+
+BJ: I'm pretty sure that spot Yasmani told us about is near here.
+BJ: Down to hit it?
+BL: That spot Yasmani told us about is near here.
+BL: Wanna hit it?
+
+BJ: Hey, that security van Yasmani was talking about could be around here.
+BJ: Lot of cash...
+BL: That security van Yasmani was talking about might be around here.
+BL: That'd be a lot of cash...
+
+BJ: Shit. This is the spot Yasmani mentioned.
+BJ: Should we hit it?
+BL: This is that spot Yasmani tipped us off to.
+BL: Wanna hit it?
+
+BJ: Pretty sure that car Moses told us about is around here.
+BJ: Should we check it out?
+BL: That car Moses told us about is around here.
+BL: You wanna check it out?
+
+BJ: Shit, you know what? I think that car Randy wants is around here somewhere.
+BJ: Should we grab it?
+BL: You know what? I'm pretty sure that car Randy wants is around here.
+BL: You wanna grab it?
+
+BL: That Buggy Moses told us about is around here.
+BL: You wanna grab it?
+BJ: I think we're near the spot Moses told us about with the buggy.
+BJ: You think we should grab it?
+
+BL: That looks like everything. Let's go.
+BJ: Alright, I think that's it. Let's go.
+
+BL: Okay, that's it. Let's get out of here.
+BJ: That's everything. C'mon. Let's get outta here.
+
+BL: I think that's all of it. Let's go.
+BJ: Let's go. I think we got it all.
+
+========================================================================
+CTI_ROB_DRVPR
+========================================================================
+EXT: [distant exertion]
+EXT: [rhythmic yelling]
+EXT: Hey, I'm supposed to drop this car off here.
+EXT: Is there someone I should talk to?
+EXT: Thanks.
+EXT: Hello?
+EXT: Who are you?
+EXT: I'm Lucia.
+EXT: I'm here to drop off a car?
+EXT: Okay, Lucia...
+EXT: Which car are you here to drop off?
+EXT: It's for Raul.
+EXT: It's for Raul?
+EXT: Okay. Come on in, sit.
+EXT: It's cold. Eh?
+EXT: No, I'm good. Thanks.
+EXT: For me.
+EXT: We've never met before? Nope.
+EXT: Randy. Is your first time working for Mr. Raul? Yeah.
+EXT: Me and him, we go back, long way. Oh.
+EXT: He is a good man, very smart.
+EXT: Very good businessman.
+EXT: Right. Uh, you got something for me?
+EXT: In Russian: Yes.
+EXT: Yes, I do.
+EXT: Thank you.
+EXT: No, thank Mr. Raul. Mm-hmm.
+EXT: Hey! You like to work with cars?
+EXT: Yeah, but I'm not a mechanic.
+EXT: No, no, no. no, no, mechanics... I have.
+EXT: I talk more about
+EXT: supply and demand.
+EXT: This is Vice City.
+EXT: In Russian: Yes, it is Vice City.
+EXT: Let me give you my number.
+EXT: Perhaps we can help each other? Alright.
+EXT: The car will be ready for Mr. Raul soon.
+EXT: It was good to meet you.
+EXT: Likewise.
+EXT: Cheers. Uh-huh.
+
+========================================================================
+CTI_SHOW_AIRG
+========================================================================
+J: Yeah, I'm with Vice Vinyl. Mobile Detailing. I'm looking for a Paragon. All these houses look the same.
+J: Well, I'm the Tender for Ms. Stanford, she has a Paragon but she didn't tell me you were coming by.
+J: You're going to have to come back when I have you on my books.
+
+Hey! Hey! Who are you? You're a Lost Cause, aren't you?
+I'm calling the cops!
+
+Excuse me. Don't believe I've seen you before. Who are you?
+
+L: Uhh... I'm... actually kinda lost. All these houses look the same. I'm with Vice Vinyl. Mobile Detailing. I'm looking for a Paragon.
+L: Well, I'm the Tender for Ms. Stanford. She has a Paragon but, she didn't tell me you were coming by. You're gonna have to come back when I have you on my books.
+
+J: Look, just tell me where your boss's Paragon is and I won't hurt you.
+J: Oh, okay! I'm calling the police!
+L: Just tell me where your boss's Paragon is and I'll let you walk away.
+L: Oh, okay! I'm calling the police!
+
+VAN: Hey! Hey, that's my van!
+
+Hey! You know this is a Cellerica household, right? You're not a Lost Cause, are you? 'Cause if you are, I'm going to report you for trespassing.
+
+DMG: Hey! I just cleaned this place! Ms. Stanford's gonna kill me!
+
+Hey, what the hell? Stop!
+
+J: Let's make a deal. Three hundred bucks, you help me out and take a hike.
+J: Three hundred bucks? Hell yeah. What's up?
+J: Where's that Paragon at?
+J: In the garage. Door's locked but... uh... the side window's open.
+L: How about we make a deal? Three hundred bucks, you help me out and disappear.
+L: Three hundred bucks? Hell yeah. What's up?
+L: Where's the Paragon at?
+L: In the garage. Door's locked but... uh... the side window's open.
+
+SBL: I don't see anything out here.
+SBJ: I'm not seein' it out here.
+
+BL: Hey, that's Chateau Cellerica. Randy said the Paragon would be at one of the houses in there.
+BJ: That's Chateau Cellerica. Randy said the Paragon should be there at one of the houses.
+
+BL: Paragon...
+BJ: Okay... a Paragon...
+
+BL: Very swanky... wonder if they have security...
+BJ: This place is nice. Might have some kind of security.
+
+BL: We should check the garage.
+BJ: It's probably in the garage.
+
+BL: That's it. That's the car.
+BJ: That's the car.
+
+What the-?
+Hey! Stop right there! I'm calling the police!
+
+========================================================================
+CTI_SHOW_CTR
+========================================================================
+BL: Okay, we're looking for a Coquette D10.
+BJ: So, it's a Coquette D10 we need...
+
+BL: Lotta guys in there... might be smart to go in from the water...
+BJ: Might be smart to go in from the water. There's a lot of guys in there...
+
+BL: It might be somewhere over by that crane... where all those guys are...
+BJ: Maybe we should check by that crane. Lotta activity over there...
+
+BL: Found it.
+BJ: That looks like a Coquette to me.
+
+BL: Okay, that was pretty slick...
+BJ: In and out... just the way I like it.
+
+BL: Was kinda hoping they saw us...
+BJ: Took it kinda easy on those guys...
+
+BL: Damn. Those guys came at us heavy...
+BJ: Man, those guys were not playing around...
+
+BL: Fuck them... They had it coming.
+BJ: Shoulda stayed out of our way, assholes...
+
+BL: That place Randy told us about is coming up... with that other car crew...
+BJ: That spot Randy was talking about is around here... with that other car crew...
+
+BJ: We should grab that Coquette before it's shipped...
+BL: We could go snag that Coquette before it's shipped...
+
+========================================================================
+Piccia Furia (CTI_SHOW_ESTA)
+========================================================================
+BL: This is Peacock Estates. Randy's Furia should be in here somewhere.
+BJ: Peacock Estates. Randy's Furia should be in here somewhere.
+
+BL: It's probably in the garage...
+BJ: Check the garage...
+
+BL: Guards up front. Watch out.
+BJ: You see the guards out front?
+
+BL: Okay... a Furia...
+BJ: Alright... a Furia...
+SBL: Furia...
+SBJ: A Furia...
+
+SBL: Watch out for the guards...
+SBJ: Watch the guards...
+
+SBL: Maybe the garage?
+SBJ: Check the garage...
+
+BL: That's it.
+BJ: That's the car.
+
+BL: I think we brought down the property value.
+BJ: We probably just brought down the property value.
+
+BL: Shit, that was close.
+BJ: That was close.
+
+BL: Did you see those mannequins in the garage? Fuckin' weirdo...
+BJ: You see the mannequins in the garage? Dude was a creep...
+
+BL: Man, that house was nice.
+BJ: Must be nice living in a place like that.
+
+BL: Think I saw some guards in there. This is probably it.
+BJ: Think I saw some guards in there. I bet this is it.
+
+========================================================================
+Bravado Gauntlet Hellfire (CTI_SHOW_M7CP)
+========================================================================
+BL: Hey, I think this is that scrapyard Randy told us about. Think that Hellfire's in there?
+BJ: Oh shit. I think this is the scrapyard Randy told us about. Think the Hellfire's in there?
+
+BL: Okay... a Gauntlet Hellfire...
+BJ: A Gauntlet Hellfire...
+
+BL: There's a shit ton of M7 guys in here...
+BJ: There's a lot of M7 dudes in here...
+
+BL: It's gotta be out here. They're not gonna be hiding it.
+BJ: I'm sure it's out here somewhere. They're not gonna be hiding it.
+
+SBL: Okay... Gauntlet Hellfire...
+SBJ: Alright... a Gauntlet Hellfire...
+
+SBL: Lot of M7 guys...
+SBJ: Lot of M7 dudes in here...
+
+SBL: Gotta be parked out here somewhere.
+SBJ: Gotta be out here somewhere.
+
+BL: That was smooth.
+BJ: Alright. That was smooth.
+
+BL: Would've been faster if we just took 'em out.
+BJ: We should've just killed those assholes.
+
+BL: Well, that was messy.
+BJ: That was messy.
+
+BL: All that for a car in a junkyard.
+BJ: All that over a car in a junkyard.
+
+BL: There it is.
+BJ: Car's right there.
+
+========================================================================
+CTI_SHOW_POLC
+========================================================================
+BL: Hey, I think that's the parking garage Randy said would have the Infernus. The one that belongs to that cop.
+BJ: Check it out, Lu. I think that's the parking garage Randy was talking about. With the Infernus that belongs to the cop.
+
+SBL: Infernus... okay...
+SBJ: Infernus... where you at?
+BL: Infernus... Infernus...
+BJ: Infernus... alright...
+
+SBL: Take the stairs. Randy gave us the code.
+SBJ: Randy gave us the code for the stairs, remember?
+BL: Let's hit the stairs. We have the code.
+BJ: Let's take the stairs. Randy gave us the code.
+
+SBL: It's on one of these floors...
+SBJ: Gotta be up on one of these floors...
+BL: It has to be on one of these floors.
+BJ: Should be on one of these floors.
+
+BL: That's the car, Jay.
+BJ: There's our car, Lu.
+
+BL: Now we just gotta get it out of here without them stopping us.
+BL: Well, let's just take it slow. Maybe they won't notice who's driving.
+BJ: How are we gonna get out of here without them noticing?
+BJ: I don't know. Let's just take it slow. Maybe they won't stop us.
+
+BL: Really, Jay?
+BJ: This is your plan?
+
+BL: Alright just... be chill. Drive normal.
+BJ: Alright just, be cool. Drive normal.
+
+========================================================================
+CTI_SHOW_SUNP
+========================================================================
+BL: Hey, that's the showroom Randy told us about. We should check it out.
+BJ: Lu, that's the showroom Randy was talking about. We should check for the car.
+
+BL: If they have a Banshee, we'll see it.
+BJ: Banshee should be easy to spot.
+
+BL: Let's just act like we're browsing.
+BJ: We'll just act like we're browsing.
+
+SBL: We could just go through the glass...
+SBJ: We could just drive through the window.
+BL: I mean, we could just go through the window.
+BJ: Shit, we could just drive through the glass.
+
+BL: Man... This place smells like easy credit...
+BJ: Man... This place smells like easy credit...
+
+BL: That's the Banshee, Jay.
+BJ: There's the Banshee, Lu.
+
+========================================================================
+CTI_SHOW_TALR
+========================================================================
+BL: This is that resort Randy said the Tempesta would be at.
+BL: You wanna get it?
+BJ: Tallaloko resort. This is where Randy said the Tempesta would be.
+BJ: Wanna see if we can find it?
+
+BL: Tempesta...
+BJ: A Tempesta...
+
+BL: We could just hop the wall.
+BJ: Could just climb the wall.
+
+BL: If it's not in the parking lot, there's gotta be some houses or something we can check out.
+BJ: If it's not in the parking lot, might be parked up at a house, or something.
+
+BL: There's our ride.
+BJ: There it is.
+
+BL: That went smoothly.
+BJ: Did that no problem.
+
+BL: It's like we fit right in.
+BJ: See that? We fit right in.
+
+BL: Man, rich people have like... really good security.
+BJ: Man, rich people have pretty heavy security.
+
+BL: I'm gonna tell my mom you took me to a resort.
+BJ: Now you can tell your mom I took you to a resort.
+
+SBL: Jay. There it is.
+SBJ: Lu. There's the car.
+
+PFR: Heard some pretty freaky stuff about this place...
+PFR: Oh yeah? Like what?
+PFR: I dunno... According to Cal, this is like... where the illuminati go on vacation.
+PFR: Huh... Do the illuminati take vacations?
+PFR: I dunno. I hear they work pretty hard.
+
+========================================================================
+Pegassi Vitello (CTI_SHOW_WANS)
+========================================================================
+Hey! Hey! My car!
+
+Hey! I don't know how you got in here, but this is private property, you know?
+Alright, I'm calling the cops now.
+
+Ay, ay, ay Cheeky! Shut up.
+
+That's it! That's all you do! Fucking dog.
+
+Hey! Hey! Hey! And who the fuck are you?
+
+VIT: Not my Vitello!
+
+Hmm. I didn't leave this open.
+
+People don't know how to close doors around here?
+
+J: My bad. Gate was open. Thought it was an open house.
+L: I'm sorry. The gate was open. I thought it was an open house.
+
+J: Yeah. I know. Maybe you should go back inside.
+L: Do I look like I give a fuck? Go back inside.
+
+DMG: Hey, hey, hey, what the fuck?
+
+DMG: Ah! What the fuck? My babies! Who would do this?
+
+Oh, oh shit, Cheeky! Oh no...
+
+BEG: Whoa, fuck, take whatever! I don't care! Just don't kill me!
+
+CAR: Oh my God! What the fuck! Leave my babies alone! C'mon!
+
+COM: You touch my cars? People have died for less!
+
+What is this? What is happening out here, huh?
+
+Hey! I already told you once! Get out of here!
+
+I do not like trespassers! Get off of my property! It is gated for a reason, you know?
+
+S: Where's my car, you motherfucker? Huh? What did you do with it?
+IV: My Vitello! Pull yourself out of her right now!
+NV: You! The Vitello thief! Where is she?
+
+PV: Whose is that?
+
+What the fuck is this thing doing here?
+
+Okay... what is this?
+
+J: Whoa, sorry. My mistake. I got the wrong house.
+L: Shit, I'm sorry. I must have the wrong house.
+
+J: You stupid? I'm the guy robbin' you.
+L: You gotta ask? I'm obviously here to rob you.
+
+J: I'm taking the Vitello. Is that gonna be a problem?
+L: I'm here for the Vitello. You gonna be a problem?
+
+J: Hey! Shh!
+L: Shh! Shut up!
+
+J: Oh shit. Hey, buddy. Hey, buddy, shh... who's a good dog? You are, huh?
+L: Shit, shh-shh, hi, you're a good dog, aren't you?
+
+J: Shh, be quiet for me, buddy. It's okay.
+L: Shh, it's okay, little cutie.
+
+J: Bad. Bad dog. Shut the fuck up...
+L: God, would you shut the fuck up?
+
+J: Hello! Yes! Yes! This guy, he just stole my car!
+J: Some tall white guy! Fuck no! He looked dangerous!
+J: Waning Sands! Just off of Flamingo Parkway!
+L: Hello! Yes! Yes! Some woman, she just stole my car!
+L: Ah, ah, latina! She looked fucking mean, man!
+L: Waning Sands! Just off of Flamingo Parkway!
+
+J: Yes, yes, I have some crazy man here on my property!
+J: I don't know, I think he's here to rob me! Christ, this isn't supposed to happen in Waning Sands!
+J: Hurry the fuck up!
+L: Yes, yes, I have some psycho woman on my property!
+L: I don't know, I think she's here to rob me! Christ, this isn't supposed to happen in Waning Sands!
+L: Hurry the fuck up!
+
+BL: This is that villa Randy was talking about. With the Vitello.
+BJ: I think this is the villa Randy told us about. With the Vitello.
+
+SBL: Vitello... Vitello...
+SBJ: A Vitello...
+BL: Okay... Vitello...
+BJ: Vitello...
+
+SBL: We should deal with the dog...
+SBJ: Owner's gonna hear the dog...
+BL: We gotta shut that dog up.
+BJ: We should shut that dog up.
+
+SBL: Jay. Garages.
+SBJ: Garages, Lu.
+BL: Has to be in one of these garages.
+BJ: Gotta be in one of these garages.
+
+J: Good boy.
+L: That's a good boy.
+
+BL: Oh, that's it right there.
+BJ: There she is.
+
+J: You better tell me where the Vitello is.
+J: It's-it's in the garage right there!
+L: You got two seconds. Where's the Vitello?
+L: It's-it's in the garage right there!
+
+J: I wasn't here, you got it?
+J: Got it! I got it!
+L: I was never here, you got it?
+L: Got it! I got it!
+
+J: Get lost.
+J: Oh God, thank you!
+L: Fuck off.
+L: Oh God, thank you!
+
+Yeah, okay. Time to go.
+
+========================================================================
+CTI_SNTH
+========================================================================
+L: Hey, you seen any new faces recently? People setting up shop? Smoke, bad smells, that kinda thing?
+J: Hey, I heard there's been new faces around here recently. Setting up in one of the trailers, a lot of smoke, bad smells. That ring a bell?
+
+R: Oh those fucking guys... Yeah I know 'em. Bad fucking news.
+R: They're in the trailer at the end there with the cat painted on it. Can't miss it, there'll be a bunch of guys outside.
+
+R: The fuck you wanna know for? Who are you?
+
+R: Hey, the fuck are you talking about? You a cop?
+
+L: Never mind.
+J: Just forget about it.
+
+R: Hey, look, don't be asking questions like that around here. Dumbass. Get the fuck on.
+
+R: Just get the fuck outta here. You a cop, you can get shot like one.
+
+L: Kinda touchy for someone who doesn't know anything.
+J: Being around that shit making you aggressive, huh?
+
+R: Yo, fuck off! We ain't playing!
+
+R: Hey, fuck off! You keep asking dumbass questions you about to have something bad happen to you.
+
+L: Hey, man. I heard some guys were cooking up some pretty heavy shit in one of these condos. You know anything about that?
+J: Hey sorry, man, real quick. I heard some guys got set up in one of these condos recently, making some pretty nasty stuff. You know about that?
+
+R: 'Ey, yo, who the fuck? I don't know what you talkin 'bout, bruh... with yo' narc ass...
+
+L: What? I hit a nerve? Don't play dumb, it doesn't suit you.
+J: Hm, kinda jumpy for a guy who doesn't know anything. You really wanna play dumb with me?
+R: I don't give a fuck what yo' ho ahh gotta say to me. Suck my dick, ho... the fuck?
+
+L: What if I gave you fifty bucks? You know what I'm talking about then?
+J: I'll give you fifty bucks. You know anything now?
+
+R: Well shit, I mean... You shoulda said that... Come on now, hook me up and I'll see what I can remember...
+
+Well? You gonna hook me up?
+
+What's up? We doin' this?
+
+Man, whatever. Jerk me round, fuck it...
+
+L: Here.
+J: Here.
+
+L: A'ight, look... it's a lot goin' in 103... right up there on the second floor... S'all I'mma say, though...
+L: Thanks...
+J: A'ight, look... it's a lot goin' in 103... right up there on the second floor... S'all I'mma say, though...
+J: Thanks...
+
+L: See? You did know something after all... And now, you're gonna tell me for free...
+J: Oh well look at that, you do know. Now I'm not gonna give you shit, and you're gonna tell me anyway...
+R: Oh you think you slick with it? Get slick on this, suck my dick.
+
+Okay! Okay! Fuck! 103! Look up in 103! Fuck...
+
+L: Okay, tell me what you fucking know...
+J: How about now? You wanna tell me now?
+
+Whoa, whoa, whoa, are you crazy? It's up in 103! Okay? Shit...
+
+Shit, bruh! Goddamn lab on fire!
+
+'Ey! Him over there! He did that shit! Take him out!
+
+Shit, bruh! Goddamn lab on fire!
+
+'Ey! Her over there! She did that shit! Take her out!
+
+L: Hey, does it smell kinda funny around here to you? You know where that's coming from?
+J: Hey. Kinda off smell around here, right?
+
+R: Oh my God, yes! It's that fucking storage unit! Under the freeway. I've been complaining about it for weeks!
+
+What the-?
+Who are you?
+The fuck are you doing here? What do you want? You want a fix?
+Ae you a cop? Fuck!
+
+Hey, just–just relax!
+We're good, okay? Just... let me go! I won't tell anyone.
+
+L: You got labs making this shit all over the city, right? So tell me where they are.
+J: You got other labs cookin' this shit up, right? Where at?
+R: I don't know shit! I just–I just make this shit! My cousin got me into it, I don't even know! Fuck!
+
+L: Just get outta here.
+J: Go. We're done here.
+R: Shit! Okay!
+
+L: You sure you wanna lie to me right now?
+J: You wanna lie? You sure about that?
+R: Alright, just... be cool, okay?
+
+L: Tell me where the other labs are!
+J: Labs. Start talkin'!
+R: Alright, alright! Just... don't tell them I told you!
+
+No, no, no, no, no, don't kill me! I can help you!
+I know where another lab is, alright? Just stop!
+
+I don't know anything, I swear!
+BT: There's one set up at a trailer park in Balsero, right by, uhh... Buddy's Auto Scrap! That's all I know, I swear!
+CC: There's one in, uhh... Crosstown! New Avalon Apartments on 10th Street. That's all I know, I swear!
+LCC: I heard they're trying to set up on 3rd Avenue, in Little Cuba. I don't know anything else!
+NBL: We got something set up behind a hardware store in Balsero. It's, uhh... 15th and Westbrook! I swear that's all I heard!
+VCL: Okay, okay, you know that Quick-Mart in Crosstown? We took over a storage unit around there. Like 2nd Avenue or something. That's all I know!
+VDT: There's a trailer park over by Bayside Drive and 19th. It's right by a car wash, you can't miss it! That's the only one I know about!
+WLP: They told me there's one in La Perle, on the corner of 11th! There's a pawn shop close by I think! But that's all I know!
+
+Fuck... fuck!
+Hey! Get over here, somebody found the lab!
+In Filipino: There! Right there!
+Hey! You looking for us, huh, asshole? Well here we are!
+
+'Ey. So you at that spot we talked about?
+Yeah.
+Bet. Take a look around, see what you can find.
+They probably got supplies and equipment round there. Lab gon' need some ventilation too, so watch out for smoke.
+Okay. Easy enough.
+Might not hurt to ask around, too. Niggas nosy, and they love to talk.
+Right. I'll, uh, keep that in mind.
+
+L: Hey, is that smoke I can smell? Smells weird, right? You know where it's coming from?
+J: Hey, can I smell smoke around here? Smells nasty, right? You know where it's coming from?
+R: The fuck? I don't smell shit, bruh. Get the fuck on. Snoopin' round here...
+
+L: You sure? It's a strong smell. Take a second...
+J: Hm, see I think you do smell it. And I think you're gonna tell me where it's coming from...
+R: Who the fuck you talkin' to? Finna get yo' ass beat, you keep on. Fuck outta here.
+
+L: Okay. Let's say I give you fifty bucks. You smell something now?
+J: Okay. How 'bout fifty bucks. You smell something now?
+R: Ohh, shit... matter fact, now you say it... maybe I do! C'mon then, gimme that fifty, I'll tell you what it smell like...
+
+C'mon now, don't leave me hangin'...
+What's up? You gonna pay me, or what?
+Motherfucker... Wasting my goddamn precious time...
+
+J: Here.
+L: Here.
+
+L: You ain't hear it from me, but uh... hella fiends comin' in and out that trailer right there... with the smoke... That's prolly where you wanna look...
+L: Thanks...
+J: You ain't hear it from me, but uh... hella fiends comin' in and out that trailer right there... with the smoke... That's prolly where you wanna look...
+J: Thanks...
+
+L: Okay, now the bullshit's done with, new deal, I give you nothing, you get smart and tell me where it's coming from.
+J: Or... now your nose is working, how about I don't break it, and you tell me for free.
+R: Shoulda kept my fuckin' mouth shut... It's the trailer right there. With the smoke. Hope they shoot yo' ass.
+
+R: Shit! Okay! The trailer there, right there, with the smoke...
+L: Not buying it. Tell me. Now.
+J: Nah. I think you know, and you wanna tell me.
+
+'Ey, c'mon, really? The fuck your problem? It's the trailer right over there, with the smoke.
+
+'Ey, go make sure everything straight.
+Nah, bruh, I can't be in there huffin' and puffin' that shit too long. I be seein like... triple-double and shit.
+Man, if you don't get yo' ass on...
+A'ight, bruh, damn...
+
+'Ey, what you doin'? You gotta get gone from round here, bruh...
+'Ey! Ain't finna tell yo' ass again... Move on.
+
+'Ey fuck this!
+Hell nah, bruh!
+
+NEW: 'Ey! Fuck you doin' up in here?
+Yo, who the fuck? Get yo' junkie ass back outside! Beat it!
+
+J: Yo! He inside!
+L: Yo! She up in the trailer!
+
+Ohh, shit!
+Ohh fuck, bruh!
+
+L: Yo. You had anyone causing trouble around here? New faces? Setting something up?
+J: Hey. You had any new faces causing trouble round here? Bringing in equipment, setting up shop?
+
+R: I dunno about that. And if I did, it's none of your business.
+
+L: Welp... Sounds like you don't wanna make twenty bucks. You sure you don't know anything?
+J: Look, bro, you could make twenty bucks here, easy. You know anything or not?
+
+R: Fuck that, I got my own money.
+
+L: Is that right? I could make it my business?
+J: Oh, now see the smart thing to do here? Get it off your chest. While you still can.
+R: Look, bro... You wanna go fuck with some junkies, be my guest. I ain't getting beat up for 'em.
+R: Down there. Third door on the left. Tell em I said “fuck you”.
+
+Okay! God... down there! Third door on the left!
+
+L: Hey. Start fuckin' talking.
+J: Now pay attention. I'm gonna ask you one more time...
+
+Whoa, what the hell? Stop, stop, they're down there! Third door on the left!
+
+J: Drop the gun. I don't wanna have to kill you.
+L: Drop the gun. You don't have to die here.
+
+J: You can drop the gun now or when you're fuckin' dead, up to you.
+L: You can drop the gun now or right after you get shot. Your call.
+
+R: Okay! Okay! I'm dropping it! Fuck!
+
+R: No way! Fuck you!
+
+J: Tell me what you know about this Kitty Litter operation.
+L: Tell me what you know about this Kitty Litter shit.
+R: Nothin! I just make what they tell me to make!
+
+J: The Kitty Litter operation, start talking!
+L: Tell me what you know about this Kitty Litter shit! Now!
+R: Look, I just make what they tell me to make! I don't know nothin' else, I swear!
+
+Fuck! Fuck you!
+
+What the fuck?
+
+Who the fuck are you?
+You wanna die, comin' in here?
+
+J: Relax, just here for the lab. Walk away.
+L: Hey, I'm just here for the lab, you can walk away.
+
+J: If you don't wanna go up in smoke with the rest of this place, run.
+L: I'm about to torch this place, if you don't wanna be inside, run.
+
+OUT: What the hell is going on? Was this you did this?
+
+L: Hey. You seen anyone kinda sketchy comin' around here? Cookin up something nasty, bad smells, that kinda thing?
+J: Hey. You seen anyone kinda shady hangin' around here? Maybe some weird smoke, bad smells.
+
+R: Fuck off. I haven't seen shit, I don't know shit.
+
+L: See, you're kinda actin' like you do know shit. Make it easy on yourself, come on.
+J: See, I don't believe that for a minute. So why don't you start talking before this turns into something else.
+
+R: How 'bout you shut the fuck up and go somewhere like I said. We're done here.
+
+L: I dunno, I kinda think you do know shit. So let's put a price on it. Fifty bucks.
+J: Kinda sounds to me like you do know shit. Come on. Fifty bucks.
+
+R: Well shit... okay. Maybe we got off on the wrong foot. Let's see that fifty.
+
+C'mon, let's do it, I'm down.
+Yo. I'll tell you where to look. Where's that fifty?
+
+Pfff, fuck it... I knew you were too fuckin' weird...
+
+L: Here.
+J: Here.
+
+L: Look, just check around the storage unit behind the hardware store. That's where I see all the junkies hangin' around at.
+L: Thanks...
+J: Look, just check around the storage unit behind the hardware store. That's where I see all the junkies hangin' around at.
+J: Thanks...
+
+L: Wait... I thought you didn't see shit, didn't know shit? Fucking spill it, idiot.
+J: Ohh, that jog your memory, huh? Okay, new deal, you tell me everything, I might not kick your ass.
+R: Man! Fine, the storage unit behind the hardware store. Take a look there.
+
+Oww! Fine! Fuck! The storage unit behind the hardware store! Try there!
+
+L: Mm-mm. Start talking. Now.
+J: Yeah... Did I mention I really need to fuckin' know?
+
+Whoa, what the fuck? You're crazy! Behind the hardware store! There's a storage unit! Just fucking... leave me alone!
+
+J: Hey, you live in this neighborhood? I heard one of these places got taken over. Weird smells, bunch of trash, bad people.
+L: Hey, you live around here? I heard there was some kind of disturbance in these apartments? Shady people, weird smells... that kind of thing?
+R: Oh yeah, I know who you're talking about... bad people. I swear it was them killed my dog.
+R: Bad people. Apartment five. Tell them they owe me a dog.
+
+TRY: Hey. Who's there?
+
+Shit!
+
+L: You got more labs around VC right? Where at?
+J: I know you got labs all over the city, so where are they?
+R: Whoa, hey, look... I don't know anything about that!
+
+L: Tell me what you know about the other labs and you can go.
+J: Tell me what you know about these labs and you can go.
+R: I really don't know anything, I swear!
+
+L: Out!
+J: Get the fuck outta here.
+R: Okay! Yeah!
+
+L: Tell me where the labs are and I might let you walk outta here alive.
+J: Tell me where the labs are. Unless you wanna go down with 'em?
+R: Alright, alright!
+
+I don't know shit! You gotta believe me!
+BT: There's a trailer park over in Balsero, right by Buddy's Auto Scrap on 23rd. They sent a few guys to get set up over there. That's all I know!
+CC: They got a few guys over at the New Avalon Apartments in Crosstown. But that's it, alright?
+LCC: We got guys out in Little Cuba, okay? At some apartments on Third Avenue. Now leave me alone, that's all I know.
+NBL: Balsero, okay? There's a storage unit around 15th and Westbrook. That's the only one I know about!
+RL: They're running something out of a storage unit out here in Rockridge. Right by an auto shop on Eighth Avenue. That's all I know!
+SBL: There's a storage unit in Balsero. Somewhere around Twelfth Avenue and Sixteenth. That's all I know, so fuck off.
+VCL: I heard there's a storage unit we took over in the city. Somewhere around the Quick-Mart right off Second Avenue. Now let me go!
+VDT: I heard we got something set up at a trailer park over on Bayside Drive and Nineteenth.
+VDT: Right next to Gleamin Wheelz Car Wash. That's all I can help you with.
+
+Hey! I can help you out! Just don't kill me!
+Fuck, dude, come on!
+
+Don't kill me, alright?
+Take whatever you want!
+Just go!
+
+Fuck this!
+
+L: Hey, you know this part of town? I heard there were some new faces round here people moving chemicals, leaving a mess?
+J: Hey, do you know this part of town? You seen any new faces recently? Moving chemicals around, leaving a bunch of trash?
+
+R: Chemicals... chemicals... Does lean count as a chemical? Nah, I know what you mean. Behind the auto shop. Be careful though, we stay away from there for a reason....
+
+L: Hey, so I work for the city. Got a call about a weird smell coming from one of these apartments. Anything you know about that?
+J: Hey. I got called out here to check on some kinda bad smell from one of these apartments. You know which one that could be?
+
+R: Oh hell yeah! It's about time! It's this one apartment, upstairs, second door on your right, smells like a fuckin' oil spill or some shit.
+R: I swear it like, stays in my clothes. You go do something about that!
+
+A: Who the hell is that?
+B: Wrong door!
+C: Just get the fuck outta here!
+
+Shit! What the hell?
+
+Get the fuck up! Keep working!
+They try anything, then you can take a break.
+
+Ohh shit! Where the hell'd you come from?
+
+Nah, I'm out!
+
+The fuck you think you're doing? Huh?
+
+L: Hey, this car place. I heard the wrong kinda people set up shop around here a while ago. You know anything about that?
+J: Hey, so this car place. I heard you got some of the wrong kinda people hanging around here recently. You know anything about that?
+
+R: Wrong kinda people? Bruh, you the wrong kinda people. Askin' me that. Get the fuck on.
+
+L: Don't bullshit me.
+J: I think we both know how this'll play out if you play dumb.
+R: I said what I said. So fuck off.
+
+L: How 'bout this... you help me out, I help you out. Twenty bucks.
+J: Okay. Twenty bucks change anything?
+
+R: Hm. Well now... Maybe you ain't the wrong kinda people... We could talk about that...
+
+Well? You good for it, or what?
+
+I ain't talking before I get paid...
+
+Pff. I knew you was full of shit. Fuck it...
+
+L: Here.
+J: Here.
+
+L: Alright then... You talkin' bout them Kitty Litter fiends, right? Try the lockup right by the freeway. But wear some fuckin' gloves, yo.
+L: Thanks...
+J: Alright then... You talkin' bout them Kitty Litter fiends, right? Try the lockup right by the freeway. But wear some fuckin' gloves, yo.
+J: Thanks...
+
+L: Yeah I thought you knew something. Tell me and we can keep this nice and friendly.
+J: Yeah... I knew you were my guy. Tell me where it is, and walk away in one piece...
+R: Nah, see, you shoulda stuck with the money. 'Cause I sure as shit ain't afraid of a lil' sugar plum like you... Fuck outta here.
+
+Fuck, alright! The lockup by the freeway... Just... leave me be!
+
+L: Tell me. Now.
+J: What about now? Feel like talking now?
+
+Ugh... Really? Fucking fiends, man... Fine. Lock up by the freeway. Go fuckin' knock yourself out.
+
+L: Hey. Lot of new faces around here, right? I heard there was a trap house, or some kinda drug lab that got set up around here. Sound right to you?
+J: Hey. Lot of new faces coming round here, huh? I heard someone set up a trap house or a drug lab or something, that ring a bell?
+
+R: "Lot of new faces"... Like you, you mean? Pff, fuck away from me...
+
+L: Okay, let's try this again. I got fifty bucks for you if you can help me out with where they make Kitty Litter around here.
+J: Look, you wanna make fifty bucks? All you gotta do is tell me where they're making Kitty Litter.
+
+R: Keep your fuckin' money, I ain't no narc.
+
+L: Now see, you didn't answer my question. Trust me. This is the easy way.
+J: Hm, now that wasn't an answer now, was it? You're about to make this a lot harder than it needs to be...
+R: Hey, hey, be cool, alright? Be cool. I got you. Check behind the Norton's hardware. You just didn't hear it from me...
+
+Fuck, what hell is wrong with you! Behind Norton's hardware! Okay? Fuck...
+
+L: You know something, and you're gonna tell me.
+J: Okay, let me ask this a different way. Where?
+
+Ohh whoa, okay, okay! Let's just chill. Try behind Norton's Hardware! Just... don't shoot!
+
+It's good to live out here right? I was thinking I could rent a place.
+Really? In Balsero?
+Yeah, I mean... it's cheap right?
+Pff, I dunno, man. Nowhere in Vice City's cheap no more.
+Man, that's true. So expensive here.
+Yeah welcome to America baby. Where you all from anyway? Same place as Rocky?
+Yes. Philippines.
+Oh yeah? I dunno where that is.
+No. No one does here.
+Yeah, nah... I mean, Rocky's a cool dude though right? If he's your people I'm good with ya.
+Yeah... Cool...
+Hey you know those guys on Criollo Way, right?
+Who?
+You know, at the warehouse. They sell all the guns.
+What do you know about that?
+I don't know. You said one time. You help them out, right?
+Yeah, sometimes.
+You think you can hook me up?
+With what? A gun?
+No, no, no, with a job.
+A job? You got a job, bro!
+Yeah, yeah, this is good. But you know, two jobs. The American way.
+Nah, those guys would eat you alive, man. You stick to what you're good at. Right here.
+Okay...
+
+Ohh you fucked up!
+
+Oh you looking for us?
+
+L: Hey, I'm with the condo board from the place over the street.
+L: Some of our residents are complaining about weird smells from this way, kinda chemical?
+J: Hey, so I'm with the condo board across the street. We've been getting some weird smells from over here, kinda chemical?
+
+R: Wait... the Vice Seven condo board? Fuck. You. You guys rejected me because my car wasn't expensive enough! I hope you choke on that fucking smell!
+
+L: Okay. I lied. How about fifty bucks and you tell me what you know?
+J: Okay, not from the condo board. But I am gonna give you fifty bucks if you tell me what you know...
+
+R: Fifty. Fucking. Dollars? Are you insane? Do I look like I'm literally homeless? I've never been so insulted in my life...
+
+L: Be smart about this, lady. Before you get on my nerves...
+J: Lady. I suggest you take my mind off how much you're pissing me off... Now tell me.
+
+R: Oh God. You're a street person aren't you? Please don't touch me.
+R: Just head up the steps and check the apartment on the right. You'll find what you want. Just, yeah don't touch me. Ew.
+
+Ahh! Stop, stop, stop, stop, you fucking psychopath!! It's upstairs! Apartment on the right!
+
+L: Take a breath. And tell me what you fucking know.
+J: Okay, I'm not gonna take offence, and you're not gonna die. If you tell me where it is.
+
+Oh God! Oh God, oh God, oh God! It's upstairs! Apartment on the right! Don't kill, don't kill me, don't kill me!
+
+Spin on, spin on... Yeah... Spin on, spin on... Spin on, spin on....
+Fucking Americans... This shit stinks... Even the drugs stink here...
+I swear if that bitch comes by again trying to sell me cookies, I'll slap the shit out of her...
+Okay where's the bromine... Fuck did they not bring the bromine? Come on guys... Ahh no, there it is...
+I wonder if Rocky's going to come by... He's so fucking hot... Ugh, Rocky...
+
+What the fuck?
+
+Oh fuck, stay back! I'll throw this shit!
+I throw it and this whole fucking place gets blown to hell!
+
+Don't come any closer! I'll do it! I'll do it and we're both fucking dead!
+
+L: Hey. I'm not here for you. Okay? Relax. Just go.
+J: Whoa, take it easy. I'm not here for you. You can go, alright?
+R: Okay. Get away from the door. I'm going. Don't try anything.
+
+R: Get away from the fucking door. I'll blow us both to hell!
+
+Okay. I'm gone. Don't you fucking follow me.
+
+L: You gonna blow yourself up? Make a real threat next time, idiot.
+J: You're not gonna blow yourself up, moron.
+R: Don't fuck with me! I'll do it! I'm not going to jail!
+
+Argh! Fuck you!
+
+Okay, fuck this, I'm outta here.
+
+Shit, shit, shit!
+
+Goddammit, just... fuck off! I'll do it!
+
+No, the van, fuck!
+Stop! No!
+
+L: Hey, you been having any trouble here recently? New faces, bunch of smoke, bad smells, that kind of thing?
+J: Hey, you live here right? You been having any trouble recently? Wrong people, smoke, bad smells, that kinda thing?
+R: Smoke and bad smells? You ain't never been to a trailer park before, have you, officer?
+
+L: Hm, I think you know what I mean... Not holding out on me, are you?
+J: Nah, see if you don't answer my question, I might try a different approach...
+R: You? You're gonna fight me? Be my guest.
+
+L: Alright. How 'bout twenty bucks? Now can you help me out?
+J: Come on. You can't help me out for twenty bucks?
+R: Alright you ain't a cop. Cops don't pay shit. Come on, you pay up, then we'll see what I know...
+
+Get on with it, before I raise my price...
+This a time limited offer, my friend...
+Alright, going, going, gone. Now get the fuck outta here.
+
+L: Here.
+J: Here.
+
+J: Alright. Couple days back a tweaker started squatting in the white trailer with all that shit in front of it.
+J: He's been getting fucked up off of whatever's inside. I dunno where the owner is. That's it.
+J: Thanks...
+L: Alright. Couple days back a tweaker started squatting in the white trailer with all that shit in front of it.
+L: He's been getting fucked up off of whatever's inside. I dunno where the owner is. That's it.
+L: Thanks...
+
+L: Okay, so you do know. Forget the twenty bucks, tell me and I'll let you keep those front teeth.
+J: See I knew you knew something. And now, you're gonna fuckin' tell me for free.
+R: Oop. Yup. You caught me. But you forgot one thing, you ain't shit. Now get the fuck outta here.
+
+R: Argh... Goddammit enough! Enough! The white trailer. With all the shit outside.
+
+L: Okay. You think this is funny? Tell me!
+J: Okay, let me rephrase, tell me before I lose my patience.
+R: Hey, hey, hey, relax! Goddam fucking crazies... The white trailer. With all the shit outside. Go crazy. Fuckin' lunatic...
+
+What? Who is it? Who's there?
+
+L: Let me in. Just droppin' somethin' off.
+J: Let me in. Here for a pickup.
+
+Nope! Uh-uh! I was here first!
+Doors are locked!
+Just go!
+Get away!
+Out! Now! Go! we're done!
+
+What are you doing? This shit's mine, I found it!
+No! hands off! Hands off!
+They're mine! Mine!
+
+Argh! No, no, no, don't kill me! I'll go!
+
+L: Yo. Stay calm. I just wanna know what's going on with these labs. What do you know about them?
+J: Hey. Relax, buddy. You know anything about these labs? That's all I wanna know.
+R: What? What the fuck are you talkin' about? I just wanna get high!
+
+L: You sure about that?
+J: Stop messing around. Just tell me what you know.
+R: I mean it! I don't know shit!
+
+L: Go. Hurry up.
+J: Get outta here.
+R: Alright! Fuck it!
+
+L: Labs! Talk! Let's go!
+J: Tell me where the labs are, asshole!
+
+Whoa, whoa!
+The fuck are you doing?
+
+L: Man, heard a lot of people around here are on that Kitty Litter shit. They make it around here or something?
+J: I heard this neighborhood got hit pretty hard by that Kitty Litter shit. They make it around here?
+
+R: Yeah... Look, I seen some addicts around that storage unit back behind the Quick-Mart.
+R: Maybe they know somethin' I don't. But look, take my advice on this one, walk the other way...
+
+Huh?
+Who the hell?
+Get the fuck out!
+You know you ain't even supposed to be up in here!
+
+Fuck! Chill, chill!
+We good, a'ight?
+
+L: Tell me what you know about the other labs.
+J: What do you know about the other labs?
+R: I don't know nothing! I swear!
+
+L: You wanna get outta here? Then tell me what you know.
+J: Stop messing around. Just tell me what you know.
+R: I don't know shit!
+
+L: Get out.
+J: Go. Now.
+R: Shit, a'ight, I'm gone!
+
+L: Labs! Talk! Let's go!
+J: Tell me where the labs are, asshole!
+R: Alright, alright!
+
+Fuck, I dunno, man, just look at what's on the table! They left some shit over there when they came by, that's all I know!
+
+I don't know shit, bro! Like nothin', bruh!
+BT: Just check out Balsero! It's a trailer park out there!
+CC: Check out them condos in Crosstown! New Avalon Apartments...
+LCC: Yo... go out to Lil' Cuba... they got projects there on 3rd Avenue... it's a lab in one of 'em!
+NBL: Look at them storage units out in Balsero... it's a hardware supplier on 12th Avenue. That's all I know!
+SL: Just go to Salton... There's a car rental spot on the corner of 19th! They got a lockup there...
+TC: There's one in Tequesta... The condos on the corner of 4th. That's all I know!
+VDT: You know that trailer park out in Vice Dale? Head that way. It's a lab up in there. That's all I know!
+
+'Ey, 'ey, 'ey! Don't do that!
+Lemme help you out bro! Shit!
+
+'Ey don't kill me!
+
+L: Hey, you live here? I heard some you got some new neighbors. Causing trouble, making a real mess. That right?
+J: Hey. You live around here? I heard some you guys got some new neighbors recently. Probably causing trouble, making a mess. That right?
+
+R: What? You nosey as hell. Go on somewhere.
+
+L: Nah I think you know something. And I think you're gonna tell me.
+J: Hm. See I think you know exactly what I'm talking about. Sure you wanna bullshit me?
+R: Ho, if you don't get the fuck out my face! Damn!
+
+L: Damn, you don't wanna make fifty bucks and help me out?
+J: How 'bout fifty bucks? That change anything?
+
+R: 'Ey, alright, now we talkin... Go ahead, let me see that money...
+
+Come on, let's see it...
+Come on now, you pay nothin', you don't get nothing round here, let's go...
+
+Ahh, I knew you was full of shit. Get the fuck on.
+
+L: Here.
+J: Here.
+
+L: 'Ey, now we talkin'... It's the trailer in the back corner that got hella trash around it. I didn't say nothing though, alright?
+L: Thanks...
+J: 'Ey, now we talkin'... It's the trailer in the back corner that got hella trash around it. I didn't say nothing though, alright?
+J: Thanks...
+
+L: No, now you're talking. And you're doing it for free...
+J: Or, you tell me anyway, I keep the money, and you keep all the teeth in your head.
+R: What you think this is? Mind games? I don't give a fuck, bruh. I don't give a fuck about nothin 'cept that guap. Now get your ass on outta here.
+
+Goddamn! Easy! Easy! It's the trailer in the back corner. Shit...
+
+L: If you know something, now's the fuckin' time...
+J: Can we cut to the end of this, please? The part where you tell me?
+
+Fuck! Fine! It's the trailer at the back corner. Go on over there, hope they shoot yo' ass.
+
+This shit kinda crazy, man, I ain't gon hold you.
+Oh you tried it?
+Yeah, on the low...
+Shit, what it feel like?
+Somethin' like... I was on a cloud, type shit. Then I was fuckin' like... two bad bitches.
+But when I woke up. I realized bruh. I was sleep the whole time.
+Damn...
+I'm sayin'...
+You might need to cop some of that.
+I don;t know. I'm good off lean for real. I don't be needin' too much.
+I heard it got like... medicinal benefits and shit too though...
+Oh, for real?
+Yeah, it be like... curin' headaches and shit. Like pain relief.
+Damn... might need to take some of that when my bitch yellin' at me then...
+Type shit.
+
+Yo. Fuck you doin' here?
+
+You gotta step.
+
+L: Kitty Litter. Tell me what you know. Where are the labs?
+J: Kitty Litter. The Labs. What do you know? Where are they?
+
+R: I got you, I got you, a'ight?
+
+Nah, bruh!
+I don't know nothin'! On God!
+BT: I heard there was somethin' in Balsero, bruh! In the trailer park. I think it's on 23rd. That's all I know.
+CC: Yo, just swing past Crosstown. One of my boys said they got a lab out there in the New Avalon Apartments.
+DDL: I think it's somethin' in Decor District... A lockup or something over on Crockett. I don't know... I don't be around there...
+LCC: They got these projects out in Lil Cuba... I think it's a lab in one... it's on 3rd Avenue...
+NBL: I don't know... I think they got one in Balsero... Near the strip club on 15th. That's all I heard!
+RL: They got somethin' set up in Rockridge... Some auto shop on 8th. Cookin shit in some storage unit... that's all I know...
+TC: I think they got set up at this condo in Tequesta... On 4th...That's all I got...
+VCL: They got somethin' behind the Quick-Mart in Crosstown. It's a storage unit right off 2nd Avenue... that's all I know!
+VDT: It's a trailer park next to Gleamin Wheelz Car Wash... Go out that way and you gonna find what they got set up...
+
+L: Hey, you're a local right? I heard some new people have been getting set up around here. Selling some nasty shit...
+J: Hey, you a local? Someone told me there were some new people round here. Setting up shop. Selling some nasty shit...
+
+R: How you askin' a question like that round here? You trying to die today? Shit...
+
+L: Nah, you know something. And you're gonna tell me.
+J: See I think you know something. This is worth getting hurt over?
+
+R: 'Ey! You wrong, I don't know shit! Now get the fuck outta here...
+
+L: Oh, so I guess you don't wanna make fifty bucks?
+J: Or... I give you fifty bucks and you tell me what you know...
+
+R: Huh? Alright... Alright, I mean, 'ey... we can do that.
+
+Let's go, money first.
+
+Well? We doin' this?
+
+You fuckin' weird, you know that? Shouldn't never of talked to you...
+
+L: Here.
+J: Here.
+
+L: Alright... You know that ol' pizza spot? Check in those apartments behind there.
+L: Thanks...
+J: Alright... You know that ol' pizza spot? Check in those apartments behind there.
+J: Thanks...
+
+L: Yeah... You do know something, huh? Make it easy on yourself, tell me and walk away...
+J: Oh, what do you know? You do know where it is. Tell me and I might just let you walk away...
+R: 'Ey now, what I said... What I said was... Ahh, fuck it. Behind the ol' pizza place. Punk ass...
+
+Stop, stop, stop! Fuck, man! It's behind the ol' pizza place! Shit...
+
+L: If you know something, now's the fuckin' time...
+J: Nah, see... I think you do know, and I think you're gonna tell me...
+
+Ey! Who-? Ain't need for all that! It's... look 'ey... chill, it's behind the ol' pizza spot. Alright? Damn...
+
+L: Hey, you live around here? Anything unusual going? Weird graffiti, bad smells?
+J: Hey. You seen anything unusual going on around here? Shady people, weird graffiti, that kinda thing?
+
+R: I dunno... There was a bunch of crackheads fighting behind the gas station? But shit, it was a Tuesday... I dunno.
+
+L: Hey, you from around here? I heard someone was making Kitty Litter in this neighborhood...
+J: Hey, you live around here? You heard anything about someone making Kitty Litter close by?
+
+R: Kitty Litter? Really? You don't seem the type... There were these guys in an apartment near that bonds business.
+R: Totally looked like drug dealers. They're gone now, but they probably woulda hooked you up.
+
+L: Hey. You see anything weird around here lately? People dropping shit off, weird smoke, stuff like that?
+J: Hey, you live around here? You see anybody new lately? New graffiti going up, weird deliveries, that kinda thing.
+
+R: You a cop or something? You askin' a whole lot of shit.
+
+L: Relax, not a cop. I do got fifty bucks though. Would that help?
+J: Nah I'm not a cop, just a guy with fifty bucks for anyone who can help me out...
+
+R: Fifty bucks? Gonna take a while to shove all that up yo' ass, but go on ahead and get started. I'll wait.
+
+L: Askin' the right guy, clearly. How about you tell me what you know and save yourself some trouble.
+J: Not a cop. You don't start talking you might wish I was, though.
+
+R: A'ight look, bruh, chill out. Ion know what the fuck you doin' but... check the apartment block by the highway.
+
+'Ey, 'ey! Chill! We don't need to do all that, alright? The apartment block by the highway. Check there.
+
+L: Yeah, okay. This is when you tell me, real fast.
+J: Okay. Clear your head. Start over. Where is it?
+
+Aww, hell nah! Put that away, fuck, I'll tell you! It's the apartment block by the highway, okay? Shit!
+
+What the fu-? Ohh shit! Are you the cops? Don't shoot, don't shoot!
+
+Ahh! Fuck, fuck, fuck!
+
+L: Hey. You know this neighborhood? Any new faces around? Weird graffiti, bunch of trash piling up?
+J: Hey, you from round here? I heard there were some new faces on this block. Weird graffiti popping up, nasty smells?
+
+R: 'Ey, whatever you doin', bro? I ain't gettin' caught up in it.
+
+L: Kinda sounds like you're bluffing... You really wanna go down this road?
+J: Nah, see I think you're holdin' out on me. You sure you wanna do that?
+
+R: 'Ey, bitch don't be talkin' to me like that. You know where the fuck I'm from? I'll lay yo' ass out right here, bum-ass ho.
+
+L: Right. But what if I gave you fifty bucks? Think that might change anything?
+J: Okay. What I gave you fifty bucks? Help me help you sorta thing?
+
+R: I mean, shit... since you put it like that... You start, lemme see that shit.
+
+Hey, I'm waitin'...
+
+You full of shit, or what? We doin' it, let's do it.
+
+Man, I shoulda known you was full of it. Fuck all this...
+
+L: Here.
+J: Here.
+
+L: Alright... Just check the edge of the vacant lot. You gonna find what you lookin' for.
+L: Thanks...
+J: Alright... Just check the edge of the vacant lot. You gonna find what you lookin' for.
+J: Thanks...
+
+L: Hey, what do you know. You do know something. Now you're gonna tell me for free...
+J: Okay, hold that thought and tell me for free. Trust me, that's gonna be a lot easier.
+R: 'Ey, who you talkin' to? Who you talkin' to? I'm from here! I don't fold to nobody! Fuck you...
+
+Fuck you... Fuck... Right on the edge of the vacant lot... okay? Piece of shit...
+
+L: See, you do know. And you're gonna tell me.
+J: I'm gonna give till I get bored to change your mind...
+
+What? You gonna pull a gun on me over this shit? Fuck, man... The edge of the vacant lot, go on ahead and get yourself killed...
+
+What the hell?
+Who the hell are you?
+What? You can't come in here!
+What the fuck do you want?
+
+Okay wait, wait, don't kill me!
+What do you wanna know?
+
+L: Tell me what you know about the other labs around in the city.
+J: I know you got other labs in the city. Where are they?
+R: I don't... I... I can't say!
+
+L: I'm done with you. Get out.
+J: Just get the hell outta here.
+R: Okay, yeah! I'm going!
+
+L: You wanna get hurt or you wanna start talking?
+J: Don't lie to me. That's how you get hurt.
+R: Alright, alright!
+
+L: Tell me where the labs are.
+J: Labs. Talk.
+R: Okay! Okay...
+
+Don't kill me! I can help you!
+Stop! I know where another lab is!
+
+I don't-I don't know anything, I swear!
+BT: I know there's one at a trailer park in Balsero, right by, uhh... Buddy's Auto Scrap! That's all I know!
+CC: There's one at the New Avalon Apartments on 10th Street, not too far from here!
+LCC: Little Cuba, 3rd Avenue. There's an apartment over there. That- that's all I know!
+NBL: There's a hardware store in Balsero on, uhh... 15th and Westbrook! That's all I know!
+VCL: You know that Quick-Mart on 2nd Avenue? We took over a storage unit around there. That's all I know!
+VDT: There's a trailer park over by a car wash on Bayside Drive and 19th. That's all I know!
+WLP: Therer's a trailer park in La Perle, on the corner of 11th! It's near a pawn shop! You can look there!
+
+I'm done, fuck this!
+Hey! Get over here! Somebody found the lab!
+Right there, look!
+You know who you're fucking with, asshole?
+
+J: Damn, you guys got enough beakers?
+L: I dunno, you might not have enough beakers, guys...
+
+J: Hm, bill for a gas station...
+L: Bill for a gas station...
+
+J: Rocky Chavez...
+L: Rocky Chavez...

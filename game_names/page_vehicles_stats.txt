@@ -1,0 +1,561 @@
+PAGE: GTA 6 vehicle stats
+Source: https://six.mics.dev/vehicles/stats
+========================================================================
+GTA VI vehicles
+
+GTA 6 vehicle stats
+
+273 vehicles · performance scores, class, mass and gears from the game files
+
+Every named vehicle in GTA VI side by side, best overall score first. Click a column to sort. Open a vehicle for its torque curve, factory colours and 3D model.
+
+| | | | | | | |
+
+'72 Cliffhanger | Motorcycle | 100 | 100 | 94 | 99 | 99 | 2.87 s | 350 kg | 4
+
+Outlaw | Off road | 100 | 97 | 95 | 100 | 98 | 2.4 s | 780 kg | 1
+
+'77 Bandito | Off road | 99 | 98 | 95 | 98 | 98 | 2.78 s | 960 kg | 4
+
+Sanchez | Motorcycle | 99 | 99 | 95 | 100 | 100 | 2.8 s | 210 kg | 6
+
+'72 Enduro | Motorcycle | 98 | 98 | 93 | 98 | 100 | 2.92 s | 210 kg | 6
+
+'73 Injection | Off road | 98 | 98 | 93 | 97 | 95 | 3.12 s | 930 kg | 4
+
+Manchez | Motorcycle | 98 | 100 | 94 | 99 | 99 | 2.87 s | 220 kg | 6
+
+'67 Dominator Buggy | Sedan | 97 | 99 | 93 | 95 | 95 | 3.26 s | 1,300 kg | 4
+
+Street Blazer | Off road | 97 | 95 | 92 | 98 | 98 | 3 s | – | –
+
+Contender | Pickup | 96 | 96 | 91 | 93 | 93 | 2.85 s | 2,850 kg | 6
+
+Riata | Pickup | 96 | 96 | 92 | 91 | 89 | 2.61 s | 2,030 kg | 6
+
+'95 Bison | Pickup | 95 | 97 | 90 | 96 | 96 | 4.13 s | 2,400 kg | 4
+
+Mesa | Suv | 95 | 95 | 91 | 94 | 95 | 2.93 s | 1,680 kg | 8
+
+Verus | Industrial | 95 | 94 | 90 | 97 | 97 | 3.3 s | 365 kg | 4
+
+'20 Marshall | Suv | 94 | 95 | 89 | 96 | 97 | 3.74 s | 5,000 kg | 4
+
+Kamacho | Pickup | 94 | 94 | 90 | 92 | 93 | 3.28 s | 3,000 kg | 6
+
+'84 Rebel | Pickup | 93 | 93 | 88 | 90 | 92 | 3.51 s | 1,580 kg | 5
+
+Caracara 4x4 | Pickup | 93 | 92 | 89 | 89 | 91 | 3 s | 2,340 kg | 6
+
+Wastelander | Commercial | 93 | 91 | 86 | 95 | 90 | 4.14 s | 5,850 kg | 5
+
+Aphid | Cycle | 92 | 91 | 88 | 95 | 89 | 3.68 s | 140 kg | 1
+
+Dorado | Vehicles | 92 | 93 | 86 | 93 | 94 | 5.19 s | – | –
+
+Dorado '00 | Suv | 92 | 93 | 86 | 93 | 94 | 5.19 s | 2,150 kg | 4
+
+Buzzard | Helicopter | 91 | 7 | 100 | 5 | 41 | – | 900 kg | –
+
+Cargobob | Helicopter | 91 | 7 | 100 | 5 | 41 | – | 17,500 kg | –
+
+Crake | Helicopter | 91 | 7 | 100 | 5 | 41 | – | 1,050 kg | –
+
+DZY | Helicopter | 91 | 7 | 100 | 5 | 41 | – | 0 kg | –
+
+Maverick | Helicopter | 91 | 7 | 100 | 5 | 41 | – | 1,000 kg | –
+
+Police Maverick | Helicopter | 91 | 7 | 100 | 5 | 41 | – | 2,250 kg | –
+
+SuperVolito | Helicopter | 91 | 7 | 100 | 5 | 41 | – | 2,000 kg | –
+
+Swift | Helicopter | 91 | 7 | 100 | 5 | 41 | – | 1,600 kg | –
+
+Valkyrie | Helicopter | 91 | 7 | 100 | 5 | 41 | – | 3,600 kg | –
+
+Volatus | Helicopter | 91 | 7 | 100 | 5 | 41 | – | 4,200 kg | –
+
+Blast | Industrial | 87 | 90 | 87 | 90 | 96 | 3.68 s | 760 kg | 1
+
+'82 Crawler | Pickup | 86 | 89 | 81 | 91 | 92 | 5.19 s | 1,350 kg | 4
+
+'86 Rancher | Pickup | 86 | 90 | 83 | 92 | 94 | 5.36 s | 2,015 kg | 3
+
+'95 Hellion | Suv | 86 | 93 | 84 | 93 | 93 | 4.99 s | 1,980 kg | 5
+
+'70 Riata | Pickup | 85 | 90 | 75 | 90 | 90 | 6.3 s | 1,450 kg | 3
+
+Swamp Blaster | Off road | 85 | 88 | 85 | 89 | 78 | 4.57 s | 5,000 kg | 4
+
+'92 Patriot | Sedan | 84 | 92 | 68 | 94 | 91 | 7.54 s | 3,430 kg | 3
+
+Raiden | Compact | 84 | 89 | 88 | 74 | 55 | 2.89 s | 2,100 kg | 1
+
+Baller | Suv | 83 | 85 | 85 | 86 | 86 | 2.82 s | 1,800 kg | 6
+
+Baller ST-D | Suv | 83 | 88 | 87 | 87 | 79 | 2.54 s | 2,615 kg | 7
+
+Jubilee | Suv | 83 | 88 | 86 | 88 | 80 | 2.87 s | 2,660 kg | 7
+
+Rebla GTS | Suv | 82 | 83 | 83 | 85 | 81 | 3.03 s | 2,360 kg | 8
+
+Reclaimer | Pickup | 82 | 82 | 82 | 87 | 83 | 3.33 s | 2,025 kg | 7
+
+Dubsta | Pickup | 81 | 84 | 82 | 85 | 78 | 3.42 s | 2,600 kg | 6
+
+Gresley XT | Suv | 81 | 79 | 81 | 84 | 80 | 3.29 s | 2,500 kg | 8
+
+Toros | Suv | 81 | 83 | 84 | 80 | 77 | 3.06 s | 2,200 kg | 8
+
+Landstalker XL | Suv | 80 | 81 | 78 | 86 | 79 | 3.84 s | 2,720 kg | 7
+
+Schafter V12 | Sport | 80 | 87 | 81 | 79 | 55 | 4.67 s | 2,250 kg | 7
+
+8F Drafter | Coupe | 79 | 81 | 80 | 76 | 58 | 3.52 s | 1,800 kg | 8
+
+V-STR | Sedan | 79 | 86 | 80 | 75 | 60 | 4.72 s | 1,880 kg | 8
+
+XLS | Suv | 79 | 77 | 79 | 83 | 87 | 3.55 s | 1,955 kg | 7
+
+'84 Bobcat XL | Pickup | 78 | 79 | 74 | 84 | 88 | 4.58 s | 1,800 kg | 4
+
+Cypher | Coupe | 78 | 86 | 79 | 74 | 67 | 4.68 s | 1,550 kg | 6
+
+Aleutian | Suv | 77 | 75 | 77 | 83 | 79 | 4.06 s | 2,550 kg | 7
+
+Windsor Drop | Coupe | 77 | 87 | 79 | 65 | 54 | 4.66 s | 2,380 kg | 8
+
+'19 Buffalo | Sedan | 76 | 83 | 78 | 70 | 56 | 4.55 s | 2,000 kg | 8
+
+Bison | Pickup | 76 | 77 | 68 | 86 | 85 | 5.12 s | 2,130 kg | 4
+
+Neon | Sport | 76 | 82 | 83 | 52 | 47 | 3.26 s | 2,295 kg | 2
+
+PMP 700 | Sedan | 75 | 80 | 75 | 75 | 54 | 4.8 s | 2,000 kg | 8
+
+Astron | Suv | 74 | 72 | 76 | 80 | 77 | 3.1 s | 1,920 kg | 7
+
+Bison 1800 | Industrial vehicle | 74 | 74 | 73 | 82 | 84 | 4.49 s | 2,235 kg | 4
+
+Intruder | Sedan | 74 | 80 | 76 | 73 | 61 | 4.67 s | 1,885 kg | 5
+
+Montagne | Muscle | 73 | 74 | 71 | 83 | 81 | 4.85 s | 2,100 kg | 6
+
+Sultan | Sport | 73 | 75 | 77 | 72 | 75 | 3.61 s | 1,360 kg | 5
+
+'50 Hermes | Sport classic | 72 | 78 | 72 | 79 | 61 | 5.08 s | 1,900 kg | 4
+
+'95 Cheetah | Sport classic | 72 | 81 | 74 | 68 | 66 | 4.49 s | 1,630 kg | 5
+
+'65 Dominator | Sedan | 71 | 78 | 72 | 72 | 69 | 4.67 s | 1,400 kg | 4
+
+Tailgater S | Sedan | 71 | 69 | 74 | 71 | 66 | 3.29 s | 1,525 kg | 6
+
+Vectre | Coupe | 71 | 76 | 73 | 73 | 57 | 4.59 s | 1,830 kg | 8
+
+Brigade | Commercial | 70 | 86 | 45 | 88 | 90 | 10.66 s | 17,000 kg | 6
+
+Dominator ASP | Coupe | 70 | 79 | 69 | 69 | 64 | 4.81 s | 1,625 kg | 6
+
+'98 Feroci | Compact | 69 | 74 | 69 | 77 | 71 | 5.03 s | 1,680 kg | 4
+
+Animus | Sedan | 69 | 64 | 70 | 71 | 60 | 3.61 s | 1,970 kg | 7
+
+Dominator | Muscle | 69 | 72 | 70 | 70 | 67 | 4.72 s | 1,580 kg | 5
+
+Cavalcade XL | Suv | 68 | 71 | 71 | 65 | 52 | 3.39 s | 2,830 kg | 9
+
+Penumbra | Coupe | 68 | 76 | 69 | 62 | 65 | 5.37 s | 1,500 kg | 5
+
+'07 Buffalo | Sport | 67 | 70 | 67 | 74 | 62 | 4.97 s | 1,880 kg | 5
+
+'70 Ganado | Pickup | 67 | 73 | 66 | 76 | 62 | 5.21 s | 1,490 kg | 4
+
+Schafter S | Sedan | 67 | 69 | 67 | 77 | 70 | 4.89 s | 1,575 kg | 8
+
+'69 Gauntlet Custom | Muscle | 66 | 76 | 64 | 79 | 74 | 5.81 s | 1,540 kg | 3
+
+Yosemite 1500 | Pickup | 66 | 68 | 57 | 82 | 86 | 4.5 s | 2,050 kg | 5
+
+'68 Stallion | Sedan | 65 | 68 | 64 | 78 | 73 | 4.74 s | 1,560 kg | 3
+
+'72 Deviant | Muscle | 65 | 71 | 62 | 78 | 72 | 5.09 s | 1,550 kg | 4
+
+'95 Bison 900 | Pickup | 64 | 60 | 64 | 69 | 88 | 3.91 s | 1,980 kg | 4
+
+Allander | Suv | 64 | 64 | 60 | 81 | 85 | 5.58 s | 1,650 kg | 7
+
+FR36 | Coupe | 64 | 69 | 62 | 71 | 68 | 4.67 s | 1,520 kg | 5
+
+Granger 3600LX | Suv | 63 | 65 | 61 | 67 | 81 | 5.78 s | 2,455 kg | 6
+
+Montagne Pickup | Pickup | 63 | 63 | 63 | 67 | 84 | 5.43 s | 2,205 kg | 6
+
+'93 Arcturus | Sedan | 62 | 66 | 59 | 69 | 63 | 6.05 s | 1,700 kg | 4
+
+Lowline | Sedan | 62 | 63 | 60 | 68 | 57 | 3.7 s | 1,980 kg | 6
+
+Sugoi | Coupe | 62 | 67 | 65 | 63 | 74 | 5.15 s | 1,300 kg | 6
+
+APC | Vehicles | 61 | 84 | 43 | 88 | 42 | 11.49 s | – | –
+
+Paragon | Sport | 61 | 71 | 71 | 52 | 46 | 4.5 s | 2,160 kg | 8
+
+'97 Penumbra FF | Coupe | 60 | 67 | 63 | 62 | 65 | 5.41 s | 1,330 kg | 5
+
+Bison 3800 | Pickup | 60 | 61 | 58 | 76 | 83 | 5.88 s | 2,980 kg | 6
+
+Chavos XS | Sedan | 60 | 73 | 62 | 61 | 72 | 5.85 s | 1,530 kg | 9
+
+'72 Picador | Pickup | 59 | 64 | 59 | 66 | 69 | 5.16 s | 1,740 kg | 3
+
+Sandking XL | Pickup | 59 | 62 | 55 | 81 | 82 | 5.25 s | 3,700 kg | 6
+
+'20 Impaler | Sedan | 58 | 67 | 61 | 61 | 56 | 5.4 s | 1,715 kg | 6
+
+Transient | Sedan | 58 | 70 | 60 | 63 | 60 | 5.75 s | 1,700 kg | 6
+
+Jugular | Sedan | 57 | 66 | 66 | 51 | 50 | 4.62 s | 1,745 kg | 7
+
+Sandking XT | Pickup | 57 | 62 | 53 | 81 | 82 | 5.28 s | 3,855 kg | 6
+
+Zorrusso | Super | 57 | 65 | 67 | 46 | 46 | 4.28 s | 1,600 kg | 7
+
+'67 Transgressor | Sedan | 56 | 57 | 56 | 64 | 63 | 5.81 s | 1,700 kg | 4
+
+Vitello | Super | 56 | 62 | 65 | 48 | 46 | 4.52 s | 1,575 kg | 7
+
+'77 Phoenix | Muscle | 55 | 54 | 51 | 66 | 70 | 5.34 s | 1,660 kg | 4
+
+Akane | Compact | 55 | 59 | 54 | 64 | 52 | 6.29 s | 1,295 kg | 6
+
+Stanier G2 | Sedan | 55 | 58 | 52 | 64 | 62 | 6.77 s | 1,875 kg | 4
+
+APOC | Coupe | 54 | 54 | 56 | 55 | 57 | 4.95 s | 1,710 kg | 6
+
+Asterope GZ | Sedan | 54 | 60 | 53 | 60 | 76 | 6.32 s | 1,350 kg | 4
+
+'90 Lasso | Coupe | 53 | 57 | 52 | 60 | 68 | 6.37 s | 1,530 kg | 4
+
+Blista | Compact | 53 | 57 | 54 | 56 | 76 | 6 s | 920 kg | 5
+
+'59 Devanity | Coupe | 52 | 55 | 49 | 60 | 60 | 6.72 s | 2,220 kg | 4
+
+'85 Futo | Sport | 52 | 52 | 50 | 59 | 75 | 6.02 s | 1,000 kg | 5
+
+Granger | Suv | 52 | 56 | 52 | 59 | 86 | 7.5 s | 2,345 kg | 6
+
+'90 Elegy | Sport | 51 | 55 | 57 | 53 | 51 | 5.25 s | 1,430 kg | 6
+
+Thrax | Super | 51 | 61 | 58 | 46 | 43 | 4.64 s | 1,960 kg | 7
+
+'95 Impaler SZ | Sedan | 50 | 53 | 49 | 57 | 64 | 5.97 s | 1,840 kg | 4
+
+'98 Stanier | Sedan | 50 | 53 | 48 | 57 | 64 | 7.41 s | 1,825 kg | 4
+
+Tempesta | Super | 50 | 58 | 57 | 47 | 45 | 4.99 s | 1,575 kg | 7
+
+Dominator GT | Muscle | 49 | 60 | 55 | 50 | 49 | 5.8 s | 1,820 kg | 6
+
+Greta | Sedan | 49 | 52 | 45 | 62 | 68 | 7.07 s | 1,390 kg | 6
+
+'82 Ruiner | Muscle | 48 | 51 | 47 | 55 | 69 | 6.99 s | 1,415 kg | 4
+
+'88 Comet | Sedan | 48 | 56 | 50 | 54 | 51 | 6.18 s | 1,340 kg | 4
+
+Montagne XL | Suv | 48 | 50 | 47 | 58 | 87 | 6.19 s | 1,900 kg | 5
+
+Banshee | Sport | 47 | 59 | 55 | 48 | 48 | 5.96 s | 1,565 kg | 6
+
+Sojourn | Van | 47 | 50 | 46 | 56 | 55 | 6.26 s | 2,050 kg | 6
+
+'81 Walton | Pickup | 46 | 48 | 44 | 57 | 88 | 8.46 s | 1,455 kg | 5
+
+Growler | Sport | 46 | 55 | 51 | 49 | 50 | 6.13 s | 1,420 kg | 6
+
+Coquette | Sport | 45 | 50 | 48 | 51 | 50 | 6.29 s | 1,500 kg | 6
+
+Itali RSX | Super | 45 | 49 | 50 | 48 | 44 | 5.93 s | 1,770 kg | 7
+
+Vigero ZX | Coupe | 45 | 52 | 48 | 50 | 48 | 6.86 s | 1,790 kg | 6
+
+'67 Yosemite | Muscle | 44 | 51 | 42 | 58 | 83 | 9.45 s | 2,000 kg | 3
+
+Primo | Sedan | 44 | 49 | 43 | 55 | 52 | 8.27 s | 1,830 kg | 4
+
+'65 Chino | Muscle | 43 | 48 | 44 | 53 | 54 | 6.53 s | 2,400 kg | 3
+
+'72 Tulip | Sport classic | 43 | 48 | 43 | 50 | 58 | 5.57 s | 1,700 kg | 3
+
+'85 Sentinel | Sedan | 42 | 45 | 45 | 45 | 76 | 4.98 s | 1,300 kg | 5
+
+Bogan | Sedan | 42 | 47 | 38 | 54 | 71 | 10.6 s | 1,450 kg | 4
+
+'78 Tulip M-100 | Sport classic | 41 | 46 | 38 | 49 | 74 | 8.87 s | 1,425 kg | 3
+
+Schutzen | Sedan | 41 | 45 | 42 | 42 | 43 | 9.23 s | 2,250 kg | 7
+
+'65 Buccaneer | Muscle | 40 | 43 | 37 | 52 | 53 | 12.98 s | 1,910 kg | 3
+
+'96 Infernus | Sport classic | 40 | 44 | 41 | 41 | 48 | 9.09 s | 1,575 kg | 5
+
+Gauntlet Hellfire | Muscle | 40 | 43 | 40 | 43 | 44 | 10.42 s | 1,945 kg | 8
+
+Comet S2 | Sport | 39 | 46 | 40 | 41 | 42 | 8.13 s | 1,700 kg | 8
+
+Furia | Super | 39 | 44 | 41 | 40 | 45 | 9.23 s | 1,465 kg | 6
+
+'80 Impaler | Muscle | 38 | 42 | 38 | 43 | 73 | 6.68 s | 1,640 kg | 3
+
+Carbonizzare | Sport | 38 | 45 | 39 | 40 | 43 | 12.03 s | 1,540 kg | 7
+
+'74 Vamos | Sport classic | 37 | 43 | 37 | 45 | 71 | 7.11 s | 1,560 kg | 3
+
+Speedo | Van | 37 | 42 | 39 | 43 | 41 | – | 2,350 kg | 4
+
+'55 Stanier | Sport classic | 36 | 40 | 35 | 45 | 41 | – | 1,530 kg | 3
+
+'92 Grouse | Sedan | 36 | 38 | 34 | 44 | 41 | – | 1,320 kg | 3
+
+Emerus | Super | 36 | 40 | 36 | 37 | 41 | – | 1,374 kg | 7
+
+'70 Reclaimer | Pickup | 35 | 41 | 33 | 40 | 41 | – | 2,730 kg | 4
+
+Vivanite | Van | 35 | 39 | 31 | 44 | 41 | – | 2,180 kg | 1
+
+'98 Burrito | Van | 34 | 37 | 36 | 36 | 41 | – | 2,350 kg | 5
+
+Shifter | Van | 34 | 37 | 36 | 36 | 41 | – | 2,350 kg | 6
+
+'61 Sungrazer | Coupe | 33 | 35 | 31 | 38 | 41 | – | 1,200 kg | 3
+
+Rumpo | Van | 33 | 37 | 35 | 36 | 41 | – | 2,350 kg | 5
+
+'56 Slamvan | Muscle | 32 | 38 | 32 | 38 | 41 | – | 3,030 kg | 3
+
+'79 Youga XL | Van | 32 | 36 | 33 | 35 | 41 | – | 2,160 kg | 5
+
+'77 Manana | Sport classic | 31 | 35 | 32 | 34 | 41 | – | 1,980 kg | 3
+
+'85 Emperor | Sedan | 31 | 36 | 30 | 36 | 41 | – | 1,775 kg | 4
+
+Boxville | Van | 31 | 34 | 28 | 39 | 41 | – | 3,850 kg | 6
+
+'85 Woodland | Sedan | 30 | 34 | 28 | 38 | 41 | – | 1,240 kg | 3
+
+Donnie's '85 Blista | Motorcycle | 30 | 33 | 33 | 32 | 41 | – | 240 kg | 6
+
+Guardian TX2 | Off road | 29 | 31 | 27 | 37 | 41 | – | 6,800 kg | 6
+
+Shuttle | Van | 29 | 32 | 30 | 31 | 41 | – | 2,350 kg | 6
+
+Sovereign 107 | Motorcycle | 29 | 31 | 31 | 31 | 41 | – | 380 kg | 4
+
+'71 Parkland | Sedan | 28 | 33 | 29 | 33 | 41 | – | 2,220 kg | 3
+
+Ridgway | Vehicles | 28 | 39 | 21 | 39 | 41 | – | – | –
+
+'74 Youga | Van | 27 | 32 | 27 | 32 | 41 | – | 2,150 kg | 3
+
+Nightblade | Motorcycle | 27 | 30 | 29 | 31 | 41 | – | 300 kg | 5
+
+Furrow TC 2350 | Utility | 26 | 40 | 25 | 29 | 41 | – | 6,750 kg | 6
+
+Zombie Bobber | Motorcycle | 26 | 29 | 29 | 27 | 41 | – | 295 kg | 6
+
+D7700 | Industrial | 25 | 30 | 26 | 28 | 41 | – | 5,200 kg | 5
+
+Iota | Commercial | 25 | 29 | 24 | 31 | 41 | – | 3,450 kg | 5
+
+'32 Hustler | Muscle | 24 | 25 | 24 | 29 | 41 | – | 1,100 kg | 3
+
+Ambulance | Emergency | 24 | 29 | 26 | 27 | 41 | – | 3,350 kg | 6
+
+Rental Bus | Service | 24 | 28 | 22 | 30 | 41 | – | 3,450 kg | 4
+
+'55 Bobcat 500 | Pickup | 23 | 27 | 24 | 26 | 41 | – | 1,640 kg | 3
+
+'99 Fieldmaster | Utility | 23 | 33 | 26 | 23 | 41 | – | 6,500 kg | 5
+
+Dump | Industrial | 22 | 31 | 10 | 33 | 41 | – | 64,300 kg | 7
+
+Spritz | Van | 22 | 25 | 23 | 24 | 41 | – | 3,450 kg | 7
+
+'80 Yankee | Utility | 21 | 24 | 14 | 29 | 41 | – | 5,000 kg | 4
+
+Caddy | Utility | 21 | 24 | 22 | 26 | 41 | – | 400 kg | 1
+
+Mule | Commercial | 21 | 26 | 20 | 26 | 41 | – | 5,050 kg | 4
+
+Rubble | Industrial | 20 | 26 | 21 | 24 | 41 | – | 12,836 kg | 10
+
+Avarus | Motorcycle | 19 | 23 | 23 | 23 | 41 | – | 380 kg | 3
+
+Biff | Commercial | 19 | 20 | 14 | 24 | 41 | – | 5,500 kg | 6
+
+Fire Truck | Emergency | 19 | 24 | 16 | 28 | 41 | – | 13,000 kg | 5
+
+'82 Caddy | Utility | 18 | 23 | 19 | 22 | 41 | – | 455 kg | 1
+
+Police Riot | Emergency | 18 | 21 | 20 | 22 | 41 | – | 17,500 kg | 5
+
+'97 Benson | Commercial | 17 | 21 | 18 | 19 | 41 | – | 6,250 kg | 6
+
+Packer | Commercial | 17 | 21 | 18 | 20 | 41 | – | 9,500 kg | 6
+
+Rhino Tank | Military | 17 | 26 | 9 | 25 | 41 | – | 53,000 kg | 1
+
+'32 Golfer | Muscle | 16 | 20 | 15 | 21 | 41 | – | 400 kg | 1
+
+'95 Trotter | Service | 16 | 22 | 12 | 21 | 41 | – | 6,500 kg | 3
+
+'81 Phantom Custom | Commercial | 15 | 17 | 13 | 20 | 41 | – | 10,000 kg | 6
+
+Hauler | Commercial | 15 | 18 | 13 | 20 | 41 | – | 10,000 kg | 6
+
+'83 Moocher | Van | 14 | 22 | 10 | 21 | 41 | – | 4,535 kg | 3
+
+Airport Bus | Service | 13 | 18 | 12 | 19 | 41 | – | 9,200 kg | 6
+
+SFB 1000 | Motorcycle | 13 | 17 | 19 | 16 | 41 | – | 260 kg | 6
+
+'03 Double-T | Motorcycle | 12 | 16 | 17 | 15 | 41 | – | 280 kg | 5
+
+Alvino V1 | Motorcycle | 12 | 16 | 17 | 15 | 41 | – | 260 kg | 6
+
+Carbon RS | Motorcycle | 12 | 15 | 16 | 16 | 41 | – | 265 kg | 6
+
+'99 Stockade | Commercial | 11 | 19 | 11 | 17 | 41 | – | 7,100 kg | 4
+
+Dashound | Service | 11 | 15 | 10 | 19 | 41 | – | 16,500 kg | 6
+
+Bus | Service | 10 | 19 | 9 | 18 | 41 | – | 10,000 kg | 6
+
+FCR 1000 | Motorcycle | 10 | 14 | 17 | 14 | 41 | – | 230 kg | 6
+
+Lectro | Motorcycle | 10 | 14 | 15 | 14 | 41 | – | 280 kg | 6
+
+'78 Journey | Van | 9 | 14 | 11 | 14 | 41 | – | 4,000 kg | 4
+
+MB2-10 | Commercial | 9 | 13 | 12 | 13 | 41 | – | 10,000 kg | 10
+
+TH42 Telehandler | Utility | 8 | 12 | 8 | 12 | 41 | – | 12,300 kg | 4
+
+Airtug | Utility | 7 | 12 | 7 | 12 | 41 | – | 1,900 kg | 1
+
+Ragno | Motorcycle | 7 | 12 | 7 | 11 | 41 | – | 220 kg | 4
+
+Ripley | Utility | 7 | 11 | 7 | 12 | 41 | – | 50,000 kg | 4
+
+Bulldozer | Industrial | 6 | 10 | 7 | 10 | 41 | – | 21,425 kg | 1
+
+Nimbe | Motorcycle | 6 | 11 | 7 | 11 | 41 | – | 190 kg | 4
+
+B3000 Excavator | Industrial | 5 | 10 | 7 | 10 | 41 | – | 22,500 kg | 1
+
+CR5013 | Industrial | 5 | 9 | 7 | 9 | 41 | – | 70,000 kg | 1
+
+FAN-E | Motorcycle | 5 | 10 | 7 | 10 | 41 | – | 140 kg | 1
+
+Boomazoom | Utility | 4 | 8 | 7 | 8 | 41 | – | 180 kg | 1
+
+Lifta | Utility | 4 | 9 | 7 | 9 | 41 | – | 4,000 kg | 1
+
+Aerobike | Cycle | 3 | 7 | 7 | 7 | 41 | – | 80 kg | 1
+
+BMX | Cycle | 3 | 7 | 7 | 7 | 41 | – | 90 kg | –
+
+Cruiser | Cycle | 3 | 7 | 7 | 7 | 41 | – | 100 kg | –
+
+Crusher | Cycle | 3 | 7 | 7 | 7 | 41 | – | 85 kg | –
+
+Erode | Cycle | 3 | 7 | 7 | 7 | 41 | – | 125 kg | –
+
+Lombike | Cycle | 3 | 7 | 7 | 7 | 41 | – | 100 kg | –
+
+Scorcher | Cycle | 3 | 7 | 7 | 7 | 41 | – | 115 kg | 1
+
+Wheelchair | Vehicles | 3 | 8 | 7 | 8 | 41 | – | – | –
+
+'85 Hemming | Boat | – | – | – | – | – | – | 7,000 kg | –
+
+700 GT | Boat | – | – | – | – | – | – | 5,300 kg | 1
+
+Airboat 09 | Boat | – | – | – | – | – | – | 850 kg | –
+
+Azure | Boat | – | – | – | – | – | – | 410 kg | –
+
+Blade | Boat | – | – | – | – | – | – | 1,990 kg | 1
+
+Bombora | Boat | – | – | – | – | – | – | 990 kg | 1
+
+CB69 | Boat | – | – | – | – | – | – | 40,000 kg | 1
+
+Clarion | Boat | – | – | – | – | – | – | 5,300 kg | –
+
+Como | Boat | – | – | – | – | – | – | 1,550 kg | 1
+
+Cretacean | Boat | – | – | – | – | – | – | 22,000 kg | 1
+
+Dibnah | Boat | – | – | – | – | – | – | 43,000 kg | 1
+
+Dodo | Plane | – | – | – | – | – | – | 1,233 kg | –
+
+Duster | Plane | – | – | – | – | – | – | 1,250 kg | –
+
+Flatdeck | Boat | – | – | – | – | – | – | 400,000 kg | 1
+
+Fortune | Boat | – | – | – | – | – | – | 18,000 kg | 1
+
+Freight Train | Rail | – | – | – | – | – | – | 100,000 kg | –
+
+Garda | Boat | – | – | – | – | – | – | 4,200 kg | 1
+
+Hydroblast | Boat | – | – | – | – | – | – | 441 kg | –
+
+Kayak | Boat | – | – | – | – | – | – | 190 kg | –
+
+L20S | Boat | – | – | – | – | – | – | 550 kg | 1
+
+L35P | Boat | – | – | – | – | – | – | 2,900 kg | 1
+
+Mallard | Plane | – | – | – | – | – | – | 575 kg | –
+
+Mammatus | Plane | – | – | – | – | – | – | 1,100 kg | –
+
+Marquis | Boat | – | – | – | – | – | – | 12,000 kg | 1
+
+Metrotrain | Rail | – | – | – | – | – | – | 15,000 kg | –
+
+Nepa | Boat | – | – | – | – | – | – | 2,700 kg | –
+
+Nimbus | Plane | – | – | – | – | – | – | 6,850 kg | –
+
+P-996 LAZER | Military | – | – | – | – | – | – | 9,500 kg | –
+
+Pontoon | Boat | – | – | – | – | – | – | 180,000 kg | 1
+
+Rhode | Boat | – | – | – | – | – | – | 6,800 kg | –
+
+Sea Enchantress | Boat | – | – | – | – | – | – | 8,000 kg | 1
+
+Sea Sparrow | Helicopter | – | – | – | – | – | – | 1,200 kg | –
+
+Seacab | Boat | – | – | – | – | – | – | 8,000 kg | 1
+
+Sedna | Boat | – | – | – | – | – | – | 441 kg | –
+
+Shamal | Plane | – | – | – | – | – | – | 6,000 kg | –
+
+Shasa | Boat | – | – | – | – | – | – | 7,500 kg | 1
+
+Squalo | Boat | – | – | – | – | – | – | 3,350 kg | 1
+
+Streamer 216-C | Plane | – | – | – | – | – | – | 3,400 kg | –
+
+Tao | Boat | – | – | – | – | – | – | 1,500 kg | 1
+
+Yakuruna | Boat | – | – | – | – | – | – | 65,000 kg | 1
+
+Scores rank each vehicle among the 242 vehicles the game gives ratings to: 100 is the best of them, 50 is average. The acceleration test is the game's own test time in seconds. Class, mass and gears come from the game's handling and vehicle tables; the files store mass without a unit, and reading it as kg is ours. A dash means the game has no value for that vehicle.
+

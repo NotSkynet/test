@@ -1,0 +1,291 @@
+PAGE: UI sounds
+Source: https://six.mics.dev/sounds
+========================================================================
+GTA VI · Built from the game files
+
+UI sounds
+
+The game's own interface sounds: 237 sounds from the phone, the menus, the HUD, the end of a mission, cash and pickups, the map and the weapon wheel. Press play to listen. Most of them carry the name the game uses for them; the rest have our own label.
+
+Play game sounds on this page
+
+Sign in to keep listening
+
+Without an account you get a 2-second preview. Most sounds here are shorter, so they play in full. Sign in with Discord (free) to hear the longer ones too.
+
+What is exact and what is ours
+
+From the game files, exact: the recordings themselves (unchanged, as stored in the game), their length, and the names in Game name. A game name is the sound group the game asks for (for example PHONE_APP_SOUNDSET) and the sound inside it (for example NAV_UP). Many of them are written in the game's menu data; the others we found by matching the stored name codes against word lists, and we only kept the matches that cannot be a coincidence.
+
+Missions: the "Mission complete" stings are stored per mission. The mission names are the game's own titles; missions without an official title are shown with the game's own mission text (or "Unnamed mission") and their internal code in brackets. 103 missions are listed. Many missions share the same sting.
+
+Ours: the titles in plain words (made from the game name, for example "Nav up" from NAV_UP), the group each sound is in, the short descriptions such as "Pause menu", and the labels marked (our label). Those sounds belong to a known sound group (for example the Wasted screen), but we could not find the name of the sound itself.
+
+Community labels: labels marked (community label) come from players who heard the sound in the game (for example the BuckMe money sounds). They are not in the game files.
+
+Group names starting with #: we know the names of some sounds in these groups, but not the name of the group itself, so it is shown by its stored code. In the game files the criminal profile is called "temperament".
+
+Recordings: some sounds have several recordings. The game picks one, or plays some of them together; here you hear each one on its own. Sounds that play exactly the same recordings are shown once, with every game name that uses them.
+
+Not here: some phone sounds, such as the text message tone, the notification sound and the ringtone, point to a part of the sound data we have not decoded yet, so they have no recording here. Music is not on this page: the longest sound here is 10 seconds.
+
+Spoken lines are in Dialogue, the radio in Radio, and the HUD icons and phone app pictures in UI art.
+
+Source
+
+Recordings come from the sound banks in audio.rpf of GTA VI (version 1.0.2.1, Xbox Series); the sound groups and names come from the game's sound data and menu data in the same game files, read with our own tools. The recordings are repackaged without re-encoding. Plain-word titles, groups and labels are ours.
+
+Spotted a mistake? Tell us on Discord.
+
+
+------------------------------------------------------------------------
+LISTED ON THIS PAGE (GROUPS)
+------------------------------------------------------------------------
+Phone | Menu clicks of the phone and its apps, the WhatUp messages app, and calls.
+Menus | Pause menu, home menu, settings, shops, the inventory tray, the radio wheel and photo mode.
+HUD & alerts | Wanted stars, focus mode, character switching and on-screen help.
+Mission results | The short sting after a mission, and the Wasted, Busted and mission failed screens.
+Money & rewards | Cash going up and down, the ATM, pickups and achievements.
+Map | The map screen and setting or removing a waypoint.
+Weapons UI | The weapon wheel and weapon options.
+
+------------------------------------------------------------------------
+LISTED ON THIS PAGE (CARDS)
+------------------------------------------------------------------------
+Accept | Camera app | 1ab1028a
+Back | Camera app | 0e8e8792
+Bumper left | Camera app | 1a621fe5
+Bumper right | Camera app | 0bfe3109
+Nav down / Nav up | Camera app | 12febfd6
+Nav error | Camera app | 0bb89a4a
+Nav left | Camera app | 01a25fb5
+Nav right | Camera app | 00180708
+Hang up | Phone sounds | 0022b275
+Message sent | Phone sounds | 0bd8a4d0
+Option | Snapmatic app | 049861ca
+Config left / Config right | Weather app | 04e92e10
+Close | WhatUp messages app | 0e9f5100
+Message | WhatUp messages app | 03680819
+Open | WhatUp messages app | 0ef29961
+Scroll | WhatUp messages app | 02d92bca
+Send | WhatUp messages app | 00e62b9c
+Set waypoint | WhatUp messages app | 1ad7e913
+Account picker | Home menu | 17764d1b
+Prev item / Next item | Inventory tray | 09addda5
+Change value | Menu and HUD sounds | 1f81597f
+Pause | Menu and HUD sounds | 078a47a9 | 09930652 | 194279c8 | 1a2b91ff
+Scroll zoom / Config left / Config right | Menu and HUD sounds | 01f706b1
+Accept / Enter | Photo mode | 1e21ad69
+Back | Photo mode | 12ff534e
+Config left / Nav right / Nav left / Config right +11 | Photo mode | 0bca6f86
+Nav error / Screenshot fail / Error / Select error | Photo mode | 0d75b0b1
+Restore default / Hide UI / Delete light / Delete +10 | Photo mode | 06677daf
+Toggle stats | Radio wheel | 15fe6a27 | 17764d1b
+Enter | Shops | 00b28006 | 0d12d8c7
+Exit | Shops | 04f203f5 | 11d01db8
+Menu and HUD sounds 1 | Menu and HUD sounds | 0da7ac04 | 10ea73e1 | 16d4e62f | 1f43cf32
+Menu and HUD sounds 2 | Menu and HUD sounds | 0757b269 | 09c6d9e0 | 1608b267 | 17c0130b
+Menu and HUD sounds 3 | Menu and HUD sounds | 098348d8 | 10ea73e1 | 13dc1d98 | 16d4e62f
+Menu and HUD sounds 4 | Menu and HUD sounds | 0153616f | 120e1f59 | 158680d0
+Menu and HUD sounds 5 | Menu and HUD sounds | 05b89ccb | 0757b269 | 17c0130b | 1ec78ed7
+Menu and HUD sounds 6 | Menu and HUD sounds | 0757b269 | 107c7849 | 17c0130b | 185007fc
+Menu and HUD sounds 7 | Menu and HUD sounds | 027ff227 | 1a2157c2
+Menu and HUD sounds 8 | Menu and HUD sounds | 07d0af73 | 0a2ee869 | 0fff06e0 | 1ae40c5c
+Menu and HUD sounds 9 | Menu and HUD sounds | 039c8442
+Menu and HUD sounds 10 | Menu and HUD sounds | 048be9fd
+Menu and HUD sounds 11 | Menu and HUD sounds | 07d0af73 | 0e2013f7 | 0eddb639 | 1ae40c5c
+Menu and HUD sounds 12 | Menu and HUD sounds | 10ea73e1 | 16d4e62f | 1798036f | 1df2d23a
+Menu and HUD sounds 13 | Menu and HUD sounds | 1a242e21
+Menu and HUD sounds 14 | Menu and HUD sounds | 0d1985dd | 1faab58f
+Menu and HUD sounds 15 | Menu and HUD sounds | 0757b269 | 09590c05 | 1473e252 | 17c0130b
+Menu and HUD sounds 16 | Menu and HUD sounds | 10ea73e1 | 16d4e62f
+Menu and HUD sounds 17 | Menu and HUD sounds | 01f6a3e1 | 0de3c304 | 180699bc | 1edeb666
+Menu and HUD sounds 18 | Menu and HUD sounds | 08d79a77
+Menu and HUD sounds 19 | Menu and HUD sounds | 022f98e2 | 04e597d8 | 0e59eac2 | 111cf6c9
+Menu and HUD sounds 20 | Menu and HUD sounds | 01a21e1c | 0b9f9c4e
+Menu and HUD sounds 21 | Menu and HUD sounds | 0b10bf7c | 0d3fcbb8
+Menu and HUD sounds 22 | Menu and HUD sounds | 1786f242
+Menu and HUD sounds 23 | Menu and HUD sounds | 0757b269 | 0bdecebb | 113d1977 | 17c0130b
+Menu and HUD sounds 24 | Menu and HUD sounds | 005e7f94
+Menu and HUD sounds 25 | Menu and HUD sounds | 022f98e2 | 0d2d2fe8 | 1025f5d9 | 111cf6c9
+Menu and HUD sounds 26 | Menu and HUD sounds | 027731ab | 040468aa | 10ea73e1 | 16d4e62f
+Menu and HUD sounds 27 | Menu and HUD sounds | 098fb396
+Menu and HUD sounds 28 | Menu and HUD sounds | 00006c0b | 155916ca
+Menu and HUD sounds 29 | Menu and HUD sounds | 01eeb627 | 0243b6cd
+Menu and HUD sounds 30 | Menu and HUD sounds | 0757b269 | 0dcae008 | 130c2a8b | 17c0130b
+Menu and HUD sounds 31 | Menu and HUD sounds | 06adb669 | 0757b269 | 17c0130b | 1a959e36
+Menu and HUD sounds 32 | Menu and HUD sounds | 0757b269 | 0d713d79 | 17c0130b | 1c171ac7
+Menu and HUD sounds 33 | Menu and HUD sounds | 0757b269 | 17c0130b
+Menu and HUD sounds 34 | Menu and HUD sounds | 030b2dd0 | 1e259799
+Menu and HUD sounds 35 | Menu and HUD sounds | 14d21098
+Menu and HUD sounds 36 | Menu and HUD sounds | 161a5833 | 1dc3a786
+Menu and HUD sounds 37 | Menu and HUD sounds | 01cde754 | 02e39d9a | 06052ac0 | 1afeacde
+Camera move | Character switch | 08f49fec | 1759bcc2
+Character toggle | Character switch | 1882c475
+Hit 1 / Hit 2 | Character switch | 013f0701 | 03d42bd0 | 069d7161 | 0f9ea3c3
+In | Character switch | 016d1385 | 0261e41f | 02dbbac3 | 0d9401cb | 0e51c9c0 | 0fdd54c4
+Notification flash | Character switch | 189830de | 1e24d575
+Out | Character switch | 016d1385 | 0261e41f | 02dbbac3 | 0d9401cb | 0dd46197 | 0fdd54c4
+Start | Character switch | 15be44fb | 18644123
+Enter | Focus mode | 0888c68e | 1a6b2a55
+Exit | Focus mode | 048661e1 | 15a2441b
+Focus end | Focus mode | 0c8394b9 | 13be8d38
+Focus start | Focus mode | 04bf615b | 146d3a8e
+Help text | 1396a164
+Armor remove | Menu and HUD sounds | 0086be8d | 0eb9a4ef | 0ecaa515 | 1f2dbbd7
+Health increment | Menu and HUD sounds | 019fce9d
+Help text | Menu and HUD sounds | 08c91aec
+Objective completed | Menu and HUD sounds | 11604be0 | 11d88cce
+Achievement | Pop-up messages | 0167ecff | 1e9a6788
+Challenge completed | Pop-up messages | 090e9e50
+Relationship negative | Relationship and temperament changes | 182c3c7b
+Relationship positive | Relationship and temperament changes | 0831f1dc
+Temperament negative | Temperament (criminal profile) | 02c2a454 | 1e096a81
+Appear | Wanted stars | 021a9ff6 | 034f2662 | 06b1292e | 0c66788f
+Evaded | Wanted stars | 16d3fa46
+Character switch 1 | Character switch | 016d1385 | 0261e41f | 02dbbac3 | 0fdd54c4 | 16167ce2 | 18779048
+Character switch 2 | Character switch | 00d4cfe2 | 0313145f | 11c73d57 | 1b30d030
+Character switch 3 | Character switch | 0b513f52 | 0fd0884e | 10091972 | 1df47539
+Character switch 4 | Character switch | 030070ed | 13c5026e | 1a3c9f0e | 1a3fcf69
+Character switch 5 | Character switch | 0261e41f | 02dbbac3 | 0fdd54c4 | 18779048
+Character switch 6 | Character switch | 0a2f8b3c
+Character switch 7 | Character switch | 0261e41f | 0dd46197 | 18779048 | 1ba13cda
+Character switch 8 | Character switch | 03100a76 | 0687ebc5 | 17aa8e13 | 1e5d810d
+Character switch 9 | Character switch | 0fde9c75
+Character switch 10 | Character switch | 0cf4117b
+Character switch 11 | Character switch | 17a899df
+Character switch 12 | Character switch | 1139790f | 1aa6ac6b | 1ae7cc63 | 1ff5f706
+Character switch 13 | Character switch | 00ed43e4 | 06b10f6b | 09a326f5 | 0e60b06d
+Character switch 14 | Character switch | 0963d8ba | 10acaa27 | 167db5ca | 1fb6855f
+Character switch 15 | Character switch | 00d4cfe2 | 0313145f | 1139790f | 11c73d57 | 1aa6ac6b | 1ae7cc63
+Focus mode 1 | Focus mode | 02985f82 | 12b2167b
+Focus mode 2 | Focus mode | 1d267058 | 1dbd6017
+Focus mode 3 | Focus mode | 1b4e0028 | 1c0c458c
+Focus mode 4 | Focus mode | 00a2e9dd
+Focus mode 5 | Focus mode | 10d77c59 | 1363a492
+Focus mode 6 | Focus mode | 06907f1f
+Focus mode 7 | Focus mode | 11582d61
+Focus mode 8 | Focus mode | 0b33201a | 0b37cc5d | 121fbcdc | 146424f4 | 1aa8950c | 1ee1fb3b
+Focus mode 9 | Focus mode | 01a8e0f4 | 1166e975
+Focus mode 10 | Focus mode | 1675f5f7
+Help text 1 | Help text | 0e6b7738
+Relationship 1 | Relationship | 007d8104
+Relationship 2 | Relationship | 09527dad
+Relationship 3 | Relationship | 018b3801 | 02c2a454
+Relationship 4 | Relationship | 0304dbb8
+Relationship 5 | Relationship | 02c2a454 | 03647b92
+Relationship 6 | Relationship | 02c2a454 | 104f4dbf | 1cb92694
+Relationship 7 | Relationship | 05540c21
+Relationship 8 | Relationship | 129672cd
+Relationship 9 | Relationship | 02c2a454 | 0ef6e746
+Relationship 10 | Relationship | 02c2a454 | 06a4ea78 | 1533c796 | 18cf0ecd | 1b531feb | 1ce68489
+Relationship 11 | Relationship | 02c2a454 | 04e98e01 | 1b531feb
+Relationship 12 | Relationship | 00fe81ec
+Relationship 13 | Relationship | 02c2a454 | 0b5aefc4
+Relationship 14 | Relationship | 19179e75 | 1df0e82d
+Relationship 15 | Relationship | 0fe7dbe8 | 1c6ab4ef
+Relationship 16 | Relationship | 04439628
+Temperament (criminal profile) 1 | Temperament (criminal profile) | 1fb324cd
+Temperament (criminal profile) 2 | Temperament (criminal profile) | 0b3e70c8
+Temperament (criminal profile) 3 | Temperament (criminal profile) | 046f1074 | 10efe22f
+Temperament (criminal profile) 4 | Temperament (criminal profile) | 09f925a5
+Temperament (criminal profile) 5 | Temperament (criminal profile) | 02c2a454 | 118d135a
+Temperament (criminal profile) 6 | Temperament (criminal profile) | 0a0a2230
+Temperament (criminal profile) 7 | Temperament (criminal profile) | 0c41d262 | 1fa99ad3
+Temperament (criminal profile) 8 | Temperament (criminal profile) | 198e48de | 1fa99ad3
+Temperament (criminal profile) 9 | Temperament (criminal profile) | 02c2a454 | 0a3a6e2f
+Temperament (criminal profile) 10 | Temperament (criminal profile) | 02c2a454 | 0b334b67
+Temperament (criminal profile) 11 | Temperament (criminal profile) | 02c2a454 | 0dd21314
+Temperament (criminal profile) 12 | Temperament (criminal profile) | 02c2a454 | 18e8d4cc
+Temperament (criminal profile) 13 | Temperament (criminal profile) | 0452215e
+Wanted stars 1 | Wanted stars | 0bf8b6b5
+Wanted stars 2 | Wanted stars | 1ac1623b
+Wanted stars 3 | Wanted stars | 0887d097
+Wanted stars 4 | Wanted stars | 09cf0e99
+Wanted stars 5 | Wanted stars | 10ebfc51
+Mission complete | 02b998fc | Unnamed mission (CSC_SRS_BYBST) | Bumper to Bumper
+Mission complete | 0db2eacd | South Leonida Real Estate | Mami Knows Best | Spin on This | Freddie, the doomsday prepper, challenged you to return to his compound and overcome its latest defenses (CSS_SURCRD) | Delivery Day | Credit Check | Coming Home | First Impressions | Party Hard
+Mission complete | 0f146609 | Thrillbillies | Fresh Evidence | Adventures in Babysitting | Bricked Up
+Mission complete | 153bdfa6 | Gone Fishing | Car Service | Company Cars | Daily Driver | Unnamed mission (COM_SHOW_FERRY) | Afternoon Delight
+Mission complete | 0050684e | Here, Kitty Kitty | Feng Shui | Ambulance Chaser | Blood Sweat and Gear | Unnamed mission (COM_SMGLR_RP) | Tyrone | Caught Slipping | Pilot Pete has asked you to fly out to his buyers and make some drops (COM_SMGLR_DEL) | SAY YES TO YIELD | Girls' Trip | Slam Dunk | Boobie Time
+Mission complete | 0f664452 | Buck Me | Lawyer Up
+Mission complete | 1e7407cf | Unnamed mission (CSC_STU_STN06) | The AudaCity | Quit Your Job, Sell Your House | Catching a Whale | Trial by Tire | AudaCity Stunts: VCIA | The Unknown Stuntman
+Mission complete | 1ef63b14 | Close Surveillance | Cash Injections | Power Play | Fully Catered | Dirty Work | Amateur Hour | Heavy Lifting | Too Much Baggage | Team Building
+Mission complete | 078807f8 | Behind on Payments | Delivery Method
+Mission complete | 0b183f71 | Don Gone
+Mission complete | 0a194501 | Twin Flames | The Chimpathon | VC Oceanarium | Unnamed mission (CSC_ECO_MONK) | Unnamed mission (CSC_ECO_WHALE)
+Mission complete | 13239260 | Hey Arnold! | Lab Fees | Unwanted Attention
+Mission complete | 132fe928 | Safe Word | Security Expert | The Missing Link | Company Property
+Mission complete | 09da6850 | VCIA Takedown
+Mission complete | 0f1eea4f | Plant explosives on at least one cell tower near the bank to create a distraction for the heist (FT_BAN_DISTR) | What's in the Bag? | Recalibration | Moses | Operation Savage Glory
+Mission complete | 050bece8 | The Impaler | Billy plans to rob the Ambrosia Speedway. Help his crew get the job done (CSC_DRT_FINAL) | Mall Rats | Twist Wrist, Smash, Grab
+Mission complete | 187eb6cd | Welcome to Vice City | Ride or Die | Cooties | Photo/Shoot | Watch It | Top Billing
+Mission complete | 080a37e5 | Go back to the antique store in Capri and speak to Halifax (ANT_GIVE) | Dubious Provenance | Unnamed mission (ANT_RECOV)
+Mission complete | 173a9b80 | Doggie Bag | Meet the Heders
+Mission complete | 06ba758f | Island Dreams
+Mission complete | 1c25f8fd | Taking Liberties
+Mission complete | 0c7565d2 | Child's Play
+Mission complete | 03beb3fb | Acquire the van from the compound and bring it back to Kyle's farm (CSS_FARMCW) | Unnamed mission (CSS_FARMCD) | Unnamed mission (CSS_FARMTR)
+Mission complete | 1c4926d6 | Unnamed mission (CSC_TRH_PLANE)
+Mission complete | 1e072195 | Play Nurse
+Mission complete | 113d8748 | Day Release
+Mission complete | 0a425b4b | Unnamed mission (CSS_RMDPPK)
+Mission complete | 1d822446 | Pipework
+Mission complete | 1ea8231e | Follow Kirk through the swamp as he searches for Mr. Mangrove, the mysterious skunk ape (CSS_MMGMP)
+Mission complete | 016d8c9b | The Final Flush
+Mission complete | 107fdfa6 | Collect Lucia's clothes from Andy at the Manatee's Rest (COM_OLDF_CLOT) | Probably the soft synth chime players hear after doing something Lucia will appreciate while she is still in prison (our guess *).
+Mission complete | 1401aa5e | The Cartel Heist
+Mission complete | 02f131fb | Clean Up After Donnie
+Busted screen 1 | Busted screen | 0f17b815 | 12ae85c3 | 146be273 | 17e8296c
+Busted screen 2 | Busted screen | 10087fc6 | 14ed05c1
+Busted screen 3 | Busted screen | 0298d1eb | 02eb7b8b | 07242644 | 0c95f443 | 13518315 | 174207ff
+Mission failed 1 | Mission failed | 141d68a8 | 1a81e829
+Mission failed 2 | Mission failed | 068967da | 0a98c009 | 0bcffbfd | 0d44d3e0 | 0f6d2e4c | 1305c1db
+Wasted screen 1 | Wasted screen | 066394a0 | 10e38814 | 1190b417 | 18702e14
+Wasted screen 2 | Wasted screen | 01728a6c | 08f6ce40 | 17c3895a | 1ad5d513
+Wasted screen 3 | Wasted screen | 0cd66346 | 1bd265ed | 1d81f1e8 | 1ef168d8
+Wasted screen 4 | Wasted screen | 093855ff | 0ec0b058 | 14acf2c5 | 1b443033
+Wasted screen 5 | Wasted screen | 0685b522 | 1132c1a6
+Wasted screen 6 | Wasted screen | 010d00fe | 04ababeb | 0df4806d | 0e907a72 | 156496bf | 18941b44
+Back / Withdraw / Select / Deposit +3 | ATM | 0f9f0cfd | 0fbdcdcc
+Card remove | ATM | 06979530 | 0d27bdfd | 0de321f0 | 1d83316c
+Amount decrease / Amount increase | Cash | 009094ae
+Achievement special | Menu and HUD sounds | 0167ecff | 1e9a6788 | 1e9f45f7 | 1f027cad
+Sell vehicle | Menu and HUD sounds | 0bdecebb | 113d1977 | 1e21ad69
+Adrenaline | Pickups | 0ad0b80c | 0bb8528e | 1c93b457
+Ammo | Pickups | 0bb8528e | 10256510 | 1c93b457
+Ammo shotgun | Pickups | 0bb8528e | 1c93b457 | 1d80c8c1
+Armor | Pickups | 06f33c82 | 0bb8528e | 1c93b457
+Basketball / Default | Pickups | 0bb8528e | 113869d0 | 1c93b457
+Clothing | Pickups | 0bb8528e | 170f6371 | 1c93b457
+Grenade | Pickups | 0bb8528e | 0e66a025 | 1c93b457
+Health | Pickups | 0bb8528e | 1c93b457 | 1cba3e4e
+Knife | Pickups | 08cb790c | 0bb8528e | 1c93b457
+Money | Pickups | 0bb8528e | 1c93b457
+Rifle | Pickups | 0bb8528e | 19e46311 | 1c93b457
+Shotgun | Pickups | 01539592 | 0bb8528e | 1c93b457
+ATM 1 | ATM | 01a0c9a6 | 0a57457a | 0c825f68 | 0e32e2ca | 0f076471 | 11cc6259
+ATM 2 | ATM | 00e9082a | 1dc76e3c
+ATM 3 | ATM | 06979530 | 07eb67dd | 1517e2f8 | 1d83316c | 1f093f75
+ATM 4 | ATM | 05f9392e | 0de321f0 | 1bff5b60
+ATM 5 | ATM | 0153616f | 060378f1 | 0b5e6a97 | 120e1f59 | 158680d0 | 1a21bf05
+ATM 6 | ATM | 06979530 | 0d27bdfd | 1c9ff803 | 1d83316c
+Money received on BuckMe | Cash | 17b73b68 | 18519c6a
+Money sent or withdrawn on BuckMe | Cash | 04484c7a | 17b73b68
+Pickups 1 | Pickups | 0bb8528e | 0ddefc64 | 1c93b457
+Pickups 2 | Pickups | 09968286 | 0bb8528e | 1c93b457
+Pickups 3 | Pickups | 050d5130 | 0bb8528e | 1c93b457
+Pickups 4 | Pickups | 0bb8528e | 17afd8e8 | 1c93b457
+Enter list | Map screen | 18b35ea1
+Map in / Map out | Map screen | 11622b6e
+Map move | Map screen | 0dd5e455
+Toggle interiors / Change view | Map screen | 1c1566ba
+Waypoint set / Waypoint remove / Remove destination / Set destination | Map screen | 110d4816
+Waypoint remove | Phone sounds | 0101f4b5
+Waypoint set | Phone sounds | 193f000f
+Ammo | Weapon wheel | 08f26c5d | 13b801e9
+Enter mod | Weapon wheel | 13d2231c
+Exit mod | Weapon wheel | 13b235af
+Nav wheel | Weapon wheel | 1b8984cb
+Toggle flashlight | Weapon wheel | 12788d0e | 12e12d5f
+Toggle suppressor | Weapon wheel | 12fedd4f | 17dc5ce6

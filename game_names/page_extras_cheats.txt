@@ -1,0 +1,511 @@
+PAGE: Cheats
+Source: https://six.mics.dev/extras/cheats
+========================================================================
+GTA VI · From the game's own text
+
+Cheats
+
+The 62 cheats in GTA VI's text, each with the button combination the game gives for it and the challenge that unlocks it.
+
+Open the searchable list
+
+How to enter a cheat
+
+Press ↑ D-pad up to use your phone.
+
+Hold LB + RB (PlayStation: L1 + R1).
+
+Press the directions shown for the cheat.
+
+That is the game's own instruction ("press [phone], then hold [Loadout] and [Cover] and press…"); the button names are those of the Standard controller layout (see Controls).
+
+Vehicles (21)
+
+Spawns a '65 Vapid Dominator at your current location.
+
+Genera un Vapid Dominator (1965) en tu ubicación actual.
+
+LBRB+←↑→↓←→←→
+
+To unlock: Complete all fitness challenges.
+
+Spawns: '65 Vapid Dominator
+
+Spawns a Bravado Banshee at your current location.
+
+LBRB+←↑→↓←→↑←
+
+To unlock: Complete all combat challenges.
+
+Spawns a Brimstone Golfer at your current location.
+
+Genera un carrito de golf Brimstone en tu ubicación actual.
+
+LBRB+←↑→↓←→↑↓
+
+To unlock: Complete all sports challenges.
+
+Spawns: Brimstone Golfer
+
+Spawns a Hauners P-996 LAZER at your current location.
+
+Genera un Hauners P-996 LAZER en tu ubicación actual.
+
+LBRB+←↑→↓←↑↑↓
+
+To unlock: Complete all challenges.
+
+Spawns: Hauners P-996 LAZER
+
+Spawns a Hauners Rhino Tank at your current location.
+
+LBRB+←↑→↓←→←↑
+
+To unlock: Complete all survival challenges.
+
+Spawns a Lapwing Mallard at your current location.
+
+Genera un Lapwing Mallard en tu ubicación actual.
+
+LBRB+←↑→↓←↑↑↑
+
+To unlock: Complete 5 vehicle challenges.
+
+Spawns: Lapwing Mallard
+
+Spawns a Maibatsu Boomazoom at your current location.
+
+Genera una Maibatsu Boomazoom en tu ubicación actual.
+
+LBRB+←↑→↓←←↑←
+
+To unlock: Complete 5 shopping challenges.
+
+Spawns: Maibatsu Boomazoom
+
+Spawns a Maibatsu Sanchez at your current location.
+
+Genera una Maibatsu Sanchez en tu ubicación actual.
+
+LBRB+←↑→↓←←→↑
+
+To unlock: Complete 5 criminal challenges.
+
+Spawns: Maibatsu Sanchez
+
+Spawns a Nagasaki Carbon RS at your current location.
+
+Genera una Nagasaki Carbon RS en tu ubicación actual.
+
+LBRB+←↑→↓←←↑↑
+
+To unlock: Complete all exploration challenges.
+
+Spawns: Nagasaki Carbon RS
+
+Spawns a Nagasaki Sea Sparrow at a nearby body of water.
+
+LBRB+←↑→↓←↑↑→
+
+To unlock: Complete 5 exploration challenges.
+
+Spawns a Progen Emerus at your current location.
+
+LBRB+←↑→↓←→↑→
+
+To unlock: Complete all vehicle challenges.
+
+Spawns: Progen Emerus
+
+Spawns a Speeder 700 GT at a nearby body of water.
+
+Genera una Speeder 700 GT en tu ubicación actual.
+
+LBRB+←↑→↓←↓↑↑
+
+To unlock: Complete 5 combat challenges.
+
+Spawns a Truffade Thrax at your current location.
+
+Genera un Truffade Thrax en tu ubicación actual.
+
+LBRB+←↑→↓←→↑↑
+
+To unlock: Complete all shopping challenges.
+
+Spawns a Tuff BMX at your current location.
+
+LBRB+←↑→↓←←↑→
+
+To unlock: Complete 5 fitness challenges.
+
+Spawns: Tuff BMX
+
+Spawns a Vapid Stanier G2 Taxi at your current location.
+
+Genera un taxi Vapid Stanier G2 en tu ubicación actual.
+
+LBRB+←↑→↓←→→←
+
+To unlock: Complete 5 sports challenges.
+
+Spawns: Vapid Stanier G2 Taxi
+
+Spawns a Western Zombie Bobber at your current location.
+
+LBRB+←↑→↓←←↑↓
+
+To unlock: Complete all criminal challenges.
+
+Spawns an Airboat 09 at a nearby body of water.
+
+Genera un Airboat 09 en un cuerpo de agua cercano.
+
+LBRB+←↑→↓←↓↑→
+
+To unlock: Complete 5 survival challenges.
+
+Spawns an HVY Bulldozer at your current location.
+
+LBRB+←↑→↓←→→↓
+
+To unlock: Discover the HVY Bulldozer in the Progress menu.
+
+Spawns: HVY Bulldozer
+
+Spawns an Inflatable Flamingo at a nearby body of water.
+
+Genera un flotador de flamenco en un cuerpo de agua cercano.
+
+LBRB+←↑→↓←↓↑↓
+
+To unlock: Destroy 50 cocaine flamingos.
+
+Spawns an Interstate Ambulance at your current location.
+
+Genera una ambulancia Interstate en tu ubicación actual.
+
+LBRB+←↑→↓←→→→
+
+To unlock: Discover the Interstate Ambulance in the Progress menu.
+
+Spawns: Interstate Ambulance
+
+Spawns an MTL Pumper at your current location.
+
+Genera un camión de bomberos MTL en tu ubicación actual.
+
+LBRB+←↑→↓←→→↑
+
+To unlock: Discover the MTL Pumper in the Progress menu.
+
+Spawns: MTL Pumper
+
+Weapons and ammo (9)
+
+Adds a Hauners H-AT to your loadout.
+
+Añade un arma Hauners H-AT a tu arsenal.
+
+LBRB+→↑←↑→↑←↑↑
+
+To unlock: Blow up 100 vehicles.
+
+Adds a Mason & Keen Shortstraw that fires explosive shells to your loadout.
+
+LBRB+↓↑→↓←↓↑→↓←
+
+To unlock: Hit 100 enemies with explosive damage.
+
+Adds a parachute to your loadout.
+
+LBRB+→↑←↑→↑←↑→
+
+To unlock: Complete 50 skydives or base jumps from 91.5 meters or higher.
+
+Adds all explosive weapons to your loadout with full ammo.
+
+Añade todas las armas explosivas a tu arsenal con la munición al máximo.
+
+LBRB+→↑←↑→↑←↑←
+
+To unlock: Throw 100 grenades.
+
+Adds body armor to your loadout.
+
+Añade blindaje corporal a tu arsenal.
+
+LBRB+↓↑←↑↑↑↑↑↓↓
+
+To unlock: Complete 100 workouts.
+
+All ammo is incendiary.
+
+LBRB+↓↑→↓←↓↑→↓↓
+
+To unlock: Burn 100 enemies with fire damage.
+
+Ammo never runs out with no need to reload.
+
+La munición nunca se agota y no hace falta recargar.
+
+LBRB+↓↑→↓←←↑↓↓↑
+
+To unlock: Win 25 gold medals at shooting ranges.
+
+Ammo never runs out.
+
+LBRB+↓↑→↓←←↑↓↓↓
+
+To unlock: Win 25 silver medals or higher at shooting ranges.
+
+Fills all ammo to maximum.
+
+LBRB+↓↑→↓←←↑↑↓←
+
+To unlock: Win 25 bronze medals or higher at shooting ranges.
+
+Player and fun (11)
+
+All bottles explode when damaged.
+
+LBRB+↓↑←←→↓↓↑←
+
+To unlock: Throw 100 molotovs.
+
+Bullets and melee attacks launch targets on impact.
+
+LBRB+↓↑←←→↓↓↑↓
+
+To unlock: Kill or knock out 100 enemies with melee attacks.
+
+Focus never runs out.
+
+LBRB+↓↑↑↓↑↓↑↓↑→
+
+To unlock: Get 100 headshot kills on enemies.
+
+Fully repairs your current vehicle.
+
+LBRB+→↓↓→↓→→↓
+
+To unlock: Get 1st place in 10 races at Gellhorn Raceway, Thrillbilly Mud Club, and Boone Speedway.
+
+Increases the height of your jump by 10x with no fall damage.
+
+Aumenta la altura de tus saltos por 10 sin daño por caídas.
+
+LBRB+↓↑↑↓↑↓↑↓↑↑
+
+To unlock: Jump a vehicle 15 meters or more over a drawbridge 50 times.
+
+Instantly gives you $250,000.
+
+Te da 250 000 $ al instante.
+
+LBRB+↑→↓←↑←↓→
+
+To unlock: Make $250,000 from fenced goods.
+
+Instantly makes you and your partner drunk.
+
+LBRB+↑←→↑↑←→↑←→
+
+To unlock: Spend $2,500 on alcohol.
+
+Nitrous and fuel never runs out on vehicles.
+
+LBRB+→↓↓→↓→→←
+
+To unlock: Complete 50 stunt jumps.
+
+Sports balls explode on impact.
+
+Los balones de deporte explotan al impactar.
+
+LBRB+↓↑←←→↓↓↑→
+
+To unlock: Hit 20 enemies with explosive damage.
+
+Vehicle collisions launch targets.
+
+LBRB+↓↑←←→↓←↑↓
+
+To unlock: Kill 25 enemies with a vehicle.
+
+You are immune to fall damage.
+
+Eres inmune al daño por caídas.
+
+LBRB+↓↑↑↑↑↑↑↑↓
+
+To unlock: Survive a freefall from 40 feet 20 times.
+
+World, weather and wanted level (5)
+
+Adjusts the weather conditions.
+
+LBRB+↓→↑↓→↑→
+
+To unlock: Reveal the entire map.
+
+Moves the time of day forward.
+
+LBRB+↓→↑↓→↑↑
+
+To unlock: Find 10 collectible watches.
+
+Pauses the current time of day.
+
+LBRB+↓→↑↓→↑←
+
+To unlock: Find 20 collectible watches.
+
+Raises your level of heat across the map.
+
+LBRB+←↓→↓↑↓↑
+
+To unlock: Lose a 3-star wanted level 25 times.
+
+Raises your wanted level across the map.
+
+Aumenta tu nivel de búsqueda en todo el mapa.
+
+LBRB+←↓→↓↑→↑
+
+To unlock: Lose a 3-star wanted level 50 times.
+
+Visual filters (16)
+
+Applies a black & white CRT TV filter.
+
+LBRB+↓↓↑→→↑←←→↑
+
+To unlock: Discover the Ridgway.
+
+Applies a blurred, distorted filter.
+
+LBRB+↓↓↑→→↑←←↓↑
+
+To unlock: Survive 6 minutes with a 6-star wanted level.
+
+Applies a color CRT TV filter.
+
+LBRB+↓↓↑→→↑←←←→
+
+To unlock: Rob 50 stores with your partner.
+
+Applies a fisheye filter.
+
+LBRB+↓↓↑→→↑←←←↑
+
+To unlock: Catch 100 fish.
+
+Applies a golden filter with a widescreen aspect ratio.
+
+Aplica un filtro dorado con una relación de aspecto panorámico.
+
+LBRB+↓↓↑→→↑←←↑↑
+
+To unlock: Spend 4 hours holding hands.
+
+Applies a motion blur and accelerates cloud movements.
+
+LBRB+↓↓↑→→↑←←↓←
+
+To unlock: Complete 50 meditations.
+
+Applies a pinhole camera filter.
+
+Aplica un filtro de cámara estenopeica.
+
+LBRB+↓↓↑→→↑←←↑↓
+
+To unlock: Clear 25 gang operations with your partner.
+
+Applies a pixelated filter.
+
+LBRB+↓↓↑→→↑←←←↓
+
+To unlock: Make $250,000 selling collectibles.
+
+Applies a videotape-style filter.
+
+Aplica un filtro de cámara de vídeo.
+
+LBRB+↓↓↑→→↑←←→↓
+
+To unlock: Complete 50 activities with your partner.
+
+Applies a vivid filter with a narrow aspect ratio.
+
+Aplica un filtro brillante con una relación de aspecto estrecha.
+
+LBRB+↓↓↑→→↑←←↓→
+
+To unlock: Spend 8 hours with your partner.
+
+Applies neon highlights to the world.
+
+LBRB+↓↓↑→→↑←←↑←
+
+To unlock: Discover all 16 Girlypop Vehicles.
+
+Fills the world with murky smoke.
+
+LBRB+↓↓↑→→↑←←→→
+
+To unlock: Discover Martha's Vamos in the Progress menu.
+
+Flips the world upside down and turns it black.
+
+LBRB+↓↓↑→→↑←←→←
+
+To unlock: Make $500,000 selling vehicles.
+
+Turns the world purple and yellow with sparkling highlights.
+
+Vuelve el mundo morado y amarillo con reflejos brillantes.
+
+LBRB+↓↓↑→→↑←←↓↓
+
+To unlock: Find all 24 collectible cards for the Vice City Flamingos.
+
+Turns the world red and orange with a heat haze.
+
+Vuelve el mundo rojo y naranja con efecto de refracción.
+
+LBRB+↓↓↑→→↑←←←←
+
+To unlock: Steal 100 cop vehicles.
+
+Turns the world white with sparkling highlights.
+
+Vuelve el mundo blanco con reflejos brillantes.
+
+LBRB+↓↓↑→→↑←←↑→
+
+To unlock: Scan all space debris with WAiNK.
+
+Cheat notices 4
+
+The game's messages about using cheats. In alphabetical order.
+
+Can't save when cheats are active
+
+Cheats have been activated. Achievements will not be awarded and saving will be disabled for the duration of the session.Se han activado trucos. No se concederán logros ni se guardará el progreso mientras dure esta sesión.
+
+Cheats unavailable at this time.
+
+Track 100% completion in the Stats section of Progress. Cheats can also be unlocked.
+
+Source
+
+Effects, codes and unlock texts come from the text in the game files of GTA VI (version 1.0.2.1, Xbox Series), with the Spanish (Spain) text where we could pair it. The game writes each code as directions (FRONTEND_UP, _LEFT…), shown here as arrows; groups are ours.
+
+Spotted a mistake? Tell us on Discord.
+
+More lists
+
+More challengesStunt jumpsDrug labsMore placesMissing personsHome lifeRacesGarages and vehiclesMore unique carsBuckMe bankMemesPetsWellnessMore tipsCryptoFurriesMagazinesNavy ORCAsPranks and challengesBooksJournals and notesWinesComicsBurg IndustriesAhol Sniffs GlueCamila FuentesKirk and Mr MangroveAbandoned placesBeefslapValentinaKilltelligencePreppersMattia and KatPresident RussoDodos Rising1010 muralsFire tower logsHalifaxGiorgioPeeweesTyroneNavarro familyWymanKordellAbeCalRaulBrian and DonnieBoobieDunkFOILEDReal DimezBillyKentonNo FlushersCellericaPapa AudacityRules and quick tipsGangs and gang operationsGyms and fitnessCar thefts and robbery jobsSide activitiesWAiNK app descriptionsFishing guideControls: every buttonUnique cars and where to find themWildlife field guideTrading cardsNews articlesTV news broadcastsTreasure: doubloons and meteoritesHow to play, in the game's own wordsRobbery targets and gang hideoutsBars, food and storesArcade perks (zombie survival)ChallengesFood and drinksActivities: races, mini golf, shooting ranges and moreShops and what they sell
+

@@ -1,0 +1,215 @@
+PAGE: GTA 6 weapon stats
+Source: https://six.mics.dev/weapons/stats
+========================================================================
+GTA VI weapons
+
+GTA 6 weapon stats
+
+63 weapons · damage, headshot multiplier, magazine and range from the game files
+
+Every weapon in GTA VI side by side, with the base numbers from the game's weapon data. Click a column to sort. Open a weapon for its damage falloff, ammo type and unique variants.
+
+How far bullets fly, how they drop and what they go through: bullets & ballistics.
+
+| | | | |
+
+AdB FRA | Assault rifle | 26 | 3× | 20 | 45 m | 250 m
+
+Duke 556 | Assault rifle | 22 | 3× | 30 | 45 m | 250 m
+
+Hillinger Heathen | Assault rifle | 30 | 3× | 30 | 45 m | 250 m
+
+Kozlov Hind | Assault rifle | 20 | 3× | 30 | 45 m | 250 m
+
+Kozlov KZ-59 | Assault rifle | 20 | 3× | 30 | 45 m | 250 m
+
+Vom Feuer VF-G1 | Assault rifle | 22 | 3× | 30 | 45 m | 250 m
+
+AdB M350 | Heavy weapon | 55 | 3× | 100 | 45 m | 250 m
+
+Goodwin LMG 6 | Heavy weapon | 65 | 3× | 100 | 45 m | 250 m
+
+Deever Tech GLR40 | Launcher | – | – | 6 | – | 150 m
+
+Hauners H-AT | Launcher | – | – | 1 | – | 225 m
+
+Hillinger Boomer | Launcher | – | – | 1 | – | 150 m
+
+Baseball Bat | Melee weapon | 70 | – | – | – | 20 m
+
+Brass Knuckles | Melee weapon | 15 | – | – | – | 1.6 m
+
+Machete | Melee weapon | 150 | – | – | – | 20 m
+
+Pool Cue | Melee weapon | – | – | – | – | 1.6 m
+
+Switchblade | Melee weapon | 121 | – | – | – | 20 m
+
+Duke 1922 | Pistol | 40 | 3× | 8 | 30 m | 250 m
+
+Fairview Kalinga .50 | Pistol | 60 | 3× | 7 | 30 m | 250 m
+
+Girardi ES18 | Pistol | 23 | 3× | 15 | 30 m | 250 m
+
+Girardi ES9 | Pistol | 23 | 3× | 15 | 30 m | 250 m
+
+Klose K17 | Pistol | 25 | 3× | 12 | 30 m | 250 m
+
+Klose K17 MCD | Pistol | 25 | 3× | 12 | 30 m | 250 m
+
+Schlamm DRX | Pistol | 30 | 3× | 17 | 30 m | 250 m
+
+Scorpio Nipper .38 | Pistol | 20 | 3× | 8 | 30 m | 250 m
+
+Duke Mustang .357 | Revolver | 45 | 3× | 6 | 30 m | 250 m
+
+Hawk & Little .38 | Revolver | 35 | 3× | 6 | 30 m | 250 m
+
+Hawk & Little Morgan | Revolver | 50 | 3× | 6 | 30 m | 250 m
+
+Scorpio Akulus | Revolver | 55 | 3× | 6 | 30 m | 250 m
+
+Wortham WCR1 | Revolver | 25 | 3× | 5 | 30 m | 250 m
+
+Fortune & Son Gorse 425 | Shotgun | 18 per pellet | 3× | 5 | 30 m | 80 m
+
+Fortune & Son Moreland 850 | Shotgun | 18 per pellet | 3× | 5 | 30 m | 80 m
+
+Girardi AZ1200 | Shotgun | 21 per pellet | 3× | 5 | 30 m | 80 m
+
+Girardi Super400 | Shotgun | 21 per pellet | 3× | 7 | 30 m | 80 m
+
+Girardi Verro | Shotgun | 21 per pellet | 3× | 5 | 30 m | 80 m
+
+Goodwin Comshot 12 | Shotgun | 27 per pellet | 3× | 7 | 30 m | 80 m
+
+Kozlov KVGA-12 | Shotgun | 21 per pellet | 3× | 8 | 30 m | 80 m
+
+Mason & Keen Longshot | Shotgun | 30 per pellet | 3× | 2 | 30 m | 80 m
+
+Mason & Keen Shortstraw | Shotgun | 30 per pellet | 3× | 2 | 30 m | 80 m
+
+Shrewsbury Drifter | Shotgun | 30 per pellet | 3× | 2 | 30 m | 80 m
+
+Shrewsbury Hobo | Shotgun | 30 per pellet | 3× | 2 | 30 m | 80 m
+
+Fairview FF-50 | Sniper rifle | 120 | 10× | 5 | 300 m | 2000 m
+
+Fairview FF-SR | Sniper rifle | 120 | 10× | 10 | 300 m | 2000 m
+
+Fortune & Son Laird 350 | Sniper rifle | 70 | 10× | 5 | 300 m | 2000 m
+
+Shrewsbury SM-69 | Sniper rifle | 70 | 10× | 5 | 300 m | 2000 m
+
+Shrewsbury SMS-01 | Sniper rifle | 70 | 10× | 5 | 300 m | 2000 m
+
+AdB PD-90 | Submachine gun | 26 | 3× | 30 | 40 m | 250 m
+
+BZI Vatra | Submachine gun | 18 | 3× | 20 | 40 m | 250 m
+
+Deever Tech DSG | Submachine gun | 16 | 3× | 30 | 40 m | 250 m
+
+Schlamm DW-9 | Submachine gun | 22 | 3× | 15 | 40 m | 250 m
+
+Vom Feuer VF5 | Submachine gun | 22 | 3× | 12 | 40 m | 250 m
+
+Vom Feuer VF5C | Submachine gun | 22 | 3× | 12 | 40 m | 250 m
+
+Wortham W-10 | Submachine gun | 16 | 3× | 20 | 30 m | 250 m
+
+Zhang Wu Type 9 | Submachine gun | 18 | 3× | 10 | 30 m | 250 m
+
+Hawk & Little Mediator | Tactical rifle | 27 | 3× | 17 | 50 m | 250 m
+
+Hillinger M306 | Tactical rifle | 35 | 3× | 30 | 50 m | 250 m
+
+Hillinger M306 TMR | Tactical rifle | 35 | 3× | 30 | 50 m | 250 m
+
+Wortham W-14 | Tactical rifle | 30 | 3× | 20 | 50 m | 250 m
+
+Wortham W-22 | Tactical rifle | 14 | 3× | 20 | 50 m | 250 m
+
+Flash Grenade | Thrown weapon | – | – | 1 | – | 35 m
+
+Frag Grenade | Thrown weapon | – | – | 1 | – | 35 m
+
+Molotov | Thrown weapon | – | – | 1 | – | 35 m
+
+Sticky Bomb | Thrown weapon | – | – | 1 | – | 35 m
+
+Metal Detector | Tool | – | – | – | – | 225 m
+
+Base values from the game's weapon files (GTA VI 1.0.2.1, Xbox Series). Variants and attachments can change them. The files store plain numbers: reading ranges as metres is ours, and so is reading shotgun damage as per pellet. Explosives and thrown weapons do their damage through explosions: see the table below. The game has no fire-rate value we could find.
+
+Explosions
+
+Every explosion type the game names (33), from grenades and car wrecks to petrol pumps and bird crap. Damage at the centre and at the edge of the blast, the blast radius and its push force, from the game's explosion data. Reading the radius as metres is ours; the force is the game's own scale.
+
+| | | |
+
+Plane EXP_TAG_PLANE | 750 | 75 | 9 m | 60 | Yes
+
+Petrol pump EXP_TAG_PETROL_PUMP | 750 | 75 | 8.5 m | 400 | Yes
+
+Train EXP_TAG_TRAIN | 750 | 250 | 9 m | 350 | Yes
+
+Car EXP_TAG_CAR | 600 | 60 | 7 m | 60 | Yes
+
+Boat EXP_TAG_BOAT | 600 | 60 | 7 m | 80 | Yes
+
+Truck EXP_TAG_TRUCK | 600 | 60 | 6 m | 150 | Yes
+
+Torpedo EXP_TAG_TORPEDO | 500 | 75 | 5 m | 200 | Yes
+
+Torpedo (underwater) EXP_TAG_TORPEDO_UNDERWATER | 500 | 75 | 5 m | 200 | Yes
+
+Dynamite EXP_TAG_DYNAMITE | 500 | 75 | 6 m | 120 | Yes
+
+Motorbike EXP_TAG_MOTORBIKE | 500 | 30 | 4 m | 40 | Yes
+
+Rocket EXP_TAG_ROCKET | 500 | 50 | 7 m | 400 | Yes
+
+Tanker EXP_TAG_TANKER | 500 | 50 | 10 m | 800 | Yes
+
+Proximity mine EXP_TAG_PROXIMITY_MINE | 500 | 75 | 3 m | 60 | Yes
+
+Helicopter EXP_TAG_HELI | 500 | 50 | 7.5 m | 60 | Yes
+
+Grenade EXP_TAG_GRENADE | 200 | 75 | 6 m | 60 | Yes
+
+Sticky bomb EXP_TAG_STICKYBOMB | 200 | 75 | 3 m | 60 | Yes
+
+Bullet EXP_TAG_BULLET | 200 | 50 | 2 m | 8 | Yes
+
+Vehicle bullet EXP_TAG_VEHICLE_BULLET | 200 | 20 | 2 m | 4 | Yes
+
+Gas canister EXP_TAG_GAS_CANISTER | 150 | 100 | 3 m | 100 | Yes
+
+Flame jet EXP_TAG_DIR_FLAME | 100 | 100 | 1.5 m | 0.98 | Yes
+
+Gas canister jet EXP_TAG_DIR_GAS_CANISTER | 100 | 100 | 0.5 m | 12 | Yes
+
+Extinguisher EXP_TAG_EXTINGUISHER | 75 | 50 | 1.5 m | 6 | No
+
+Hi-octane fuel EXP_TAG_HI_OCTANE | 50 | 5 | 5 m | 300 | Yes
+
+Firework EXP_TAG_FIREWORK | 50 | 15 | 3 m | 5 | No
+
+Molotov EXP_TAG_MOLOTOV | 30 | 4 | 2 m | 0 | Yes
+
+Flame jet burst EXP_TAG_DIR_FLAME_EXPLODE | 30 | 4 | 2.5 m | 2.94 | Yes
+
+Flashbang EXP_TAG_FLASHBANG | 0.5 | 0 | 15 m | 1.25 | No
+
+Smoke grenade EXP_TAG_SMOKEGRENADE | 0.15 | 0.075 | 3 m | 0 | No
+
+BZ gas EXP_TAG_BZGAS | 0.15 | 0.075 | 3 m | 0 | No
+
+Steam jet EXP_TAG_DIR_STEAM | 0.03 | 0.03 | 3 m | 0.8 | Yes
+
+Burst water hydrant EXP_TAG_DIR_WATER_HYDRANT | 0 | 0 | 3 m | 80 | No
+
+Bird crap EXP_TAG_BIRD_CRAP | 0 | 0 | 1 m | 0 | No
+
+Flare EXP_TAG_FLARE | 0 | 0 | 1 m | 0 | No
+

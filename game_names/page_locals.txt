@@ -1,0 +1,1241 @@
+PAGE: Who works where: Leonida's NPC schedules
+Source: https://six.mics.dev/locals
+========================================================================
+GTA VI · From the game's ped schedule index
+
+Who works where: Leonida's NPC schedules
+
+The game gives the people of Leonida named schedules: shop clerks, hotel staff, bouncers, prison guards, construction crews, farm animals, gang members at their compounds. This page lists all 4,861 schedule names in the game's index, sorted into 37 districts and 226 groups, so you can see who the game places where.
+
+4,861schedules37districts226groups219schedule packs
+
+What the file holds
+
+Each entry in the index has just two fields: a name, written as a folder path, and the pack it is loaded from. For example OceanBeach/Perschars/Peds/Shop_Clerks/sb_19_lombank_teller_1 sits in pack psp_OceanBeach_perschars_peds. We read the path like this:
+
+District: the first folder (OceanBeach). Some first folders are not districts: Compounds and Fronts (criminal sites), Global (shared schedules) and InteractiveEvents.
+
+Kind: the next folder. Under Perschars it is Peds, Places, Animals, Vehicles and a few others; Dynamic_Schedules and Post-NIE are their own kinds. These are the game's folder names. What exactly separates Peds from Places (both hold people) is not stated.
+
+Group: the folder after that, such as Shop_Clerks, Hotel_Staff, LeonidaStatePrison or Zoo_Animals. Some schedules have no group folder.
+
+Schedule name: the last part. It usually starts with a map tile code (sb_19, dn_05b, tw3_06), then the place and the job, then a number.
+
+Not in the file: times of day, ped models and positions. The schedules themselves (what each ped does and when) live in separate schedule files that this index only points to (we have not extracted them), so this page cannot say who works the night shift. The only coordinates in the index belong to two test entries, so nothing here is placed on the map.
+
+Ours: the display names (we split the codes, so OceanBeach becomes Ocean Beach; the game's own district names are not stored here), the readable label shown above each schedule code, the kind labels, and the interior links. No schedule name contains a ped model name from Characters (0 matches), so there are no model links. 2,131 schedules start with a tile code that also starts the internal name of one or more interiors. Those get a link to the interiors with that tile code, and to the same shop type where both names carry it (for example sn44 jwl). That only means they share a map tile; the game does not link a schedule to an interior. 3 names appear twice in the index.
+
+By district (37)
+
+Click a district or a group to list its schedules below. The kind counts use the game's folder names.
+
+District | Schedules | Folders and biggest groups
+
+Ocean BeachOceanBeach | 420 | Peds 369 · Places 46 · Post-NIE 2 · Animals 1 · Dynamic schedules 1 · Vehicles 1Shop Clerks 165, Hotel Staff 91, Bar Staff 55, Luv 39, Player 22, Condos 10 +8 more
+
+North BeachNorthBeach | 316 | Peds 219 · Places 93 · Dynamic schedules 4Player 89, Shop Clerks 83, The Y Hotel 40, Outlet Mall 35, Gym 17, Bank Staff 8 +11 more
+
+MarshMarsh | 312 | Peds 157 · Places 155Construction 54, Criminal Slaughterhouse 33, Breeding Camp 26, Alligator Farm 24, PV Shale Extraction 22, Goliath Global Cement 22 +17 more
+
+LowlandsLowlands | 311 | Peds 205 · Places 55 · Animals 20 · Vehicles 20 · Dynamic schedules 11Industrial Sites 46, Shop Clerks 37, Construction 37, Leonida State Prison 26, LO SPL 05 Farm 14, Vacant Land 14 +15 more
+
+CrosstownCrosstown | 299 | Peds 221 · Places 65 · Vehicles 9 · Animals 2 · Dynamic schedules 2Shop Clerks 116, Stripclub 43, Player 22, Facilities Service 12, Construction 12, Stockyard Reggaeton 11 +10 more
+
+Downtown NorthDowntownNorth | 290 | Peds 205 · Places 82 · Dynamic schedules 2 · Post-NIE 1Shop Clerks 104, Facilities Service 30, Vault Club 28, Nine1Nine 26, Condos 18, Bar Staff 17 +14 more
+
+Downtown SouthDowntownSouth | 195 | Peds 143 · Places 45 · Animals 4 · Marinas 3Shop Clerks 66, Player 27, Lombank 25, Hotel Staff 22, Services 20, Lombank DS 17 7 +3 more
+
+Suburbs SouthSuburbsSouth | 152 | Peds 140 · Places 10 · Vehicles 2Shop Clerks 99, Facilities Service 24, Yard 6, Industrial Sites 4, Basketball Collectible 128 4, Condos 4 +5 more
+
+IndustrialIndustrial | 131 | Peds 126 · Places 5Shop Clerks 64, Industrial Sites 36, Warehouse Depots 20, Motor Market 5
+
+Port GellhornPortGellhorn | 120 | Peds 42 · Places 41 · Post-NIE 16 · Animals 11 · Dynamic schedules 9 · Script peds 1Delights Stripclub 34, Shop Clerks 32, Criminal 6, Kolt Neighbourhood 4, Schlott Warehouse 4, Autobody Mod Shop 3 +4 more
+
+AirportAirport | 112 | Peds 107 · Post-NIE 5Airport Workers 83, Warehouse Depots 22, Shop Clerks 2
+
+Rialto IslandsRialtoIslands | 95 | Peds 66 · Animals 27 · Vehicles 1 · Post-NIE 1Zoo Animals 27, Zoo Staff 18, Criminal 17, Hotel Staff 2, Norwood Property 1, Tow Trucks 1
+
+Key LentoKeyLento | 90 | Peds 70 · Animals 11 · Places 5 · Dynamic schedules 3 · Vehicles 1Shop Clerks 28, Bar Staff 14, Unique 14, Player 10, Bank Staff 4, Tiki Touchdown 3 +9 more
+
+Suburbs NorthSuburbsNorth | 88 | Peds 88Shop Clerks 35, Hospital 20, Industrial Sites 12, Facilities Service 9, Criminal 7, Residents 5
+
+AmbrosiaAmbrosia | 72 | Peds 46 · Places 26Shop Clerks 43, Allied Crystal 25, Final Chapter Trailer Bar 1
+
+HamletHamlet | 70 | Peds 70Shop Clerks 41, Places 18, Criminal 7, Residents 3, Unique 1
+
+PortPort | 67 | Peds 67Cruise Ship Terminal 24
+
+TropicsTropics | 64 | Peds 60 · Places 3 · Vehicles 1Military 40, Shop Clerks 13, Visitor Center 3
+
+TallalokoTallaloko | 60 | Peds 60no groups
+
+CapriCapri | 59 | Peds 57 · Vehicles 2Shop Clerks 53, Constructions 2, Tow Trucks 2, Animals 1
+
+TequestaTequesta | 55 | Peds 55Billionaire Penthouse 37, Player 14, Condos 2, Rooftop Pool 1, Shop Clerks 1
+
+InterstateInterstate | 49 | Peds 36 · Animals 12 · Vehicles 1Shop Clerks 11, Warehouse 3, Homeless Community 1, Tow Trucks 1
+
+Draper IslandDraperIsland | 45 | Places 26 · Peds 19Draper Factory 26, Podreira Boat 19
+
+BelvilleBelville | 44 | Peds 42 · Animals 1 · Vehicles 1Shop Clerks 33, Services 9, Cartel SUV 1
+
+Waning SandsWaningSands | 40 | Peds 37 · Post-NIE 3Construction 21, Coast Guard 4, Am Works 1, Animals 1, Shop Clerks 1
+
+Vice CityViceCity | 37 | Vehicles 37City Bus Routes 19, Billboard Routes 12, Train Routes 4, Banner Plane Routes 1, Helicopter Tour Routes 1
+
+Watson BayWatsonBay | 37 | Peds 37Shop Clerks 20, Criminal 13, Services 3, Docks Marinas 1
+
+Foot HillsFootHills | 36 | Peds 30 · Animals 6Shop Clerks 15, Outlaw FMX 9, Bike Paths 5, Unique 1
+
+La PerleLaPerle | 29 | Peds 29Shop Clerks 28, Criminal 1
+
+Washington BeachWashingtonBeach | 29 | Peds 27 · Post-NIE 1 · Animals 1Apartments 13, Shop Clerks 6, Service 4, Hotels 4
+
+Catalan KeyCatalanKey | 22 | Peds 22Oceanarium 15, VK 05 Mansion 5
+
+Gloriana KeyGlorianaKey | 19 | Peds 13 · Animals 6Shop Clerks 7
+
+Ambrosia FarmsAmbrosiaFarms | 18 | Animals 16 · Peds 2Ambrosia Livestock Farm 3
+
+Dalton IslandDaltonIsland | 12 | Peds 12no groups
+
+Capri FarmsCapriFarms | 6 | Peds 6Farm 2, Shop Clerks 1
+
+Country SideCountrySide | 6 | Peds 6Shop Clerks 1
+
+MarielitoMarielito | 4 | Places 4SS 15 Guardia Staging Point 4
+
+By group (226)
+
+The groups across all districts. Player holds 196 schedules, all with Jason or Lucia in the name (for example nm_lucia_room_watchtvpartner). Our guess: they place the protagonist you are not playing around their homes.
+
+Group | Schedules | Where
+
+Shop ClerksShop_Clerks | 1,127 | Ocean Beach 165, Crosstown 116, Downtown North 104, Suburbs South 99, North Beach 83 +23 more
+
+PlayerPlayer | 196 | North Beach 89, Downtown South 27, Crosstown 22, Ocean Beach 22, Tequesta 14 +2 more
+
+ConstructionConstruction | 135 | Marsh 54, Lowlands 37, Waning Sands 21, Crosstown 12, Global (shared) 9 +1 more
+
+Hotel StaffHotel_Staff | 126 | Ocean Beach 91, Downtown South 22, Crosstown 11, Rialto Islands 2
+
+Industrial SitesIndustrial_Sites | 98 | Lowlands 46, Industrial 36, Suburbs North 12, Suburbs South 4
+
+Facilities ServiceFacilities_Service | 96 | Downtown North 30, Suburbs South 24, Crosstown 12, Suburbs North 9, Ocean Beach 8 +2 more
+
+Bar StaffBar_Staff | 91 | Ocean Beach 55, Downtown North 17, Key Lento 14, Crosstown 5
+
+Airport WorkersAirport_Workers | 83 | Airport 83
+
+CriminalCriminal | 63 | Rialto Islands 17, Watson Bay 13, Crosstown 11, Hamlet 7, Suburbs North 7 +3 more
+
+Kingfishers Breeding CampKingfishersBreedingCamp | 49 | Compounds 49
+
+Watercraft DogWatercraftDog | 48 | Interactive events 48
+
+Post-NIEPost-NIE | 47 | Global (shared) 47
+
+M7 Weed Grow OpM7WeedGrowOp | 44 | Compounds 44
+
+Criminal Industrial Weed GrowCriminalIndustrialWeedGrow | 43 | Compounds 43
+
+StripclubStripclub | 43 | Crosstown 43
+
+Warehouse DepotsWarehouseDepots | 42 | Airport 22, Industrial 20
+
+CondosCondos | 41 | Downtown North 18, Ocean Beach 10, Crosstown 7, Suburbs South 4, Tequesta 2
+
+MilitaryMilitary | 40 | Tropics 40
+
+The Y HotelTheYHotel | 40 | North Beach 40
+
+LuvLuv | 39 | Ocean Beach 39
+
+Billionaire PenthouseBillionairePenthouse | 37 | Tequesta 37
+
+Outlet MallOutletMall | 35 | North Beach 35
+
+Delights StripclubDelights_Stripclub | 34 | Port Gellhorn 34
+
+Criminal SlaughterhouseCriminal_Slaughterhouse | 33 | Marsh 33
+
+ServicesServices | 32 | Downtown South 20, Belville 9, Watson Bay 3
+
+UniqueUnique | 30 | Key Lento 14, North Beach 7, Ocean Beach 4, Port Gellhorn 2, Hamlet 1 +2 more
+
+Kolt Abandoned HotelKoltAbandonedHotel | 29 | Compounds 29
+
+Vault ClubVault_Club | 28 | Downtown North 28
+
+Kolt DocksKoltDocks | 28 | Compounds 28
+
+GymGym | 27 | North Beach 17, Downtown North 10
+
+ResidentialResidential | 27 | Global (shared) 27
+
+Zoo AnimalsZoo_Animals | 27 | Rialto Islands 27
+
+Nine1NineNine1Nine | 26 | Downtown North 26
+
+Breeding CampBreeding_Camp | 26 | Marsh 26
+
+Leonida State PrisonLeonidaStatePrison | 26 | Lowlands 26
+
+Draper FactoryDraperFactory | 26 | Draper Island 26
+
+PTTY Illegal Goods StorePTTYIllegalGoodsStore | 26 | Compounds 26
+
+Allied CrystalAlliedCrystal | 25 | Ambrosia 25
+
+LombankLombank | 25 | Downtown South 25
+
+Criminal Weapons ExportCriminalWeaponsExport | 25 | Compounds 25
+
+Alligator FarmAlligatorFarm | 24 | Marsh 24
+
+Cruise Ship TerminalCruise_Ship_Terminal | 24 | Port 24
+
+Kolt Bowling AlleyKoltBowlingAlley | 24 | Compounds 24
+
+Final Chapter Biker BarFinalChapterBikerBar | 23 | Fronts 23
+
+S4S Tower BlockS4STowerBlock | 23 | Compounds 23
+
+PV Shale ExtractionPVShaleExtraction | 22 | Marsh 22
+
+Criminal Car Theft RingCriminalCarTheftRing | 22 | Compounds 22
+
+Goliath Global CementGoliathGlobalCement | 22 | Marsh 22
+
+S4S Import GarageS4SImportGarage | 22 | Compounds 22
+
+AnimalsAnimals | 21 | Marsh 15, North Beach 4, Capri 1, Waning Sands 1
+
+IndustrialIndustrial | 21 | Marsh 21
+
+HospitalHospital | 20 | Suburbs North 20
+
+LPN Safe HouseLPNSafeHouse | 20 | Compounds 20
+
+ShopShop | 20 | Global (shared) 20
+
+Podreira BoatPodreira_Boat | 19 | Draper Island 19
+
+Guardia Brothers Distribution CenterGuardiaBrothersDistributionCenter | 19 | Compounds 19
+
+S4S Drug HouseS4SDrugHouse | 19 | Compounds 19
+
+LPN Fish WarehouseLPNFishWarehouse | 19 | Compounds 19
+
+City Bus RoutesCity_Bus_Routes | 19 | Vice City 19
+
+Final Chapter Meth FacilityFinalChapterMethFacility | 19 | Compounds 19
+
+PlacesPlaces | 18 | Hamlet 18
+
+Zoo StaffZoo_Staff | 18 | Rialto Islands 18
+
+Bank StaffBank_Staff | 17 | North Beach 8, Crosstown 5, Key Lento 4
+
+Homeless CampHomelessCamp | 17 | Global (shared) 17
+
+M7 JunkyardM7Junkyard | 17 | Compounds 17
+
+DynamicDynamic | 16 | Compounds 16
+
+Criminal Vehicle Chop ShopCriminalVehicleChopShop | 16 | Compounds 16
+
+Guardia Brothers Staging PointGuardiaBrothersStagingPoint | 16 | Compounds 16
+
+Kingfishers Fishing ShacksKingfishersFishingShacks | 16 | Compounds 16
+
+S4S Recording StudioS4SRecordingStudio | 16 | Compounds 16
+
+Criminal Graffiti LabCriminalGraffitiLab | 15 | Compounds 15
+
+Criminal Mushroom GrowCriminalMushroomGrow | 15 | Compounds 15
+
+Swamp SafariSwampSafari | 15 | Marsh 15
+
+OceanariumOceanarium | 15 | Catalan Key 15
+
+Strip MallStrip_Mall | 15 | Global (shared) 15
+
+Kolt Stash HouseKoltStashHouse | 14 | Compounds 14
+
+BeachBeach | 14 | Global (shared) 13, Ocean Beach 1
+
+LO SPL 05 FarmLO_SPL_05_Farm | 14 | Lowlands 14
+
+Vacant LandVacant_Land | 14 | Lowlands 14
+
+BanksBanks | 13 | Downtown North 13
+
+Criminal Drug KingpinCriminalDrugKingpin | 13 | Compounds 13
+
+Dairy FarmDairyFarm | 13 | Lowlands 13
+
+Final Chapter Car WashFinalChapterCarWash | 13 | Compounds 13
+
+Car Park Drop OffCarParkDropOff | 13 | Global (shared) 13
+
+ApartmentsApartments | 13 | Washington Beach 13
+
+San4San Rare ShoesSan4SanRareShoes | 12 | Fronts 12
+
+PTT Youngens Abandoned Community CenterPTTYoungensAbandonedCommunityCenter | 12 | Compounds 12
+
+Billboard RoutesBillboard_Routes | 12 | Vice City 12
+
+Final Chapter ClubhouseFinalChapterClubhouse | 12 | Compounds 12
+
+Stockyard ReggaetonStockyard_Reggaeton | 11 | Crosstown 11
+
+King Fishers Seedy MotelKingFishersSeedyMotel | 11 | Compounds 11
+
+Status Auto EventStatusAutoEvent | 11 | Crosstown 11
+
+HotelsHotels | 10 | Downtown North 6, Washington Beach 4
+
+MA CNW 06 WarehouseMA_CNW_06_Warehouse | 10 | Marsh 10
+
+HomelessHomeless | 10 | Global (shared) 10
+
+131 smaller groups (under 10 schedules)
+
+Cashier Robbery Reaction Hold GunCashierRobberyReactionHoldGun | 9 | Interactive events 9
+
+Convenience Store Robbery BananaConvenienceStoreRobberyBanana | 9 | Interactive events 9
+
+Industrial DockIndustrialDock | 9 | Lowlands 9
+
+Mudding ClubMuddingClub | 9 | Lowlands 9
+
+WarehouseWarehouse | 9 | Lowlands 6, Interstate 3
+
+Issac Citrus FarmIssac_Citrus_Farm | 9 | Lowlands 9
+
+Guardia Brothers BoatyardGuardiaBrothersBoatyard | 9 | Compounds 9
+
+Outlaw FMXOutlaw_FMX | 9 | Foot Hills 9
+
+Criminal Ecstasy GarageCriminalEcstasyGarage | 8 | Compounds 8
+
+JC Anglin CourthouseJC_Anglin_Courthouse | 8 | Crosstown 8
+
+ResidentsResidents | 8 | Suburbs North 5, Hamlet 3
+
+Coast Guard StationCoastGuardStation | 8 | Lowlands 8
+
+Gellhorn RacewayGellhornRaceway | 8 | Lowlands 8
+
+Criminal Exotic AnimalsCriminalExoticAnimals | 8 | Fronts 8
+
+Kolt Work Van GarageKoltWorkVanGarage | 8 | Compounds 8
+
+DogsDogs | 8 | Global (shared) 8
+
+Homeless ScavengeHomelessScavenge | 8 | Global (shared) 8
+
+PTTY House LockupPTTYHouseLockup | 8 | Compounds 8
+
+Lombank DS 17Lombank_DS_17 | 7 | Downtown South 7
+
+Tiki BarTiki_Bar | 7 | Downtown South 7
+
+Criminal Narco Boat RunnerCriminalNarcoBoatRunner | 7 | Compounds 7
+
+Nudist RV ParkNudist_RV_Park | 7 | Marsh 7
+
+Romeo ColeRomeoCole | 7 | Ocean Beach 7
+
+Hobo Household OrderHobo_Household_Order | 7 | Lowlands 7
+
+Gas StationGasStation | 7 | Global (shared) 7
+
+Strip ClubStrip_Club | 7 | Global (shared) 7
+
+Train RoutesTrain_Routes | 7 | Vice City 4, Global (shared) 3
+
+Megamundo BuildingMegamundo_Building | 6 | Downtown North 6
+
+Grand Majestic DS 13Grand_Majestic_DS_13 | 6 | Downtown South 6
+
+Emergency VehicleEmergencyVehicle | 6 | Interactive events 6
+
+Docks MarinasDocks_Marinas | 6 | Ocean Beach 5, Watson Bay 1
+
+FarmFarm | 6 | North Beach 4, Capri Farms 2
+
+BonfiresBonfires | 6 | Global (shared) 6
+
+YardYard | 6 | Suburbs South 6
+
+Tow TrucksTowTrucks | 6 | Capri 2, Ocean Beach 1, Key Lento 1, Interstate 1, Rialto Islands 1
+
+FarmsFarms | 5 | Marsh 5
+
+Autobody Mod ShopAutobody_Mod_Shop | 5 | Port Gellhorn 3, Key Lento 2
+
+Chateau CellericaChateauCellerica | 5 | Lowlands 5
+
+VK 05 MansionVK_05_Mansion | 5 | Catalan Key 5
+
+Motor MarketMotorMarket | 5 | Industrial 5
+
+Construction Site NB15ConstructionSiteNB15 | 5 | North Beach 5
+
+Red Land FarmRed_Land_Farm | 5 | Marsh 5
+
+Bike PathsBike_Paths | 5 | Foot Hills 5
+
+Office BuildingsOffice_Buildings | 4 | Downtown South 4
+
+SS 15 Guardia Staging PointSS_15_Guardia_Staging_Point | 4 | Marielito 4
+
+Sky Raid Message PedsSkyRaidMessagePeds | 4 | Marsh 4
+
+Kolt NeighbourhoodKoltNeighbourhood | 4 | Port Gellhorn 4
+
+HotelHotel | 4 | Global (shared) 4
+
+Schlott WarehouseSchlott_Warehouse | 4 | Port Gellhorn 4
+
+Water Treatment PlantWaterTreatmentPlant | 4 | Lowlands 4
+
+Cattle FarmCattleFarm | 4 | North Beach 4
+
+Rushwood LoggingRushwoodLogging | 4 | North Beach 4
+
+ServiceService | 4 | Washington Beach 4
+
+BarBar | 4 | Global (shared) 4
+
+Basketball Collectible 128Basketball_Collectible_128 | 4 | Suburbs South 4
+
+Coast GuardCoastGuard | 4 | Waning Sands 4
+
+Criminal Gas Station MethCriminalGasStationMeth | 4 | Fronts 4
+
+HeathHeath | 3 | Downtown North 3
+
+Sahara Network Data CenterSaharaNetworkDataCenter | 3 | Marsh 3
+
+tw10Basketball Courtstw10BasketballCourts | 3 | Port Gellhorn 3
+
+PoolPool | 3 | Global (shared) 3
+
+Emerald Springs ParkEmeraldSpringsPark | 3 | Lowlands 3
+
+Ambrosia Livestock FarmAmbrosia Livestock Farm | 3 | Ambrosia Farms 3
+
+Tiki TouchdownTiki_Touchdown | 3 | Key Lento 3
+
+Residential NeighborhoodResidential_Neighborhood | 3 | Key Lento 3
+
+Fishing SpotFishingSpot | 3 | Global (shared) 3
+
+Visitor CenterVisitor_Center | 3 | Tropics 3
+
+Dirt Bike ZoneDirtBikeZone | 3 | North Beach 3
+
+Wild West GolfWildWestGolf | 3 | North Beach 3
+
+CatsCats | 3 | Global (shared) 3
+
+GenericGeneric | 3 | Global (shared) 3
+
+BuddyBuddy | 3 | Global (shared) 3
+
+Criminal Trap HouseCriminalTrapHouse | 3 | Global (shared) 3
+
+AnimalAnimal | 3 | Suburbs South 3
+
+Flight SchoolFlight_School | 3 | Suburbs South 3
+
+Criminal Cigar ImportCriminalCigarImport | 3 | Fronts 3
+
+Lucretia Law GroupLucretia_Law_Group | 2 | Downtown North 2
+
+Vice Civic CenterVice_Civic_Center | 2 | Downtown North 2
+
+New Quay PlazaNew_Quay_Plaza | 2 | Downtown North 2
+
+Criminal Prison ContrabandCriminalPrisonContraband | 2 | Compounds 2
+
+Van Load RobberyVanLoadRobbery | 2 | Interactive events 2
+
+Monkey LabMonkeyLab | 2 | Marsh 2
+
+Boat LaunchBoatLaunch | 2 | Marsh 2
+
+King Gator Mini GolfKing_Gator_Mini_Golf | 2 | Marsh 2
+
+Airboat RentalAirboatRental | 2 | Marsh 2
+
+AmmunationAmmunation | 2 | Crosstown 2
+
+ConstructionsConstructions | 2 | Capri 2
+
+Apple FarmAppleFarm | 2 | Lowlands 2
+
+orangeorchardorangeorchard | 2 | Lowlands 2
+
+Paradise Wines VineyardParadiseWinesVineyard | 2 | Lowlands 2
+
+Brians Boat ShopBrians_Boat_Shop | 2 | Key Lento 2
+
+Shop AnimalsShop_Animals | 2 | Key Lento 2
+
+Lincoln RoadLincoln_Road | 2 | Ocean Beach 2
+
+Criminal Barbershop WeedCriminalBarbershopWeed | 2 | Fronts 2
+
+Sundown AirfieldSundownAirfield | 2 | North Beach 2
+
+Pee WeesPeeWees | 2 | Global (shared) 2
+
+Jack Of HeartsJackOfHearts | 2 | Crosstown 2
+
+Rositas Cuban CafeRositas_Cuban_Cafe | 2 | Suburbs South 2
+
+Final Chapter Trailer BarFinalChapter_TrailerBar | 1 | Ambrosia 1
+
+Cartel SUVCartel_SUV | 1 | Belville 1
+
+Rooftop PoolRooftopPool | 1 | Tequesta 1
+
+Harrelson BuildingHarrelson_Building | 1 | Downtown North 1
+
+Kensinger TowerKensinger_Tower | 1 | Downtown North 1
+
+Limit TowerLimit_Tower | 1 | Downtown North 1
+
+CospaceCospace | 1 | Downtown North 1
+
+Driscoll TowerDriscoll_Tower | 1 | Downtown North 1
+
+Fracking RigFrackingRig | 1 | Marsh 1
+
+LandfillLandfill | 1 | Marsh 1
+
+Car HubCarHub | 1 | Global (shared) 1
+
+Bowling AlleyBowlingAlley | 1 | Port Gellhorn 1
+
+RoadsideRoadside | 1 | Global (shared) 1
+
+EnterpriseEnterprise | 1 | Port Gellhorn 1
+
+Homeless CommunityHomelessCommunity | 1 | Interstate 1
+
+Brians MarinaBrians_Marina | 1 | Key Lento 1
+
+PorchPorch | 1 | Global (shared) 1
+
+Muscle BeachMuscleBeach | 1 | Ocean Beach 1
+
+Rusty AnchorRusty_Anchor | 1 | Key Lento 1
+
+Cheeky MutaneerCheekyMutaneer | 1 | Key Lento 1
+
+La MedusaLaMedusa | 1 | Key Lento 1
+
+Norwood PropertyNorwood_Property | 1 | Rialto Islands 1
+
+Forbes MarinaForbesMarina | 1 | North Beach 1
+
+Am WorksAmWorks | 1 | Waning Sands 1
+
+AlleyAlley | 1 | Global (shared) 1
+
+RestaurantRestaurant | 1 | Global (shared) 1
+
+ShopperShopper | 1 | Global (shared) 1
+
+HippieHippie | 1 | Global (shared) 1
+
+AttractionAttraction | 1 | Global (shared) 1
+
+SS 21 Cuban FenceSS_21_Cuban_Fence | 1 | Suburbs South 1
+
+Banner Plane RoutesBanner_Plane_Routes | 1 | Vice City 1
+
+Helicopter Tour RoutesHelicopter_Tour_Routes | 1 | Vice City 1
+
+Criminal Elderly PharmaceuticalsCriminalElderlyPharmaceuticals | 1 | Fronts 1
+
+Compounds and other folders
+
+Compounds and Fronts are, judging by their names, gang and criminal sites (guards, gang members, workers); the gangs behind them are on Gangs. Global holds shared dynamic schedules (beach, pool, residential, construction routines), and InteractiveEvents holds peds for street events such as store robberies, an emergency vehicle and WatercraftDog.
+
+Folder | Schedules | Folders and biggest groups
+
+CompoundsCompounds | 675 | Compound 675Kingfishers Breeding Camp 49, M7 Weed Grow Op 44, Criminal Industrial Weed Grow 43, Kolt Abandoned Hotel 29, Kolt Docks 28, PTTY Illegal Goods Store 26 +30 more
+
+FrontsFronts | 53 | Front 53Final Chapter Biker Bar 23, San4San Rare Shoes 12, Criminal Exotic Animals 8, Criminal Gas Station Meth 4, Criminal Cigar Import 3, Criminal Barbershop Weed 2 +1 more
+
+Global (shared)Global | 247 | Dynamic schedules 243 · Vehicles 3 · Unique peds 1Post-NIE 47, Residential 27, Shop 20, Homeless Camp 17, Strip Mall 15, Beach 13 +26 more
+
+Interactive eventsInteractiveEvents | 74 | Interactive event 74Watercraft Dog 48, Cashier Robbery Reaction Hold Gun 9, Convenience Store Robbery Banana 9, Emergency Vehicle 6, Van Load Robbery 2
+
+Test entrytest | 1 | Test 1no groups
+
+Search all schedules
+
+Loading…
+
+The bold line is our readable label; the code under it is the full name as the game stores it.
+
+Tuning
+
+Global values stored with the index. Distances are presumably metres and speeds metres per second (our assumption; the file gives no units).
+
+Schedules kept loaded at once | 200
+
+Schedule packs kept loaded at once | 30
+
+A scheduled ped starts / stops its schedule at | 60 / 90
+
+… in a vehicle | 35 / 100
+
+Ambient ped starts / stops at | 75 / 125
+
+… in a vehicle | 35 / 150
+
+Walk instead of using transport under | 10
+
+Default schedule driving speed | 12
+
+Default horse speed | 6
+
+A ped's importance rises while these conditions hold (the descriptions are our reading of the condition types): Visible (the ped is visible, up to 0.9), ILO (the player has locked on to the ped to interact, up to 0.5), Drunk (the ped is at least tipsy, up to 0.3), CloseToPlayer (the ped is within 15 of the player, up to 0.75). The paths for the schedule files are assets:/export/levels/americas/pedschedules/ and assets:/export/levels/americas/pedschedulepacks/.
+
+How people react
+
+The game files that decide what Leonida's people (and animals) do when something happens: how scared an event makes them, whether they cower, run or report a crime, how followers keep up with a leader, and where they can lean or sit. All names and numbers are the game's; the plain-English labels, groupings, shares and units are ours. The files give no units: distances are presumably metres, fear and agitation a 0–1 scale.
+
+Fear from an event (7 profiles)
+
+Each profile says how much an event of a given strength raises a state, by how far away it happens. Our reading of ChangeMin → ChangeMax: the change at the near edge of the band, falling to the far edge. In DEFAULT a high-impact event 0–20 away adds 0.9 → 0.6 fear, and nothing beyond 100. Horses get a flat, small dose of FEAR_STATE and mostly AGITATION_STATE, and the higher your horse's bond level, the less agitated it gets.
+
+DEFAULT most people (our guess)
+
+Event strength | State | Distance band: change near → far
+
+HighHighImpact | FEAR_STATE | 0–20: 0.9 → 0.620–60: 0.6 → 0.360–100: 0.3 → 0
+
+Medium-highMediumHighImpact | FEAR_STATE | 0–20: 0.7 → 0.420–60: 0.4 → 0.260–100: 0.2 → 0
+
+MediumMediumImpact | FEAR_STATE | 0–20: 0.5 → 0.320–60: 0.3 → 0.160–100: 0.1 → 0
+
+Medium-lowMediumLowImpact | FEAR_STATE | 0–20: 0.25 → 0.1520–60: 0.15 → 0.0560–100: 0.05 → 0
+
+LowLowImpact | FEAR_STATE | no bands
+
+AGGRO aggressive people: smaller jumps in fear (our reading)
+
+Event strength | State | Distance band: change near → far
+
+HighHighImpact | FEAR_STATE | 0–20: 0.6 → 0.320–60: 0.3 → 0.1560–100: 0.15 → 0
+
+Medium-highMediumHighImpact | FEAR_STATE | 0–20: 0.45 → 0.220–60: 0.2 → 0.160–100: 0.1 → 0
+
+MediumMediumImpact | FEAR_STATE | 0–20: 0.35 → 0.120–60: 0.1 → 0.0560–100: 0.05 → 0
+
+Medium-lowMediumLowImpact | FEAR_STATE | 0–20: 0.2 → 0.120–100: 0.1 → 0
+
+LowLowImpact | FEAR_STATE | no bands
+
+DEFAULT_HORSE horses
+
+Event strength | State | Distance band: change near → far
+
+HighHighImpact | FEAR_STATE | 0–100: 0.15 → 0.15
+
+HighHighImpact | AGITATION_STATE | 0–20: 1 → 0.3320–60: 0.33 → 0.160–100: 0.1 → 0
+
+Medium-highMediumHighImpact | FEAR_STATE | 0–100: 0.15 → 0.15
+
+Medium-highMediumHighImpact | AGITATION_STATE | 0–20: 0.5 → 0.2520–60: 0.25 → 0.160–100: 0.1 → 0
+
+MediumMediumImpact | FEAR_STATE | 0–100: 0.15 → 0.15
+
+MediumMediumImpact | AGITATION_STATE | 0–20: 0.5 → 0.2520–60: 0.25 → 0.160–100: 0.1 → 0
+
+Medium-lowMediumLowImpact | FEAR_STATE | 0–100: 0.15 → 0.15
+
+Medium-lowMediumLowImpact | AGITATION_STATE | 0–20: 0.5 → 0.2520–60: 0.25 → 0.160–100: 0.1 → 0
+
+LowLowImpact | AGITATION_STATE | 0–10: 0.013 → 0.013
+
+PLAYER_HORSE_BONDING_LEVEL_0 your horse, bond level 0
+
+Event strength | State | Distance band: change near → far
+
+HighHighImpact | FEAR_STATE | 0–100: 0.15 → 0.15
+
+HighHighImpact | AGITATION_STATE | 0–20: 0.8 → 0.420–60: 0.4 → 0.260–100: 0.2 → 0
+
+Medium-highMediumHighImpact | FEAR_STATE | 0–100: 0.15 → 0.15
+
+Medium-highMediumHighImpact | AGITATION_STATE | 0–20: 0.4 → 0.220–60: 0.2 → 0.02560–100: 0.025 → 0
+
+MediumMediumImpact | FEAR_STATE | 0–100: 0.15 → 0.15
+
+MediumMediumImpact | AGITATION_STATE | 0–20: 0.25 → 0.120–60: 0.1 → 0.02560–100: 0.025 → 0
+
+Medium-lowMediumLowImpact | FEAR_STATE | 0–100: 0.15 → 0.15
+
+Medium-lowMediumLowImpact | AGITATION_STATE | 0–20: 0.2 → 0.120–60: 0.1 → 0.02560–100: 0.025 → 0
+
+PLAYER_HORSE_BONDING_LEVEL_1 your horse, bond level 1
+
+Event strength | State | Distance band: change near → far
+
+HighHighImpact | FEAR_STATE | 0–100: 0.15 → 0.15
+
+HighHighImpact | AGITATION_STATE | 0–20: 0.5 → 0.2520–60: 0.25 → 0.160–100: 0.1 → 0
+
+Medium-highMediumHighImpact | FEAR_STATE | 0–100: 0.15 → 0.15
+
+Medium-highMediumHighImpact | AGITATION_STATE | 0–20: 0.25 → 0.07520–60: 0.075 → 0.02560–100: 0.025 → 0
+
+MediumMediumImpact | FEAR_STATE | 0–100: 0.15 → 0.15
+
+MediumMediumImpact | AGITATION_STATE | 0–20: 0.15 → 0.07520–60: 0.075 → 0.02560–100: 0.025 → 0
+
+Medium-lowMediumLowImpact | FEAR_STATE | 0–100: 0.15 → 0.15
+
+Medium-lowMediumLowImpact | AGITATION_STATE | 0–20: 0.1 → 0.07520–60: 0.075 → 0.02560–100: 0.025 → 0
+
+PLAYER_HORSE_BONDING_LEVEL_2 your horse, bond level 2
+
+Event strength | State | Distance band: change near → far
+
+HighHighImpact | FEAR_STATE | 0–100: 0.15 → 0.15
+
+HighHighImpact | AGITATION_STATE | 0–20: 0.25 → 0.120–60: 0.1 → 0.0560–100: 0.05 → 0
+
+Medium-highMediumHighImpact | FEAR_STATE | 0–100: 0.15 → 0.15
+
+Medium-highMediumHighImpact | AGITATION_STATE | 0–20: 0.125 → 0.02520–60: 0.025 → 0.012560–100: 0.0125 → 0
+
+MediumMediumImpact | FEAR_STATE | 0–100: 0.15 → 0.15
+
+MediumMediumImpact | AGITATION_STATE | 0–20: 0.075 → 0.02520–60: 0.025 → 0.012560–100: 0.0125 → 0
+
+Medium-lowMediumLowImpact | FEAR_STATE | 0–100: 0.15 → 0.15
+
+Medium-lowMediumLowImpact | AGITATION_STATE | 0–20: 0.05 → 0.02520–60: 0.025 → 0.012560–100: 0.0125 → 0
+
+PLAYER_HORSE_BONDING_LEVEL_3 your horse, bond level 3
+
+Event strength | State | Distance band: change near → far
+
+HighHighImpact | FEAR_STATE | 0–100: 0.15 → 0.15
+
+HighHighImpact | AGITATION_STATE | 0–20: 0.1 → 0.02520–60: 0.025 → 0.012560–100: 0.0125 → 0
+
+Medium-highMediumHighImpact | FEAR_STATE | 0–100: 0.15 → 0.15
+
+Medium-highMediumHighImpact | AGITATION_STATE | 0–20: 0.05 → 0.012520–60: 0.0125 → 0.0062560–100: 0.00625 → 0
+
+MediumMediumImpact | FEAR_STATE | 0–100: 0.15 → 0.15
+
+MediumMediumImpact | AGITATION_STATE | 0–20: 0.025 → 0.012520–60: 0.0125 → 0.0062560–100: 0.00625 → 0
+
+Medium-lowMediumLowImpact | FEAR_STATE | 0–100: 0.15 → 0.15
+
+Medium-lowMediumLowImpact | AGITATION_STATE | 0–20: 0.02 → 0.012520–60: 0.0125 → 0.0062560–100: 0.00625 → 0
+
+Fear response profiles (4; the default is NoIncrementConstantDecay). The labels are ours:
+
+Setting | NoIncrementConstantDecay | Low | Medium | High
+
+PriorityPriority | 0 | 0 | 1 | 2
+
+Lowest fearMin | 0 | 0 | 0 | 0
+
+Highest fearMax | 1 | 0.5 | 0.75 | 1
+
+First jumpInitIncrement | 0 | 0.05 | 0.2 | 0.2
+
+Fastest riseMaxIncRate | 0 | 0 | 1 | 1
+
+… within this distanceMaxIncRateDistance | 0 | 0 | 2 | 5
+
+No rise beyond this distanceZeroRateDistance | 0 | 0 | 5 | 20
+
+Fastest fallMaxDecRate | 0 | 1 | 1 | 0.2
+
+… beyond this distanceMaxDecRateDistance | 0 | 0 | 30 | 50
+
+Fall depends on current fearModulateDecRateByCurrentState | no | no | yes | yes
+
+Decays over timeApplyDecay | yes | no | no | no
+
+14 motivation slots (names not stored)
+
+The file also lists settings for numbered motivation slots without saying which motivation each one is. Shown as stored:
+
+Slot 1: DefaultState 1.0, StartingStateValueMin 0.4, StartingStateValueMax 0.6
+
+Slot 2: MotivationType FearMotivation, IsAlerted true
+
+Slot 3: MotivationType DirectedMotivation, IsAlerted true
+
+Slot 4: DecayRate 0.03, MinTimeBeforeDecayAfterStateChange 1.0
+
+Slot 5: DecayRate 0.0003, Enabled false
+
+Slot 6: DecayRate 0.0003, Enabled false
+
+Slot 7: empty
+
+Slot 8: MotivationType DirectedMotivation, IsAlerted true
+
+Slot 9: DecayRate 0.033, MotivationType FearMotivation, MinTimeBeforeDecayAfterStateChange 1.5
+
+Slot 10: MotivationType DirectedMotivation, IsAlerted true
+
+Slot 11: DefaultState 0.0, DecayRate 0.004, PlayerDecayRate 0.003, Enabled true, MinTimeBeforeDecayAfterStateChange 120.0, PlayerMinTimeBeforeDecayAfterStateChange 180.0
+
+Slot 12: DefaultState 0.0, DecayRate 0.025, PlayerDecayRate 0.033, Enabled true, MinTimeBeforeDecayAfterStateChange 10.0, PlayerMinTimeBeforeDecayAfterStateChange 6.0
+
+Slot 13: DefaultState 0.0, DecayRate 0.01, PlayerDecayRate 0.01, Enabled true, MinTimeBeforeDecayAfterStateChange 25.0, PlayerMinTimeBeforeDecayAfterStateChange 25.0
+
+Slot 14: DefaultState 0.0, DecayRate 0.01, PlayerDecayRate 0.01, Enabled true, MinTimeBeforeDecayAfterStateChange 25.0, PlayerMinTimeBeforeDecayAfterStateChange 25.0
+
+Fleeing (8 profiles)
+
+When a ped decides to flee, each way of fleeing has a weight. We read a higher weight as more likely; the share after each weight is our arithmetic (weight ÷ the profile's total), assuming every option is possible at that moment, which in the game it often won't be (no car nearby, no building to run into). A person (Human) weighs getting in a vehicle and reporting the crime ten times as much as cowering or running.
+
+Bird
+
+Run away on foot RunAway133%
+
+Penned animal: stay in the pen (?) Penned133%
+
+Fly away Fly133%
+
+Weight 0: Cower, Mount, TakeVehicle, InTraffic, Scenario, InteriorCover, Hide, Trapped, Town, CrimeReport, BurstFly, InteriorEscape, FishFlee, Flock.
+
+Route not checked (ConstrainedCheck false).
+
+BirdWithGroundFlee
+
+Run away on foot RunAway133%
+
+Penned animal: stay in the pen (?) Penned133%
+
+Fly away Fly133%
+
+Weight 0: Cower, Mount, TakeVehicle, InTraffic, Scenario, InteriorCover, Hide, Trapped, Town, CrimeReport, BurstFly, InteriorEscape, FishFlee, Flock.
+
+Route not checked (ConstrainedCheck false).
+
+BurstFlyer
+
+Burst into flight BurstFly1056%By distance to the threat: 0: 1; 5: 1; 6: 0
+
+Flee using a scenario (?) Scenario528%
+
+Run away on foot RunAway16%
+
+Act trapped (?) Trapped16%
+
+Penned animal: stay in the pen (?) Penned16%
+
+Weight 0: Cower, Mount, TakeVehicle, InTraffic, InteriorCover, Hide, Town, CrimeReport, InteriorEscape, FishFlee, Flock, Fly.
+
+Route checked: ignores the threat, climbs up to 0, drops down up to 0, stairs yes, ladders no, shallow water yes, deep water no, doors no.
+
+default
+
+Penned animal: stay in the pen (?) Penned321%
+
+Swim away (fish) FishFlee321%
+
+Cower in place Cower17%
+
+Run away on foot RunAway17%
+
+Flee through traffic (?) InTraffic17%
+
+Flee using a scenario (?) Scenario17%
+
+Take cover indoors InteriorCover17%
+
+Hide Hide17%
+
+Run off to report the crime CrimeReport17%
+
+Escape from the building InteriorEscape17%
+
+Act trapped (?) Trapped0.53%
+
+Weight 0: Mount, TakeVehicle, Town, BurstFly, Flock, Fly.
+
+Route checked: avoids the threat, climbs up to 1.6, drops down up to 3, climbs and drops yes, stairs yes, ladders yes, shallow water yes, deep water no, doors no.
+
+HORSE
+
+Flee using a scenario (?) Scenario1059%
+
+Penned animal: stay in the pen (?) Penned318%
+
+Run away on foot RunAway16%
+
+Flee through traffic (?) InTraffic16%
+
+Act trapped (?) Trapped16%
+
+Flee as a flock or herd Flock16%
+
+Weight 0: Cower, Mount, TakeVehicle, InteriorCover, Hide, Town, CrimeReport, BurstFly, InteriorEscape, FishFlee, Fly.
+
+Route checked: ignores the threat, climbs up to 0, drops down up to 0, stairs no, ladders no, shallow water yes, deep water yes, doors no.
+
+Human
+
+Get in a vehicle and drive off TakeVehicle1036%
+
+Run off to report the crime CrimeReport1036%
+
+Cower in place Cower14%
+
+Run away on foot RunAway14%
+
+Flee through traffic (?) InTraffic14%
+
+Flee using a scenario (?) Scenario14%
+
+Take cover indoors InteriorCover14%
+
+Hide Hide14%By distance to the threat: 5: 0 (1.000000 where there is no way out); 5.01: 1
+
+Escape from the building InteriorEscape14%
+
+Act trapped (?) Trapped0.52%
+
+Weight 0: Mount, Town, BurstFly, Penned, FishFlee, Flock, Fly.
+
+Route checked: avoids the threat, climbs up to 1.6, drops down up to 3, stairs yes, ladders yes, shallow water yes, deep water no, doors yes.
+
+SmallWildAnimal
+
+Flee using a scenario (?) Scenario1056%
+
+Penned animal: stay in the pen (?) Penned317%
+
+Swim away (fish) FishFlee317%
+
+Run away on foot RunAway16%
+
+Flee as a flock or herd Flock16%
+
+Weight 0: Cower, Mount, TakeVehicle, InTraffic, InteriorCover, Hide, Trapped, Town, CrimeReport, BurstFly, InteriorEscape, Fly.
+
+Route not checked (ConstrainedCheck false).
+
+WildAnimal
+
+Flee using a scenario (?) Scenario1043%
+
+Penned animal: stay in the pen (?) Penned313%
+
+Swim away (fish) FishFlee313%
+
+Flee to a goal (?) FleeGoal313%
+
+Run away on foot RunAway14%
+
+Flee through traffic (?) InTraffic14%
+
+Act trapped (?) Trapped14%
+
+Flee as a flock or herd Flock14%
+
+Weight 0: Cower, Mount, TakeVehicle, InteriorCover, Hide, Town, CrimeReport, BurstFly, InteriorEscape, Fly.
+
+Route checked: ignores the threat, climbs up to 5, drops down up to 10, stairs yes, ladders no, shallow water yes, deep water yes, doors no.
+
+All weights side by side
+
+Option | Bird | BirdWithGroundFlee | BurstFlyer | default | HORSE | Human | SmallWildAnimal | WildAnimal
+
+Cower in placeCower | 0 | 0 | 0 | 1 | 0 | 1 | 0 | 0
+
+Run away on footRunAway | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1
+
+Get on a horseMount | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+
+Get in a vehicle and drive offTakeVehicle | 0 | 0 | 0 | 0 | 0 | 10 | 0 | 0
+
+Flee through traffic (?)InTraffic | 0 | 0 | 0 | 1 | 1 | 1 | 0 | 1
+
+Flee using a scenario (?)Scenario | 0 | 0 | 5 | 1 | 10 | 1 | 10 | 10
+
+Take cover indoorsInteriorCover | 0 | 0 | 0 | 1 | 0 | 1 | 0 | 0
+
+HideHide | 0 | 0 | 0 | 1 | 0 | 1 | 0 | 0
+
+Act trapped (?)Trapped | 0 | 0 | 1 | 0.5 | 1 | 0.5 | 0 | 1
+
+Flee to town (?)Town | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+
+Run off to report the crimeCrimeReport | 0 | 0 | 0 | 1 | 0 | 10 | 0 | 0
+
+Burst into flightBurstFly | 0 | 0 | 10 | 0 | 0 | 0 | 0 | 0
+
+Penned animal: stay in the pen (?)Penned | 1 | 1 | 1 | 3 | 3 | 0 | 3 | 3
+
+Escape from the buildingInteriorEscape | 0 | 0 | 0 | 1 | 0 | 1 | 0 | 0
+
+Swim away (fish)FishFlee | 0 | 0 | 0 | 3 | 0 | 0 | 3 | 3
+
+Flee as a flock or herdFlock | 0 | 0 | 0 | 0 | 1 | 0 | 1 | 1
+
+Fly awayFly | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0
+
+Flee to a goal (?)FleeGoal | – | – | – | – | – | – | – | 3
+
+Ours: the option labels (a "?" marks a guess from the name alone) and the route summary, from the Constrained… fields (how high a fleeing ped will climb or drop, and whether stairs, ladders, water and doors are allowed). As stored: FleeGoal, Fly keep their weight as <Weights value=…> in some profiles instead of <Weight>; we read it the same way.
+
+Distraction (61 values)
+
+sPedDistractionModifiers. Despite the name, these read like an aiming model: how moving, turning, riding, being hit and cocking a gun "distract" a shooter and widen the weapon's spread, and how fast that wears off (our reading of the field names; the file does not say whether it applies to the player, NPC shooters or both). Groups and labels are ours; times marked ms are milliseconds per the field names.
+
+Value | Stored
+
+How fast it wears off
+
+Max Distraction DecayfMaxDistractionDecay | 20.625
+
+Min Distraction DecayfMinDistractionDecay | 10
+
+Max Twist Decay PenaltyfMaxTwistDecayPenalty | 0.018
+
+Deadeye Distraction Decay CoefffDeadeyeDistractionDecayCoeff | 0.16
+
+Smoothing
+
+Smooth Distraction CountuSmoothDistractionCount | 5
+
+Distraction Difference Smoothing ThresholdfDistractionDifferenceSmoothingThreshold | 0.15
+
+Distraction Difference Decrease Smoothing ThresholdfDistractionDifferenceDecreaseSmoothingThreshold | 0.08
+
+Multiplayer
+
+MP Distraction Decay ModifierfMPDistractionDecayModifier | 2
+
+MP Firing Time ModiferfMPFiringTimeModifer | 1
+
+Moving on foot
+
+Velocity CoefffVelocityCoeff | 0.5
+
+Acceleration CoefffAccelerationCoeff | 1.3
+
+Angular Velocity CoefffAngularVelocityCoeff | 1
+
+Angular Acceleration CoefffAngularAccelerationCoeff | 0
+
+Small Angle Suppression Cut OfffSmallAngleSuppressionCutOff | 0.1
+
+On horseback or in a vehicle
+
+Horseback Velocity CoefffHorsebackVelocityCoeff | 0.02
+
+Vehicle Velocity CoefffVehicleVelocityCoeff | 0
+
+Horseback Angular Velocity CoefffHorsebackAngularVelocityCoeff | 0.7
+
+Horseback Acceleration CoefffHorsebackAccelerationCoeff | 0.15
+
+Horseback Angular Acceleration CoefffHorsebackAngularAccelerationCoeff | 0.1
+
+Horseback Small Angle Suppression Cut OfffHorsebackSmallAngleSuppressionCutOff | 0.3
+
+Min Horse Twist AnglefMinHorseTwistAngle | 3.14
+
+Being hit or nearly hit
+
+Damaged By AI DistractionfDamagedByAIDistraction | 0.15
+
+Damaged By Player DistractionfDamagedByPlayerDistraction | 0.15
+
+Near Miss By AI DistractionfNearMissByAIDistraction | 0
+
+Near Miss By Player DistractionfNearMissByPlayerDistraction | 0
+
+Aiming, cocking and the reticle
+
+Angular Movement When Cocking CoefffAngularMovementWhenCockingCoeff | 0.5
+
+Angular Movement When Cocking Coeff MPfAngularMovementWhenCockingCoeffMP | 0
+
+Angular Movement When Locked On CoefffAngularMovementWhenLockedOnCoeff | 0
+
+Angular Movement When Locked On Coeff MPfAngularMovementWhenLockedOnCoeffMP | 0
+
+Angular Movement When Locked On Coeff MP To PlayerfAngularMovementWhenLockedOnCoeffMPToPlayer | 1
+
+Angular Movement When Player Free AimingfAngularMovementWhenPlayerFreeAiming | 1
+
+Start Aiming Distraction AmountfStartAimingDistractionAmount | 2
+
+Cocking Distraction AmountfCockingDistractionAmount | 2
+
+Time Delay Before Applying Start Aim PenaltyfTimeDelayBeforeApplyingStartAimPenaltyMS | 0 ms
+
+Time Delay After Shooting Before Adding Cocking DistractionuTimeDelayAfterShootingBeforeAddingCockingDistractionMS | 500 ms
+
+Display Time For Reticle After FiringuDisplayTimeForReticleAfterFiringMS | 2000 ms
+
+Display Time For Reticle While Cocking After FiringuDisplayTimeForReticleWhileCockingAfterFiringMS | 470 ms
+
+Weapon spread
+
+Max Weapon Spread ShortarmfMaxWeaponSpread_Shortarm | 9.85
+
+Max Weapon Spread LongarmfMaxWeaponSpread_Longarm | 9
+
+Max Weapon Spread Shortarm Suppressive FirefMaxWeaponSpread_Shortarm_SuppressiveFire | 9.85
+
+Max Weapon Spread Longarm Suppressive FirefMaxWeaponSpread_Longarm_SuppressiveFire | 9
+
+Suppressive Firing Min DistractionfSuppressiveFiringMinDistraction | 0.5
+
+Max Modified Weapon SpreadfMaxModifiedWeaponSpread | 8
+
+Free aim
+
+Free Aim Distraction Movement ModifierfFreeAimDistractionMovementModifier | 1
+
+Free Aim Distraction Decay ModifierfFreeAimDistractionDecayModifier | 1.5
+
+Free Aim Crouched Distraction Decay ModifierfFreeAimCrouchedDistractionDecayModifier | 1.5
+
+Headshot penalty
+
+Headshot Penalty Z OffsetfHeadshotPenaltyZOffset | 0.25
+
+Headshot Penalty Decay Start TimeuHeadshotPenaltyDecayStartTime | 500
+
+Headshot Penalty Decay End TimeuHeadshotPenaltyDecayEndTime | 1200
+
+Headshot Penalty Existing Lock ValuefHeadshotPenaltyExistingLockValue | 0.5
+
+Headshot Penalty Shotgun IntensityfHeadshotPenaltyShotgunIntensity | 0.3
+
+Headshot Penalty Movement Penalty MaxfHeadshotPenaltyMovementPenaltyMax | 3
+
+Headshot Penalty Movement Penalty MinfHeadshotPenaltyMovementPenaltyMin | 1
+
+Headshot Penalty Distraction FloorfHeadshotPenaltyDistractionFloor | 0.75
+
+Headshot Penalty Max Accuracy PenaltyfHeadshotPenaltyMaxAccuracyPenalty | 1
+
+Headshot Penalty Max Spread PenaltyfHeadshotPenaltyMaxSpreadPenalty | 4
+
+Headshot Penalty Spread Penalty Min DistancefHeadshotPenaltySpreadPenaltyMinDistance | 5
+
+Headshot Penalty Spread Penalty Max DistancefHeadshotPenaltySpreadPenaltyMaxDistance | 15
+
+Scripted
+
+Scripted Distraction Penalty Shotgun ModifierfScriptedDistractionPenaltyShotgunModifier | 0.3
+
+Scripted Distraction Penalty Max Accuracy ModifierfScriptedDistractionPenaltyMaxAccuracyModifier | 0.05
+
+Other
+
+Use Linear Accuracy ModelbUseLinearAccuracyModel | no
+
+Following a leader (16 formation profiles)
+
+How a ped or animal keeps up with the one it follows. The 16 profiles come down to 5 different sets of values; only the fields that differ are shown. Labels are ours, from the field names.
+
+Set 1: STANDARD_PED
+
+Set 2: STANDARD_QUADRUPED
+
+Set 3: Dog
+
+Set 4: HORSE
+
+Set 5: USE_SMALL_SLOPE, Simple, SMALL_ANIMAL, LARGE_PREDATOR, SIMPLE_NO_AVOIDANCE, WATER_ONLY, Amphibian, FLIGHT_CAPABLE, duck, PELICAN, Seagull, GOOSE
+
+Setting | Set 1 | Set 2 | Set 3 | Set 4 | Set 5
+
+Runs when this far behindDefaultMoveFollowLeaderRunDistance | 6 | 6 | 6 | 10 | 6
+
+Sprints when this far behindDefaultMoveFollowLeaderSprintDistance | 9 | 15 | 15 | 20 | 9
+
+Slowest move speed while followingDesiredMbrLowerBoundInMoveFollowLeader | 1 | 0.75 | 0.75 | 1 | 1
+
+Walk range when catching upFollowLeaderSeekEntityWalkSpeedRange | 10 | 8 | 8 | 8 | 10
+
+Run range when catching upFollowLeaderSeekEntityRunSpeedRange | 20 | 15 | 15 | 15 | 20
+
+Looks ahead (time)FollowLeaderLookaheadTime | 3 | 0 | 0 | 3 | 1
+
+Looks ahead at most (distance)FollowLeaderMaximumLookaheadDistance | 20 | 0 | 0 | 20 | 0
+
+May sprint to catch upCanSprintInFollowLeaderSeekEntity | no | no | no | yes | no
+
+Adapts its speedUseAdaptiveMbrInMoveFollowLeader | no | yes | yes | no | no
+
+Never stops on the leader's pathAlwaysKeepMovingWhilstFollowingLeaderPath | no | yes | yes | no | no
+
+Simple speed calculationUseSimpleFollowMBRCalculation | no | yes | yes | no | no
+
+Won't follow indoorsPreventFollowingIntoInteriors | no | no | yes | no | no
+
+The same in every profile: StillLeaderSpacingEpsilon 0, MoveFollowLeaderHeadingTolerance 0, FollowLeaderMinimumLookaheadDistance 0, NonGroupMinDistToAdjustSpeed 3, NonGroupMaxDistToAdjustSpeed 16, IgnoreMovingTowardsLeaderTargetRadiusExpansion no.
+
+Where they lean and sit (13 spot types)
+
+The game finds spots in the world where an idle ped can lean or sit: a wall, a railing, a counter, a ledge. Each type needs a surface of a certain height, width and depth, and has a weight; we read the weight as how often it is picked when several fit. The labels are ours, from the type names; sizes are presumably metres.
+
+Stand DPS_Standweight 0 · surface height 0.9 or more · width 0.6 or more · depth 0 or more · turned 0°flags SnapToGround
+
+Lean back against a wall DPS_Lean_Wallweight 1 · surface height 1.35 or more · width 0.6 or more · depth 0 or more · turned 0°flags SnapToGround RequiresSmoothVerticalSurface; not on IS_GLASS; boxes: wall AliasBox_Wall
+
+Lean on a wall, side on (wall on the left) DPS_Lean_Wall_OnLeftweight 0.25 · surface height 1.35–1.6 · width 0.3 or more · depth 0 or more · turned 90°flags SnapToGround RequiresSmoothVerticalSurface; not on IS_GLASS; boxes: wall AliasBox_WallMiddle
+
+Lean on a wall, side on (wall on the right) DPS_Lean_Wall_OnRightweight 0.25 · surface height 1.35–1.6 · width 0.3 or more · depth 0 or more · turned -90°flags SnapToGround RequiresSmoothVerticalSurface; not on IS_GLASS; boxes: wall AliasBox_WallMiddle
+
+Lean on a railing, facing it DPS_Lean_Railingweight 1 · surface height 0.9–1.15 · width 0.5 or more · depth 0.01–0.15 · turned 180°flags SnapToGround RequiresSmoothHorizontalSurface; boxes: wall AliasBox_Under, ground AliasBox_Ground, topsurface AliasBox_Top, railing AliasBox_Top
+
+Lean on a railing, facing it DPS_Lean_Railingweight 0.25 · surface height 0.9–1.15 · width 0.5 or more · depth 0.01–0.225 · turned 180°flags SnapToGround RequiresSmoothHorizontalSurface; boxes: wall AliasBox_Under, ground AliasBox_Ground, topsurface AliasBox_Top, railing AliasBox_Top; animations turned off: DPS_Lean_Railing_Front_Male_B, DPS_Lean_Railing_Front_Female_B
+
+Lean back against a railing DPS_Lean_Railing_OnBackweight 0.5 · surface height 1–1.1 · width 0.5 or more · depth 0.01–0.075 · no heading offsetflags SnapToGround RequiresSmoothHorizontalSurface; boxes: wall AliasBox_Under, ground AliasBox_Ground, topsurface AliasBox_Top, railing AliasBox_Top; animations turned off: DPS_Lean_Railing_OnBack_Female_B
+
+Lean on a railing, side on (left) DPS_Lean_Railing_OnLeftweight 0.25 · surface height 1–1.1 · width 0.5 or more · depth 0.01–0.075 · turned 90°flags SnapToGround RequiresSmoothHorizontalSurface; boxes: wall AliasBox_Under, ground AliasBox_Ground, topsurface AliasBox_Top, railing AliasBox_Top
+
+Lean on a railing, side on (right) DPS_Lean_Railing_OnRightweight 0.25 · surface height 1–1.1 · width 0.5 or more · depth 0.01–0.075 · turned -90°flags SnapToGround RequiresSmoothHorizontalSurface; boxes: wall AliasBox_Under, ground AliasBox_Ground, topsurface AliasBox_Top, railing AliasBox_Top
+
+Lean on a counter, facing it DPS_Lean_Counter_Frontweight 2 · surface height 0.9–1 · width 0.5 or more · depth 0.2 or more · turned 180°flags SnapToGround RequiresSmoothHorizontalSurface; boxes: wall AliasBox_Top, ground AliasBox_Ground, topsurface AliasBox_Top; animations turned off: DPS_Lean_Counter_Front_Female_B
+
+Lean back against a counter DPS_Lean_Counter_OnBackweight 2 · surface height 0.9–1 · width 0.5 or more · depth 0.2 or more · no heading offsetflags SnapToGround RequiresSmoothHorizontalSurface; boxes: wall AliasBox_Top, ground AliasBox_Ground, topsurface AliasBox_Top
+
+Sit on a ledge DPS_Sit_Ledge_Aboveweight 1.5 · surface height 0.85–0.9 · width 0.6 or more · depth 0.35 or more · turned 0°flags RequiresSmoothHorizontalSurface DisabledInInteriors; not on IS_GLASS; boxes: wall AliasBox_SeatUnder, ground AliasBox_Ground, topsurface AliasBox_Seat
+
+Sit on an edge with a drop below DPS_Sit_Ledge_Belowweight 10 · surface height 0.5 or more · width 0.6 or more · depth 0.35 or more · turned 0°flags RequiresBelowSurface RequiresSmoothHorizontalSurface DisabledInInteriors; not on IS_GLASS; boxes: wall AliasBox_SeatUnder, ground AliasBox_Ground, topsurface AliasBox_Seat
+
+To rest, a ped sits on the ground (DPS_Sit_Ground) on IS_SAND IS_VEGETATION IS_GRASS, otherwise it uses DPS_Stand, DPS_Stand_ItemUse. Auto-rest triggers after TimeToTriggerAutoRest 120 (presumably seconds), and spots are kept at least 0.6 apart (OverlappingScenarioPointMinDistance).
+
+"Or more" stands for the file's 1000, which we read as no limit. DPS_Lean_Railing is listed twice, the second time with a lower weight, two animations turned off and a slightly deeper railing allowed (as stored).
+
+Source for this section: CPedMotivationInfoManager, CFleeDecisionMakerData, sPedDistractionModifiers, CPedFormationInfoManager and CDynamicScenarioManager, plain XML from the same game files.
+
+Source
+
+Schedule names, packs and tuning values come from the ped schedule index (CPedScheduleInfoManager) in the game files of GTA VI (version 1.0.2.1, Xbox Series). The district and group display names, the readable labels, the kind labels, the reading of the folder path and the interior tile links are ours.
+
+Spotted a mistake? Tell us on Discord.
+

@@ -1,0 +1,752 @@
+PAGE: Time of day & weather
+Source: https://six.mics.dev/weather
+========================================================================
+GTA VI · From the game's weather and timecycle files
+
+Time of day & weather
+
+How Leonida's weather changes through the year and through the day: the 4 seasons, the 165 named day plans the game picks from (each a 24-hour schedule of weather), 27 timecycles with the light colours at each hour, and 4,559 named timecycle modifiers.
+
+Seasons
+
+Each season has 2 periods, and each period is a list of day plans. The bars show how much of the time each kind of weather fills in that season's day plans (our sum of the hours).
+
+HurricaneThunderstormHeavy rainRain & showersFog & mistOvercastCloudyClear & sunny(our colours)
+
+Winter
+
+Share of the hours in its day plans: Clear & sunny 58%, Cloudy 17%, Overcast 12%, Rain & showers 7%.
+
+Periods: day 349 (55 day plans) · day 38 (54 day plans)
+
+Spring
+
+Share of the hours in its day plans: Clear & sunny 65%, Cloudy 23%, Overcast 6%, Rain & showers 5%.
+
+Periods: day 64 (52 day plans) · day 90 (52 day plans)
+
+Summer
+
+Share of the hours in its day plans: Clear & sunny 44%, Cloudy 23%, Overcast 14%, Rain & showers 9%.
+
+Periods: day 119 (54 day plans) · day 180 (57 day plans)
+
+Autumn
+
+Share of the hours in its day plans: Clear & sunny 39%, Cloudy 26%, Overcast 17%, Rain & showers 9%.
+
+Periods: day 250 (54 day plans) · day 301 (52 day plans)
+
+Sunrise and sunset
+
+The game stores a latitude/longitude range in South Florida (latitude 24.0–27.6, longitude −81.8 to −79.6) and daylight-saving days 79–298. The times below are our calculation with a standard solar formula at the centre of that range, not values stored in the game.
+
+Day of year | Sunrise | Sunset | Sun at noon
+
+Day 15 | 07:12 | 17:54 | 43°
+
+Day 105 | 07:02 | 19:46 | 74°
+
+Day 172 | 06:32 | 20:18 | 88°
+
+Day 196 | 06:42 | 20:18 | 86°
+
+Day 288 | 07:22 | 18:56 | 56°
+
+Day 355 | 07:06 | 17:38 | 41°
+
+Reading the period start numbers as days of the year is our guess.
+
+Day plans (165)
+
+The game's own named day plans. Each one is a schedule of weather types whose lengths add up to a day; hover a bar for the hours. The start hours are counted from midnight (our reading).
+
+Day plan | 00:00 → 24:000003060912151821
+
+AUTUMN bad hurricanenot in a season list | 00:00 Overcast, 05:00 Mixed Heavy, 16:00 Hurricane
+
+AUTUMN clear day AAutumn | 00:00 Clear, 02:00 Shower Clear, 03:00 Clear, 04:00 HighPressure, 08:00 Scattered Clouds, 11:00 Shower, 12:00 Scattered Clouds, 13:00 Clear, 15:00 Shower Clear, 16:00 Clear, 17:00 Sunny, 21:00 Scattered Clouds
+
+AUTUMN clear day BAutumn | 00:00 Scattered Clouds Cool, 04:00 Shower, 05:00 Scattered Clouds, 06:00 Haze, 10:00 Sunny, 13:00 Shower Clear, 14:00 Sunny, 15:00 HighPressure, 18:00 Clear, 21:00 Shower Clear, 23:00 Clear
+
+AUTUMN clear day CAutumn | 00:00 Scattered Clouds Cool, 04:00 Clear, 06:00 PatchyMist, 08:00 Clear, 09:00 Scattered Clouds, 13:00 Shower, 14:00 Scattered Clouds, 15:00 Clear, 20:00 Overcast Bright
+
+AUTUMN haze dayAutumn | 00:00 Clear, 03:00 Overcast Bright, 06:00 Shower Thin, 07:00 Overcast Bright, 08:00 Haze, 13:00 Scattered Clouds, 16:00 Clouds, 19:00 Shower, 20:00 Clouds, 21:00 Sunny
+
+AUTUMN heavy rain day AAutumn | 00:00 Clear, 05:00 Shower Clear, 06:00 Clear, 07:00 Scattered Clouds, 11:00 Mixed, 14:00 Shower Mixed, 15:00 Mixed, 16:00 Mixed Heavy, 19:00 HeavyRain, 21:00 Clear Cool
+
+AUTUMN heavy rain day BAutumn | 00:00 Clouds, 03:00 Mixed Heavy, 07:00 HeavyRain, 09:00 Mixed Heavy, 10:00 Mixed, 14:00 Shower Mixed, 16:00 Mixed, 17:00 Scattered Clouds Cool
+
+AUTUMN heavy rain day CAutumn | 00:00 Overcast Bright, 04:00 Shower Thin, 05:00 Overcast Bright, 06:00 Clouds, 10:00 Scattered Clouds, 13:00 HeavyRain, 16:00 Shower MixedH, 18:00 Mixed Heavy, 19:00 Clear Cool
+
+AUTUMN heavy shower day AAutumn | 00:00 Clear Cool, 07:00 Sunny, 09:00 Scattered Clouds, 12:00 HeavyShowerA, 12:00 Scattered Clouds, 13:00 Scattered Clouds, 14:00 HeavyShowerA, 14:00 Scattered Clouds, 14:00 Scattered Clouds, 15:00 HeavyShowerA, 15:00 Scattered Clouds, 16:00 Scattered Clouds, 17:00 Sunny, 20:00 Clear
+
+AUTUMN heavy shower day BAutumn | 00:00 Clear Cool, 07:00 Sunny, 09:00 Mixed, 12:00 HeavyShowerB, 12:00 Mixed, 13:00 Mixed, 14:00 HeavyShowerB, 14:00 Mixed, 14:00 Mixed, 15:00 HeavyShowerB, 15:00 Mixed, 16:00 Mixed, 17:00 Sunny, 20:00 Clear
+
+AUTUMN light rain day Anot in a season list | 00:00 Scattered Clouds Cool, 04:00 Shower, 05:00 Scattered Clouds, 06:00 Mixed, 09:00 Drizzle, 11:00 Overcast, 12:00 Mixed, 15:00 Shower Mixed, 16:00 Mixed, 17:00 Scattered Clouds Cool, 21:00 Clear
+
+AUTUMN light rain day BAutumn | 00:00 Clouds, 06:00 Overcast, 09:00 Drizzle, 11:00 Overcast, 12:00 Sunny, 16:00 Shower Clear, 18:00 Sunny, 19:00 Clear, 20:00 HighPressure
+
+AUTUMN light rain day CAutumn | 00:00 Clear Cool, 04:00 Scattered Clouds, 07:00 Shower, 08:00 Scattered Clouds, 09:00 Mixed, 12:00 Overcast, 15:00 Drizzle, 17:00 Overcast, 18:00 Scattered Clouds, 22:00 Shower, 23:00 Scattered Clouds Cool
+
+AUTUMN mist eveningnot in a season list | 00:00 Scattered Clouds, 07:00 Sunny, 13:00 Clear, 16:00 Misty, 18:00 Clear Cool
+
+AUTUMN mist morningAutumn | 00:00 Clear, 06:00 Misty, 07:00 Clear, 08:00 Scattered Clouds, 13:00 Sunny, 17:00 PatchyMist, 18:00 Clear, 19:00 HighPressure
+
+AUTUMN mist nightnot in a season list | 00:00 Sunny, 09:00 Overcast Bright, 14:00 Sunny, 20:00 Misty
+
+AUTUMN overcast day AAutumn | 00:00 Clear, 03:00 Clouds, 06:00 Mixed, 09:00 Shower Mixed, 10:00 Mixed, 11:00 Scattered Clouds, 14:00 Shower, 15:00 Scattered Clouds, 16:00 Overcast Bright, 19:00 Shower Thin, 20:00 Overcast Bright, 21:00 Clear Cool
+
+AUTUMN overcast day BAutumn | 00:00 Clear, 06:00 Mixed, 09:00 Shower Mixed, 10:00 Mixed, 11:00 Scattered Clouds, 14:00 Overcast Bright, 17:00 Shower Thin, 18:00 Overcast Bright, 19:00 Clouds
+
+AUTUMN overcast day CAutumn | 00:00 Scattered Clouds Cool, 07:00 Overcast Bright, 10:00 Overcast, 12:00 Shower Thick, 13:00 Overcast, 14:00 Mixed, 18:00 Clear, 22:00 Shower Clear, 23:00 Clear
+
+AUTUMN partly cloudy convection daynot in a season list |
+
+AUTUMN partly cloudy day AAutumn | 00:00 Clouds, 03:00 Sunny, 06:00 Scattered Clouds, 09:00 Shower, 10:00 Scattered Clouds, 11:00 Clear, 15:00 Shower Clear, 16:00 Clear, 17:00 Clear Cool, 20:00 Mixed
+
+AUTUMN partly cloudy day BAutumn | 00:00 Clear Cool, 03:00 Shower Clear, 04:00 Clear, 05:00 Scattered Clouds, 12:00 Clouds, 15:00 Shower, 17:00 Clouds, 18:00 Clear, 20:00 Shower Clear, 21:00 Clear, 21:00 Clear Cool
+
+AUTUMN partly cloudy day CAutumn | 00:00 Overcast, 04:00 Shower Thick, 05:00 Overcast, 06:00 Clouds, 09:00 Shower, 10:00 Clouds, 11:00 Mixed, 15:00 Shower Mixed, 16:00 Mixed, 17:00 Scattered Clouds, 20:00 Sunny
+
+AUTUMN patchy mist eveningAutumn | 00:00 Scattered Clouds, 08:00 Clear, 14:00 Sunny, 18:00 PatchyMist, 20:00 Sunny, 22:00 Clear
+
+AUTUMN patchy mist morningnot in a season list | 00:00 Clear, 07:00 PatchyMist, 08:00 Sunny, 09:00 Sunny, 15:00 Clear
+
+AUTUMN rain day AAutumn | 00:00 Overcast Bright, 04:00 Mixed, 07:00 Mixed Heavy, 09:00 Rain, 11:00 Clouds, 15:00 Scattered Clouds, 18:00 Shower, 19:00 Scattered Clouds, 20:00 Clear Cool
+
+AUTUMN rain day BAutumn | 00:00 Clouds, 04:00 Scattered Clouds, 07:00 Shower, 08:00 Scattered Clouds, 09:00 Mixed Heavy, 12:00 Rain, 13:00 Shower MixedH, 14:00 Mixed Heavy, 15:00 Mixed, 19:00 Clear Cool
+
+AUTUMN rain day Cnot in a season list | 00:00 Clear Cool, 04:00 Shower Clear, 05:00 Clear Cool, 06:00 Clouds, 09:00 Scattered Clouds, 10:00 Clouds, 11:00 Mixed, 14:00 Mixed Heavy, 17:00 Rain, 18:00 Shower MixedH, 19:00 Mixed Heavy, 20:00 Sunny
+
+AUTUMN seafog daynot in a season list | 00:00 Scattered Clouds, 09:00 Seafog, 12:00 Sunny, 15:00 Clear
+
+AUTUMN seafog morningnot in a season list | 00:00 Seafog, 06:00 Sunny, 09:00 Scattered Clouds, 15:00 Clear
+
+AUTUMN seafog nightnot in a season list | 00:00 Clear, 09:00 Sunny, 12:00 Scattered Clouds, 21:00 Seafog
+
+AUTUMN shower day AAutumn | 00:00 Clear Cool, 09:00 Scattered Clouds, 13:00 Shower, 14:00 Scattered Clouds, 15:00 Scattered Clouds, 18:00 Shower, 19:00 Scattered Clouds, 20:00 Mixed
+
+AUTUMN shower day BAutumn | 00:00 Sunny, 05:00 Shower Clear, 06:00 Sunny, 07:00 Scattered Clouds, 10:00 Shower, 11:00 Scattered Clouds, 12:00 Shower, 13:00 Scattered Clouds, 17:00 Shower, 18:00 Scattered Clouds, 19:00 Clear
+
+AUTUMN shower day CAutumn | 00:00 Clouds, 06:00 Scattered Clouds, 09:00 Shower, 10:00 Scattered Clouds, 11:00 Shower, 12:00 Scattered Clouds, 13:00 Sunny, 16:00 Shower Clear, 17:00 Sunny, 18:00 Shower Clear, 19:00 Sunny, 20:00 HighPressure
+
+AUTUMN thunder dayAutumn | 00:00 Overcast, 04:00 Shower Thin, 05:00 Overcast, 06:00 Shower Thin, 07:00 Overcast, 08:00 Clear, 12:00 Mixed, 16:00 Shower Mixed, 17:00 Mixed, 18:00 Thunder, 19:00 Thunder, 20:00 Mixed, 21:00 Scattered Clouds
+
+AUTUMN thunder Lightning daynot in a season list | 00:00 Scattered Clouds, 08:00 Mixed, 13:00 Thunder, 14:00 Thunder Lightning, 17:00 Thunder, 18:00 Mixed, 21:00 Clear
+
+AUTUMN thunder Lightning eveningAutumn | 00:00 Sunny, 06:00 Clear, 11:00 Shower Clear, 12:00 Clear, 13:00 Scattered Clouds, 16:00 Mixed, 18:00 Thunder, 19:00 Thunder Lightning, 20:00 Thunder, 21:00 Mixed
+
+AUTUMN thunder overcastAutumn | 00:00 Overcast Bright, 05:00 Clear, 08:00 Sunny, 11:00 Shower Clear, 12:00 Sunny, 13:00 Scattered Clouds, 17:00 Overcast, 20:00 Thunder Thick, 21:00 Overcast, 22:00 Overcast Bright
+
+AUTUMN thunder storm dayAutumn | 00:00 Clear, 05:00 Scattered Clouds, 09:00 Shower, 10:00 Scattered Clouds, 11:00 Mixed, 14:00 Mixed Heavy, 17:00 Shower MixedH, 18:00 Thunder Storm, 20:00 Mixed Heavy, 21:00 Mixed
+
+AUTUMN tropical stormAutumn | 00:00 Clear, 04:00 Sunny, 07:00 Scattered Clouds, 11:00 Mixed, 15:00 Mixed Heavy, 17:00 Shower MixedH, 18:00 Tropical Storm, 21:00 Mixed Heavy
+
+AUTUMN tropical storm morningAutumn | 00:00 Mixed, 03:00 Mixed Heavy, 06:00 Tropical Storm, 08:00 Mixed Heavy, 10:00 Shower MixedH, 11:00 Mixed Heavy, 12:00 Scattered Clouds, 16:00 Sunny, 19:00 Clear
+
+AUTUMN very clear day AAutumn | 00:00 Scattered Clouds Cool, 04:00 Shower, 05:00 Scattered Clouds, 06:00 HighPressure, 12:00 Clear, 15:00 Shower Clear, 16:00 Clear, 17:00 Sunny, 20:00 Shower Clear, 21:00 Sunny, 22:00 Scattered Clouds Cool
+
+AUTUMN very clear day BAutumn | 00:00 Overcast, 02:00 Shower Thick, 03:00 Overcast, 04:00 Overcast Bright, 07:00 Clear, 11:00 HighPressure, 16:00 Clear, 19:00 Shower Clear, 20:00 Clear, 21:00 Scattered Clouds
+
+AUTUMN very clear day CAutumn | 00:00 Scattered Clouds Cool, 05:00 Shower, 06:00 Scattered Clouds, 07:00 HighPressure, 13:00 Clear, 16:00 PatchyMist, 17:00 Clear, 18:00 Clear Cool, 21:00 Mixed
+
+convectional rain dayWinter | 00:00 Clear, 07:00 Convection, 15:00 Rain, 20:00 Drizzle
+
+heavy rain day AWinter | 00:00 Clear, 08:00 Scattered Clouds, 13:00 Rain, 17:00 Overcast
+
+heavy rain day Bnot in a season list | 00:00 Clear, 09:00 Scattered Clouds, 15:00 Rain, 18:00 Clear
+
+heavy rain morningWinter | 00:00 Rain, 12:00 Mixed, 19:00 Scattered Clouds
+
+heavy rain nightWinter | 00:00 Scattered Clouds, 05:00 Mixed, 12:00 Rain
+
+heavy shower day AWinter | 00:00 Clear cool, 07:00 Sunny, 09:00 Scattered Clouds, 12:00 HeavyShowerA, 12:00 Scattered Clouds, 13:00 Scattered Clouds, 14:00 HeavyShowerA, 14:00 Scattered Clouds, 14:00 Scattered Clouds, 15:00 HeavyShowerA, 15:00 Scattered Clouds, 16:00 Scattered Clouds, 17:00 Sunny, 20:00 Clear
+
+heavy shower day BWinter | 00:00 Clear cool, 07:00 Sunny, 09:00 Mixed, 12:00 HeavyShowerB, 12:00 Mixed, 13:00 Mixed, 14:00 HeavyShowerB, 14:00 Mixed, 14:00 Mixed, 15:00 HeavyShowerB, 15:00 Mixed, 16:00 Mixed, 17:00 Sunny, 20:00 Clear
+
+hurricane eveningWinter | 00:00 Overcast, 05:00 Mixed Heavy, 16:00 Hurricane
+
+light rain day AWinter | 00:00 Overcast, 07:00 Drizzle, 16:00 Sunny, 21:00 Scattered Clouds
+
+light rain day Bnot in a season list | 00:00 Sunny, 05:00 Scattered Clouds, 09:00 Shower, 14:00 Sunny
+
+light rain day CWinter | 00:00 Clear, 05:00 Overcast Bright, 10:00 Drizzle, 12:00 Sunny, 21:00 Scattered Clouds
+
+light rain morningnot in a season list | 00:00 Drizzle, 08:00 Overcast, 13:00 Clear
+
+light rain nightWinter | 00:00 Clear, 05:00 Overcast, 13:00 Drizzle
+
+partly cloudy convection dayWinter | 00:00 Clear, 13:00 Convection, 21:00 Sunny
+
+partly cloudy day AWinter | 00:00 Clear, 08:00 Sunny, 11:00 Scattered Clouds, 20:00 Clear
+
+partly cloudy day BWinter | 00:00 Clear, 03:00 Scattered Clouds, 13:00 Overcast, 18:00 Clear
+
+partly cloudy day CWinter | 00:00 Scattered Clouds, 13:00 Clear, 18:00 Overcast
+
+patchy mist eveningWinter | 00:00 Mixed, 08:00 Sunny, 17:00 PatchyMist, 19:00 Clear
+
+patchy mist morningWinter | 00:00 Clear, 06:00 PatchyMist, 10:00 Sunny, 14:00 Clear
+
+SPRING bad heavy rain day ASpring | 00:00 Clear, 04:00 Sunny, 05:00 Shower Clear, 06:00 Sunny, 09:00 Scattered Clouds, 12:00 Mixed, 15:00 Rain, 17:00 Mixed, 18:00 Rain, 19:00 Mixed, 20:00 Scattered Clouds
+
+SPRING clear day ASpring | 00:00 Sunny, 05:00 Clear, 13:00 Sunny, 15:00 Shower Clear, 16:00 Sunny, 17:00 Clear
+
+SPRING clear day BSpring | 00:00 Scattered Clouds, 05:00 Sunny, 08:00 Shower Clear, 09:00 Sunny, 10:00 Sunny, 17:00 HighPressure CoolN, 21:00 Clear
+
+SPRING clear day CSpring | 00:00 Scattered Clouds, 03:00 Shower, 05:00 Scattered Clouds, 06:00 Clear, 15:00 Sunny, 20:00 Scattered Clouds
+
+SPRING clear day with shower ASpring | 00:00 Sunny, 05:00 Shower Clear, 06:00 Sunny, 07:00 Clear, 11:00 Scattered Clouds, 15:00 Shower, 16:00 Scattered Clouds, 17:00 Sunny, 20:00 Shower Clear, 21:00 Sunny, 22:00 Clear
+
+SPRING foggy eveningnot in a season list | 00:00 Clear, 08:00 Sunny, 15:00 Scattered Clouds, 18:00 Fog, 19:00 Scattered Clouds, 20:00 Clear
+
+SPRING foggy morningSpring | 00:00 Clear, 07:00 Fog, 08:00 Scattered Clouds, 09:00 Scattered Clouds, 12:00 Clear, 17:00 Sunny
+
+SPRING light rain day ASpring | 00:00 Clear, 04:00 Sunny, 07:00 Shower Clear, 08:00 Sunny, 09:00 Clouds, 12:00 Mixed, 15:00 Rain, 16:00 Mixed, 17:00 Clouds, 20:00 Scattered Clouds
+
+SPRING light rain day BSpring | 00:00 Scattered Clouds, 04:00 Shower, 05:00 Scattered Clouds, 06:00 Clouds, 09:00 Sunny, 13:00 Shower Clear, 14:00 Sunny, 15:00 Overcast Bright, 18:00 Drizzle, 20:00 Overcast Bright, 21:00 Scattered Clouds
+
+SPRING light rain day CSpring | 00:00 Clear, 05:00 Scattered Clouds, 08:00 Overcast Bright, 11:00 Drizzle, 12:00 Overcast Bright, 14:00 Drizzle, 15:00 Overcast Bright, 16:00 Sunny, 21:00 Clear
+
+SPRING mist eveningSpring | 00:00 Scattered Clouds, 07:00 Sunny, 13:00 Clear, 16:00 Misty, 18:00 Clear
+
+SPRING mist morningSpring | 00:00 Clear, 06:00 Misty, 07:00 Clear, 08:00 Scattered Clouds, 13:00 Sunny, 17:00 PatchyMist, 18:00 Clear, 19:00 HighPressure CoolN
+
+SPRING overcast day ASpring | 00:00 Sunny, 04:00 Overcast Bright, 07:00 Scattered Clouds, 09:00 Clouds, 13:00 Overcast Bright, 15:00 Shower Thin, 17:00 Overcast Bright, 18:00 Scattered Clouds, 21:00 Sunny
+
+SPRING overcast day BSpring | 00:00 Clouds, 05:00 Scattered Clouds, 08:00 Overcast Bright, 11:00 Shower Thin, 12:00 Overcast Bright, 13:00 Clouds, 17:00 Sunny, 20:00 Clear
+
+SPRING overcast day CSpring | 00:00 Clear, 06:00 Sunny, 12:00 Clouds, 14:00 Overcast Bright, 17:00 Scattered Clouds, 20:00 Sunny
+
+SPRING partly cloudy convection daynot in a season list |
+
+SPRING partly cloudy day ASpring | 00:00 Mixed, 04:00 Overcast Bright, 08:00 Clouds, 11:00 Scattered Clouds, 14:00 Sunny, 17:00 Shower Clear, 18:00 Sunny, 19:00 Clear
+
+SPRING partly cloudy day BSpring | 00:00 Scattered Clouds, 04:00 Sunny, 10:00 Clouds, 12:00 Overcast Bright, 15:00 Scattered Clouds, 18:00 Shower, 19:00 Scattered Clouds, 20:00 Clear
+
+SPRING partly cloudy day CSpring | 00:00 Sunny, 05:00 Shower Clear, 06:00 Sunny, 07:00 Clear, 12:00 Overcast Bright, 14:00 Clouds, 17:00 Scattered Clouds
+
+SPRING patchy mist eveningSpring | 00:00 Scattered Clouds, 08:00 Clear, 14:00 Sunny, 18:00 PatchyMist, 20:00 Sunny, 22:00 Clear
+
+SPRING patchy mist morningSpring | 00:00 Clear, 07:00 PatchyMist, 08:00 Sunny, 09:00 Sunny, 13:00 Shower Clear, 14:00 Sunny, 15:00 Scattered Clouds, 19:00 Clear
+
+SPRING seafog daynot in a season list | 00:00 Scattered Clouds, 09:00 Seafog, 12:00 Sunny, 15:00 Clear
+
+SPRING seafog morningSpring | 00:00 Sunny, 06:00 Seafog, 07:00 Sunny, 09:00 Sunny, 11:00 Scattered Clouds, 15:00 Shower, 16:00 Scattered Clouds, 17:00 Clear
+
+SPRING seafog nightnot in a season list | 00:00 Clear, 09:00 Sunny, 12:00 Scattered Clouds, 21:00 Seafog
+
+SPRING shower daySpring | 00:00 Sunny, 05:00 Shower Clear, 06:00 Sunny, 07:00 Scattered Clouds, 10:00 Shower, 11:00 Clouds, 12:00 Sunny, 15:00 Shower Clear, 17:00 Sunny, 18:00 HighPressure CoolN
+
+SPRING very clear day ASpring | 00:00 HighPressure CoolN, 04:00 Sunny, 06:00 PatchyMist, 08:00 Sunny, 09:00 HighPressure, 16:00 Clear, 20:00 Sunny
+
+SPRING very clear day BSpring | 00:00 Scattered Clouds, 04:00 HighPressure, 09:00 Sunny, 12:00 Shower Clear, 13:00 Sunny, 14:00 Clear, 22:00 Scattered Clouds
+
+SPRING very clear day CSpring | 00:00 Scattered Clouds, 04:00 Sunny, 07:00 Shower Clear, 08:00 Sunny, 09:00 Clear, 15:00 HighPressure, 20:00 Scattered Clouds
+
+SPRING very clear day with shower ASpring | 00:00 HighPressure, 03:00 Sunny, 06:00 Shower Clear, 07:00 Sunny, 08:00 Clear, 12:00 Sunny, 15:00 Shower Clear, 16:00 Sunny, 17:00 Clear, 19:00 Sunny, 21:00 Shower Clear, 22:00 Sunny
+
+SPRING very foggy morningnot in a season list | 00:00 Clear, 07:00 VeryFoggy, 07:00 Scattered Clouds, 08:00 Scattered Clouds, 13:00 Sunny
+
+SUMMER clear day ASummer | 00:00 Clear, 05:00 Scattered Clouds, 09:00 Shower, 10:00 Scattered Clouds, 11:00 Sunny, 14:00 Shower Clear, 15:00 Sunny, 16:00 Clear, 20:00 Scattered Clouds
+
+SUMMER clear day BSummer | 00:00 Overcast Bright Cool, 03:00 Shower Thin, 04:00 Overcast Bright, 05:00 Scattered Clouds, 10:00 Shower, 11:00 Scattered Clouds, 12:00 HighPressure, 19:00 Sunny, 22:00 Shower Clear, 23:00 Sunny
+
+SUMMER clear day CSummer | 00:00 Scattered Cool Clouds, 04:00 Sunny, 07:00 Shower Clear, 08:00 Sunny, 09:00 Clear, 12:00 Sunny, 15:00 Shower Clear, 17:00 Sunny, 18:00 Clear, 21:00 Scattered Cool Clouds
+
+SUMMER haze daySummer | 00:00 Clear, 03:00 Haze Cool, 06:00 Overcast Bright, 10:00 Shower Clear, 11:00 Overcast Bright, 12:00 Shower Clear, 13:00 Overcast Bright, 14:00 Haze, 18:00 Clouds, 21:00 Sunny
+
+SUMMER heavy haze daySummer | 00:00 Overcast, 02:00 Thunder, 04:00 Overcast, 05:00 Haze Cool, 09:00 Sunny, 13:00 Overcast Bright, 17:00 VeryHaze, 20:00 Clouds
+
+SUMMER heavy rain day ASummer | 00:00 Clear Cool, 05:00 Scattered Clouds, 10:00 Shower, 11:00 Scattered Clouds, 12:00 Mixed Heavy, 15:00 HeavyRain, 17:00 Mixed Heavy, 18:00 Shower MixedH, 19:00 Mixed Heavy, 20:00 Clear Cool
+
+SUMMER heavy rain day BSummer | 00:00 Scattered Cool Clouds, 03:00 Mixed Heavy, 07:00 HeavyRain, 09:00 Mixed Heavy, 11:00 Scattered Clouds, 15:00 Sunny, 18:00 HighPressure
+
+SUMMER heavy rain day CSummer | 00:00 Clear Cool, 03:00 Sunny, 06:00 Shower Clear, 07:00 Sunny, 08:00 Scattered Clouds, 11:00 Mixed Heavy, 13:00 HeavyRain, 15:00 Mixed Heavy, 17:00 Mixed, 19:00 Shower Mixed, 20:00 Mixed, 21:00 Clear Cool
+
+SUMMER heavy shower day ASummer | 00:00 Clear Cool, 07:00 Sunny, 09:00 Scattered Clouds, 12:00 HeavyShowerA, 12:00 Scattered Clouds, 13:00 Scattered Clouds, 14:00 HeavyShowerA, 14:00 Scattered Clouds, 14:00 Scattered Clouds, 15:00 HeavyShowerA, 15:00 Scattered Clouds, 16:00 Scattered Clouds, 17:00 Sunny, 20:00 Clear
+
+SUMMER heavy shower day BSummer | 00:00 Clear Cool, 07:00 Sunny, 09:00 Mixed, 12:00 HeavyShowerB, 12:00 Mixed, 13:00 Mixed, 14:00 HeavyShowerB, 14:00 Mixed, 14:00 Mixed, 15:00 HeavyShowerB, 15:00 Mixed, 16:00 Mixed, 17:00 Sunny, 20:00 Clear
+
+SUMMER light haze daySummer | 00:00 Mixed Cool, 06:00 Shower Mixed, 07:00 Mixed, 08:00 Shower Mixed, 09:00 Mixed, 10:00 Clear, 14:00 Overcast Bright, 16:00 Haze, 18:00 Clouds, 22:00 Shower, 23:00 Clouds
+
+SUMMER light rain day Anot in a season list | 00:00 Scattered Cool Clouds, 05:00 Shower, 06:00 Scattered Clouds, 07:00 Sunny, 11:00 Shower Clear, 12:00 Sunny, 13:00 Overcast, 15:00 Drizzle, 17:00 Overcast, 18:00 Drizzle, 20:00 Scattered Cool Clouds
+
+SUMMER light rain day BSummer | 00:00 Clear, 06:00 Clouds, 09:00 Shower, 10:00 Clouds, 11:00 Overcast, 14:00 Drizzle, 16:00 Overcast, 18:00 Scattered Cool Clouds
+
+SUMMER light rain day CSummer | 00:00 Clear Cool, 05:00 Sunny, 10:00 Scattered Clouds, 14:00 Shower, 15:00 Scattered Clouds, 16:00 Overcast, 19:00 Drizzle, 21:00 Overcast, 22:00 Scattered Cool Clouds
+
+SUMMER overcast day ASummer | 00:00 Haze Cool, 05:00 Overcast Bright, 08:00 Haze, 11:00 Shower Thin, 12:00 Haze, 13:00 Scattered Clouds, 17:00 Shower, 18:00 Scattered Clouds, 19:00 Shower, 20:00 Scattered Clouds, 21:00 Overcast Bright Cool
+
+SUMMER overcast day BSummer | 00:00 Overcast Bright Cool, 04:00 Shower Thin, 05:00 Overcast Bright, 06:00 Shower Thin, 07:00 Overcast Bright, 08:00 Sunny, 11:00 Mixed, 14:00 Shower Mixed, 15:00 Mixed, 16:00 Haze, 20:00 Overcast Bright Cool
+
+SUMMER overcast day CSummer | 00:00 Scattered Cool Clouds, 04:00 Haze, 07:00 Clouds, 11:00 Shower, 12:00 Clouds, 13:00 Mixed, 15:00 Shower Mixed, 17:00 Mixed, 18:00 Overcast Bright Cool, 21:00 Sunny
+
+SUMMER partly cloudy convection daynot in a season list |
+
+SUMMER partly cloudy day ASummer | 00:00 Haze Cool, 06:00 Scattered Clouds, 09:00 Shower, 10:00 Scattered Clouds, 11:00 Mixed, 14:00 Shower Mixed, 15:00 Mixed, 16:00 Sunny, 19:00 Shower Clear, 20:00 Sunny, 21:00 Clear
+
+SUMMER partly cloudy day BSummer | 00:00 Mixed Cool, 04:00 Scattered Clouds, 09:00 Shower, 10:00 Scattered Clouds, 11:00 Sunny, 14:00 Shower Clear, 15:00 Sunny, 16:00 Scattered Clouds, 19:00 Shower, 20:00 Scattered Clouds, 21:00 Overcast Bright Cool
+
+SUMMER partly cloudy day CSummer | 00:00 Scattered Cool Clouds, 06:00 Clear, 12:00 Scattered Clouds, 15:00 Shower, 16:00 Scattered Clouds, 17:00 Sunny, 20:00 Clouds
+
+SUMMER rain day ASummer | 00:00 Overcast Bright, 04:00 Shower Thin, 05:00 Overcast Bright, 06:00 Mixed Heavy, 09:00 Shower MixedH, 10:00 Rain, 11:00 Mixed Heavy, 12:00 Clouds, 15:00 Shower, 16:00 Clouds, 17:00 Sunny, 20:00 Clear Cool
+
+SUMMER rain day BSummer | 00:00 Clouds, 06:00 Mixed, 10:00 Rain, 13:00 Mixed Heavy, 14:00 Rain, 15:00 Mixed Heavy, 16:00 Scattered Clouds, 20:00 Shower, 21:00 Scattered Clouds, 22:00 Clear Cool
+
+SUMMER rain day CSummer | 00:00 Clear Cool, 07:00 Clouds, 12:00 Shower Clear, 13:00 Clouds, 14:00 Mixed Heavy, 18:00 Rain, 19:00 Shower MixedH, 20:00 Mixed Heavy, 21:00 Sunny
+
+SUMMER shower day ASummer | 00:00 Clear Cool, 06:00 Scattered Clouds, 10:00 Shower, 11:00 Scattered Clouds, 12:00 Sunny, 15:00 Scattered Clouds, 18:00 Shower, 19:00 Scattered Clouds, 20:00 Mixed
+
+SUMMER shower day BSummer | 00:00 Sunny, 06:00 Scattered Clouds, 10:00 Shower, 11:00 Scattered Clouds, 12:00 Sunny, 15:00 Scattered Clouds, 17:00 Shower, 18:00 Scattered Clouds, 19:00 Clear
+
+SUMMER shower day CSummer | 00:00 Overcast Bright, 03:00 Shower Thin, 04:00 Overcast Bright, 05:00 Clouds, 09:00 Scattered Clouds, 12:00 Shower, 13:00 Scattered Clouds, 14:00 Shower, 15:00 Scattered Clouds, 16:00 Sunny, 20:00 Clear
+
+SUMMER thunder daySummer | 00:00 Overcast, 04:00 Shower Thick, 05:00 Overcast, 06:00 Shower Thick, 07:00 Overcast, 08:00 Clear, 12:00 Mixed, 16:00 Shower Mixed, 17:00 Mixed, 18:00 Thunder, 19:00 Thunder, 20:00 Mixed, 21:00 Scattered Cool Clouds
+
+SUMMER thunder Lightning stormSummer | 00:00 Clear Cool, 07:00 Sunny, 14:00 Mixed, 16:00 Thunder, 17:00 Thunder Lightning, 18:00 Thunder, 19:00 Scattered Clouds, 22:00 Clear Cool
+
+SUMMER thunder Lightning storm eveningSummer | 00:00 Clear Cool, 07:00 Sunny, 13:00 Scattered Clouds, 15:00 Mixed, 19:00 Thunder, 20:00 Thunder Lightning, 21:00 Thunder, 22:00 Mixed Cool
+
+SUMMER thunder overcastSummer | 00:00 Overcast Bright, 05:00 Clear, 08:00 Sunny, 11:00 Shower Clear, 12:00 Sunny, 13:00 Scattered Clouds, 17:00 Overcast, 20:00 Thunder Thick, 21:00 Overcast, 22:00 Overcast Bright
+
+SUMMER thunder stormSummer | 00:00 Clear Cool, 08:00 Clear, 13:00 Scattered Clouds, 17:00 Mixed, 19:00 Thunder Storm, 22:00 Mixed
+
+SUMMER tropical stormSummer | 00:00 Clear Cool, 05:00 Sunny, 09:00 Scattered Clouds, 12:00 Mixed, 14:00 Mixed Heavy, 16:00 Shower MixedH, 17:00 Tropical Storm, 20:00 Mixed Heavy, 22:00 Mixed
+
+SUMMER tropical storm morningnot in a season list | 00:00 Mixed, 03:00 Mixed Heavy, 06:00 Tropical Storm, 08:00 Mixed Heavy, 10:00 Shower MixedH, 11:00 Mixed Heavy, 12:00 Scattered Clouds, 16:00 Sunny, 19:00 Clear
+
+SUMMER very clear day ASummer | 00:00 Overcast Bright Cool, 04:00 Shower Thin, 05:00 Overcast Bright, 06:00 Clear, 11:00 Sunny, 15:00 Shower Clear, 16:00 Sunny, 17:00 Shower Clear, 18:00 Sunny, 19:00 Clear Cool
+
+SUMMER very clear day BSummer | 00:00 Sunny, 04:00 Scattered Cool Clouds, 07:00 Shower, 08:00 Scattered Clouds, 09:00 HighPressure, 12:00 Clear, 17:00 Sunny, 20:00 Shower Clear, 21:00 Sunny, 22:00 Shower Clear, 23:00 Sunny
+
+SUMMER very clear day CSummer | 00:00 Scattered Clouds, 03:00 Haze Cool, 07:00 Shower Thin, 08:00 Haze, 09:00 Shower Thin, 10:00 Haze, 11:00 HighPressure, 15:00 Clear, 20:00 Clear Cool
+
+thunder Lightning storm dayWinter | 00:00 Mixed, 06:00 Rain, 11:00 Thunder Lightning, 16:00 Mixed Heavy
+
+thunder Lightning storm eveningWinter | 00:00 Mixed, 08:00 Mixed Heavy, 14:00 Thunder Lightning, 22:00 Rain
+
+thunder storm dayWinter | 00:00 Clear, 05:00 Mixed Heavy, 11:00 Thunder Storm, 19:00 Mixed
+
+tropical storm dayWinter | 00:00 Scattered Clouds, 04:00 Mixed Heavy, 12:00 Tropical Storm, 17:00 Mixed Heavy
+
+tropical storm eveningWinter | 00:00 Clear, 09:00 Mixed Heavy, 17:00 Tropical Storm
+
+tropical storm morningnot in a season list | 00:00 Tropical Storm, 11:00 Mixed Heavy, 17:00 Scattered Clouds
+
+very clear day AWinter | 00:00 HighPressure, 02:00 Clear, 10:00 Sunny, 19:00 HighPressure
+
+very clear day BWinter | 00:00 Sunny, 05:00 HighPressure, 18:00 Clear
+
+very clear day CWinter | 00:00 Sunny, 05:00 Clear, 17:00 HighPressure
+
+very foggy morningWinter | 00:00 Clear, 07:00 VeryFoggy, 09:00 Scattered Clouds, 13:00 Sunny
+
+WINTER clear day AWinter |
+
+WINTER clear day BWinter | 00:00 Clear, 09:00 Scattered Clouds, 14:00 Clear
+
+WINTER clear day CWinter | 00:00 Scattered Clouds, 09:00 HighPressure, 19:00 HighPressure coolN
+
+WINTER foggy eveningnot in a season list | 00:00 Clear, 08:00 Sunny, 15:00 Scattered Clouds, 18:00 Fog, 19:00 Scattered Clouds, 20:00 Clear coolN
+
+WINTER foggy morningWinter | 00:00 Clear, 07:00 Fog, 08:00 Scattered Clouds, 09:00 Scattered Clouds, 12:00 Sunny, 19:00 Overcast Bright
+
+WINTER light rain day AWinter | 00:00 Clear, 06:00 Drizzle, 08:00 Scattered Clouds, 10:00 Shower, 11:00 Scattered Clouds, 12:00 Sunny, 18:00 Clear
+
+WINTER light rain day BWinter | 00:00 Clear, 06:00 Sunny, 12:00 Drizzle, 14:00 Scattered Clouds, 16:00 Shower, 17:00 Scattered Clouds, 18:00 Sunny
+
+WINTER light rain day CWinter | 00:00 Clear, 05:00 Overcast Bright, 10:00 Drizzle, 13:00 Scattered Clouds, 15:00 Sunny, 20:00 Clear
+
+WINTER mist eveningWinter | 00:00 Scattered Clouds, 07:00 Sunny, 13:00 Clear, 16:00 Misty, 18:00 Clear coolN
+
+WINTER mist morningWinter | 00:00 Clear, 06:00 Misty, 07:00 Clear, 08:00 Scattered Clouds, 13:00 Sunny, 17:00 PatchyMist, 18:00 Clear, 19:00 HighPressure coolN
+
+WINTER mist nightnot in a season list | 00:00 Sunny, 05:00 Overcast Bright, 16:00 Misty
+
+WINTER overcast day AWinter | 00:00 Overcast Bright, 04:00 Scattered Clouds, 09:00 Overcast Bright, 17:00 Clear coolN
+
+WINTER overcast day BWinter | 00:00 Scattered Clouds, 06:00 Sunny, 09:00 Overcast Bright, 18:00 Clear coolN
+
+WINTER overcast day CWinter | 00:00 Scattered Clouds, 04:00 Overcast Bright, 22:00 Sunny
+
+WINTER partly cloudy convection daynot in a season list |
+
+WINTER partly cloudy day AWinter | 00:00 Clear, 08:00 Sunny, 11:00 Scattered Clouds, 20:00 Clear coolN
+
+WINTER partly cloudy day BWinter | 00:00 Clear, 03:00 Scattered Clouds, 13:00 Overcast Bright, 18:00 Clear
+
+WINTER partly cloudy day CWinter | 00:00 Scattered Clouds, 13:00 Clear, 18:00 Overcast Bright
+
+WINTER patchy mist eveningnot in a season list | 00:00 Mixed, 08:00 Sunny, 17:00 PatchyMist, 19:00 Clear
+
+WINTER patchy mist morningWinter | 00:00 Clear, 07:00 PatchyMist, 08:00 Sunny, 09:00 Sunny, 15:00 Clear
+
+WINTER seafog morningWinter | 00:00 Sunny, 06:00 Seafog, 07:00 Sunny, 09:00 Sunny, 11:00 Scattered Clouds, 17:00 Clear
+
+WINTER very clear day AWinter | 00:00 HighPressure, 02:00 Clear, 10:00 Sunny, 19:00 HighPressure coolN
+
+WINTER very clear day BWinter | 00:00 Sunny, 05:00 HighPressure, 18:00 Clear
+
+WINTER very clear day CWinter | 00:00 Sunny, 05:00 Clear, 17:00 HighPressure coolN
+
+WINTER very foggy morningnot in a season list | 00:00 Clear, 07:00 VeryFoggy, 07:00 Scattered Clouds, 08:00 Scattered Clouds, 13:00 Sunny
+
+Light by hour (27 timecycles)
+
+Every weather has a timecycle with values at 13 hours of the day. GTA VI's sky is simulated, so these are the game's colour tints (1.0 = neutral), shown hour by hour from midnight; the direct light goes orange at sunset and blue by moonlight. Between the stored hours we blend linearly. The tints are subtle, so the strips exaggerate each colour 4× away from grey to make it visible (hover a cell for the game's own value).
+Also show an approximate look of sky and sun (our own rough estimate, not game data)
+
+calibration used by: CALIBRATION
+
+Direct light
+
+Sun tint
+
+Sky tint
+
+Sky (approx.)
+
+Sun (approx.)
+
+CLOUDS used by: CLOUDS
+
+Direct light
+
+Sun tint
+
+Sky tint
+
+Sky (approx.)
+
+Sun (approx.)
+
+CLOUDSCAPE_CLEAR used by: Clear, Sunny, Misty, PatchyMist, Sunny, Misty, PatchyMist, Sunny
+
+Direct light
+
+Sun tint
+
+Sky tint
+
+Sky (approx.)
+
+Sun (approx.)
+
+CLOUDSCAPE_CLOUDLESS used by: HighPressure, HighPressure cool, Clear cool, HighPressure, HighPressure coolN, Clear, Clear coolN, HighPressure
+
+Direct light
+
+Sun tint
+
+Sky tint
+
+Sky (approx.)
+
+Sun (approx.)
+
+CLOUDSCAPE_HURRICANE used by: Hurricane, Hurricane
+
+Direct light
+
+Sun tint
+
+Sky tint
+
+Sky (approx.)
+
+Sun (approx.)
+
+CLOUDSCAPE_MIXED used by: Mixed, HeavyShowerB, Thunder, Thunder Lightning, Mixed, Mixed, Rain, HeavyRain
+
+Direct light
+
+Sun tint
+
+Sky tint
+
+Sky (approx.)
+
+Sun (approx.)
+
+CLOUDSCAPE_MIXED_HEAVY used by: Mixed Heavy, HeavyRain, Rain, Thunder Storm, Shower MixedH, Mixed Heavy, Rain, HeavyRain
+
+Direct light
+
+Sun tint
+
+Sky tint
+
+Sky (approx.)
+
+Sun (approx.)
+
+CLOUDSCAPE_SCATTERED_CLOUDS used by: Fog, VeryFoggy, Scattered Clouds, Clouds, Shower, HeavyShowerA, Convection, Seafog
+
+Direct light
+
+Sun tint
+
+Sky tint
+
+Sky (approx.)
+
+Sun (approx.)
+
+CLOUDSCAPE_THICKLAYER used by: Overcast, Drizzle, Shower Thick, Overcast, Shower Thick, Drizzle, Thunder Thick, Overcast
+
+Direct light
+
+Sun tint
+
+Sky tint
+
+Sky (approx.)
+
+Sun (approx.)
+
+CLOUDSCAPE_THINLAYER used by: OVERCAST LIGHT, Overcast Bright, Haze, Haze Cool, VeryHaze, Overcast Bright, Overcast Bright, Drizzle
+
+Direct light
+
+Sun tint
+
+Sky tint
+
+Sky (approx.)
+
+Sun (approx.)
+
+CLOUDSCAPE_TROPICAL_STORM used by: Tropical Storm, Tropical Storm, Tropical Storm
+
+Direct light
+
+Sun tint
+
+Sky tint
+
+Sky (approx.)
+
+Sun (approx.)
+
+DRIZZLE used by: DRIZZLE
+
+Direct light
+
+Sun tint
+
+Sky tint
+
+Sky (approx.)
+
+Sun (approx.)
+
+Fog used by: FOG
+
+Direct light
+
+Sun tint
+
+Sky tint
+
+Sky (approx.)
+
+Sun (approx.)
+
+HAIL used by: HAIL
+
+Direct light
+
+Sun tint
+
+Sky tint
+
+Sky (approx.)
+
+Sun (approx.)
+
+HIGHPRESSURE used by: HIGHPRESSURE
+
+Direct light
+
+Sun tint
+
+Sky tint
+
+Sky (approx.)
+
+Sun (approx.)
+
+Hurricane used by: HURRICANE
+
+Direct light
+
+Sun tint
+
+Sky tint
+
+Sky (approx.)
+
+Sun (approx.)
+
+misty used by: MISTY
+
+Direct light
+
+Sun tint
+
+Sky tint
+
+Sky (approx.)
+
+Sun (approx.)
+
+OVERCAST used by: OVERCAST
+
+Direct light
+
+Sun tint
+
+Sky tint
+
+Sky (approx.)
+
+Sun (approx.)
+
+OVERCASTDARK used by: OVERCASTDARK
+
+Direct light
+
+Sun tint
+
+Sky tint
+
+Sky (approx.)
+
+Sun (approx.)
+
+Rain used by: RAIN
+
+Direct light
+
+Sun tint
+
+Sky tint
+
+Sky (approx.)
+
+Sun (approx.)
+
+SandStorm used by: SandStorm
+
+Direct light
+
+Sun tint
+
+Sky tint
+
+Sky (approx.)
+
+Sun (approx.)
+
+Shower used by: SHOWER
+
+Direct light
+
+Sun tint
+
+Sky tint
+
+Sky (approx.)
+
+Sun (approx.)
+
+sleet used by: —
+
+Direct light
+
+Sun tint
+
+Sky tint
+
+Sky (approx.)
+
+Sun (approx.)
+
+Sunny used by: SUNNY
+
+Direct light
+
+Sun tint
+
+Sky tint
+
+Sky (approx.)
+
+Sun (approx.)
+
+THUNDER used by: THUNDER
+
+Direct light
+
+Sun tint
+
+Sky tint
+
+Sky (approx.)
+
+Sun (approx.)
+
+THUNDERSTORM used by: THUNDERSTORM
+
+Direct light
+
+Sun tint
+
+Sky tint
+
+Sky (approx.)
+
+Sun (approx.)
+
+underwater_deep used by: —
+
+Direct light
+
+Sun tint
+
+Sky tint
+
+Sky (approx.)
+
+Sun (approx.)
+
+Temperature through the day
+
+The temperature curves of the game's temperature modifiers over a day. The unit looks like °C, which is our assumption.
+
+ColdCoolMidCoolMidMidWarmWarmHotVeryHotTEST_Mid
+
+Timecycle modifiers (4,559)
+
+Named looks the game applies on top of the weather: interiors, missions, cutscenes, screen effects and more. By tag: interior 1,844, uncategorized 944, box 520, animscene 373, script 247, animpostfx 190, final 189, season 98, base 92, weather low 44. Area files name interiors by their map code.
+
+Name | File | Tag | Values
+
+Regional swaps
+
+Places where the game swaps one weather for another.
+
+Swamp | OVERCAST → CLOUDS, THUNDER → MISTY, THUNDERSTORM → FOG, SUNNY → CLOUDS
+
+Snow | SUNNY → 0x641dfc11, MISTY → FOG, FOG → Snow, CLOUDS → 0x23fb812b, OVERCAST → 0x641dfc11, THUNDER → 0x23fb812b, RAIN → Snow, THUNDERSTORM → 0x27ea2814
+
+OVERCAST | HIGHPRESSURE → CLOUDS, SUNNY → OVERCAST, MISTY → THUNDER
+
+Source
+
+Weather types, day plans, seasons, timecycle values, modifier names and regional swaps come from the game files of GTA VI (version 1.0.2.1, Xbox Series). The colours used for each kind of weather, the approximate sky look, the sunrise and sunset times, the season shares and the layout are ours. The weather states by season are also listed on Guides & cheats (Weather tab).
+
+Spotted a mistake? Tell us on Discord.
+

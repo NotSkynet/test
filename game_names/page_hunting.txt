@@ -1,0 +1,888 @@
+PAGE: Hunting: which ammo keeps a pelt clean, bait and pack attacks
+Source: https://six.mics.dev/hunting
+========================================================================
+GTA VI · From the game's damage, bait and animal-attack files
+
+Hunting: which ammo keeps a pelt clean, bait and pack attacks
+
+The game's own table of how clean a kill stays: for 5 pelt sizes and 5 parts of the body, 24 ammo types and weapons, how many hits still leave the carcass Pristine or Good and which ones ruin it, with a separate list for legendary animals. Also the 7 bait types and the 6 pack-attack behaviours of coyotes, dogs and wolves.
+
+Kill quality
+
+What the game itself tells the player about it:
+
+The kill quality of a hunted animal determines the value of the carcass, and depends on your weapon and the accuracy of your shot.
+
+Pristine condition
+
+Good condition
+
+Ruined condition
+
+Tip: Use the best weapon for the animal you're hunting, and aim for lethal spots like the head and heart for a clean kill. A ruined carcass is unsellable.
+
+La calidad con la que has abatido a la presa determina el valor de su cadáver, y depende de tu arma y de la precisión del disparo. / En condición excelente. / En condición aceptable. / En condición inutilizable. / Consejo: Usa la mejor arma para el animal que vayas a cazar, e intenta ir a por los puntos letales como la cabeza y el corazón para conseguir muertes limpias. No podrás vender un cadáver si está destrozado.
+
+The data below stores the three qualities as Perfect, Good and Ruined. We read Perfect as the Pristine shown in the game (our reading).
+
+Which animal has which pelt size is not known yet. The game ties each species to a size by a hashed species name that we have not been able to resolve, so we can't say, for example, that a deer is "Medium-large". The species themselves, with their Pristine / Good / Ruined carcasses, are listed on Wildlife.
+
+Ammo by pelt size
+
+Pick a pelt size, then read across: each cell is one part of the body. A number is the most hits that still give that quality, so P1 G2 means one hit there leaves the carcass Pristine and two hits still leave it Good. The table does not say what happens after more hits. On a computer, hover a cell for the words.
+
+P1Pristine with up to 1 hitG2still Good with up to 2 hitsRany hit ruins it— no entry
+
+Small pelt PS_SMALL
+
+Ammo or weapon | Head | Heart | Neck & lungs | Body | Limbs
+
+Spear (launched)AMMO_LAUNCHED_SPEAR | G1— | G1— | G1— | G1— | G1—
+
+GPMG ammoAMMO_GPMG | R— | R— | R— | R— | R—
+
+Heavy rifle ammoAMMO_HVYRIFLE | R— | R— | R— | R— | R—
+
+Heavy SMG ammoAMMO_HVYSMG | R— | R— | R— | R— | R—
+
+LMG ammoAMMO_LMG | R— | R— | R— | R— | R—
+
+Marksman ammoAMMO_MARKSMAN | R— | R— | R— | R— | R—
+
+↳Hawk & Little MediatorWEAPON_TACRIFLE_CARBINE | G1— | G1— | G1— | —— | ——
+
+Minigun ammoAMMO_MINIGUN | R— | R— | R— | R— | R—
+
+Pistol ammoAMMO_PISTOL | G1— | G1— | G1— | R— | R—
+
+Revolver ammoAMMO_REVOLVER | G1— | G1— | G1— | R— | R—
+
+Rifle ammoAMMO_RIFLE | R— | R— | R— | R— | R—
+
+Shotgun ammoAMMO_SHOTGUN | R— | R— | R— | R— | R—
+
+↳Mason & Keen Longshot, Mason & Keen ShortstrawWEAPON_SHOTGUN_DOUBLE | G1— | G1— | G1— | G1— | G1—
+
+↳Shrewsbury Drifter, Shrewsbury HoboWEAPON_SHOTGUN_SBS | G1— | G1— | G1— | G1— | G1—
+
+↳Fortune & Son Moreland 850, Fortune & Son Gorse 425WEAPON_SHOTGUN_PUMPACTION | G1— | G1— | G1— | G1— | G1—
+
+↳Girardi AZ1200, Girardi VerroWEAPON_SHOTGUN_SEMIAUTO | G1— | G1— | G1— | G1— | G1—
+
+SMG ammoAMMO_SMG | G1— | G1— | G1— | R— | R—
+
+Sniper ammoAMMO_SNIPER | R— | R— | R— | R— | R—
+
+Sporting ammoAMMO_SPORTING | P1G2— | P1G2— | P1G2— | P1G2— | G2—
+
+Any other weaponFallback | G2— every region
+
+Medium pelt PS_MEDIUM
+
+Ammo or weapon | Head | Heart | Neck & lungs | Body | Limbs
+
+Spear (launched)AMMO_LAUNCHED_SPEAR | G1— | G1— | G1— | G1— | G1—
+
+GPMG ammoAMMO_GPMG | R— | R— | R— | R— | R—
+
+Heavy rifle ammoAMMO_HVYRIFLE | R— | R— | R— | R— | R—
+
+Heavy SMG ammoAMMO_HVYSMG | R— | R— | R— | R— | R—
+
+LMG ammoAMMO_LMG | R— | R— | G1— | R— | R—
+
+Marksman ammoAMMO_MARKSMAN | R— | R— | R— | R— | R—
+
+↳Hawk & Little MediatorWEAPON_TACRIFLE_CARBINE | G1— | G1— | G1— | G1— | G1—
+
+↳Wortham W-14WEAPON_TACRIFLE_HUNTING | G1— | G1— | G1— | G1— | G1—
+
+↳Hillinger M306, Hillinger M306 TMRWEAPON_TACRIFLE_MARKSMAN | G1— | G1— | G1— | G1— | G1—
+
+Minigun ammoAMMO_MINIGUN | R— | R— | R— | R— | R—
+
+Pistol ammoAMMO_PISTOL | G2— | G1— | G1— | G1— | G1—
+
+Revolver ammoAMMO_REVOLVER | G2— | G1— | G1— | R— | R—
+
+Rifle ammoAMMO_RIFLE | G1— | G1— | G1— | R— | R—
+
+Shotgun ammoAMMO_SHOTGUN | R— | R— | R— | R— | R—
+
+↳Mason & Keen Longshot, Mason & Keen ShortstrawWEAPON_SHOTGUN_DOUBLE | P2G3— | P1G2— | G2— | G2— | G1—
+
+↳Shrewsbury Drifter, Shrewsbury HoboWEAPON_SHOTGUN_SBS | P2G3— | P1G2— | G2— | G2— | G1—
+
+↳Fortune & Son Moreland 850, Fortune & Son Gorse 425WEAPON_SHOTGUN_PUMPACTION | P2G3— | P1G2— | G2— | G2— | G1—
+
+↳Girardi AZ1200, Girardi VerroWEAPON_SHOTGUN_SEMIAUTO | P2G3— | P1G2— | G2— | G2— | G1—
+
+SMG ammoAMMO_SMG | G1— | G1— | G1— | R— | R—
+
+Sniper ammoAMMO_SNIPER | R— | R— | R— | R— | R—
+
+↳Shrewsbury SM-69, Shrewsbury SMS-01WEAPON_SNIPER_HUNTER | G1— | G1— | G1— | G1— | ——
+
+↳Fortune & Son Laird 350WEAPON_SNIPER_COUNTRY | G1— | G1— | G1— | G1— | ——
+
+Sporting ammoAMMO_SPORTING | P1G2— | P1G3— | P1G3— | P1G3— | G1—
+
+Any other weaponFallback | G2— every region
+
+Medium-large pelt PS_MEDIUM_LARGE
+
+Ammo or weapon | Head | Heart | Neck & lungs | Body | Limbs
+
+Spear (launched)AMMO_LAUNCHED_SPEAR | G2G4 | G2P4 | G2G4 | G2G4 | G2G4
+
+GPMG ammoAMMO_GPMG | R— | R— | R— | R— | R—
+
+Heavy rifle ammoAMMO_HVYRIFLE | R— | R— | R— | R— | R—
+
+Heavy SMG ammoAMMO_HVYSMG | R— | R— | R— | R— | R—
+
+LMG ammoAMMO_LMG | R— | R— | G1G2 | R— | R—
+
+Marksman ammoAMMO_MARKSMAN | RG1 | RG1 | RG1 | RG1 | RG1
+
+↳Hawk & Little MediatorWEAPON_TACRIFLE_CARBINE | P1G3P2G3 | P1G3P2G4 | G3G4 | G2G3 | G1G2
+
+↳Wortham W-14WEAPON_TACRIFLE_HUNTING | P1G2P2G3 | P1G2P2G3 | G2G3 | G2G3 | G1G2
+
+↳Hillinger M306, Hillinger M306 TMRWEAPON_TACRIFLE_MARKSMAN | P1G2P2G3 | P1G2P2G3 | G2G3 | G2G3 | G1G2
+
+Minigun ammoAMMO_MINIGUN | R— | R— | R— | R— | R—
+
+Pistol ammoAMMO_PISTOL | G2G3 | G2G3 | G2G3 | G2G3 | G2G3
+
+Revolver ammoAMMO_REVOLVER | P1G2P2G3 | P1G2P2G3 | G1G2 | G1G2 | G1G2
+
+Rifle ammoAMMO_RIFLE | P1G2P2G3 | P1G2P2G3 | G2G3 | G1G2 | G1G2
+
+Shotgun ammoAMMO_SHOTGUN | G1G1 | G1G1 | RG1 | RG1 | RG1
+
+↳Mason & Keen Longshot, Mason & Keen ShortstrawWEAPON_SHOTGUN_DOUBLE | P2G5P2G4 | P2G3P2G4 | G2G4 | G2G4 | G2G4
+
+↳Shrewsbury Drifter, Shrewsbury HoboWEAPON_SHOTGUN_SBS | P2G5P2G4 | P2G3P2G4 | G2G4 | G2G4 | G2G4
+
+↳Fortune & Son Moreland 850, Fortune & Son Gorse 425WEAPON_SHOTGUN_PUMPACTION | P2G5P2G4 | P2G3P2G4 | G2G4 | G2G4 | G2G4
+
+↳Girardi AZ1200, Girardi VerroWEAPON_SHOTGUN_SEMIAUTO | P2G5P2G4 | P2G3P2G4 | G2G4 | G2G4 | G2G4
+
+SMG ammoAMMO_SMG | G1G2 | G1G2 | G3G4 | R— | R—
+
+Sniper ammoAMMO_SNIPER | RG1 | RG1 | RG2 | RG1 | RG1
+
+↳Shrewsbury SM-69, Shrewsbury SMS-01WEAPON_SNIPER_HUNTER | P1G2P1G3 | P1G2P2G3 | G2G3 | G1G2 | G1G2
+
+↳Fortune & Son Laird 350WEAPON_SNIPER_COUNTRY | P1G2P1G3 | P1G2P2G3 | G2G3 | G1G2 | G1G2
+
+Sporting ammoAMMO_SPORTING | G2G4 | G2G3 | G2G3 | G3G4 | G2G2
+
+Any other weaponFallback | G2G2 every region
+
+Large pelt PS_LARGE
+
+Ammo or weapon | Head | Heart | Neck & lungs | Body | Limbs
+
+Spear (launched)AMMO_LAUNCHED_SPEAR | G3G5 | G3G5 | G3G5 | G3G5 | G3G5
+
+GPMG ammoAMMO_GPMG | R— | R— | R— | R— | R—
+
+Heavy rifle ammoAMMO_HVYRIFLE | R— | R— | R— | R— | R—
+
+Heavy SMG ammoAMMO_HVYSMG | R— | R— | R— | R— | R—
+
+LMG ammoAMMO_LMG | G2G2 | G1G1 | G1G2 | G1G2 | G1G2
+
+Marksman ammoAMMO_MARKSMAN | G2P1G3 | G2P2G3 | RG1 | RG1 | RG1
+
+↳Hawk & Little MediatorWEAPON_TACRIFLE_CARBINE | P1G3P2G4 | P1G3P2G4 | G2G3 | G3G4 | G3G4
+
+↳Wortham W-14WEAPON_TACRIFLE_HUNTING | P1G3P2G4 | P1G3P2G4 | G2G3 | G3G4 | G3G4
+
+↳Hillinger M306, Hillinger M306 TMRWEAPON_TACRIFLE_MARKSMAN | P1G3P2G4 | P1G3P2G4 | G2G3 | G3G4 | G3G4
+
+Minigun ammoAMMO_MINIGUN | R— | R— | R— | R— | R—
+
+Pistol ammoAMMO_PISTOL | G3G4 | G3G4 | G3G4 | G2G3 | G3G4
+
+Revolver ammoAMMO_REVOLVER | P1G3P2G4 | P1G3P2G4 | G2G3 | G1G2 | G2G3
+
+Rifle ammoAMMO_RIFLE | P1G3P2G3 | P1G3P2G3 | G2G3 | G3G4 | G2G3
+
+Shotgun ammoAMMO_SHOTGUN | G1G2 | G1G2 | RG1 | RG1 | RG1
+
+↳Mason & Keen Longshot, Mason & Keen ShortstrawWEAPON_SHOTGUN_DOUBLE | P2G5P3G5 | P2G4P3G5 | P1G3P2G5 | G3G5 | G3G5
+
+↳Shrewsbury Drifter, Shrewsbury HoboWEAPON_SHOTGUN_SBS | P2G5P3G5 | P2G4P3G5 | P1G3P2G5 | G3G5 | G3G5
+
+↳Fortune & Son Moreland 850, Fortune & Son Gorse 425WEAPON_SHOTGUN_PUMPACTION | P2G5P3G5 | P2G4P3G5 | P1G3P2G5 | G3G5 | G3G5
+
+↳Girardi AZ1200, Girardi VerroWEAPON_SHOTGUN_SEMIAUTO | P2G5P3G5 | P2G4P3G5 | P1G3P2G5 | G3G5 | G3G5
+
+SMG ammoAMMO_SMG | G2G3 | G2G3 | G3G4 | G2G3 | G1G2
+
+Sniper ammoAMMO_SNIPER | G1P2G3 | RG1 | RG1 | RG1 | RG1
+
+↳Shrewsbury SM-69, Shrewsbury SMS-01WEAPON_SNIPER_HUNTER | P1G3P2G3 | P1G3P2G3 | P1G3P2G4 | G2G3 | G2G3
+
+↳Fortune & Son Laird 350WEAPON_SNIPER_COUNTRY | P1G3P2G3 | P1G3P2G3 | P1G3P2G4 | G2G3 | G2G3
+
+↳Fairview FF-SRWEAPON_SNIPER_SERVICE | P1G2P2G3 | P1G2P2G3 | —— | —— | ——
+
+Sporting ammoAMMO_SPORTING | G3G5 | G3G4 | G3G4 | G3G4 | G3G4
+
+Any other weaponFallback | G2G4 every region
+
+Extra large pelt PS_EXTRA_LARGE
+
+Ammo or weapon | Head | Heart | Neck & lungs | Body | Limbs
+
+Spear (launched)AMMO_LAUNCHED_SPEAR | G4G6 | G4G6 | G4G6 | G4G6 | G4G6
+
+GPMG ammoAMMO_GPMG | R— | R— | R— | R— | R—
+
+Heavy rifle ammoAMMO_HVYRIFLE | R— | R— | R— | R— | R—
+
+Heavy SMG ammoAMMO_HVYSMG | R— | R— | R— | R— | R—
+
+LMG ammoAMMO_LMG | R— | R— | G1G2 | G2G3 | R—
+
+Marksman ammoAMMO_MARKSMAN | P1G3P2G4 | P1G3P2G3 | G2G3 | G3G4 | G3G4
+
+Minigun ammoAMMO_MINIGUN | R— | R— | R— | R— | R—
+
+Pistol ammoAMMO_PISTOL | G3G4 | G3G4 | G3G4 | G4G5 | G3G4
+
+Revolver ammoAMMO_REVOLVER | P1G3P2G4 | P1G3P2G4 | G2G3 | G3G4 | G2G3
+
+Rifle ammoAMMO_RIFLE | P1G3P2G3 | P1G3P2G3 | G3G4 | G3G4 | G3G4
+
+Shotgun ammoAMMO_SHOTGUN | G1G2 | G1G2 | RG1 | RG1 | RG1
+
+↳Mason & Keen Longshot, Mason & Keen ShortstrawWEAPON_SHOTGUN_DOUBLE | P2G5P3G5 | P2G4P3G5 | P1G3P2G5 | G3G5 | G3G5
+
+↳Shrewsbury Drifter, Shrewsbury HoboWEAPON_SHOTGUN_SBS | P2G5P3G5 | P2G4P3G5 | P1G3P2G5 | G3G5 | G3G5
+
+↳Fortune & Son Moreland 850, Fortune & Son Gorse 425WEAPON_SHOTGUN_PUMPACTION | P2G5P3G5 | P2G4P3G5 | P1G3P2G5 | G3G5 | G3G5
+
+↳Girardi AZ1200, Girardi VerroWEAPON_SHOTGUN_SEMIAUTO | P2G5P3G5 | P2G4P3G5 | P1G3P2G5 | G3G5 | G3G5
+
+SMG ammoAMMO_SMG | G2G3 | G2G4 | G3G5 | G3G5 | G3G4
+
+Sniper ammoAMMO_SNIPER | P1G2P2G3 | P1G2P2G3 | G2G4 | G2G4 | G3G4
+
+Sporting ammoAMMO_SPORTING | G3G5 | G3G4 | G4G6 | G4G6 | G5G6
+
+Any other weaponFallback | G2G6 every region
+
+Rows marked ↳ are single weapons listed on their own next to their ammo type; we read them as overriding the ammo row for that weapon. A weapon or ammo type not listed for a size uses the "Any other weapon" row. Region and row names, and the size names (from the game keys PS_SMALL … PS_EXTRA_LARGE), are ours. The game names the regions HeadAndBrain, Heart, NeckAndLungs, Body and Limb.
+
+"Legendary" is the game's separate CleanlinessResultsLegendary list, only filled in for the three biggest sizes. That it applies to the famous animals Bret asks you to hunt (see Side activities) is our guess.
+
+Best picks (our summary)
+
+Our own summary of the grid: the rows that can still give a Pristine carcass with the first hit, and where to aim.
+
+Pelt size | Pristine possible with
+
+Small | Sporting ammo (head, heart, neck & lungs, body)
+
+Small · legendary | No legendary list for this size
+
+Medium | Mason & Keen Longshot, Mason & Keen Shortstraw (head, heart); Shrewsbury Drifter, Shrewsbury Hobo (head, heart); Fortune & Son Moreland 850, Fortune & Son Gorse 425 (head, heart); Girardi AZ1200, Girardi Verro (head, heart); Sporting ammo (head, heart, neck & lungs, body)
+
+Medium · legendary | No legendary list for this size
+
+Medium-large | Hawk & Little Mediator (head, heart); Wortham W-14 (head, heart); Hillinger M306, Hillinger M306 TMR (head, heart); Revolver ammo (head, heart); Rifle ammo (head, heart); Mason & Keen Longshot, Mason & Keen Shortstraw (head, heart); Shrewsbury Drifter, Shrewsbury Hobo (head, heart); Fortune & Son Moreland 850, Fortune & Son Gorse 425 (head, heart); Girardi AZ1200, Girardi Verro (head, heart); Shrewsbury SM-69, Shrewsbury SMS-01 (head, heart); Fortune & Son Laird 350 (head, heart)
+
+Medium-large · legendary | Spear (launched) (heart); Hawk & Little Mediator (head, heart); Wortham W-14 (head, heart); Hillinger M306, Hillinger M306 TMR (head, heart); Revolver ammo (head, heart); Rifle ammo (head, heart); Mason & Keen Longshot, Mason & Keen Shortstraw (head, heart); Shrewsbury Drifter, Shrewsbury Hobo (head, heart); Fortune & Son Moreland 850, Fortune & Son Gorse 425 (head, heart); Girardi AZ1200, Girardi Verro (head, heart); Shrewsbury SM-69, Shrewsbury SMS-01 (head, heart); Fortune & Son Laird 350 (head, heart)
+
+Large | Hawk & Little Mediator (head, heart); Wortham W-14 (head, heart); Hillinger M306, Hillinger M306 TMR (head, heart); Revolver ammo (head, heart); Rifle ammo (head, heart); Mason & Keen Longshot, Mason & Keen Shortstraw (head, heart, neck & lungs); Shrewsbury Drifter, Shrewsbury Hobo (head, heart, neck & lungs); Fortune & Son Moreland 850, Fortune & Son Gorse 425 (head, heart, neck & lungs); Girardi AZ1200, Girardi Verro (head, heart, neck & lungs); Shrewsbury SM-69, Shrewsbury SMS-01 (head, heart, neck & lungs); Fortune & Son Laird 350 (head, heart, neck & lungs); Fairview FF-SR (head, heart)
+
+Large · legendary | Marksman ammo (head, heart); Hawk & Little Mediator (head, heart); Wortham W-14 (head, heart); Hillinger M306, Hillinger M306 TMR (head, heart); Revolver ammo (head, heart); Rifle ammo (head, heart); Mason & Keen Longshot, Mason & Keen Shortstraw (head, heart, neck & lungs); Shrewsbury Drifter, Shrewsbury Hobo (head, heart, neck & lungs); Fortune & Son Moreland 850, Fortune & Son Gorse 425 (head, heart, neck & lungs); Girardi AZ1200, Girardi Verro (head, heart, neck & lungs); Sniper ammo (head); Shrewsbury SM-69, Shrewsbury SMS-01 (head, heart, neck & lungs); Fortune & Son Laird 350 (head, heart, neck & lungs); Fairview FF-SR (head, heart)
+
+Extra large | Marksman ammo (head, heart); Revolver ammo (head, heart); Rifle ammo (head, heart); Mason & Keen Longshot, Mason & Keen Shortstraw (head, heart, neck & lungs); Shrewsbury Drifter, Shrewsbury Hobo (head, heart, neck & lungs); Fortune & Son Moreland 850, Fortune & Son Gorse 425 (head, heart, neck & lungs); Girardi AZ1200, Girardi Verro (head, heart, neck & lungs); Sniper ammo (head, heart)
+
+Extra large · legendary | Marksman ammo (head, heart); Revolver ammo (head, heart); Rifle ammo (head, heart); Mason & Keen Longshot, Mason & Keen Shortstraw (head, heart, neck & lungs); Shrewsbury Drifter, Shrewsbury Hobo (head, heart, neck & lungs); Fortune & Son Moreland 850, Fortune & Son Gorse 425 (head, heart, neck & lungs); Girardi AZ1200, Girardi Verro (head, heart, neck & lungs); Sniper ammo (head, heart)
+
+Which weapons use each row
+
+From the game's weapon data: the ammo each weapon loads, and the weapon names behind the 10 single-weapon rows. Links go to our weapon pages only where the weapon data names that exact weapon.
+
+Key | Used by | Row
+
+AMMO_LAUNCHED_SPEARSpear (launched) | No weapon in our weapon data uses this ammo name | Ammo row
+
+AMMO_GPMGGPMG ammo | No weapon in our weapon data uses this ammo name | Ammo row
+
+AMMO_HVYRIFLEHeavy rifle ammo | No weapon in our weapon data uses this ammo name | Ammo row
+
+AMMO_HVYSMGHeavy SMG ammo | No weapon in our weapon data uses this ammo name | Ammo row
+
+AMMO_LMGLMG ammo | No weapon in our weapon data uses this ammo name | Ammo row
+
+AMMO_MARKSMANMarksman ammo | Hawk & Little Mediator, Wortham W-14, Hillinger M306, Hillinger M306 TMR | Ammo row
+
+WEAPON_TACRIFLE_CARBINE | Hawk & Little Mediator | Its own row: overrides the ammo row for this weapon (our reading)
+
+WEAPON_TACRIFLE_HUNTING | Wortham W-14 | Its own row: overrides the ammo row for this weapon (our reading)
+
+WEAPON_TACRIFLE_MARKSMAN | Hillinger M306, Hillinger M306 TMR | Its own row: overrides the ammo row for this weapon (our reading)
+
+AMMO_MINIGUNMinigun ammo | 2 weapon entries without a name in our data | Ammo row
+
+AMMO_PISTOLPistol ammo | Scorpio Nipper .38, Fairview Kalinga .50, Girardi ES9, Girardi ES18, Klose K17, Klose K17 MCD, Duke 1922, Schlamm DRX | Ammo row
+
+AMMO_REVOLVERRevolver ammo | Hawk & Little .38, Wortham WCR1, Scorpio Akulus, Hawk & Little Morgan, Duke Mustang .357 | Ammo row
+
+AMMO_RIFLERifle ammo | Kozlov KZ-59, Kozlov Hind, AdB FRA, Hillinger Heathen, Duke 556, Vom Feuer VF-G1 | Ammo row
+
+AMMO_SHOTGUNShotgun ammo | Goodwin Comshot 12, Kozlov KVGA-12, Girardi Super400, Mason & Keen Longshot, Mason & Keen Shortstraw, Fortune & Son Moreland 850, Fortune & Son Gorse 425, Shrewsbury Drifter, Shrewsbury Hobo, Girardi AZ1200, Girardi Verro | Ammo row
+
+WEAPON_SHOTGUN_DOUBLE | Mason & Keen Longshot, Mason & Keen Shortstraw | Its own row: overrides the ammo row for this weapon (our reading)
+
+WEAPON_SHOTGUN_SBS | Shrewsbury Drifter, Shrewsbury Hobo | Its own row: overrides the ammo row for this weapon (our reading)
+
+WEAPON_SHOTGUN_PUMPACTION | Fortune & Son Moreland 850, Fortune & Son Gorse 425 | Its own row: overrides the ammo row for this weapon (our reading)
+
+WEAPON_SHOTGUN_SEMIAUTO | Girardi AZ1200, Girardi Verro | Its own row: overrides the ammo row for this weapon (our reading)
+
+AMMO_SMGSMG ammo | AdB PD-90, Schlamm DW-9, Vom Feuer VF5, Vom Feuer VF5C, BZI Vatra, Zhang Wu Type 9, Wortham W-10, Deever Tech DSG | Ammo row
+
+AMMO_SNIPERSniper ammo | Fortune & Son Laird 350, Fairview FF-50, Shrewsbury SM-69, Shrewsbury SMS-01, Fairview FF-SR | Ammo row
+
+WEAPON_SNIPER_HUNTER | Shrewsbury SM-69, Shrewsbury SMS-01 | Its own row: overrides the ammo row for this weapon (our reading)
+
+WEAPON_SNIPER_COUNTRY | Fortune & Son Laird 350 | Its own row: overrides the ammo row for this weapon (our reading)
+
+WEAPON_SNIPER_SERVICE | Fairview FF-SR | Its own row: overrides the ammo row for this weapon (our reading)
+
+AMMO_SPORTINGSporting ammo | Wortham W-22 | Ammo row
+
+Ammo in the weapon data with no row of its own (we assume the "Any other weapon" row applies to them): AMMO_LAUNCHED_GRENADE, AMMO_LAUNCHED_RPG, AMMO_MG, AMMO_MOLOTOV, AMMO_THROWN_BOMB, AMMO_THROWN_FLASHBANG, AMMO_THROWN_GRENADE.
+
+Bait (7)
+
+The game's bait settings. Distances look like metres and the times are stored in milliseconds; we show seconds. Which animals each model set holds is not in our data, and we found no hunting bait item in the game text, so these may be unused (our observation).
+
+Bait | Attracts from (m) | Lasts (s) | Wait before animals come (s) | Spawn at least (m) from you | Animals | Model set
+
+BAIT_HERBIVORE | 75 | 100 | 15 | 30 | 1 | ANIMALS_BAIT_HERBIVORES
+
+BAIT_HERBIVORE_POTENT | 125 | 200 | 10 | 30 | 1 | ANIMALS_BAIT_HERBIVORES_POTENT
+
+BAIT_PREDATOR | 75 | 100 | 15 | 40 | 1 | ANIMALS_BAIT_PREDATORS
+
+BAIT_PREDATOR_POTENT | 125 | 200 | 10 | 40 | 1 | ANIMALS_BAIT_PREDATORS_POTENT
+
+BAIT_BEAR | not set | not set | not set | not set | not set | ANIMALS_BAIT_BEARS
+
+BAIT_PREDATOR_SPECIALOnly when there aren't enough mission animals in the area | 75 | 100 | 15 | 40 | 4 | ANIMALS_BAIT_PREDATORS
+
+BAIT_PREDATOR_POTENT_SPECIALOnly when there aren't enough mission animals in the area | 125 | 200 | 10 | 40 | 4 | ANIMALS_BAIT_PREDATORS_POTENT
+
+"Animals" is the game's BaitCapacity. "Not set" means the bait has no value of its own (it probably uses a default).
+
+Pack attacks (6)
+
+How a pack picks its next move. Each behaviour is a list of rules; we read it as "the first rule that matches wins", and a rule with no condition is the default at the end.
+
+Behaviour | Species | Rules | Moves used
+
+COYOTE_PACK_ATTACK | SPECIES_COYOTE | 5 | Surround, Face the target, Melee attack
+
+DOMESTIC_DOG_PACK_ATTACK | SPECIES_DOMESTIC_DOG | 11 | Surround, Face the target, Grapple, Dodge back, Melee attack
+
+DOMESTIC_DOG_MEDIUM_PACK_ATTACK | SPECIES_DOMESTIC_DOG_MEDIUM_Domesticated | 14 | Surround, Face the target, Grapple, Melee attack, Dodge back, Dodge sideways
+
+DOMESTIC_DOG_SMALL_PACK_ATTACK | SPECIES_DOMESTIC_DOG_SMALL_Domesticated | 8 | Surround, Face the target, Dodge back, Melee attack, Dodge sideways
+
+DOMESTIC_DOG_XLARGE_PACK_ATTACK | SPECIES_DOMESTIC_DOG_XLARGE_Domesticated | 15 | Surround, Grapple, Face the target, Melee attack, Dodge back, Dodge sideways
+
+WOLF_PACK_ATTACK | SPECIES_WOLF | 11 | Surround, Face the target, Melee attack, Dodge back, Grapple, Distract
+
+COYOTE_PACK_ATTACK SPECIES_COYOTE · 5 rules
+
+Task TASK_PACK_ATTACK. Rules in the game's order.
+
+Surround if the target is human and the target is in a scenario and not (the target is standing in it)
+
+Face the target if the target has 0 health
+
+Melee attack if no pack member is in melee and the pack allows an attack
+
+Surround if the animal is away from its place in the pack
+
+Face the target if otherwise (no condition)
+
+DOMESTIC_DOG_PACK_ATTACK SPECIES_DOMESTIC_DOG · 11 rules
+
+Task TASK_PACK_ATTACK. Rules in the game's order.
+
+Surround if the target is human and the target is in a scenario and not (the target is standing in it)
+
+Face the target if the target has 0 health
+
+Grapple if the target is human and the pack allows an attack and no pack member is grappling and no pack member is in melee and distance up to 10 m and the animal is a police animal and 3 s timer since its last Grapple
+
+Grapple if the animal was hurt by the player and 5 s timer since its last Grapple and not (the animal is injured)
+
+Grapple if the animal has an owner and 5 s timer since its last Grapple and (either a third ped is being shot at or a third ped is dead or a third ped is knocked out)
+
+Dodge back if not (the target is easy prey for the animal) and distance up to 1 m and the animal is standing and there is room to dodge back
+
+Grapple if the target is human and the pack allows an attack and no pack member is grappling and no pack member is in melee and distance up to 10 m and (either the target has the flag PCF_DiesInstantlyToMeleeFromAnimals or the target's health is 0–50% and 5 s timer since its last Grapple)
+
+Melee attack if no pack member is grappling and no pack member is in melee and the pack allows an attack and not (the target is being arrested) and distance up to 13 m
+
+Surround if the animal is away from its place in the pack
+
+Dodge back if the player aimed at it recently and distance up to 1.3 m and angle from the target to the animal is more than 150° and there is room to dodge back
+
+Face the target if otherwise (no condition)
+
+DOMESTIC_DOG_MEDIUM_PACK_ATTACK SPECIES_DOMESTIC_DOG_MEDIUM_Domesticated · 14 rules
+
+Task TASK_PACK_ATTACK. Rules in the game's order.
+
+Surround if the target is human and the target is in a scenario and not (the target is standing in it)
+
+Face the target if the target has 0 health
+
+Grapple if the animal was hurt by the player and 5 s timer since its last Grapple and the animal has an owner
+
+Grapple if the animal was hurt by the player and 5 s timer since its last Grapple and not (the animal is injured) and not (the animal has an owner)
+
+Melee attack if the animal was hurt by the player and not (the animal is injured) and not (the animal has an owner)
+
+Melee attack if the animal was hurt by the player in the last 5 s and the animal has an owner
+
+Grapple if the animal has an owner and 5 s timer since its last Grapple and (either a third ped is being shot at or a third ped is dead or a third ped is knocked out)
+
+Dodge back if not (the target is easy prey for the animal) and distance up to 0.75 m and the animal is standing and there is room to dodge back and angle from the target to the animal is more than 90°
+
+Grapple if the target is human and the pack allows an attack and no pack member is grappling and no pack member is in melee and distance up to 10 m and (either the target has the flag PCF_DiesInstantlyToMeleeFromAnimals or the target's health is 0–50% and 10 s timer since its last Grapple)
+
+Melee attack if no pack member is grappling and no pack member is in melee and the pack allows an attack and not (the target is being arrested) and distance up to 13 m
+
+Surround if the animal is away from its place in the pack
+
+Dodge back if the player aimed at it recently and distance up to 1.25 m and angle from the target to the animal is more than 90° and there is room to dodge back
+
+Dodge sideways if not (the target is easy prey for the animal) and 2 s timer since its last Dodge sideways and the animal is standing and there is room to dodge sideways and angle from the target to the animal is more than 90°
+
+Face the target if otherwise (no condition)
+
+DOMESTIC_DOG_SMALL_PACK_ATTACK SPECIES_DOMESTIC_DOG_SMALL_Domesticated · 8 rules
+
+Task TASK_PACK_ATTACK. Rules in the game's order.
+
+Surround if the target is human and the target is in a scenario and not (the target is standing in it)
+
+Face the target if the target has 0 health
+
+Dodge back if not (the target is easy prey for the animal) and distance up to 1 m and the animal is standing and there is room to dodge back
+
+Melee attack if no pack member is grappling and no pack member is in melee and the pack allows an attack and not (the target is being arrested) and distance up to 13 m
+
+Surround if the animal is away from its place in the pack
+
+Dodge back if the player aimed at it recently and distance up to 1.25 m and angle from the target to the animal is more than 150° and there is room to dodge back
+
+Dodge sideways if not (the target is easy prey for the animal) and 2 s timer since its last Dodge sideways and the animal is standing and there is room to dodge sideways
+
+Face the target if otherwise (no condition)
+
+DOMESTIC_DOG_XLARGE_PACK_ATTACK SPECIES_DOMESTIC_DOG_XLARGE_Domesticated · 15 rules
+
+Task TASK_PACK_ATTACK. Rules in the game's order.
+
+Surround if the target is human and the target is in a scenario and not (the target is standing in it)
+
+Grapple if the target is human and the pack allows an attack and no pack member is grappling and no pack member is in melee and distance up to 10 m and the animal is a police animal and 4 s timer since its last Grapple
+
+Face the target if the target has 0 health
+
+Grapple if the animal was hurt by the player and 5 s timer since its last Grapple and the animal has an owner
+
+Grapple if the animal was hurt by the player and 5 s timer since its last Grapple and not (the animal is injured) and not (the animal has an owner)
+
+Melee attack if the animal was hurt by the player and 0.5 s timer since its last Melee attack and not (the animal is injured) and not (the animal has an owner)
+
+Melee attack if the animal was hurt by the player in the last 5 s and 0.5 s timer since its last Melee attack and the animal has an owner
+
+Grapple if the animal has an owner and 5 s timer since its last Grapple and (either a third ped is being shot at or a third ped is dead or a third ped is knocked out)
+
+Dodge back if not (the target is easy prey for the animal) and distance up to 1 m and the animal is standing and there is room to dodge back and angle from the target to the animal is more than 90°
+
+Grapple if the target is human and the pack allows an attack and no pack member is grappling and no pack member is in melee and distance up to 10 m and (either the target has the flag PCF_DiesInstantlyToMeleeFromAnimals or the target's health is 0–50% and 5 s timer since its last Grapple)
+
+Melee attack if no pack member is grappling and no pack member is in melee and the pack allows an attack and not (the target is arrested) and distance up to 13 m
+
+Surround if the animal is away from its place in the pack
+
+Dodge back if the player aimed at it recently and distance up to 1.3 m and angle from the target to the animal is more than 90° and there is room to dodge back
+
+Dodge sideways if not (the target is easy prey for the animal) and 4 s timer since its last Dodge sideways and the animal is standing and there is room to dodge sideways and angle from the target to the animal is more than 90°
+
+Face the target if otherwise (no condition)
+
+WOLF_PACK_ATTACK SPECIES_WOLF · 11 rules
+
+Task TASK_PACK_ATTACK. Rules in the game's order.
+
+Surround if the target is human and the target is in a scenario and not (the target is standing in it)
+
+Face the target if the target has 0 health
+
+Melee attack if the target is easy prey for the animal and the pack allows an attack (intensity not checked) and not (the target is a mounted player who can fend off predators)
+
+Dodge back if not (the target is easy prey for the animal) and distance up to 2 m and no pack member is grappling and there is room to dodge back
+
+Grapple if the target is human and the pack allows an attack and no pack member is grappling and no pack member is in melee and distance up to 10 m and (either the target has the flag PCF_DiesInstantlyToMeleeFromAnimals or the target's health is 0–50% and 10 s timer since its last Grapple) and not (the target is a mounted player who can fend off predators)
+
+Melee attack if the pack allows an attack and not (the target is easy prey for the animal) and no pack member is in melee and distance up to 10 m and no pack member is grappling and not (the target is a mounted player who can fend off predators)
+
+Surround if the animal is away from its place in the pack
+
+Dodge back if the player aimed at it recently and distance up to 5 m and angle from the target to the animal is more than 150° and no pack member is grappling and there is room to dodge back
+
+Dodge back if angle from the target to the animal is at most 135° and it is currently in Distract and there is room to dodge back
+
+Distract if (either angle from the target to the animal is more than 150° or angle from the target to the animal is more than 135° and it is currently in Distract) and the animal is standing still
+
+Face the target if otherwise (no condition)
+
+The wording of every rule is ours, made from the game's condition names (for example CAIConditionIsEasyPrey). "The animal" is the attacker and "the target" its victim (our reading of PrimaryEntity / SecondaryEntity); the role of "a third ped" is not known. Distances in metres and angles from the stored dot products are our conversion. Move names are ours, from keys like PACK_SURROUND.
+
+Gator attacks (20 steps)
+
+The game's script for an alligator encounter is a set of 20 linked steps ("hazard nodes"). Each step plays a clip set and often a melee move, may rumble the controller and shake the camera, and then moves on along its Success or Fail list: the first condition that holds picks the next step, and a step with no next step ends the encounter (our reading). 7 steps are never the target of another step; we mark them as start points. Which one the game starts with is decided elsewhere, not in this file.
+
+The waist attack
+
+The one branching attack: the gator has the victim by the waist and either nips (you get a chance to escape) or kills. Drawn by us from the links in the file; click a box for its full data.
+
+GATOR_WAIST_DECIDEHas you by the waist: nip or kill?
+
+↓ if the victim was attacked by a gator pit in the last 30 s or the victim's health is 0–50%
+GATOR_WAIST_KILL_DECIDEKill: picks a kill move by direction
+↓ by where the gator is (its Fail list)
+
+in frontGATOR_WAIST_KILL_FRONTAutomatic kill, gator in front
+
+on the leftGATOR_WAIST_KILL_LEFTAutomatic kill, gator on the left
+
+on the rightGATOR_WAIST_KILL_RIGHTAutomatic kill, gator on the right
+
+behind on the leftGATOR_WAIST_KILL_LEFT_180Automatic kill, gator behind on the left
+
+behind on the rightGATOR_WAIST_KILL_RIGHT_180Automatic kill, gator behind on the right
+
+↓ if the melee move succeeds, or the victim is out of range
+
+End (our reading: after a successful AUTOKILL move the victim is dead)
+
+↓ if the victim was not attacked by a gator pit in the last 30 s and the victim's health is 50–100%
+GATOR_WAIST_NIP_DECIDENip: picks an escape move by direction
+↓ by where the gator is
+
+in frontGATOR_WAIST_ESCAPE_FRONTEscape move, gator in front
+
+on the leftGATOR_WAIST_ESCAPE_LEFTEscape move, gator on the left
+
+on the rightGATOR_WAIST_ESCAPE_RIGHTEscape move, gator on the right
+
+behind on the leftGATOR_WAIST_ESCAPE_LEFT_180Escape move, gator behind on the left
+
+behind on the rightGATOR_WAIST_ESCAPE_RIGHT_180Escape move, gator behind on the right
+
+↓ if the melee move succeeds
+GATOR_WAITLets go: a short window to get away
+
+↓ if the victim is out of range
+
+End (our reading: you got away)
+
+↓ after 0.75 s (its Fail list)
+
+back to GATOR_WAIST_KILL_DECIDE (the kill branch)
+
+Every step in this drawing also ends the encounter when the victim gets out of range; we left those arrows out. "The gator is on the left" is our reading of the game's direction check (CAIConditionAmbientEventDirection, a direction and a dot-product threshold that we turned into angles); front, left, right and the two "behind" checks together cover every direction.
+
+Single-step attacks
+
+The other start points have no next step: each ends as soon as one of its conditions holds.
+
+Step | Melee move | Ends when | Rumble | Camera shake
+
+GATOR_SHORT_PASSBYSwims past you (short) | none | the victim is out of range or 4 s have passed | GATOR_PIT_SWIM_BY 4 s | none
+
+GATOR_MEDIUM_PASSBYSwims past you (medium) | none | the victim is out of range or 4 s have passed | GATOR_PIT_SWIM_BY 6 s | none
+
+GATOR_LONG_PASSBYSwims past you (long) | none | the victim is out of range or 4 s have passed | GATOR_PIT_SWIM_BY 8 s | none
+
+GATOR_LEG_GRABGrabs a leg: a melee challenge | AR_ALLIGATOR_LEG_GRAB_CHALLENGE | the melee move succeeds or the victim is out of range | GATOR_PIT_SPIKE 4 s | GATOR_QUICK_GRAB_SHAKE
+
+GATOR_LEAPKILLLeaps out and kills | AR_ALLIGATOR_LEAPKILL | the melee move succeeds or the victim is out of range | GATOR_PIT_SPIKE 1.5 s | GATOR_ATTACK_SHAKE
+
+GATOR_DEATH_ROLLDeath roll: a melee challenge | AR_ALLIGATOR_DEATH_ROLL_CHALLENGE | the melee move succeeds or the victim is out of range | GATOR_PIT_SPIKE 4 s | GATOR_ATTACK_SHAKE
+
+The three swim-past steps share the node name GATOR_OBSERVE_NORMAL and differ only in how long the rumble lasts; all three end after 4 s even though the long one rumbles for 8 s (as stored).
+
+All 20 steps
+
+In the game's order, with every branch as stored. The label in bold is ours.
+
+GATOR_SHORT_PASSBY start pointSwims past you (short)
+
+Node name GATOR_OBSERVE_NORMALRumble GATOR_PIT_SWIM_BY from 0 s for 4 sCamera shake: noneClip set amb_creatures_reptile@gator@grapple@streamed_core
+
+Success if the victim is out of range → end
+
+Success if 4 s have passed → end
+
+GATOR_MEDIUM_PASSBY start pointSwims past you (medium)
+
+Node name GATOR_OBSERVE_NORMALRumble GATOR_PIT_SWIM_BY from 0 s for 6 sCamera shake: noneClip set amb_creatures_reptile@gator@grapple@streamed_core
+
+Success if the victim is out of range → end
+
+Success if 4 s have passed → end
+
+GATOR_LONG_PASSBY start pointSwims past you (long)
+
+Node name GATOR_OBSERVE_NORMALRumble GATOR_PIT_SWIM_BY from 0 s for 8 sCamera shake: noneClip set amb_creatures_reptile@gator@grapple@streamed_core
+
+Success if the victim is out of range → end
+
+Success if 4 s have passed → end
+
+GATOR_LEG_GRAB start pointGrabs a leg: a melee challenge
+
+Melee move AR_ALLIGATOR_LEG_GRAB_CHALLENGERumble GATOR_PIT_SPIKE from 0 s for 4 sCamera shake GATOR_QUICK_GRAB_SHAKEResets the gator's position: yes ResetThreatPositionClip set amb_creatures_reptile@gator@grapple@streamed_core
+
+Success if the melee move succeeds → end
+
+Success if the victim is out of range → end
+
+GATOR_LEAPKILL start pointLeaps out and kills
+
+Melee move AR_ALLIGATOR_LEAPKILLRumble GATOR_PIT_SPIKE from 0 s for 1.5 sCamera shake GATOR_ATTACK_SHAKEResets the gator's position: yes ResetThreatPositionClip set amb_creatures_reptile@gator@grapple@streamed_core
+
+Success if the melee move succeeds → end
+
+Success if the victim is out of range → end
+
+GATOR_WAIST_DECIDE start pointHas you by the waist: nip or kill?
+
+Rumble: noneCamera shake: noneResets the gator's position: no ResetThreatPositionClip set amb_creatures_reptile@world_alligator_react_angry
+
+Success if the victim was attacked by a gator pit in the last 30 s or the victim's health is 0–50% → GATOR_WAIST_KILL_DECIDE
+
+Success if the victim was not attacked by a gator pit in the last 30 s and the victim's health is 50–100% → GATOR_WAIST_NIP_DECIDE
+
+Success if the victim is out of range → end
+
+GATOR_WAIST_NIP_DECIDENip: picks an escape move by direction
+
+Melee move AR_ALLIGATOR_WAIST_ESCAPE_FRONTRumble: noneCamera shake GATOR_ATTACK_SHAKEResets the gator's position: no ResetThreatPositionClip set amb_creatures_reptile@gator@nip_attack
+
+Success if the gator is in front (within 45.0° of straight ahead) → GATOR_WAIST_ESCAPE_FRONT
+
+Success if the gator is on the left (within 45.0° of 90.0° to the left) → GATOR_WAIST_ESCAPE_LEFT
+
+Success if the gator is on the right (within 45.0° of 90.0° to the right) → GATOR_WAIST_ESCAPE_RIGHT
+
+Success if the gator is behind on the left (within 22.5° of 157.5° to the left) → GATOR_WAIST_ESCAPE_LEFT_180
+
+Success if the gator is behind on the right (within 22.5° of 157.5° to the right) → GATOR_WAIST_ESCAPE_RIGHT_180
+
+Success if the victim is out of range → end
+
+GATOR_WAIST_ESCAPE_FRONTEscape move, gator in front
+
+Melee move AR_ALLIGATOR_WAIST_ESCAPE_FRONTRumble: noneCamera shake GATOR_ATTACK_SHAKEResets the gator's position: no ResetThreatPositionClip set amb_creatures_reptile@gator@nip_attack
+
+Success if the melee move succeeds → GATOR_WAIT
+
+Success if the victim is out of range → end
+
+GATOR_WAIST_ESCAPE_LEFTEscape move, gator on the left
+
+Melee move AR_ALLIGATOR_WAIST_ESCAPE_LEFTRumble: noneCamera shake GATOR_ATTACK_SHAKEResets the gator's position: no ResetThreatPositionClip set amb_creatures_reptile@gator@nip_attack
+
+Success if the melee move succeeds → GATOR_WAIT
+
+Success if the victim is out of range → end
+
+GATOR_WAIST_ESCAPE_RIGHTEscape move, gator on the right
+
+Melee move AR_ALLIGATOR_WAIST_ESCAPE_RIGHTRumble: noneCamera shake GATOR_ATTACK_SHAKEResets the gator's position: no ResetThreatPositionClip set amb_creatures_reptile@gator@nip_attack
+
+Success if the melee move succeeds → GATOR_WAIT
+
+Success if the victim is out of range → end
+
+GATOR_WAIST_ESCAPE_LEFT_180Escape move, gator behind on the left
+
+Melee move AR_ALLIGATOR_WAIST_ESCAPE_LEFT_180Rumble: noneCamera shake GATOR_ATTACK_SHAKEResets the gator's position: no ResetThreatPositionClip set amb_creatures_reptile@gator@nip_attack
+
+Success if the melee move succeeds → GATOR_WAIT
+
+Success if the victim is out of range → end
+
+GATOR_WAIST_ESCAPE_RIGHT_180Escape move, gator behind on the right
+
+Melee move AR_ALLIGATOR_WAIST_ESCAPE_RIGHT_180Rumble: noneCamera shake GATOR_ATTACK_SHAKEResets the gator's position: no ResetThreatPositionClip set amb_creatures_reptile@gator@nip_attack
+
+Success if the melee move succeeds → GATOR_WAIT
+
+Success if the victim is out of range → end
+
+GATOR_WAITLets go: a short window to get away
+
+Rumble: noneCamera shake: noneResets the gator's position: no ResetThreatPositionClip set amb_creatures_reptile@gator@nip_attack
+
+Success if the victim is out of range → end
+
+Fail if 0.75 s have passed → GATOR_WAIST_KILL_DECIDE
+
+GATOR_WAIST_KILL_DECIDEKill: picks a kill move by direction
+
+Rumble: noneCamera shake: noneResets the gator's position: no ResetThreatPositionClip set amb_creatures_reptile@gator@nip_attack
+
+Success if the victim is out of range → end
+
+Fail if the gator is in front (within 45.0° of straight ahead) → GATOR_WAIST_KILL_FRONT
+
+Fail if the gator is on the left (within 45.0° of 90.0° to the left) → GATOR_WAIST_KILL_LEFT
+
+Fail if the gator is on the right (within 45.0° of 90.0° to the right) → GATOR_WAIST_KILL_RIGHT
+
+Fail if the gator is behind on the left (within 22.5° of 157.5° to the left) → GATOR_WAIST_KILL_LEFT_180
+
+Fail if the gator is behind on the right (within 22.5° of 157.5° to the right) → GATOR_WAIST_KILL_RIGHT_180
+
+GATOR_WAIST_KILL_FRONTAutomatic kill, gator in front
+
+Melee move AR_ALLIGATOR_WAIST_AUTOKILL_FRONTRumble: noneCamera shake GATOR_ATTACK_SHAKEResets the gator's position: no ResetThreatPositionClip set amb_creatures_reptile@gator@nip_attack
+
+Success if the melee move succeeds → end
+
+Success if the victim is out of range → end
+
+GATOR_WAIST_KILL_LEFTAutomatic kill, gator on the left
+
+Melee move AR_ALLIGATOR_WAIST_AUTOKILL_LEFTRumble: noneCamera shake GATOR_ATTACK_SHAKEResets the gator's position: no ResetThreatPositionClip set amb_creatures_reptile@gator@nip_attack
+
+Success if the melee move succeeds → end
+
+Success if the victim is out of range → end
+
+GATOR_WAIST_KILL_RIGHTAutomatic kill, gator on the right
+
+Melee move AR_ALLIGATOR_WAIST_AUTOKILL_RIGHTRumble: noneCamera shake GATOR_ATTACK_SHAKEResets the gator's position: no ResetThreatPositionClip set amb_creatures_reptile@gator@nip_attack
+
+Success if the melee move succeeds → end
+
+Success if the victim is out of range → end
+
+GATOR_WAIST_KILL_LEFT_180Automatic kill, gator behind on the left
+
+Melee move AR_ALLIGATOR_WAIST_AUTOKILL_LEFT_180Rumble: noneCamera shake GATOR_ATTACK_SHAKEResets the gator's position: no ResetThreatPositionClip set amb_creatures_reptile@gator@nip_attack
+
+Success if the melee move succeeds → end
+
+Success if the victim is out of range → end
+
+GATOR_WAIST_KILL_RIGHT_180Automatic kill, gator behind on the right
+
+Melee move AR_ALLIGATOR_WAIST_AUTOKILL_RIGHT_180Rumble: noneCamera shake GATOR_ATTACK_SHAKEResets the gator's position: no ResetThreatPositionClip set amb_creatures_reptile@gator@nip_attack
+
+Success if the melee move succeeds → end
+
+Success if the victim is out of range → end
+
+GATOR_DEATH_ROLL start pointDeath roll: a melee challenge
+
+Melee move AR_ALLIGATOR_DEATH_ROLL_CHALLENGERumble GATOR_PIT_SPIKE from 0 s for 4 sCamera shake GATOR_ATTACK_SHAKEResets the gator's position: yes ResetThreatPositionClip set amb_creatures_reptile@gator@grapple@streamed_core
+
+Success if the melee move succeeds → end
+
+Success if the victim is out of range → end
+
+The step names, conditions, clip sets, melee moves, rumble curves and camera shakes are the game's (CHazardNodes, plain XML in the common archive). Ours: the labels, the wording of the conditions, "the victim" for SecondaryEntity, "start point", the reading of an empty next step as the end, and the drawing. The checks are all CAIConditionGatorPit and the memory is AttackedByGatorPit, so the game calls this a "gator pit"; where that is, the file does not say. As stored: GATOR_WAIST_NIP_DECIDE uses the melee move AR_ALLIGATOR_WAIST_ESCAPE_FRONT, the same as the front escape; a step without a rumble curve still has a duration (1.5 s), which we ignore; every step has UseMTH false and empty ClipVictim / ClipThreat (meaning not known).
+
+Explosions and lost limbs
+
+The game's one dismemberment table (DISMEMBERMENT_DEFAULT). The chance depends on how far from the centre of the blast the body is, as a share of the blast radius:
+
+Distance from centre | Dismemberment chance
+
+up to 30% | 100%
+
+up to 50% | 100%
+
+up to 70% | 40%
+
+up to 90% | 20%
+
+up to 100% | 5%
+
+Then it walks a chain of body parts on the side the blast came from. The number after each part is the game's ratio for it; we read it as multiplying the chance above.
+
+Blast on the right side
+
+Right hand ×0.5
+if it comes off: Right forearm ×0.75
+if it comes off: Right upper arm ×0.45
+if it comes off: Head ×0.3
+
+if it comes off: Right foot ×0.25
+if it comes off: Right calf ×0.2
+if it comes off: Right thigh ×0.15
+if it comes off: Left foot ×0.2
+if it comes off: Left calf ×0.05
+
+if it stays on: Right foot ×1
+if it comes off: Right calf ×0.75
+if it comes off: Right thigh ×0.45
+if it comes off: Left foot ×0.85
+if it comes off: Left calf ×0.25
+
+if it comes off: Right hand ×0.25
+if it comes off: Right forearm ×0.2
+
+Blast on the left side
+
+Left hand ×0.5
+if it comes off: Left forearm ×0.75
+if it comes off: Left upper arm ×0.45
+if it comes off: Head ×0.3
+
+if it comes off: Left foot ×0.25
+if it comes off: Left calf ×0.2
+if it comes off: Left thigh ×0.15
+if it comes off: Right foot ×0.2
+if it comes off: Right calf ×0.05
+
+if it stays on: Left foot ×1
+if it comes off: Left calf ×0.75
+if it comes off: Left thigh ×0.45
+if it comes off: Right foot ×0.85
+if it comes off: Right calf ×0.25
+
+if it comes off: Left hand ×0.25
+if it comes off: Left forearm ×0.2
+
+The bone names (BND_R_HAND…) are a human skeleton; whether animals use this table too is not shown in the data.
+
+Source
+
+The pelt cleanliness table, the bait settings, the pack-attack behaviours and the dismemberment table come from the game files of GTA VI (version 1.0.2.1, Xbox Series), from plain XML stored in the common archive, and the kill-quality text (with its Spanish (Spain) version) from the game's text tables. The weapon names and links come from the game's weapon data. The names we give rows, regions and moves, the wording of the rules, the unit conversions, the best-picks summary and the layout are ours. See also Weapon stats and Wildlife.
+
+Spotted a mistake? Tell us on Discord.
+

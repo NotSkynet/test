@@ -1,0 +1,531 @@
+PAGE: Character outfits
+Source: https://six.mics.dev/clothes/outfits
+========================================================================
+GTA VI · From the game's ped wardrobe files
+
+Character outfits
+
+The complete looks the game puts together for its characters: 2,917 outfits for 488 named ped models (Jason, Lucia, 224 story characters and 262 animals), each with its pieces by slot and their colours. Pieces link to their model on Clothes.
+
+Try them on: dress Jason and Lucia in 3D.
+
+Outfits by character
+
+The game has no display names for outfits. An outfit is stored only as a hash. Where a name is shown, it is the internal type name that we recovered by trying candidate names (1,328 of 2,917 outfits). Names that matched only once are marked guessed name (44), because they could be chance matches. Names that start with a mission code link to that mission; that link is our reading.
+
+Character Show animals and ambient models
+
+Ambient models. 2,227 more ped models have outfits (30,771 in all), but we have not recovered their model names, so we cannot tell who they are and do not list them. By body type tag: male 17,841, female 12,525, female xxl 124, male xxl 99, kid 32, infant 18.
+
+How to read a card
+
+# is the outfit's place in the game's list for that model.
+
+The chips are the outfit's garment categories and, for some outfits, an occasion (day, night, work). These are the game's own words, but which tag holds them is our guess.
+
+Slot is our grouping of the piece's garment name (the same one /clothes uses). We added Hair & Face, Head & Body and Body Parts & Other ourselves.
+
+Colours are the exact RGB values of the piece's preset in the game's clothing material library. A preset has up to 8 colours; we show the first 4 without repeats. Which one is the main colour is not known. The word after them is the game's colour tag for the piece.
+
+Not resolved counts pieces that point to kits we could not find in any wardrobe. For Jason and Lucia these are mostly the head and body set. They are counted but not shown. Look settings are pieces without a mesh (hair colour, skin setups and similar). Dirt and blood are effects added on top of an outfit while you play, not separate outfits.
+
+Jason = player_story000_01 (232 outfits). Lucia = player_story000_00 (272 outfits). Both mappings are our reading of the body rig (male or female) and of the head model each one uses.
+
+Source
+
+Outfit lists, outfit order, pieces, kit states, drawable names, material colours, tags and body scale come from the ped wardrobe data in the game files of GTA VI (version 1.0.2.1, Xbox Series). The outfit names were recovered by us (the game stores only hashes). The Jason and Lucia mapping, the slot groups, the mission and character-page links, the readable character names (model names without cs_) and the layout are ours.
+
+Spotted a mistake? Tell us on Discord.
+
+
+------------------------------------------------------------------------
+LISTED ON THIS PAGE (IDX)
+------------------------------------------------------------------------
+player_story000_01 | Jason | p
+player_story000_00 | Lucia | p
+cs_alex | Alex | s
+cs_ali | Ali | s
+cs_alicia | Alicia | s
+cs_anchor_bartender | Anchor Bartender | s
+cs_andrea | Andrea | s
+cs_andres_deleon | Andres Deleon | s
+cs_andy | Andy | s
+cs_annabelle | Annabelle | s
+cs_artim | Artim | s
+cs_bailey | Bailey | s
+cs_bailey_moore | Bailey Moore | s
+cs_bar_aviator1 | Bar Aviator1 | s
+cs_bar_aviator2 | Bar Aviator2 | s
+cs_bar_aviator4 | Bar Aviator4 | s
+cs_beau_carson | Beau Carson | s
+cs_beelzebub | Beelzebub | s
+cs_benedict_halifax | Benedict Halifax | s
+cs_benicio_banda | Benicio Banda | s
+cs_big_mike | Big Mike | s
+cs_billy | Billy | s
+cs_bledar | Bledar | s
+cs_bones | Bones | s
+cs_boobie_driver | Boobie Driver | s
+cs_boobie_ike | Boobie Ike | s
+cs_bret_vogel | Bret Vogel | s
+cs_brian_bradley | Brian Bradley | s
+cs_brian_heder | Brian Heder | s
+cs_briana | Briana | s
+cs_buck_wilder | Buck Wilder | s
+cs_bud | Bud | s
+cs_buddy_krever | Buddy Krever | s
+cs_burim | Burim | s
+cs_bush | Bush | s
+cs_cal | Cal | s
+cs_cal_brother_in_law | Cal Brother In Law | s
+cs_cal_sister | Cal Sister | s
+cs_camila_fuentes | Camila Fuentes | s
+cs_carter_abbott | Carter Abbott | s
+cs_cass | Cass | s
+cs_castro | Castro | s
+cs_cellerica_cassie | Cellerica Cassie | s
+cs_cellerica_jenna | Cellerica Jenna | s
+cs_cellerica_lauren | Cellerica Lauren | s
+cs_cellerica_megan | Cellerica Megan | s
+cs_cellerica_natalie | Cellerica Natalie | s
+cs_cerise | Cerise | s
+cs_cesar_navarro | Cesar Navarro | s
+cs_chart_friend | Chart Friend | s
+cs_chester | Chester | s
+cs_chester_fuller | Chester Fuller | s
+cs_chuck | Chuck | s
+cs_club_vip_guest | Club Vip Guest | s
+cs_cordite_brown | Cordite Brown | s
+cs_courtney | Courtney | s
+cs_courtney_maypole | Courtney Maypole | s
+cs_cryptonut | Cryptonut | s
+cs_danny | Danny | s
+cs_dante_fresh | Dante Fresh | s
+cs_darianna | Darianna | s
+cs_dave | Dave | s
+cs_dealergoon_joe | Dealergoon Joe | s
+cs_dealergoon_milton | Dealergoon Milton | s
+cs_debora | Debora | s
+cs_delights_bartender | Delights Bartender | s
+cs_delights_bouncer | Delights Bouncer | s
+cs_dick_pic | Dick Pic | s
+cs_diego_lamora | Diego Lamora | s
+cs_dj_sj_manager | Dj Sj Manager | s
+cs_dj_tipdollaz | Dj Tipdollaz | s
+cs_dodo_steve | Dodo Steve | s
+cs_donatello_assistant | Donatello Assistant | s
+cs_donnie | Donnie | s
+cs_dook | Dook | s
+cs_douche | Douche | s
+cs_doug | Doug | s
+cs_dr_ray_dangelo | Dr Ray Dangelo | s
+cs_drequan | Drequan | s
+cs_dumpster | Dumpster | s
+cs_dwnply | Dwnply | s
+cs_dylan_mac | Dylan Mac | s
+cs_ej_billysgang | Ej Billysgang | s
+cs_elonzo | Elonzo | s
+cs_emelda | Emelda | s
+cs_emilio_rayos | Emilio Rayos | s
+cs_erin_henshaw | Erin Henshaw | s
+cs_erjon | Erjon | s
+cs_fabi | Fabi | s
+cs_fabien_larouche | Fabien Larouche | s
+cs_facetat | Facetat | s
+cs_farmer_ronny | Farmer Ronny | s
+cs_farmer_wendy | Farmer Wendy | s
+cs_firewitch | Firewitch | s
+cs_floyd_martin | Floyd Martin | s
+cs_freddie | Freddie | s
+cs_gabriel | Gabriel | s
+cs_gil_reynolds | Gil Reynolds | s
+cs_gustavo_herrera | Gustavo Herrera | s
+cs_hammerlady | Hammerlady | s
+cs_hector_bookie | Hector Bookie | s
+cs_herbert_watson | Herbert Watson | s
+cs_hitman | Hitman | s
+cs_hollow_earther | Hollow Earther | s
+cs_hotel_bartender | Hotel Bartender | s
+cs_hotel_playboy | Hotel Playboy | s
+cs_hotel_widow | Hotel Widow | s
+cs_hotelwoman | Hotelwoman | s
+cs_iris | Iris | s
+cs_isabella | Isabella | s
+cs_jada_watts | Jada Watts | s
+cs_janice | Janice | s
+cs_jasir | Jasir | s
+cs_jaylah | Jaylah | s
+cs_jerry_turner | Jerry Turner | s
+cs_jess | Jess | s
+cs_jimmy_speargunguy | Jimmy Speargunguy | s
+cs_joe_lannuzzi | Joe Lannuzzi | s
+cs_jordan | Jordan | s
+cs_jose_bermudez | Jose Bermudez | s
+cs_judd_beavan | Judd Beavan | s
+cs_justin_tipman | Justin Tipman | s
+cs_kai | Kai | s
+cs_karim | Karim | s
+cs_kat | Kat | s
+cs_kenny_brewster | Kenny Brewster | s
+cs_kent_paul | Kent Paul | s
+cs_kenton_rees | Kenton Rees | s
+cs_kyle | Kyle | s
+cs_lance_the_dancer | Lance The Dancer | s
+cs_lavaughn | Lavaughn | s
+cs_levi | Levi | s
+cs_lexy_campbell | Lexy Campbell | s
+cs_linda | Linda | s
+cs_little_sal | Little Sal | s
+cs_lorena_caminos | Lorena Caminos | s
+cs_lori_heder | Lori Heder | s
+cs_lucia_dad | Lucia Dad | s
+cs_lucky_the_dancer | Lucky The Dancer | s
+cs_luis | Luis | s
+cs_maleek_rivers | Maleek Rivers | s
+cs_mam_matthews | Mam Matthews | s
+cs_mangrove_hunter | Mangrove Hunter | s
+cs_manuel | Manuel | s
+cs_marco | Marco | s
+cs_mario_the_dancer | Mario The Dancer | s
+cs_marissa_tercio | Marissa Tercio | s
+cs_marta_ruiz | Marta Ruiz | s
+cs_marv_carpenter | Marv Carpenter | s
+cs_maryam_ansari | Maryam Ansari | s
+cs_mattia | Mattia | s
+cs_mendez | Mendez | s
+cs_merman | Merman | s
+cs_mike_jimenez | Mike Jimenez | s
+cs_mister_mangrove | Mister Mangrove | s
+cs_monalisa | Monalisa | s
+cs_naked_john | Naked John | s
+cs_nancy_buchanan | Nancy Buchanan | s
+cs_nastydimez_baelux | Nastydimez Baelux | s
+cs_nastydimez_roxyrashad | Nastydimez Roxyrashad | s
+cs_nicole | Nicole | s
+cs_noah | Noah | s
+cs_nolan_crockett | Nolan Crockett | s
+cs_omar_dawoud | Omar Dawoud | s
+cs_out_of_towner | Out Of Towner | s
+cs_papa_audacity | Papa Audacity | s
+cs_parole_officer | Parole Officer | s
+cs_party_exassist | Party Exassist | s
+cs_pete_galecki | Pete Galecki | s
+cs_petra_navarro | Petra Navarro | s
+cs_phil_cassidy | Phil Cassidy | s
+cs_phil_jr | Phil Jr | s
+cs_pilot_pete | Pilot Pete | s
+cs_pisswasser_nein | Pisswasser Nein | s
+cs_pooch | Pooch | s
+cs_pool_shark | Pool Shark | s
+cs_president_russo | President Russo | s
+cs_raul | Raul | s
+cs_ricky_miller | Ricky Miller | s
+cs_rita | Rita | s
+cs_rob_car_salesman | Rob Car Salesman | s
+cs_rocky_chavez | Rocky Chavez | s
+cs_roman_olson | Roman Olson | s
+cs_roscoe | Roscoe | s
+cs_rosebud | Rosebud | s
+cs_rosella_gallo | Rosella Gallo | s
+cs_royce | Royce | s
+cs_runthagauntlet | Runthagauntlet | s
+cs_sandy | Sandy | s
+cs_santino | Santino | s
+cs_savon | Savon | s
+cs_selina | Selina | s
+cs_shane | Shane | s
+cs_shanese | Shanese | s
+cs_skinny | Skinny | s
+cs_sparky | Sparky | s
+cs_statewide_attorney | Statewide Attorney | s
+cs_stefanie | Stefanie | s
+cs_swamp_witch | Swamp Witch | s
+cs_tal_bu | Tal Bu | s
+cs_tal_dj_bd | Tal Dj Bd | s
+cs_tal_dj_sj | Tal Dj Sj | s
+cs_tal_kb | Tal Kb | s
+cs_tal_sk | Tal Sk | s
+cs_tal_sr | Tal Sr | s
+cs_theimmigrator | Theimmigrator | s
+cs_theo | Theo | s
+cs_thiago | Thiago | s
+cs_tub_drummer | Tub Drummer | s
+cs_tyrone_havenall | Tyrone Havenall | s
+cs_tyrone_russo | Tyrone Russo | s
+cs_valentina | Valentina | s
+cs_vanessa | Vanessa | s
+cs_vicki | Vicki | s
+cs_viper | Viper | s
+cs_vypertec | Vypertec | s
+cs_wade_howard | Wade Howard | s
+cs_watchdealer | Watchdealer | s
+cs_wesley_simmons | Wesley Simmons | s
+cs_wyman | Wyman | s
+cs_y_valet_svr | Y Valet Svr | s
+cs_yago_jimenez | Yago Jimenez | s
+cs_yasmani_cabrera | Yasmani Cabrera | s
+cs_yolanda | Yolanda | s
+cs_zach | Zach | s
+cs_zeek | Zeek | s
+crb_anhinga_anhinga_m_00 | a | Birds
+crb_caracara_crestednorthern_m_00 | a | Birds
+crb_cardinal_northern_m_00 | a | Birds
+crb_chickadee_carolina_m_00 | a | Birds
+crb_chicken_cubalaya_f_00 | a | Birds
+crb_chicken_cubalaya_m_00 | a | Birds
+crb_chicken_leghorn_f_00 | a | Birds
+crb_chicken_leghorn_m_00 | a | Birds
+crb_cockatoo_crestedyellow_m_00 | a | Birds
+crb_cormorant_doublecrested_m_00 | a | Birds
+crb_crane_whooping_m_00 | a | Birds
+crb_crow_american_m_00 | a | Birds
+crb_dodo_generic_f_00 | a | Birds
+crb_dodo_generic_f_01 | a | Birds
+crb_dodo_generic_f_02 | a | Birds
+crb_duck_mottled_m_00 | a | Birds
+crb_duck_mutated_m_00 | a | Birds
+crb_duck_pekinamerican_m_00 | a | Birds
+crb_eagle_bald_m_00 | a | Birds
+crb_eagle_golden_m_00 | a | Birds
+crb_egret_great_m_00 | a | Birds
+crb_falcon_peregrineamerican_m_00 | a | Birds
+crb_finch_goldamerican_m_00 | a | Birds
+crb_finch_house_m_00 | a | Birds
+crb_flamingo_american_m_00 | a | Birds
+crb_frigatebird_magnificent_m_00 | a | Birds
+crb_gallinule_purpleamerican_m_00 | a | Birds
+crb_gannet_northern_m_00 | a | Birds
+crb_goose_canada_m_00 | a | Birds
+crb_gull_herringamerican_m_00 | a | Birds
+crb_gull_laughing_m_00 | a | Birds
+crb_gull_mutated_m_00 | a | Birds
+crb_hawk_shoulderedred_m_00 | a | Birds
+crb_hawk_tailedredeastern_m_00 | a | Birds
+crb_heron_bluegreat_m_00 | a | Birds
+crb_heron_tricolored_m_00 | a | Birds
+crb_ibis_glossy_m_00 | a | Birds
+crb_ibis_whiteamerican_m_00 | a | Birds
+crb_jay_blueflorida_m_00 | a | Birds
+crb_jay_scrubflorida_m_00 | a | Birds
+crb_killdeer_generic_m_00 | a | Birds
+crb_loon_common_m_00 | a | Birds
+crb_mockingbird_northern_m_00 | a | Birds
+crb_oriole_baltimore_m_00 | a | Birds
+crb_oriole_breastedspot_m_00 | a | Birds
+crb_oriole_orchard_m_00 | a | Birds
+crb_osprey_western_m_00 | a | Birds
+crb_owl_barnamerican_m_00 | a | Birds
+crb_owl_hornedgreateastern_m_00 | a | Birds
+crb_parakeet_monk_m_00 | a | Birds
+crb_parrot_amazonredcrowned_m_00 | a | Birds
+crb_parrot_macawblueyellow_m_00 | a | Birds
+crb_parrot_macawscarlet_m_00 | a | Birds
+crb_peafowl_indian_m_00 | a | Birds
+crb_pelican_browneastern_m_00 | a | Birds
+crb_pelican_mutated_m_00 | a | Birds
+crb_pelican_whiteamerican_m_00 | a | Birds
+crb_pigeon_rock_m_00 | a | Birds
+crb_robin_american_m_00 | a | Birds
+crb_sanderling_generic_m_00 | a | Birds
+crb_sandpiper_spotted_m_00 | a | Birds
+crb_sparrow_house_m_00 | a | Birds
+crb_spoonbill_roseate_m_00 | a | Birds
+crb_stork_wood_m_00 | a | Birds
+crb_swan_trumpeter_m_00 | a | Birds
+crb_tern_caspian_m_00 | a | Birds
+crb_turkey_wildflorida_f_00 | a | Birds
+crb_turkey_wildflorida_m_00 | a | Birds
+crb_vulture_black_m_00 | a | Birds
+crb_vulture_turkey_m_00 | a | Birds
+crb_woodpecker_cockadedred_m_00 | a | Birds
+crb_woodpecker_redbellied_m_00 | a | Birds
+crc_crab_landcuban_m_00 | a | Crabs
+crc_crab_secrearo_m_00 | a | Crabs
+crc_crab_stoneflorida_m_00 | a | Crabs
+crf_barracuda_great_m_00 | a | Fish & sea life
+crf_bass_largemouth_m_00 | a | Fish & sea life
+crf_bass_searock_m_00 | a | Fish & sea life
+crf_bass_striped_m_00 | a | Fish & sea life
+crf_bluegill_generic_m_00 | a | Fish & sea life
+crf_carp_koi_m_00 | a | Fish & sea life
+crf_catfish_channel_m_00 | a | Fish & sea life
+crf_chubsucker_lake_m_00 | a | Fish & sea life
+crf_cobia_generic_m_00 | a | Fish & sea life
+crf_damselfish_yellowtail_m_00 | a | Fish & sea life
+crf_dolphinfish_common_m_00 | a | Fish & sea life
+crf_drum_black_m_00 | a | Fish & sea life
+crf_eel_american_m_00 | a | Fish & sea life
+crf_eel_moraygreen_m_00 | a | Fish & sea life
+crf_eel_morayspotted_m_00 | a | Fish & sea life
+crf_fish_salt_m_00 | a | Fish & sea life
+crf_fish_sugar_m_00 | a | Fish & sea life
+crf_frankenfish_standard_m_00 | a | Fish & sea life
+crf_gar_florida_m_00 | a | Fish & sea life
+crf_grouper_black_m_00 | a | Fish & sea life
+crf_grouper_goliathatlantic_m_00 | a | Fish & sea life
+crf_grouper_tiger_m_00 | a | Fish & sea life
+crf_grunt_bluestriped_m_00 | a | Fish & sea life
+crf_herring_threadatlantic_m_00 | a | Fish & sea life
+crf_hogfish_generic_m_00 | a | Fish & sea life
+crf_jack_ambergreater_m_00 | a | Fish & sea life
+crf_jellyfish_manowar_m_00 | a | Fish & sea life
+crf_jellyfish_moon_m_00 | a | Fish & sea life
+crf_lionfish_red_m_00 | a | Fish & sea life
+crf_mackerel_spanishatlantic_m_00 | a | Fish & sea life
+crf_mermaid_formaldehyde_f_00 | a | Fish & sea life
+crf_parrotfish_stoplight_m_00 | a | Fish & sea life
+crf_permit_generic_m_00 | a | Fish & sea life
+crf_pickeral_redfin_m_00 | a | Fish & sea life
+crf_porgy_littlehead_m_00 | a | Fish & sea life
+crf_ray_eaglespotted_m_00 | a | Fish & sea life
+crf_ray_mantaoceanicgiant_m_00 | a | Fish & sea life
+crf_sailfish_atlantic_m_00 | a | Fish & sea life
+crf_shark_blacktip_m_00 | a | Fish & sea life
+crf_shark_bull_m_00 | a | Fish & sea life
+crf_shark_hammerheadgreat_m_00 | a | Fish & sea life
+crf_shark_nurse_m_00 | a | Fish & sea life
+crf_shark_tiger_m_00 | a | Fish & sea life
+crf_snapper_rednorthern_m_00 | a | Fish & sea life
+crf_snapper_yellowtail_m_00 | a | Fish & sea life
+crf_snook_common_m_00 | a | Fish & sea life
+crf_spadefish_atlantic_m_00 | a | Fish & sea life
+crf_stingray_atlantic_m_00 | a | Fish & sea life
+crf_sunfish_redbreast_m_00 | a | Fish & sea life
+crf_swordfish_atlanticnorth_m_00 | a | Fish & sea life
+crf_tarpon_atlantic_m_00 | a | Fish & sea life
+crf_tuna_bluefinatlantic_m_00 | a | Fish & sea life
+crf_tuna_yellowfin_m_00 | a | Fish & sea life
+cra_frog_bullamerican_m_00 | a | Frogs & toads
+cra_frog_bullcssmmghh_m_00 | a | Frogs & toads
+cra_frog_leopardsouthern_m_00 | a | Frogs & toads
+cra_frog_treegreenamerican_m_00 | a | Frogs & toads
+cra_toad_cane_m_00 | a | Frogs & toads
+cra_toad_southern_m_00 | a | Frogs & toads
+cri_fly_blow_m_00 | a | Insects
+crm_armadillo_ninebanded_m_00 | a | Mammals
+crm_bat_brownbig_m_00 | a | Mammals
+crm_bear_blackamerican_m_00 | a | Mammals
+crm_bear_legendary_m_00 | a | Mammals
+crm_bear_polar_f_00 | a | Mammals
+crm_boar_legendary_m_00 | a | Mammals
+crm_boar_wild_m_00 | a | Mammals
+crm_bobcat_florida_m_00 | a | Mammals
+crm_cat_feral_m_00 | a | Mammals
+crm_cat_shorthairamerican_m_00 | a | Mammals
+crm_cattle_holstein_f_00 | a | Mammals
+crm_cattle_holstein_m_00 | a | Mammals
+crm_cattle_runaway_f_00 | a | Mammals
+crm_cattle_ufoabduction_f_00 | a | Mammals
+crm_chimpanzee_western_m_00 | a | Mammals
+crm_coyote_legendary_m_00 | a | Mammals
+crm_coyote_m_00 | a | Mammals
+crm_deer_agh_f_00 | a | Mammals
+crm_deer_agh_m_00 | a | Mammals
+crm_deer_aghlegendary_m_00 | a | Mammals
+crm_deer_legendary_m_00 | a | Mammals
+crm_deer_whitetailed_f_00 | a | Mammals
+crm_deer_whitetailed_m_00 | a | Mammals
+crm_dog_boxer_f_00 | a | Mammals
+crm_dog_boxer_m_00 | a | Mammals
+crm_dog_boxerstray_m_00 | a | Mammals
+crm_dog_bulldogfrench_f_00 | a | Mammals
+crm_dog_bulldogfrench_m_00 | a | Mammals
+crm_dog_bulldogfrenchstray_m_00 | a | Mammals
+crm_dog_carolina_m_00 | a | Mammals
+crm_dog_carolinastray_f_00 | a | Mammals
+crm_dog_carolinastray_m_00 | a | Mammals
+crm_dog_catahoulacur_f_00 | a | Mammals
+crm_dog_catahoulacur_m_00 | a | Mammals
+crm_dog_catahoulacurstray_m_00 | a | Mammals
+crm_dog_chihuahua_f_00 | a | Mammals
+crm_dog_chihuahua_m_00 | a | Mammals
+crm_dog_chihuahuastray_m_00 | a | Mammals
+crm_dog_collieborder_f_00 | a | Mammals
+crm_dog_collieborder_m_00 | a | Mammals
+crm_dog_collieborderstray_m_00 | a | Mammals
+crm_dog_foxhoundamerican_f_00 | a | Mammals
+crm_dog_foxhoundamerican_m_00 | a | Mammals
+crm_dog_malinoisbelgian_f_00 | a | Mammals
+crm_dog_malinoisbelgian_m_00 | a | Mammals
+crm_dog_maltese_f_00 | a | Mammals
+crm_dog_maltese_m_00 | a | Mammals
+crm_dog_pinscherdoberman_f_00 | a | Mammals
+crm_dog_pinscherdoberman_m_00 | a | Mammals
+crm_dog_poodlestandard_f_00 | a | Mammals
+crm_dog_poodlestandard_m_00 | a | Mammals
+crm_dog_retrieverlabrador_m_00 | a | Mammals
+crm_dog_retrieverlabradorstray_f_00 | a | Mammals
+crm_dog_retrieverlabradorstray_m_00 | a | Mammals
+crm_dog_rottweiler_f_00 | a | Mammals
+crm_dog_rottweiler_m_00 | a | Mammals
+crm_dog_rottweilerstray_m_00 | a | Mammals
+crm_dog_shepherdaustralian_m_00 | a | Mammals
+crm_dog_shepherdgerman_f_00 | a | Mammals
+crm_dog_shepherdgerman_m_00 | a | Mammals
+crm_dog_shepherdgermanstray_m_00 | a | Mammals
+crm_dog_terrierbullpitamerican_f_00 | a | Mammals
+crm_dog_terrierbullpitamerican_m_00 | a | Mammals
+crm_dog_terrierbullpitamericanstray_m_00 | a | Mammals
+crm_dog_terrieryorkshire_f_00 | a | Mammals
+crm_dog_terrieryorkshire_m_00 | a | Mammals
+crm_dolphin_bottlenosecommon_m_00 | a | Mammals
+crm_dolphin_shortbeakedcommon_m_00 | a | Mammals
+crm_fox_gray_m_00 | a | Mammals
+crm_fox_legendary_m_00 | a | Mammals
+crm_fox_redamerican_m_00 | a | Mammals
+crm_goat_alpine_f_00 | a | Mammals
+crm_horse_generic_m_00 | a | Mammals
+crm_macaque_rhesus_m_00 | a | Mammals
+crm_manatee_florida_m_00 | a | Mammals
+crm_manatee_formaldehyde_m_00 | a | Mammals
+crm_monkey_capuchinwhiteheaded_m_00 | a | Mammals
+crm_mouse_house_m_00 | a | Mammals
+crm_muskrat_roundtailed_m_00 | a | Mammals
+crm_nutria_m_00 | a | Mammals
+crm_opossum_virginia_m_00 | a | Mammals
+crm_otter_riveramericannorth_m_00 | a | Mammals
+crm_panther_black_m_00 | a | Mammals
+crm_panther_florida_m_00 | a | Mammals
+crm_panther_legendary_m_00 | a | Mammals
+crm_pig_yorkshireamerican_m_00 | a | Mammals
+crm_rabbit_cottontaileastern_m_00 | a | Mammals
+crm_rabbit_marsh_m_00 | a | Mammals
+crm_raccoon_northern_m_00 | a | Mammals
+crm_rat_brown_m_00 | a | Mammals
+crm_sheep_coastgulf_f_00 | a | Mammals
+crm_skunk_spottedeastern_m_00 | a | Mammals
+crm_squirrel_grayeastern_m_00 | a | Mammals
+crm_tiger_bengal_m_00 | a | Mammals
+crm_whale_humpback_m_00 | a | Mammals
+crm_whale_orca_m_00 | a | Mammals
+crm_whale_orca_m_01 | a | Mammals
+crm_whale_sperm_m_00 | a | Mammals
+css_ufoara_m_00 | a | Other
+crr_alligator_american_m_00 | a | Reptiles
+crr_alligator_american_m_01 | a | Reptiles
+crr_alligator_american_m_02 | a | Reptiles
+crr_alligator_legendary_m_00 | a | Reptiles
+crr_alligator_twohead_m_00 | a | Reptiles
+crr_caiman_spectacled_m_00 | a | Reptiles
+crr_crocodile_american_m_00 | a | Reptiles
+crr_crocodile_american_m_01 | a | Reptiles
+crr_crocodile_american_m_02 | a | Reptiles
+crr_crocodile_legendary_m_00 | a | Reptiles
+crr_crocodile_mutated_m_00 | a | Reptiles
+crr_iguana_green_m_00 | a | Reptiles
+crr_iguana_green_m_01 | a | Reptiles
+crr_iguana_green_m_02 | a | Reptiles
+crr_monitor_nile_m_00 | a | Reptiles
+crr_snake_coraleastern_m_00 | a | Reptiles
+crr_snake_corn_m_00 | a | Reptiles
+crr_snake_cottonmouthflorida_m_00 | a | Reptiles
+crr_snake_kingflorida_m_00 | a | Reptiles
+crr_snake_pythonburmese_m_00 | a | Reptiles
+crr_snake_pythoninfluencer_m_00 | a | Reptiles
+crr_snake_rattlediamondbackeastern_m_00 | a | Reptiles
+crr_tortoise_bedazzled_m_00 | a | Reptiles
+crr_tortoise_gopher_m_00 | a | Reptiles
+crr_turtle_boxflorida_m_00 | a | Reptiles
+crr_turtle_seagreen_m_00 | a | Reptiles
+crr_turtle_snappingflorida_m_00 | a | Reptiles
+crr_turtle_softshellflorida_m_00 | a | Reptiles

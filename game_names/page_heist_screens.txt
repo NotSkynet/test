@@ -1,0 +1,50 @@
+PAGE: Heist planning screens
+Source: https://six.mics.dev/heist-screens
+========================================================================
+GTA VI · Built from the game files
+
+Heist planning screens
+
+The 19 computer screens the crew plans its jobs on: the Sinfrontera National Bank and Vice City International Airport vault blueprints, Transport Security Services files, a cargo flight from Bogotá, satellite maps and casing photos. Click a screen to see it bigger.
+
+Story spoilers ahead.
+
+Loading…
+
+What is here
+
+These are the lit screen textures of the planning computers, stored in the light texture store. The store has no names for them, only hash keys (shown in the viewer), so the titles and descriptions are ours, written from what is on each screen.
+
+The mission links are our match, from the names on the screens: the Sinfrontera National Bank screens go with The Cartel Heist; the airport, Transport Security Services, Janice and Kordell screens with VCIA Takedown and the airport missions before it; the Fleeca photos with Credit Check. Where the screen does not say, there is no link.
+
+Left out: exact and near copies of the same screen. The black edge around each lit screen is cropped; nothing else is changed. Shown at up to 1,600 px; the stored size is in the viewer.
+
+Source
+
+Screens from the game files of GTA VI (version 1.0.2.1, Xbox Series): the light texture store data/ttdb/lighting/lighting.ttpf, read with RageForge. The selection, titles, descriptions, mission matches and layout are ours.
+
+Spotted a mistake? Tell us on Discord.
+
+
+------------------------------------------------------------------------
+LISTED ON THIS PAGE (hs-data)
+------------------------------------------------------------------------
+Sinfrontera National Bank vault blueprint | Blueprint sheet: SNB Sinfrontera National Bank, vault door model VDHD012-76700, project 2058, first floor plan, with red marks. | The Cartel Heist
+Vault door blueprints on the planning PC | Desktop with vault door blueprint windows open. | The Cartel Heist
+Satellite view and vault blueprint | Satellite photo of a city block next to the round vault door blueprint. | The Cartel Heist
+Downtown map with three marked buildings | Satellite map with red circles and three phone shots of the buildings; the browser tab reads Sinfrontera Bank. | The Cartel Heist
+Photos: a man, a storeroom and a pinboard | Photo windows on the planning PC: a man in a blue polo shirt, a storeroom with boxes, a pinboard.
+Vice City International Airport vault blueprint | Blueprint sheet: VCIA Vice City International Airport, airport vault model VDH002-38300, project 2058, first floor plan, with red marks. | VCIA Takedown
+Airport loading bay plan and bank vault blueprint | Loading_bay_blueprint.img: Airport Loadingbay, Vice City International Airport (VCIA), Vice City, Leonida, with a room circled in red; behind it a bank vault blueprint. | VCIA Takedown
+Floor plan and vault blueprints | Dark floor plan window over the blue vault blueprints. | VCIA Takedown
+Floor plan with a marked room | Floor plan with a room circled in red, over a blue blueprint. | VCIA Takedown
+Airport blueprint (tall screen) | A tall blueprint sheet for a portrait screen.
+Transport Security Services profile: Janice Edwards | Transport Security Services (National Office of Security Enforcement) profile of Janice Edwards, verified ID and TSS check confirmed, with a sticky note: Flight details, Wayfarer Cargo, from Bogota Colombia, flight number WFC2808. | VCIA Takedown
+Transport Security Services profile with photos | The same profile page with a man's photo, fingerprints and a scribbled-over photo. | VCIA Takedown
+Profile and a marked truck photo | Transport Security Services profile, a box truck photo circled in red, a man's photo and Janice's fingerprints. | VCIA Takedown
+Truck and Transport Security Services depot | Photos of a box truck, the Transport Security Services building at night and a man. | VCIA Takedown
+Depot photos, scribbled | The depot photos again with green scribbles over one of them. | VCIA Takedown
+Depot photo and Kordell_Vice_1's post | Transport Security Services depot photo next to a social post by Kordell_Vice_1. | VCIA Takedown
+Flight note, vests, whiteboard and Kordell's post | Sticky note (Wayfarer Cargo from Bogota, flight WFC2808), photos of Bravo Security vests, duffel bags and a whiteboard plan, and Kordell_Vice_1's post: "Vicy City baby. Letttttssss GO!!!!". | VCIA Takedown
+Fleeca bank photos | Phone and drone shots of Fleeca bank branches, one at SW 4th St, and a roof view (Bankshot.img, frontofbank.img). | Credit Check
+Planning PC desktop | The empty desktop of the planning computer: Disk, Clients, CCTV, Database, Scripts folders.

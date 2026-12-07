@@ -1,0 +1,477 @@
+PAGE: BuckMe, the bank app
+Source: https://six.mics.dev/extras/buckme
+========================================================================
+GTA VI · From the game's own text
+
+BuckMe, the bank app
+
+BuckMe is the payment app from Fleeca that Jason and Lucia end up with when their credit isn't good enough for a joint bank account. It comes with a checking account, a Family Savings account whose deposits can't be withdrawn, and access to ATMs across Leonida. Here is more of what GTA VI's text has about it; BuckMe lines already shown on our other pages are left out.
+
+The story (1)
+
+The game's own summary of how they get BuckMe.
+
+Jason and Lucia attempt to set up a joint bank account, but their credit isn't good enough. They end up with the BuckMe app instead.
+
+Opening the account (7)
+
+The messages and objectives about the bank account. The order is our best guess; the text doesn't number them.
+
+Perhaps someone can lend you the money. First open a bank account – another requirement of your parole you have yet to complete – TODAY and have them transfer it.
+
+Forgot to say. Case officer won't get off my ass about setting up a bank account. Know you don't have one either so thinking we just go to the Fleeca off the highway. Let me know when you're there and we'll set one up together? Kinda annoying but I need this.Por cierto, mi agente de la condicional sigue dándome la turra para que abra una cuenta bancaria. Como tú tampoco tienes, podemos ir al Fleeca que está al lado de la autovía. Avisa cuando estés y abrimos una juntos vale? Me toca un poco la moral pero es lo que hay...
+
+Hey, I'm home. Don't wanna keep saying it but we really gotta open those bank accounts. I know this case officer guy is gonna be right up my ass about it again tomorrow. Just want to get it done.
+
+Lucia needs a bank account to get her community service payments. Meet her at the Fleeca nearby.Lucía necesita una cuenta bancaria para cobrar por los servicios comunitarios. Reúnete con ella en el Fleeca que hay cerca.
+
+Open up a bank account with Lucia.
+
+Hello Mr. Duval. Please see the BuckMe app download link attached, as requested.
+
+Welcome to BuckMe, the payment app from Fleeca! Here's $100 for your new STANDARD CHECKING ACCOUNT to start things off. We've also opened your FAMILY SAVINGS account which you can add to and gain interest on.
+
+The checking account and its limit (12)
+
+The game's help text and notices on the balance limit and the account upgrades. The order is our best guess; the text doesn't number them.
+
+All BuckMe accounts include a checking account, a Family Savings account, and access to ATMs across Leonida. We periodically offer our loyal customers account upgrades that unlock special perks, like increased balance limits, discounts, and lower maintenance fees.Todas las cuentas de BuckMe incluyen una cuenta corriente, una cuenta de ahorros familiar y acceso a cajeros automáticos en todo Leónida. Periódicamente ofrecemos a nuestros clientes leales mejoras de cuenta que desbloquean ventajas especiales, como límites de saldo más altos, descuentos y comisiones de mantenimiento más bajas.
+
+Complete the introductory BuckMe offer to increase your balance limit.Completa la oferta de bienvenida de BuckMe para aumentar el límite de saldo.
+
+Your BuckMe account balance limit was increased to $15,000.
+
+You've been Bucking enough to be approved for our SILVER CHECKING ACCOUNT. Your new account limit is $100,000. Visit the app for additional perks with our business partners.
+
+You've been Bucking enough to be approved for our GOLD CHECKING ACCOUNT. Your new account limit is $500,000. Visit the app for additional perks with our business partners.Ya cumples con el nivel de uso de BuckMe para acceder a nuestra CUENTA CORRIENTE ORO. Tu nuevo límite es de 500 000 $. Visita la aplicación para disfrutar de más ventajas con nuestros socios colaboradores.
+
+Congratulations, you've been approved for our BLACK CHECKING ACCOUNT. Your new account limit of $2,000,000 allows maximum Bucking and access to our top perks. Visit the app to find out more.Enhorabuena. Se ha aprobado tu acceso a nuestra CUENTA CORRIENTE NEGRA. Gracias a tu nuevo límite de 2 000 000 $, podrás sacarle el máximo provecho a los envíos de dinero y acceder a ventajas más exclusivas. Visita la aplicación para obtener más información.
+
+You can only have up to in your BuckMe checking account.Solo puedes tener hasta en tu cuenta de BuckMe.
+
+You've hit your BuckMe account balance limit.Has alcanzado el límite del saldo de tu cuenta de BuckMe.
+
+You have reached the limit of your BuckMe account and can't deposit or receive payments until there is space.
+
+If you hit your balance limit, any incoming payments will remain pending until there is space in your account for the full deposit. You can withdraw cash at an ATM or transfer funds to your Family Savings account to free up space.
+
+You won't receive pending BuckMe transactions until there's room in your account.
+
+Make room in your BuckMe account to receive the full payment.Haz espacio en tu cuenta de BuckMe para recibir el pago completo.
+
+Frozen accounts (4)
+
+Notices for when your account is frozen. The order is our best guess; the text doesn't number them.
+
+Checking Account frozen
+
+Checking Account reactivated
+
+ATMs are unavailable when your BuckMe account is frozen.Los cajeros no están disponibles si tu cuenta de BuckMe está congelada.
+
+Selling unavailable while BuckMe frozen.
+
+How Family Savings works (6)
+
+The game's help text on the savings account. The order is our best guess; the text doesn't number them.
+
+How does the Family Savings account work?
+
+Prepare you and your family for a brighter future by saving with the Family Savings account. Any deposits you make into this account are locked in and can't be withdrawn. Check your Family Savings account to learn more and see how much you need to save to reach your next milestone.
+
+Prepare for a better future by saving money in your BuckMe Family Savings. Check your investment in BuckMe to see how much you've saved and the different goals to reach. The more you invest, the higher your interest return. Tip: The money in your Family Savings is secure but you won't be able to withdraw or spend it.
+
+Family Savings will earn interest
+
+Move money into Family Savings accountTraspasa dinero a la cuenta de ahorros familiar.
+
+Invest money into your Family Savings account in the BuckMe appInvierte dinero a tu cuenta de ahorros familiar en la aplicación BuckMe.
+
+The BuckMe tips already on the site are on Tips and Abe Gonzalez.
+
+Savings tiers (9)
+
+The tier names and what the app says at each. The order is our best guess; the text doesn't number them.
+
+BuckMe Tier: Buckin' Broke
+
+You are Buckin' Broke. Your family needs savings for a better future. Contribute to your BuckMe Family Savings account and reach the first goal.
+
+BuckMe Tier: Bucked DryNivel de BuckMe: Sin un buck
+
+You are Bucked Dry. Keep adding to your Family Savings account to reach the next goal and earn higher interest payments.
+
+BuckMe Tier: Decently Bucked
+
+You are Decently Bucked. Keep adding to your Family Savings account to reach the next goal and earn higher interest payments.Estás buckándote la vida. Sigue añadiendo dinero a tu cuenta de ahorros familiar para alcanzar el siguiente nivel y ganar más intereses.
+
+BuckMe Tier: Buckin' SetNivel de BuckMe: De bucka madre
+
+You are Buckin' Set. Keep adding to your Family Savings account to reach the next goal and earn higher interest payments.
+
+BuckMe Tier: Rich as BuckNivel de BuckMe: Nadando en la abuckdancia
+
+Savings goals and interest (18)
+
+BuckMe's notices about the Family Savings goals and the interest it pays. The order is our best guess; the text doesn't number them.
+
+We want to Buck you! Reach your savings goal to be eligible for interest payments into your FAMILY SAVINGS account. Head to the BuckMe app for more info.¡Queremos hacerte un buck! Alcanza tu objetivo de ahorro y podrás recibir intereses en tu cuenta de AHORROS FAMILIAR. Entra en la aplicación BuckMe para conocer más información.
+
+Complete your FAMILY SAVINGS goals and earn our payment interests to secure a bright Bucking future for your family.
+
+Hit your targets to make money on your FAMILY SAVINGS account with our generous interest payment plan. The higher the goal, the harder the Bucking!
+
+Reminder: if you hit your FAMILY SAVINGS target soon, you'll be eligible for an upcoming interest payment!Recuerda: si alcanzas pronto tu objetivo de AHORRO FAMILIAR, ¡podrás optar a un próximo pago de intereses!
+
+You Buck, we Buck: keep reaching your FAMILY SAVINGS goals and we'll keep paying interest into that account!
+
+Congratulations on meeting your FAMILY SAVINGS goal! Keep Bucking for your family's future, you'll unlock a new savings target soon.
+
+A quick Buck, from us to you: we've paid $2,000 in interest into your FAMILY SAVINGS account for meeting your first goal. Each savings goal unlocks a new level of interest so keep on Bucking.
+
+Your new FAMILY SAVINGS goal is $100,000. Hit this target to increase your next interest payment and provide for your family's future.
+
+We're Bucking you: $20,000 in interest has been paid into your FAMILY SAVINGS based on your account balance. Hit your next savings goal to maximize your next interest payment.Te hacemos un buck: Has ganado 20 000 dólares en intereses en tu cuenta de AHORROS FAMILIAR calculados en función del saldo de tu cuenta. Supera el siguiente objetivo de ahorro para mejorar el próximo pago de intereses.
+
+Your new FAMILY SAVINGS goal is $500,000. Hit this target to increase your next interest payment, and ensure the security of those you love.Te escribo esto porque estás demasiado jodido para recordarlo Cuando hayas contado el dinero, llévalo a la casa que hay al otro lado del callejón. Arriba, tercera puerta desde la derecha Código de la caja fuerte 4124
+
+This saver Bucks! You've earned $100,000 interest on your FAMILY SAVINGS based on your account balance. Hit your next savings goal to maximize your next interest payment.
+
+We've noticed a recent deposit of + $250,000, so here's a reminder that we pay high-value, long-term FAMILY SAVINGS customers with medium-value short-term interest payments. Poor people Buck, rich people get Bucked!
+
+Your new FAMILY SAVINGS goal is $1,000,000. Hit this target to increase your next interest payment and look after your loved ones.Tu nuevo objetivo de AHORROS FAMILIARES es de 1 000 000 $. Supera este objetivo para mejorar tu pago de intereses y cuidar a los tuyos.
+
+Mother Bucker! We've paid $200,000 in interest into your FAMILY SAVINGS account.¡De bucka madre!: Has ganado 200 000 dólares en intereses en tu cuenta de AHORROS FAMILIAR.
+
+Get Bucked! Interest has been paid into your FAMILY SAVINGS account.¡Chúpame un buck! Hemos pagado el interés a tu CUENTA DE AHORROS FAMILIAR.
+
+Buck around and find out. Your final FAMILY SAVINGS goal of $2,000,000 has been unlocked. The future success of your family is in your hands.
+
+Congratulations, you've reached your max savings goal. Your FAMILY SAVINGS account cannot accept any further deposits. Here's to a happy Bucking future for you and your loved ones.
+
+Congratulations once again on reaching the max savings goal. As a Top Tier Bucker we've paid a bonus $200,000 in interest into your CHECKING ACCOUNT. Enjoy today knowing tomorrow's taken care of.
+
+The Lucretia Law Group on your savings (13)
+
+Messages about the lawyers' fees and the savings they plan to move offshore. Some are signed by Sandy at the Lucretia Law Group; the text doesn't say who sends the others. They give away part of the story. The order is our best guess; the text doesn't number them.
+
+This is Sandy from the Lucretia Law Group confirming the fee for Mr Gonzalez's service is $75,000. Please send this via the BuckMe link below. We also advise that you allocate the maximum possible funds to a savings account for future endeavors.
+
+Hi. It's Sandy from Lucretia Law Group. The fee for our services is $150,000. Get that together and send it via BuckMe. In the meantime, we will look into the status of your Family Savings Account. Best regards.Hola. Soy Sandy, del Bufete de abogados Lucretia. El precio por nuestros servicios es de 150 000 $. Reúnan ese importe y efectúen la transferencia a través de BuckMe. Hasta entonces, iremos revisando el estado de su cuenta de ahorros familiar. Un cordial saludo.
+
+Ok, you are at the absolute bottom tier on your Family Savings Account. If you are serious about getting together a nest egg for your family's future, you will need to hit every maximum you can before you come in to sign. Can I ask why you even have this account?Bueno, estáis en el nivel más bajo de la cuenta de ahorros familiar. Si pretendéis crear un colchón para el futuro de vuestra familia, tendréis que hacer todo lo posible antes de venir a firmar. ¿Puedo preguntar por qué tenéis esta cuenta?
+
+Ok, so I see you have less than 100k in your Savings. You've got a long way to go. If you are serious about getting together a nest egg for your family's future, you will need to hit every maximum you can before you come in to sign. I suggest you start saving.
+
+Ok, looking at your Savings Account, we see you have a nice amount of money put aside. However, if you are hoping for security for your family, with little to no income, you will need a lot more. We suggest you hit every maximum you can before you come in to sign. Keep on going.
+
+Ok, looking at your savings, this is good to see. It's a nice amount of money, but not enough for us to set you up for real financial security. If you are serious about getting together a nest egg for your family's future, and want to access investment products that give you the maximum returns, you need to keep on saving and hit the next two goals.Bueno, vuestros ahorros no están mal. Tenéis una suma cuantiosa de dinero, pero no basta para que os proporcionemos una auténtica seguridad económica. Si pretendéis crear un colchón para el futuro de vuestra familia y queréis acceder a los productos de inversión que ofrecen los máximos beneficios, debéis seguir ahorrando y alcanzar los dos siguientes objetivos.
+
+Ok, this is great. This is the top tier your Family Savings Account can reach. Now, if you can hit your next goal of 2 million, we will be able to access financial products that give you maximum returns on investments. Then, when your account vests in a couple of years time, and Mr. Gonzalez wires you back your money, you will have accrued interest well above any other investment vehicle. We suggest you keep going.Bueno, esto está fenomenal. Habéis alcanzado el nivel máximo de la cuenta de ahorros familiar. Ahora, si llegáis al siguiente objetivo de dos millones, podremos daros acceso a los productos financieros que ofrecen los mayores beneficios de inversión. Después, cuando la cuenta se consolide en un par de años y el señor González os devuelva el dinero mediante transferencia, los intereses acumulados superarán con creces los de cualquier otro tipo de inversión. Os sugerimos que sigáis ahorrando.
+
+Ok, this is great. I see you're at the top tier your Family Savings Account can reach. Now, if you can hit your next goal of 2 million, we will be able to access financial products that give you maximum returns on investments. Then, when your account vests in a couple of years time, and Mr. Gonzalez wires you back your money, you will have accrued interest well above any other investment vehicle. We suggest you keep going.Bueno, esto está fenomenal. Veo que habéis alcanzado el nivel máximo de la cuenta de ahorros familiar. Ahora, si llegáis al siguiente objetivo de dos millones, podremos daros acceso a los productos financieros que ofrecen los mayores beneficios de inversión. Después, cuando la cuenta se consolide en un par de años y el señor González os devuelva el dinero mediante transferencia, los intereses acumulados superarán con creces los de cualquier otro tipo de inversión. Os sugerimos que sigáis ahorrando.
+
+You're almost there. About 500k more and you'll have enough in your nest egg to ensure total security and the best possible return on your investment when we tie up the money offshore. Projections are looking great!Ya casi lo habéis conseguido. Medio milloncito más y tendréis ahorros suficientes para disponer de una seguridad total y de la mejor rentabilidad cuando movamos el dinero al extranjero. Las proyecciones empiezan a tener muy buena pinta!
+
+Hey guys, with 2 million in your portfolio you're in the optimal position for your future in terms of financial security. Your Family Savings Account is officially maxxed out. Oh, and Mr. Gonzalez told me to tell you he's "in fucking disbelief" so, congrats. Best Regards. Sandy.Muy buenas. Con 2 millones en su cuenta, están en una posición idónea para mejorar su seguridad financiera de cara al futuro. Su cuenta de ahorros familiar ya está oficialmente al máximo. Oh, y el Sr. González dice que lo está «flipando de la hostia». Enhorabuena. Atentamente, Sandy.
+
+Further to Mr. Gonzalez's communications, I can confirm your Family Savings Account will be transferred to our Offshore Investments when you come in to sign the paperwork.
+
+Further to Mr. Gonzalez's communications, I can confirm your Family Savings Account will be transferred to our Offshore Investments when you come in to sign the paperwork. Now is the time to add whatever else you can to your savings.
+
+Got a notification about your Family Savings Account. Remember, I'm keeping an eye on this little nest egg of yours and the projections for this down the line. Keep at it.He recibido un aviso sobre su cuenta de ahorros familiar. No olviden que estaré pendiente del colchoncito que tienen ahorrado, así como de las previsiones de futuro. Sigan así.
+
+More on the lawyer and his fees is on Abe Gonzalez.
+
+Offshore account (6)
+
+Labels the game uses for the offshore investment.
+
+Offshore InvestmentInversiones en el extranjero
+
+Offshore Account: Tier 1
+
+Offshore Account: Tier 2Cuenta en el extranjero: nivel 2
+
+Offshore Account: Tier 3
+
+Offshore Account: Tier 4
+
+Offshore Account: Tier 5
+
+Saving up (14)
+
+Messages and posts about putting money in the savings. The text doesn't say who sends each one. The order is our best guess; the text doesn't number them.
+
+We hit $5k in savingsLlegamos a los 5000 en ahorros
+
+$5k - hit the target in our savings.
+
+Put some money aside in our savings.
+
+Dropped a little more into our savings.He pasado algo más de pasta a la cuenta.
+
+Another hard day's work, another dollar in the savings!
+
+Also, added a little something to the saving account. Not a lot, It's a start! This job with mattia being on hold doesn't mean we can't move forward, right?Y he pasado un poco de pasta a la cuenta de ahorros. No es mucho pero algo es algo! Que se haya estancado lo de mattia no quiere decir que también se tenga que estancar todo esto no?
+
+Also, put my trash-picking paycheck in the savings account. While we're waiting on a real job something's better than nothing u knowPor cierto, mete lo que me pagan por recoger basura en la cuenta de ahorro. Mientras esperamos a que llegue un trabajo de verdad, algo es algo, no?
+
+hey I just tried putting my paycheck in the family savings account. did it go through?
+
+Killing this savings shit. Who knew?
+
+Got $100k stashed in savings nowTengo 100 de los grandes en ahorros
+
+$500k secured in savings500 de los grandes en ahorros
+
+No shit. That's a serious nest egg. Amazing babe
+
+Maxed out on savings at 2 mil
+
+Sooo turns out we've maxed out on our savings!!!! 2 mil
+
+What you do (7)
+
+Objectives that ask you to use BuckMe. The order is our best guess; the text doesn't number them.
+
+Make some money, together or alone, for your move to Vice City. Deposit cash into BuckMe to keep it safer.Ganad dinero ya sea juntos o por separado para mudaros a Vice City. Ingresad el dinero en BuckMe para tenerlo a buen recaudo.
+
+Make some money, together or alone, to take to Vice City. Deposit cash into BuckMe to keep it safe.
+
+Lucia's aunt Lorena is struggling after her husband lost his job. Help her out by sending some money via BuckMe.Lorena, la tía de Lucía, está pasando por un bache porque han despedido a su marido. Ayúdala enviando algo de dinero a través de BuckMe.
+
+Lucia's aunt Lorena still needs a hand with her situation. Help her out by sending more money via BuckMe.
+
+Deposit some pocket or stashed cash into your BuckMe account at an ATM.Deposita algo de dinero que lleves encima o tengas guardado en tu cuenta de BuckMe a través de un cajero.
+
+Make a cash deposit into your BuckMe checking account at an ATM.
+
+Bank $1,500,000 in your BuckMe checking account.Ingresa 1 500 000 $ en tu cuenta corriente de BuckMe.
+
+ATMs and cash (9)
+
+The game's help text on ATMs, in alphabetical order.
+
+Dancers will only take cash. Withdraw some at an ATM to pay for any services.Las bailarinas solo aceptan dinero en metálico. Puedes sacar dinero en un cajero para pagar cualquier servicio.
+
+Deposit pocket cash at an ATM to avoid losing it if you're arrested or die.
+
+Deposit your cash at an ATM to keep it safe.Deposita tu dinero en un cajero para mantenerlo a salvo.
+
+Keep cash safe by storing it in your stash or by depositing it into BuckMe at an ATM
+
+Linda will only accept cash for the rent payment. You can withdraw cash from the ATMLinda solo acepta efectivo para el pago del alquiler. Puedes retirar efectivo de un cajero.
+
+Stash your cash at home or deposit some at an ATMGuarda tu dinero en casa o deposítalo en un cajero automático.
+
+You need a bank account to use ATMs.
+
+You're carrying a lot of cash. Deposit at an ATM to keep it safe.Llevas mucho dinero encima. Deposítalo en un cajero para mantenerlo a salvo.
+
+Your cash will be safer if deposited at an ATMTu dinero estará mejor protegido si lo depositas en un cajero.
+
+Ripping out ATMs (11)
+
+The game's help text on robbing outdoor ATMs with a winch, in alphabetical order.
+
+Break the cash cassettes out of the ATM by dragging it around or by using explosives.
+
+Outdoor ATMs loaded with marked bills. They have no conventional security, but are highly robust and require a specialized approach to rob.
+
+Reverse the vehicle into the ATM to hook onto it.
+
+Rip out the ATM at Merlin's Palace Casino using a winched vehicle and grab the marked bills inside.
+
+Rip out the ATM at Vice City Megamart using a winched vehicle and grab the marked bills inside.Arranca el cajero del Megamart de Vice City con un vehículo que tenga un cabrestante y llévate los billetes marcados.
+
+Rip out the ATM at this Xero Gas Station using a winched vehicle and grab the marked bills inside.
+
+Some ATMs can be ripped out with a winch. Install a winch on certain trucks at mod shopsAlgunos cajeros pueden arrancarse de cuajo con un cabrestante. Instala uno en ciertas camionetas en el taller.
+
+This ATM will be full for a day
+
+You need a vehicle with a winch to rip out an ATM and steal the marked bills inside.
+
+You overheard something about stolen ATMs at this community center.Has oído hablar de cajeros robados en este centro comunitario.
+
+You'll need a vehicle with a tow hook to rob the ATMs for Yasmani. There's one inside the Saber Shipping yard.
+
+Yasmani's ATM tips are on Thefts, and other targets are on Robberies.
+
+Talk about ATM robberies (3)
+
+A message, a post and a headline, in alphabetical order.
+
+ATM robberies give Vice City withdrawal symptoms
+
+Btw, have u seen the video of those fucking locos who pulls ATMs out of walls? Ay Dios Mio all that $$$ just flying lol. They use a winch trunk, just like the one parked in the back of my store. Just saying.
+
+Get a load of this fucking guy... I cracked my safe 20 minutes ago and this guy can't get into one fucking ATM ? Marone
+
+Send it on BuckMe (14)
+
+Text messages about paying on BuckMe, in alphabetical order. The text doesn't always say who sends each one.
+
+Ay u dipped fore I could throw u some change for helpin a brotha out. Ima send it to u on buckme. Preciate u patna
+
+Bro, BuckMe is secure
+
+BuckMe and I'll bring you some LasagnaHazme un buck y te llevo una lasaña
+
+Eyyyy BuckMe should be hittin yuh inbox now.
+
+Got your BuckMe. Come by and grab it when you can.
+
+Hell yeah! I got the location I'll head over soon. I'll hit your BuckMe with the payment. Try not to bag any other big ones for a bit. Give me some time to get this one processed.Y tanto! Ya tengo la ubicación, voy para allá en cuanto pueda. Te hago un buck. Intenta no cazar ningún otro animal tocho durante un rato. Necesito tiempo para procesar este.
+
+Hey, I need supplies for Jay but I'm short on cash. Do you think you can BuckMe like $100?
+
+I'll get to it. But I'll tell you this right now I'll get an FIB barcode tattoed on my ass before I use fuckin BuckMe. Comprende amigo?
+
+I'll give you this one for a steal. Go ahead and BuckMe.
+
+Left you a package. I got BuckMe now so you can pay me that way.
+
+Ok, so, those medical bills were no joke. They wouldn't let us in without a payment guarantee so... had to empty your BuckMe. This fucking country man.
+
+hey Lu, check BuckMe. I got ur entry fees back!! consider it a ty and sorry all-in-one lol. hope you're good! I'm actually not. I can't stop thinking about the Sticks and it's getting pretty dark over here LOL!!! so yeah, just wanted to give you a heads up that I'm gonna be in rehab for the next little while if you're looking for me.
+
+hey babe still waitin on that BuckMe! sorry for being annoying but it's such a good opportunity and I really wouldn't want you to miss out!!!hola guapa sigo esperando el buck! perdona que te dé la tabarra pero es que es una oportunidad de oro y no quiero que te la pierdas!!!
+
+hey diva I sent you a BuckMe request for the initiation fee. don't forget ok??
+
+Posts, a sign and a receipt (4)
+
+LS to VC Whitey Banks, yuh girls favorite club promoter Pay di Milk Man. BuckMe link in bioDe LS a VC Whitey Banks, el promotor favorito de tus chicas Paga al lechero. Enlace de BuckMe en la bio
+
+Was trying to ground myself but Daddy Big Bucks called and I boarded his private jet. Looks like I'll be visiting the mile high club instead of bullet journaling. He better make this trip worthwhile or he's going to have to #BuckMe double. #gratitudeEstaba intentando centrarme, pero me llamo un ricachón y me subí a su jet privado. Parece que acabaré echando un polvo en el aire en vez de pintar mandalas. Más le vale que este viaje merezca la pena o va a tener que hacerme un #buckdoble. #gratitud
+
+LOWER THE ATM FEESBAJAD LA COMISIÓN DEL CAJERO
+
+BuckMe Hi Corey, You Paid $289.99 USD to HOLLOW EARTH SOCIETY OF LEONIDA (Ltd) Merchant: GREG Order: BUILD-IT-YOURSELF SEISMIC VELOCITY TRANSDUCER PROBE Order ID: 4875847594 Subtotal: $289.99 Additional: $1.99 Fleeca transaction fee Total: $291.98 Paid HOLLOW EARTH SOCIETY OF LEONIDA (Ltd) with Fleeca: $289.99 USD Order ID: 78FT330-39942
+
+Names and labels (32)
+
+Names and labels the game uses for BuckMe, its accounts and ATMs, in alphabetical order.
+
+ATM (Towable)
+
+ATM Tips
+
+Buck Me
+
+BuckMe Checking Account
+
+BuckMe EarnedDinero ganado en BuckMe
+
+BuckMe Family Savings Account Deposits
+
+BuckMe Family Savings Account Interest
+
+BuckMe Maintenance FeeComisión de mantenimiento de BuckMe
+
+BuckMe Offices
+
+BuckMe Only
+
+BuckMe Plaza
+
+BuckMe Premium
+
+Bucking Complete
+
+Build a Nest Egg
+
+Checking AccountCuenta corriente
+
+Complete the BuckMe Offer
+
+Deposit Cash Into BuckMeIngresa dinero en BuckMe
+
+Deposit Cash at an ATMDeposita dinero en un cajero
+
+Deposit your cash at an ATMDeposita tu dinero en un cajero.
+
+Family Savings VideoVídeo de ahorros familiares
+
+Nest EggBuen colchón
+
+Not enough BuckMe fundsNo tienes suficientes fondos en BuckMe.
+
+Open BuckMeAbrir BuckMe
+
+Rent ( - BuckMe Only)
+
+Requires a bank account
+
+Rob the Casino ATMRoba el cajero del casino
+
+Rob the Megamart ATMRoba el cajero del Megamart
+
+Rob the Xero Gas ATM
+
+Total BuckMe Funds LostTotal de dinero en BuckMe perdido
+
+Towable ATMs
+
+Yasmani ATM Tip
+
+Yasmani's ATM JobsTrabajos de cajeros de Yasmani
+
+ATM screen texts (4)
+
+Lines for depositing and withdrawing cash. The text doesn't say where they appear; that they are the ATM screens, and that the warning is about the Family Savings account (whose deposits can't be withdrawn), is our reading. In alphabetical order.
+
+Choose how much you would like to depositEscoge cuánto te gustaría ingresar
+
+Choose how much you would like to withdraw
+
+Make cash withdrawals or deposits to keep your money safe.Retira o deposita dinero en un lugar seguro.
+
+You will not be able to withdraw once transferred. Are you sure?
+
+Going to the bank (3)
+
+Messages about meeting at the bank to set up an account. The text doesn't say who sends them; that they are about the account Jason and Lucia try to open is our guess. In alphabetical order.
+
+Hey I'm at the bank. Let's set up this account.Estoy en el banco. Abramos la cuenta.
+
+Hey, what's going on??? Haven't heard back. We still on for the bank?
+
+We're not gonna make it to the bank. Can we please go tomorrow? Whole thing is kinda stressing me tf out a little.Ya no llegamos al banco. Podemos ir mañana porfa? Me está comiendo el puto estrés la verdad.
+
+Money for Lorena (3)
+
+Lucia's aunt Lorena is struggling after her husband lost his job, and BuckMe can send her money. These messages are about that. The text doesn't say who sends each one; from the "J" and "Lu" in them, that Jason and Lucia are writing to each other is our reading. In alphabetical order.
+
+Hey J, sent that money to my aunt. Think she really needs it.
+
+Hey Lu, sent that money to Lorena.
+
+Spoke to Lorena. I know I said they didn't need help, but if we can send them money we should.
+
+An emergency weed fund (2)
+
+Two messages from someone dipping into their emergency weed fund to send something over. The text doesn't say who sends them or when; that it's money while Jason and Lucia's accounts are frozen is our guess. In alphabetical order.
+
+Yeah, I'll send it over soon. Gotta tap into my emergency weed fund. I'm drained after that.Sí, ahora te lo hago. Voy a tener que sacar pasta del fondo de emergencias para cuando quiero pillar maría. Y me quedo a dos velas.
+
+You're lucky I love you guys cause thats my emergency weed fund. Now I'm tapped out. Hope it helps.
+
+The top tier (1)
+
+The text for the Rich as Buck tier, like the Buckin' Set text above.
+
+You are Rich as Buck. Complete the final goal and hit the Buckin' Max to secure a well-funded future for your family.Estás nadando en la abuckdancia. Completa el objetivo final y alcanza la prosperibuck para asegurarle a tu familia un futuro bien financiado.
+
+Source
+
+Every line comes from the text in the game files of GTA VI (version 1.0.2.1, Xbox Series), with the Spanish (Spain) text where we could pair it. The summary at the top, the sections, the order of the objectives and the headings are ours. Some posts contain strong language, as in the game.
+
+Spotted a mistake? Tell us on Discord.
+
+More lists
+
+More challengesStunt jumpsDrug labsMore placesMissing personsHome lifeRacesGarages and vehiclesMore unique carsRobberiesMemesPetsWellnessMore tipsCryptoFurriesMagazinesNavy ORCAsPranks and challengesBooksJournals and notesWinesComicsBurg IndustriesAhol Sniffs GlueCamila FuentesKirk and Mr MangroveAbandoned placesBeefslapValentinaKilltelligencePreppersMattia and KatPresident RussoDodos Rising1010 muralsFire tower logsHalifaxGiorgioPeeweesTyroneNavarro familyWymanKordellAbeCalRaulBrian and DonnieBoobieDunkFOILEDReal DimezBillyKentonNo FlushersCellericaPapa AudacityRules and quick tipsGangs and gang operationsGyms and fitnessCar thefts and robbery jobsSide activitiesWAiNK app descriptionsFishing guideControls: every buttonCheatsUnique cars and where to find themWildlife field guideTrading cardsNews articlesTV news broadcastsTreasure: doubloons and meteoritesHow to play, in the game's own wordsBars, food and storesArcade perks (zombie survival)ChallengesFood and drinksActivities: races, mini golf, shooting ranges and moreShops and what they sell
+

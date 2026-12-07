@@ -1,0 +1,1150 @@
+SIDE CONTENT: KENTON AND TREASURE HUNTING
+Source: https://six.mics.dev/dialogue
+========================================================================
+Speaker codes are the game's own voice labels (e.g. J, L). A blank line
+separates exchanges. Lines with no English subtitle show the Latin American
+Spanish one, marked (ES).
+
+========================================================================
+Kenton (CON_KRTH)
+========================================================================
+You need help with anything?
+What can I do for you?
+Wanna show me something?
+Got anything for me?
+What you looking for?
+
+You need something?
+You don't got nothing for me?
+Just chilling, eh?
+You can browse around then...
+Take your time...
+
+Well, just shout if you need me.
+Let me know if you need anything...
+I'll be over here.
+Well, you know where to find me...
+Grab me if you need me...
+
+Well, let me get back to it...
+You need me, just say.
+I'll be over here, alright?
+You need anything, just lemme know.
+Guess I gotta get back to work...
+
+'Ey... you a little close, eh?
+Could you back it up a little?
+Gimme some personal space, alright?
+Uh... could you back up?
+Could I get a little breathing room, please?
+
+Come back when you got something for me.
+Next time, make sure you got something to show me.
+I got better things to do, you know!
+That was your free ticket to waste my time. You get no more!
+Don't come in here with that shit again.
+
+BYE: Take care now!
+BYE: Catch you later!
+BYE: I'll see you!
+BYE: Till next time!
+BYE: Bye now...
+
+L: Hey there...
+L: Hey. I'm Lucia... Jason...
+L: Ah, of course! Real nice to finally meet you.
+
+L: Got a lil' something here...
+L: I think you're gonna be happy with this one...
+L: Let me know what you think of this.
+J: Got something for you...
+J: Think you might like this...
+J: Check this out...
+
+J: Found these for you.
+J: What do you think about these?
+J: Take a look at these...
+L: I've been busy...
+L: Think these might be something...
+L: See if you like these...
+
+J: Hell yeah! Keep 'em coming, man!
+J: Oh, this one is pristine. You got the Midas touch, Jay!
+J: Papa yo! This is a good one, Jason. Keep digging 'em up like so.
+L: Yes, baby girl! More of this!
+L: This is a find, love. Keep up the search.
+L: 'Ey, this one's legit! You doing ya thing, girl!
+
+J: There ya go, Jason! The riches soon come, eh?
+J: My collector connect is real hungry for these. Keep it up, man!
+J: More of this, Jay! My buyer's looking for a lotta these...
+L: Nice work, Lucia! Keep going. We got a bag of dough waiting for us!
+L: You know what you doing down there, girl. Keep it up!
+L: Ooh! This is what I'm talking about! You doing great...
+
+J: I'm liking what I'm seeing, Jay! Nice!
+J: In such good condition, too. Hell yeah, man!
+J: This one's fire! Keep 'em coming, Jason!
+L: You did good with this one, Lucia! Real good.
+L: Go off, girl! This is a nice one for sure. Keep diving!
+L: 'Ey, check you out! Good find, Lucia. Just what we need.
+
+J: You been putting in that work, brother! You doing your thing, man, real talk.
+J: 'Ey, my buyer's gonna be real happy with these, man!
+J: Good looking out, man! These are gonna do good for sure...
+L: You the dive queen now, eh? You did good with this one, baby girl...
+L: My girl! This is exactly what my collector's been after. Good shit...
+L: You been active, Lucia, that's what I'm talking about! Keep it up, girl!
+
+J: You killing it, Jay! Can't wait to get this on the market...
+J: Hell yeah, Jason! This is a great one!
+J: Oo-wee! She's a beauty! Keep it up.
+L: I was hoping you'd find something like this! Good shit, girl...
+L: 'Ey, my buyer's gonna be over the moon with this one. Don't you stop diving, Lu!
+L: Oh, this is a nice one, Lucia! You getting the hang of it down there, eh?
+
+J: Jason! You been living on the bottom of the ocean? These are some good finds!
+J: Ooh-wee, my collector's gonna shit his pants when he sees these!
+J: 'Ey, you been active, brother! Good work!
+L: Yes, Lu! This is just what we need! Keep doing your thing, girl...
+L: Sheesh! These gonna sell like crazy... nice job!
+L: Ah, you did good, Lu! You did real good...
+
+J: That's what I'm talking about, Jason! Keep it up.
+J: Oho! Yeah, this should definitely be worth something.
+J: Yes, stuff like this! Keep going... we're looking for the rarest of the rare...
+J: You did your big one with this, Jay!
+J: Hell yeah... this is something for sure...
+L: Nice work, Lucia! Keep searching those waters, love!
+L: There you go, Lu. This is great. Keep hunting, eh?
+L: 'Ey, good job, baby girl. This is the good stuff!
+L: The seas should be scared of you, girl. Taking all its treasures like so. Good work...
+L: This is what I like to see, Lucia... yes, indeed...
+
+J: 'Ey, looking good, brother!
+J: I like that!
+J: Nice one there.
+L: Good choice!
+L: Ooh, nice!
+L: Can't go wrong with that...
+
+J: You'll be digging up all the treasure in no time with that...
+J: Who needs gills, eh?
+J: That's gonna come in handy big time...
+L: Check out the queen diver over here!
+L: You gonna make us rich in all that!
+L: You big fish now?
+
+J: Got some good shit there, Jay...
+J: 'Ey, nice finds!
+J: I got a lot more where this came from...
+L: Everything is high quality... hope you can tell, Lu...
+L: Hope that isn't for Jason. Keep that for yourself, girl.
+L: 'Ey, I forgot about that one!
+
+J: Think you got me confused with Sir Shitbutt...
+J: Ah, you gotta forgive me, brother... I don't have my contacts in...
+J: You get a pass this time.
+
+J: What up, you two!
+J: S'up, Kenton.
+J: Hey, hey!
+L: Big Jay! Lucia!
+L: Hey, Kenton...
+L: How's it going, man?
+
+L: This is Kenton.
+L: Hey Kenton, this is Lucia, Jason might have mentioned me? I found something on a dive and I need somewhere to put it.
+L: Mentioned you? Boy won't shut up about you. Lemme send you a location now.
+L: Thanks!
+
+J: 'Ey... you really gotta be careful with my boat next time...
+J: I know. Sorry, man.
+L: Make sure you watch where you going in the boat next time... you bruised her up good...
+L: My bad. I will.
+
+J: Jason, I real serious now. Be careful in the boat. Watch where ya going.
+J: I got you, man.
+L: Lucia, you really gotta watch out in the boat. All that damage... I gotta fix...
+L: Sorry, Kenton. I'll watch out next time for sure.
+
+J: You faddah head! You keep messing up the boat, you gonna buy me a new one, eh, Jay?
+J: I'll be careful next time, I promise, dude.
+L: I gonna ban you from the boat, Lu! You bring it back busted up one more time...
+L: Shit, I'll be super careful next time.
+
+Back so soon? It's my lucky day today, eh?
+You forgot something?
+Long time, no see!
+
+J: Jason. What's the scene?
+J: 'Ey, what's good, Jason?
+J: Big J! What's good, brother?
+L: Lucia. Good to see you, girl!
+L: Ms. Lucia, how do you do?
+L: 'Ey, look who it is! How you doing, lady?
+
+J: Busy day, eh?
+J: Evening, Jay.
+L: Lucia, girl... up to no good this time of night, eh?
+L: 'Ey, how's your evening going, Lucia?
+
+J: Found something new...
+J: 'Ey! Check you out, Jay!
+L: Got some new shit for you...
+L: New shit, indeed! Right on, girl.
+
+J: Dug up some gold...
+J: Jason! This is a crazy find, man! Just what we need!
+L: Found some gold down there...
+L: 'Ey, this is the bling I was hoping for, girl! Real nice!
+
+J: Got some more gold for ya...
+J: Here's more gold...
+J: Check this out, man...
+
+My eyes lovin' what they seein' Jason! They really do!
+Ah, look at this! You did good, brother! You did good.
+Hell yeah, Jay! You been working, eh?
+
+L: Heard you were looking for gold...
+L: Check this out...
+L: See how you feel about this...
+
+L: Oh, you a real one for this, Lucia! Yes...
+L: 'Ey, check you out, girl! This is great!
+L: Real, real nice, Lucia. You been puttin' in that work!
+Found a bunch of gold...
+Got lucky...
+Take a look at all this.
+
+J: You the king of the sea, man! You did good!
+J: Brother! You gettin' real good at this now, eh?
+J: You warmin' my heart, Jason! Great haul!
+
+L: Got more gold...
+L: Lots of gold today...
+L: I come bearing gifts...
+
+L: Lucia! You the best, girl! This is a haul!
+L: Ooh, I was hoping you'd come in with something like these! Great job.
+L: Look at these! You doing big things down there, girl. Keep going strong!
+
+J: 'Ey, this is what I like to see, man! 'Preciate this!
+J: Crazy find, brother! Keep it going!
+J: Good work out there! We can sell this one for sure...
+L: Yep, you did good, girl!
+L: 'Ey, this is a great one here!
+L: Ooh, I'm happy you came in with this! We gettin' to the money, eh?
+
+WEP: Ah, Lucia! I can always count on you with the good goods!
+WEP: Ooh, these are gonna do well, baby girl! Very nice!
+WEP: You gettin' real comfortable down on the ocean floor, eh? Finding all the good shit!
+
+J: Found this... is it any good?
+J: A bit of meteorite, eh? This kinda find is outta this world, Jason, literally!
+L: This look like anything?
+L: A chunk of meteorite... we got the universe in our hands, Lucia. You did real good!
+
+J: Got another space rock for you...
+J: Let me know if this is something.
+J: Take a look at this...
+
+J: You really know what you doing now, huh? This is a great find...
+J: Check this out... real beautiful shit here. You did good.
+
+L: Found another sexy rock for you...
+L: Dug up another meteorite...
+L: Brought you another rock.
+
+L: 'Ey, nice one, Lu!
+L: Good find! You a professional diver now, eh?
+L: That's a pretty rock right there... you keep digging 'em up, girl...
+
+J: Got some more meteorites for ya...
+J: Found a couple more of those rocks...
+J: Here you go, man.
+
+J: Good shit, man! You really developing an eye for this stuff now...
+J: Big Jay with the goods today... what I like to see!
+J: Yes, sir! Can't wait for my appraiser to see these...
+
+L: Here's a bunch of rocks...
+L: Got some meteorites today...
+L: Found these for you...
+
+L: Hell yeah, girl! You got the magic eye...
+L: My girl! I can always count on you, Lucia. Keep doing your thing!
+L: Very nice, Lu! These are gonna make my buyer very happy...
+
+J: This worth anything?
+J: A doubloon! Hell yeah, Jay! You lucked up with this one!
+L: Found one of these ones...
+L: 'Ey, a doubloon. Very popular on the market, girl... Really nice find.
+
+J: Dug up another one of those doubloons...
+J: Found a doubloon...
+J: Got ya this...
+
+J: And in great condition too. You the man, Jay!
+J: Amazing work, Jason! You really be getting to work down there...
+J: You made my day, man! Keep on diving!
+
+L: Here's another doubloon...
+L: One more doubloon for you...
+L: Hope you like this one...
+
+L: 'Ey, you real talented in this line of work, eh? Nice find. Keep those eyes peeled, love...
+L: Very nice, baby girl! Keep 'em coming!
+L: This is that real shit, Lu! Nice work!
+
+J: Found some more doubloons...
+J: Came up on some more of these...
+J: Got more doubloons for ya...
+
+J: You never disappoint me, Jason! This is a fantastic find, man!
+J: Yes, brother, yes! We getting to the money now, eh?
+J: Jason! Good work, man! The riches are on their way!
+
+L: Here's a couple more doubloons...
+L: Dug these up...
+L: Got you a present...
+
+L: Lucia, girl! These are gonna go crazy on the market! Keep up the great work!
+L: Big up, baby girl! You'll have your own private jet in no time, eh?
+L: 'Ey, this is what I'm talking about, Lu! My buyer's gonna lose it!
+
+J: 'Ey, Jay! How's it coming along at that dive spot?
+J: It's in progress.
+J: Some progress is better than no progress, I guess. Get a move on, though... The money's calling, eh?
+
+J: What's the scene, brother? How's it going at the dive sites?
+J: Still working on them.
+J: Get to it, eh? All the riches of the world is down there for the taking...
+
+L: Baby girl! You putting in work at that dive spot I sent you?
+L: Yeah, I'm working it.
+L: Good, good. All that hard work is gonna pay off big time... very soon...
+
+L: What's the vibes, Lu? How you feeling 'bout the dive sites?
+L: Feeling pretty good so far.
+L: Nice. Don't waste no time. The sooner we start digging, the sooner we can get to the money...
+
+J: Big Jay! How's it going with that wreck?
+J: It's going.
+J: Good to know. I think it's gonna be a big one!
+
+J: What's good, brother! You search through those wrecks yet?
+J: I'm getting through 'em.
+J: Excellent! I can't wait to see what you find!
+
+L: Baby girl! You took a look at that wreck yet?
+L: Just a little so far...
+L: Good to hear! Make sure you search thorough. I got a good feeling about this one!
+
+L: Lulu! You getting through the wrecks alright?
+L: So far, so good...
+L: Music to my ears, girl. You gonna have a fun time with those!
+
+L: Hey, Kenton. Just letting you know that wreck is all clear.
+L: Let me see the goods then!
+
+L: Kenton, got some wrecks cleared.
+L: Superstar! Can't wait to check out what you got.
+
+J: Kenton, hey. I cleared that wreck.
+J: Nice, brother! Bring over what you found!
+
+J: Got those wrecks cleared, man...
+J: Oh snap, check you out, eh? Let me get a look at what you got.
+
+L: I cleared that whole dive spot...
+L: Just like I knew you would, Lu! Show me what you got.
+
+L: Hey, Kenton, I got all those dive sites clear for you.
+L: No surprise there, eh? We gonna be rich in no time!
+
+J: That dive site's all clear by the way...
+J: Happy to hear it, Jason! Let me take a look at what you found...
+
+J: Hey, Kenton, cleared those dive spots, just so you know...
+J: Knew you had it in you, brother! I wanna see everything you found...
+
+Jason! What's new with you, brother?
+Nothing much. Wondering if you found any more dive spots?
+Ah, sorry, man. Nothing yet. But soon come, hopefully...
+Lucia! What's the scene, girl?
+Not much going on over here. You got any more dive spots I could check out?
+Nah, nothing right now. Sorry 'bout that. Maybe soon, eh?
+
+'Ey, look at you back here... no recovery permit in sight...
+
+J: You gonna tell Sir Shithead on me?
+J: Hey, I might. I'm on the straight and narrow now, Jay...
+J: I'll believe it when I see it.
+L: The line was too long at the narc office...
+L: Maybe you can try again tomorrow...
+L: Maybe not.
+
+No public bathrooms in here...
+
+There goes the most dangerous brother in the keys...
+
+What can I say? I'm a lover and a fighter.
+Don't I know it...
+Always got your back, man.
+
+Hey, I met your friend Pete.
+Pete? I don't know no Pete.
+You know him... Pilot Pete.
+I said it before and I'll say it again... for anyone listening... Babylon or whomever... I. Don't. Know. No. Pete.
+Ah, okay. Got it.
+Yeah, you see. You're quick.
+
+J: I was wondering... you ever get hurt on a dive?
+J: Hell yeah, man... I got dive drunk once.
+J: Dive drunk?
+J: Yeah, that's what I call it. My brother dared me to dive deep... way too deep... and see what I could find.
+J: But I get to a certain point... I start to feel drunk, like I took mad shots, man. Head was spinning. Something 'bout the nitrogen down there.
+J: Anyway... a funny looking shark bit off half my ass after I try to give it a kiss.
+J: You gotta ask permission, dude.
+J: Right.
+
+J: What got you into all this treasure hunting, man?
+J: My first big discovery. Total accident.
+J: I can see that.
+J: One of my first dives ever out here, I came up on a wreck and found this tiny goblet...
+J: Crazy, 'cause who the fuck was drinking out that thing, one itty bitty sip at a time? A leprechaun?
+J: I sold it for a lotta money... rent paid for a year. I quit hauling grass and been hunting ever since.
+J: Can't be mad at that.
+
+J: Hey, where'd you learn to dive, man?
+J: Self-taught, you know...
+J: No way.
+J: I liked spendin' time with my brother's girl... One day, he find us in the back of his car, rocking it crazy, and chase me all the way to the beach.
+J: I just dive in the ocean and swim down and down and down till he give up. So I guess I started as a freediver, eh?
+J: Humble beginnings.
+
+J: What're you gonna do with your boat, once we sell all the treasures?
+J: Gonna make it a party boat, Jay!
+J: Really?
+J: Yeah, we go lime all day, every day. We never stop.
+J: The boat gonna be moving three-sixty-five days a year, with a rum fountain and a robot to roll your blunts. Wait on it, Jay!
+J: Yeah, I'm waiting...
+
+J: Dude, what's the coolest thing you've ever found on a dive?
+J: A freaking gold eyeball, Jay.
+J: Huh?
+J: Yeah. Not solid all the way through, but still part of the way. Couldn't find the owner so I keep it in case I need it one day. Might let you hold it if I remember...
+J: Looking forward to it.
+
+J: Hey, I never asked. What kinda stuff did you and Brian get up to back in the day?
+J: Ah, Jay. Probably the same shit you got up to with him.
+J: Touché.
+J: The standard, man. We pushed it real heavy back then. He always had my back for sure, but you know...
+J: that's not a cat you should cross. He knows how to keep his hands clean, I'll say that.
+J: Heard, man.
+
+L: You ever had a dive partner?
+L: Hell yeah, Lu. You actually remind me of her a little bit...
+L: Was she your girlfriend?
+L: Nah, she was my cousin. My first dive with her, we see a moray eel. She wanna go feed the thing, sayin' it look hungry!
+L: I say, “He just ugly.” She don't listen and she went and feed it seaweed... So it bite off all her fingers. I had to cut the dive short to go and sew 'em back on.
+L: Kenton the medical professional.
+
+L: Does anything in the ocean scare you, Kenton?
+L: Hell yeah, girl. Keep me far back from a clownfish.
+L: No way.
+L: They look real cute, eh? Think again. Nothing that cute is nice for real. You roll up on one of them unexpected...
+L: you better just say your prayers and hope it's A/C where ya headed.
+L: They're not clownin' around, huh?
+L: Tsk. It's no joke.
+
+L: How'd you get into sailing?
+L: My uncle taught me everything I know.
+L: Oh really?
+L: Yeah. Growing up, I was a real troublemaker. Always setting off firecrackers in the house, pulling pranks on my granny, letting my pet snake loose.
+L: Every time I needed a place to hide, I go on my uncle's boat and he teach me all about how to use it while I escape accountability...
+L: Sounds about right.
+
+L: You ever see any sea monsters on the water?
+L: All the time, Lucia.
+L: I don't believe you.
+L: I go out on the water one night to clear my mind, I see something move out there, like a fin...
+L: but it keep growing and growing out like a big dragon with yellow eyes and it just look at me.
+L: I tell it, “What's the scene?” And it say, “I good, brother,” then it just go back under the water like nothing.
+L: I think you were high, Kenton.
+L: Eh!
+
+L: Hey, what kinda stuff do you do when you're not at the shop?
+L: I on the boat.
+L: What about when you're not on the boat?
+L: I in the bed. No hobbies over here, except crochet. I working on my land animals right now. When I get enough practice, I go make you a penguin, don't let me forget.
+L: I won't.
+
+BJ: You keeping ya girl happy?
+BJ: Always.
+BJ: Just checking. You ever need to plan a romantic boat ride, just lemme know and I get the insurance waiver ready.
+BJ: Everyone knows that waiver is pointless, dude.
+
+BJ: 'Ey, you never said. How you get so good in the water, huh?
+BJ: Me? Oh, just figuring it out... here and there...
+BJ: You learned how to scuba like nobody's business just here and there?
+BJ: Hey, man... bouncing around the keys... in and outta trouble... you learn how to dive.
+
+BJ: You guys gonna take over my shop for me once I retire, right?
+BJ: Uh, what?
+BJ: Look at all this great stuff I got in here! Did you know this is the number one shop for scuba gear in all of Leonida?
+BJ: Look it up... later. You don't wanna preserve my legacy, man?
+BJ: Let's talk about that when the time comes.
+
+Like that eyewear, huh? Try one on... they're top of the line...
+
+Who you thinking about sending a postcard to?
+
+Really wish I could sell you the surfboard but it's off the market...
+
+You earned that for real...
+Nothing but the best for ya...
+Keep it up...
+
+What's the vibes, Jay, and...?
+Hey, Kenton... this is Lucia.
+'Ey! There she is. Happy to meet you.
+Ditto.
+
+========================================================================
+CSC_TRH_PLANE
+========================================================================
+Head north under the bridge, then through Gambit Bay.
+
+Jason!
+Kenton?
+Yeah, it's me, I got away. I'm in cargo bay D, near the front of the ship.
+That explosion your doing?
+[laughs] Yeah... I bring the heat, didn't ya know?
+But listen, water's coming in, and I'm pinned down. Need some help.
+Hold on, I'm coming for you.
+
+You go first, we'll be behind you.
+Don't fuck around.
+
+In Spanish: Kill him!
+In Spanish: And the other fucker, too!
+
+Where are you going?
+
+In Spanish: What was that? An explosion?
+Yeah... from one of the cargo bays, I think. Shit, she's taking on water...
+Where's Kenton?
+Finish up down there, handle loose ends, and get back here!
+
+INT: It should be around here somewhere... this fog makes it so difficult to see...
+INT: Just keep moving. You say they have a big cargo ship?
+INT: Yes, that's correct.
+
+Well... we think the plane broke up underwater.
+Let's find some wreckage. Maybe there's a trail we can follow.
+
+Is that it over there?
+Looks like it.
+
+Just a fishing boat...
+
+MAN: What's that?
+You okay there?
+Hey-yo! I'm all good, thanks!
+You sure? Pretty far from land...
+Yeah, that's the idea. Nothing like being out on the open water, alone with all your intrusive thoughts!
+Don't let 'em get you down, dude.
+Ha! Never!
+
+Hey, I think I see it off the starboard bow. Take us in, Bancroft.
+Ah... oh yes, yes, I think I see it.
+
+I think I see it just there, off the starboard bow.
+Oh yeah? Take us in closer.
+
+How long do you think all this is gonna take?
+What else could you possibly have to do today?
+Well, since you asked, there's a shrimp festival happening on the other side of town and I'm participating in the master peeling and cocktail sauce competitions.
+Didn't quite make it into the Deveiner's Tournament, but there's always next year!
+No one cares about your shrimp, Cameron.
+
+Are you able to see very much?
+Yeah, I can see the ship. I can see the assholes. Can't see Kenton, though...
+Well, that's good! Maybe they let him go? He's probably back at his shop celebrating... why don't we go back and join him!
+You're not getting out of this, dude...
+
+Oh my God!
+Yep. I think they see us.
+
+You good, man?
+Never better. Glad to see you.
+
+Shit! We're going down.
+
+Oh, man. Let's get the fuck outta here.
+
+Hey, we found it. Follow my transponder. We'll use lift bags to raise the cargo.
+Very good. Sending a dinghy to pick up.
+Check out the wreckage, see if there's anything we can save.
+Gringo... you get to work on the lift bags.
+
+I think we got something here...
+No shit, now find the rest of it.
+
+This looks like a part of it...
+
+We got some shit here.
+
+The fuck are you doing? Fuck!
+Just kill him! We'll deal with the other asshole.
+
+You cleaning the boat, bro?
+Ah!
+You...
+Ah!
+You...
+
+
+In Spanish: What the fuck is going on?
+Huh?
+In Spanish: No way...
+In Spanish: Shit... should I come back?
+In Spanish: Well, fuck, I don't know...
+
+What the fuck are you doing up here?
+You! You're fucking dead!
+I got your ass!
+No, you fucking don't!
+
+What are you waiting for? Kill him!
+In Spanish: Fucking shoot him!
+Kill him or I fucking kill you, eh?
+In Spanish: End him! Now!
+
+I don't fucking believe this shit! What the hell are you doing here?
+Gringo, why the fuck are you still alive, huh?
+
+Kenton! How you holding up, man?
+Eh, got a little crook in my neck, but I'll live.
+Just wanted to say thanks, man. I owe you big time. Come up by the shop anytime, we go buss a lime, eh?
+Uh, yeah, for sure, man, will do. You take care.
+Yes, my brother.
+
+Kenton? You here?
+
+Would either of you happen to have a few ginger chews on hand?
+What, you got a tummy ache?
+Just feeling a bit off-kilter. Which I think is a reasonable physical response, given our current
+boat ride toward a cargo ship filled with veritable gangsters and God knows what else.
+Ugh, I left my essentials pouch back at the shop. All my stress relief fidgets were in there too.
+No matter, no matter. Onward we go.
+
+You know, you turned out to be an even bigger pussy than I thought.
+That is some harsh language I'm hearing right now, and undeserved, I might add.
+No, no. It's well-deserved. It seems I did “pussy out” as they say.
+My self-preservation instinct is quite strong, though truly, it's not a core aspect of my character.
+Give it a rest, bro. You are who you hang out with.
+Well, that's just... hmph.
+
+In Spanish: Where's the boss? We need to go!
+In Spanish: Fuck, we have to jump!
+In Spanish: We're sinking!
+In Spanish: We need to get off this shit.
+This fucking guy again!
+Where the fuck are you going?
+That fucking diver's here! Get over here!
+Are you fucking stupid?
+You! Why aren't you dead?
+Oh, you fucked up.
+You should've stayed down there!
+In Spanish: Asshole!
+In Spanish: Fuck you, asshole!
+In Spanish: Piece of shit!
+You're fucking dead!
+In Spanish: Motherfucker!
+
+Jason!
+Kenton!
+
+Fucking kill them already. We gotta get off this boat!
+In Spanish: Kill them, fuck! We're gonna drown!
+
+You heard the boss. Get down there.
+Put the gear on. Come on.
+Tick tock, tick tock! Let's go!
+
+Dive in.
+Get in the water!
+
+Down the ladder! Go!
+
+Whoa, shit! Don't shoot me! Please!
+
+That was completely, utterly unnecessary!
+Are you, like... crazy?
+
+Get the fuck back here!
+
+En serio? This is what you wanna do right now?
+
+Ven, ven. Don't be shy.
+
+Got your friend with me... come say hi!
+
+Get up here, now!
+
+Here's the door, come on!
+Jason, this way!
+Here! Over here!
+
+Get up here in the next five seconds or you listen to your friend's last words.
+
+I've got a really bad feeling about this.
+I'm sure they'll be reasonable if we comply... right?
+
+Okay, then.
+
+You want me to shoot your friend in the face? Last chance.
+Get that shit on or your idiot friend is fish food. Simple.
+
+You want to see your friend alive again? Get over here!
+
+You must not like your friend. You want him to lose his head, huh? Get in the fucking water now!
+
+What's this? Hey, gringo... get over here.
+
+I'll kill you, motherfucker!
+You and your little friend are fucked!
+Say your fucking prayers!
+In Spanish: This is it, motherfucker!
+Fucking pendejo!
+Argh! Come on!
+
+Fuck are you doing? Come on!
+Get to work.
+Don't fuck around. Let's go!
+Think of your friend, hmm? Work!
+Hurry the fuck up. Don't piss me off.
+
+Where the hell are you going? Come back here.
+
+Get the fuck back over here or it's a bullet in your friend's head.
+
+Get over here!
+
+Hey, come in... kill that fucking pendejo!
+
+Good shit, Jay!
+Fuck it all up, eh?
+Go off, Jay! Go off!
+We got this, brother!
+Let loose on them!
+
+Hull you, mudda cunt!
+Rasshole!
+That good for you?
+Look now! You're not fucking with me!
+Eh! I ain't hearing shit now, motherfucker!
+
+More of that, right there!
+Got that ass, Jay!
+'Ey, nice shot, brother!
+Bullet to the brain, there you go!
+Send 'em to the grave like so, eh?
+
+What's up, man?
+Ach. Shouldn't be here, Jason. Ow!
+Don't talk.
+I guess now we're both fucked.
+Get on your knees.
+
+I said, get on your knees.
+
+Get on your fucking knees!
+
+Get on your fucking knees, now!
+
+Oh, g-g-good day, gentlemen. Oh, wow.
+Over there. On your knees.
+Who's this guy? Huh?
+He's my assistant, Cameron.
+Hola?
+Cameron! Oh my God! They've killed him!
+Get back over there!
+[whimpering]
+Sir Todd Bancroft. It's an honor to finally have you aboard. But, we have a small problem. You sold us a lame dog.
+Please, please! Just let us go!
+Yeah, whatever. We just want our guy back, okay?
+Not until we recover our shipment. You see, a plane went down in these waters thirty six hours ago.
+Every hour we waste, we lose our product. And this one slowed us down even more, so... now it looks like you two are our only option.
+Get down there, salvage the cargo. Then maybe we don't kill you all.
+[panicked] Are you insane? S-Sir Todd Bancroft recovering drugs for-for terrorists? Can you imagine? Everything about this would ruin me. I won't-
+Coño.
+Ah. Just you, then.
+
+Hey, don't forget, we got your friend upstairs. Go. And don't come back without a couple tons of cocaine. Go.
+
+Wait, what are you doing? Don't tell me you're abandoning the mission!
+We need you!
+
+There you are. No more tomfoolery from you. This is a serious matter we're dealing with here.
+Very serious!
+
+Excuse me, sir! You've absolutely lost the plot. We need to get going!
+Chop, chop!
+
+We make it out of this, I don't ever wanna hear shit from you guys again.
+Neither do I. In fact, I've just now been considering my retirement from the nautical life.
+Seriously? Um, so, would I get a severance package, or...
+You would get the satisfaction of having participated in forging my legacy, dear boy. A prize of infinite value.
+You can definitely pay your rent with legacy, Cameron, don't worry.
+
+Eh... this isn't quite north, is it?
+Are you taking us back to safety? Good thinking.
+The bay's actually the other way.
+Tell me you have no directional sense without telling me you have no directional sense.
+Taking a detour, are we? I do hope you're keeping your dear friend in mind.
+
+Uh, Nobody! Yoo-hoo! Just taking a quick break, I hope!
+Be quick, Nobody!
+Hey! Hey! Hey! You get back here! There's absolutely no time for play!
+Time is ticking!
+
+How's the water? Pleasant, I hope. Now, please join us in the boat.
+You better be down there making sure our path is clear! Now hurry up! Get back up here!
+With urgency!
+
+Got your head on straight now? Let's get a move on before we're too late...
+We're doing all this for you, anyway...
+Good. Got that out of your system. Shall we press on?
+
+Careful! Haven't you driven this thing before?
+I smell a fraud...
+What's the matter with you? You've got two fully functioning eyes, haven't you?
+I don't know... one looks a little loosey goosey...
+What the hell are you doing? Drive correctly.
+
+Well, you've certainly bungled this operation, haven't you?
+Everything happens for a reason...
+Well that's just about it for Plan A, hmm?
+
+Why are we stopped? Having second thoughts?
+Nothing wrong with that...
+Are you in need of a pep talk? Not sure I can help there. Ehh... we can do this...
+Uh... we are so capable...
+Well, I'm certainly not going to drive this thing anywhere. Ready when you are!
+
+This'll go much faster if you stay on the boat...
+No wonder he's a nobody...
+
+Great to see you're back on task.
+We've been working very hard since you left.
+
+This really isn't the time for that sort of thing...
+Yeah, read the room.
+
+Are you mad? Stop that!
+I'm feeling unsafe...
+
+I think it's coming up soon...
+Oh, we'll never find it... I can barely see my hands right in front of me. Let's just go home.
+Maybe we can come back later? I'll set a reminder on my phone...
+Shut up, Cameron.
+
+Do you see the ship from there? Probably not. Get back on so we can keep looking!
+
+Oh, no you don't! You get back here! This was your idea!
+Don't leave us!
+
+Quit splashing around and get back on task!
+So childish...
+
+Do you really need to do that right now?
+Maybe we should just jump...
+Be civilized, won't you!
+What's happening?
+
+Your best bet to find the ship is to stay put up here!
+Amateur!
+Uhh... you're doing the opposite of what you should be doing right now...
+I mean... should we just get off then?
+
+This isn't play time, Nobody! Don't we have a job to do?
+I'm totally fine not doing the job, by the way... just FYI...
+Now's not the time for water aerobics! We need to be searching for the ship!
+You're such a self-starter, Todd...
+
+Good. Now you just stay put.
+Welcome back to the rescue mission you dragged me into.
+And me as well...
+
+Where are you going? I'll turn this boat around right now if you don't come back!
+Can you just turn us around anyway?
+Ha! How very courageous of you. Get back up here, Nobody!
+
+Swimming to an enemy ship is unadvisable! I'd get up here if you want to save your friend!
+Let's just quit.
+You're wasting time, Nobody! I hope Kenton is still alive once you're done lollygagging.
+Or not... I mean...
+
+Great. You're back. Onward!
+Aww...
+Finally. We're going to need all hands on deck!
+All hands?
+Surely you didn't think I was going to marshal this effort forward by myself, did you?
+
+So... this plane. Where was it coming from?
+None of your fucking business.
+Who do you guys normally do business with?
+Your fucking mom. Now search.
+
+You guys should invest in some higher quality planes.
+Shut the fuck up and look around.
+What, you're gonna give your customers a discount for water damage?
+Quit fucking talking.
+
+You see anything?
+Let's go, gringo...
+You got a job to do, don't forget...
+Keep looking.
+Hurry up!
+
+BAY: Where you at, Jason?
+BAY: Yo! I'm in cargo bay D!
+BAY: You close, Jay? This thing's turning into a fish tank.
+
+There you are, Jay! It's still some rats hiding out there we gotta handle.
+Not so fast, Jason. There's some sly cats still lurking we gotta put down.
+You finally made it, eh? Let's get the last of these assholes so we can get the fuck off this boat.
+
+What the ass, Jay? Quit fuckin' around, we gotta go!
+
+We gotta move out, man!
+Jason, move!
+We don't have time, Jay! Bring your ass!
+
+Shit, help me with this. It's stuck.
+
+There's too much pressure on the other side. We gotta wait till the water fills up in here, then push at the same time. You ready?
+Ready.
+
+EXT: [panting]
+EXT: Damn, look what you did.
+EXT: [wheezing] Can't say I'm sorry about that.
+EXT: How you feelin'?
+EXT: [weak laugh]
+EXT: Bad... but coulda been a lot worse.
+EXT: Fuckin' Bancroft...
+EXT: Guy finally got what was comin to him, huh?
+EXT: Is he really gone?
+EXT: [laughs]
+EXT: He's definitely gone.
+EXT: Ah man...
+EXT: [laughs] You know, with Bancroft gone, that means it's open season again, my friend!
+EXT: I'm not gonna lie, I think I need a little break.
+INT: Oh, hey! [nervous laugh]
+INT: Alright, you little fuck. Where's Kenton?
+INT: Oh, he's... he's around here somewhere!
+INT: Your boss here, too?
+INT: [laughs]
+INT: Okay, okay! T- t- take it easy... we're fine...
+INT: Sir Shithead, is that you?
+INT: Up. [nervously] Okay... yes. Please, just- just- just, wait, I'll...
+INT: Where the fuck is Kenton?
+INT: I don't know!
+INT: [yelling]
+INT: Please, please, please, wait, wait, wait, wait, wait, I was- I was just...
+INT: I got this very strange phone call from this very scary guy,
+INT: with a very strong accent, kept asking me if I'd ever salvaged a plane,
+INT: and then they told me to meet them for a dive and if I didn't they'd...
+INT: Damn!
+INT: [crying]
+INT: It's just that they knew everything about me.
+INT: They knew where I lived, where my ex-wife lives, so I told them I couldn't do it.
+INT: That there... was an even better diver than me, that could...
+INT: So you gave them Kenton. Mm-hmm.
+INT: I just didn't know they were going to...
+INT: I was just so scared! [crying]
+INT: And what the fuck you doin' here?
+INT: I just wanted to make sure that he was... okay.
+INT: You know he hasn't dove in years. They'll kill him.
+INT: Get up. You're coming with me.
+INT: You too, chum bucket. Oh, yes!
+INT: Come on.
+Hey, shitheads on the boat.
+Come in, come in.
+Next one's a grenade launcher up your ass. Take it easy.
+You got a friend of ours on your ship.
+Yeah, your friend's a useless sack of shit.
+We were just about to put him down.
+He couldn't find a fucking thing down there.
+I could've told you that. He's old.
+I do most of the dives for him, anyway.
+And who are you?
+Me? I'm nobody...
+but I got this Todd Bancroft guy here with me, and...
+he reckons he's one of the best divers in the world.
+Isn't that right, Sir Todd?
+Oh yes he is, absolutely!
+[under breath] Shut up, Cameron! Sorry!
+Fine. Come.
+Come.
+Excuse me.
+What? Oh God.
+Am I following you, or?
+Yes! Yes!
+Maybe I should stay with the boat?
+Oh, do come on, dear boy.
+
+Yo!
+Yo, Kenton!
+Kenton!
+
+========================================================================
+CSC_TRH_RIVAL
+========================================================================
+K: Yo! Kenton!
+K: Jason!
+
+INT: What up, man?
+INT: Come here. Look at this.
+
+Jason. Come, lemme show you this.
+I in here, Jay.
+You there, brother?
+
+You just can't stay away, eh?
+
+I'll catch you later.
+Yeah, man. Stay safe, my friend.
+
+
+INT: What up, man? Come here. Look at this.
+INT: Got to be over two hundred years old.
+INT: How much could you sell it for? Depends.
+INT: I have to find the right buyer. A couple thousand at least, though, eh?
+INT: Who's that? No charters going out today.
+INT: Oh, great. It's Lord Shithead, and- and the other guy.
+INT: Come. Out.
+INT: Just relax, man. Be cool.
+INT: [inhales sharply]
+INT: Kenton. Sir Todd.
+INT: Nobody.
+INT: That's me. How's it goin'?
+INT: Oh, not too good, Nobody. Not too good at all.
+INT: Yeah, not too good.
+INT: I swam two wrecks this week, that were allegedly unexplored,
+INT: and you can imagine my surprise
+INT: when I got down there,
+INT: and found nothing.
+INT: We all have bad days, Todd.
+INT: No, no, no, no. Not me.
+INT: Not me, I am Sir Todd Bancroft.
+INT: Even if a wreck's been turned over twenty times,
+INT: I always find something.
+INT: I know it's you two.
+INT: Now, Kenton...
+INT: If you go diving again you'll just get deported or something. But you...
+INT: you are nobody. You can always play dumb if you get caught.
+INT: Just a little slap on the wrist for you, right? Right?
+INT: Todd, Todd. You got to relax, man. Look around this place!
+INT: We're runnin' scuba tours.
+INT: I drive the boat, he dives with the tourists. You know,
+INT: if you took all this energy, all this frustration,
+INT: and put it into your dives instead of the two of us,
+INT: then maybe you'd find something, eh?
+INT: No, you're lying, I can feel it...
+INT: and I just need to catch you once, and then it's over.
+INT: For both of you.
+INT: [giggles]
+INT: You guys are so screwed.
+INT: I don't like threats, man.
+INT: What's back there?
+INT: The shit house.
+INT: Well, can I use it?
+INT: No. Hm.
+INT: I think it's an emergency?
+INT: It's not.
+INT: Did you just? No, no, no, no, no,
+INT: no, no. Now, I will find proof.
+INT: I find everything.
+INT: I am Sir Todd...
+INT: Would you get the fuck out? Bancroft!
+INT: Oh, it so on now!
+INT: Man! Fuckin' guy, bro.
+INT: Didn't I tell you? If he's so burnt up now, just
+INT: wait 'til those doubloons hit the market.
+INT: So just keep it up, Jason.
+INT: And when we sell everything, we celebrate.
+INT: We'll be talkin about that fête for the rest of our lives!
+INT: I don't doubt it, man.
+
+========================================================================
+CSC_TRH_RVSEA
+========================================================================
+Ahoy there! Hi!
+Over here!
+
+A likely story...
+They're just being coy, Cameron...
+Well, this time I warned you, but if I ever catch you diving for treasure... let's just say, you'll regret it.
+Yeah!
+
+Hello! We're talking to you, matey!
+They're just being coy, Cameron...
+Well, this time I warned you, but if I ever catch you diving for treasure out here... let's just say, you'll regret it.
+Yeah!
+
+Eh-Em... We just sailed over here to remind you that searching shipwrecks is illegal without a recovery permit,
+and should you find anything interesting down there where you shouldn't be diving...
+like, I don't know, gold coins or treasure. Those artifacts must be reported to the Bureau of Archaeological Research, okay? Those are the rules. You got that?
+
+He said, you got that?
+
+That was very rude of you!
+They weren't taught any better, Cameron...
+Well, if I ever catch you diving for treasure out here... you will regret it.
+Yeah!
+
+Was that a fish joke, sir?
+[laughs] Oh, I suppose it was!
+Gotta make sure that one makes the documentary...
+
+J: Relax, guys. I was just looking at some fish.
+L: I lost my earring... just went down to look for it...
+
+J: Don't you assholes have anything better to do?
+L: You come all the way out here just to be a dick?
+
+Ahoy there! Over here!
+
+Avast, land lovers! We need to talk.
+
+Belay, me hearties! A word, if you will.
+
+I told you I saw something, sir!
+Good eye, Cameron. Good eye.
+
+Bloody hell! Get us away from this psychopath!
+
+Oh jeez! Somebody, help!
+
+Excuse me! Where do you think you're going?
+
+Fuckin' narcs...
+I know... like, give it a rest. They been all over Kenton apparently.
+That sucks. I like that boat, though...
+Yeah, if treasure hunting can pay for a boat like that, we might just need to do another dive...
+Or two. You got a permit?
+Alright, dweeb.
+
+J: We were just hanging with some stingrays. All good.
+L: We were just checking out the coral. Chill out.
+
+Yoohoo! We're talking to you, maties!
+They're just being coy, Cameron...
+Well, this time I warned you, but if I ever catch either of you diving for treasure out here... let's just say, you'll regret it.
+Yeah!

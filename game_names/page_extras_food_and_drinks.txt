@@ -1,0 +1,645 @@
+PAGE: Food and drinks
+Source: https://six.mics.dev/extras/food-and-drinks
+========================================================================
+GTA VI · From the game's own text
+
+Food and drinks
+
+292 things you can buy to eat, drink or use, from the game's shop and menu text, grouped by kind.
+
+Open the searchable list
+
+Rentals and activities 7
+
+18 Holes 18 hoyos
+
+18 Holes with Partner 18 hoyos en pareja
+
+9 Holes 9 hoyos
+
+9 Holes with Partner 9 hoyos en pareja
+
+Lombike Rental Alquiler de Lombike
+
+Seashark Rental Alquiler de Seashark
+
+Shooting Range Rental Alquiler de galería de tiro
+
+Fruit 7
+
+Apple Manzana
+
+Blueberry Arándano
+
+Fruit Fruta
+
+Golden Apple Manzana golden
+
+Mango
+
+Muscadine Grapes Uvas de muscadinia
+
+Strawberry Fresa
+
+Alcohol 81
+
+Apple Martini Martini de manzana
+
+Barracho Beer Cerveza Barracho
+
+Barracho Beer 6-Pack Pack de seis cervezas Barracho
+
+Barracho Beer Can Lata de cerveza Barracho
+
+Beer Cerveza
+
+Bloody Mary
+
+Blue Lagoon
+
+Champagne Champán
+
+Cocktail Cóctel
+
+Cognac Coñac
+
+Daiquiri
+
+Dignity Lager
+
+Dreich Pilsner
+
+Espresso Martini Martini espresso
+
+French Martini Martini francés
+
+Frozen Banana Daiquiri Daiquiri de plátano helado
+
+Frozen Cherry Daiquiri Daiquiri de cereza helado
+
+Frozen Mango Daiquiri Daiquiri de mango helado
+
+Gin and Tonic Gin-tonic
+
+Gin Martini Martini de ginebra
+
+Gros Poulet Champagne Champán Gros Poulet
+
+Guzzelle Rosé
+
+Hurricane Huracán
+
+Kunzite Champagne Champán Kunzite
+
+Kunzite Rosé Champagne Champán Kunzite Rosé
+
+La Nuit Étoilée Champagne Champán La Nuit Étoilée
+
+Lavazas Beer Cerveza Lavazas
+
+Lavazas Beer 6-Pack Pack de seis cervezas Lavazas
+
+Lavazas Beer Can Lata de cerveza Lavazas
+
+Logger Beer Cerveza Logger
+
+Logger Beer (Tall) Cerveza Logger (grande)
+
+Logger Beer 6-Pack Pack de seis cervezas Logger
+
+Logger Beer Can Lata de cerveza Logger
+
+Mai Tai Mai tai
+
+Margarita
+
+Mimosa
+
+Mojito
+
+Mudslide
+
+Old Fashioned
+
+Patriot Beer Cerveza Patriot
+
+Patriot Beer (Tall) Cerveza Patriot (grande)
+
+Patriot Beer 6-Pack Pack de seis cervezas Patriot
+
+Patriot Beer Can Lata de cerveza Patriot
+
+Pindayho Beer Cerveza Pindayho
+
+Pindayho Beer 6-Pack Pack de seis cervezas Pindayho
+
+Pißwasser 6-Pack Pack de seis cervezas Pisswasser
+
+Pißwasser Pilsner Pisswasser Pilsner
+
+Piña Colada Piña colada
+
+Pride Brew
+
+Pride Brew Lager
+
+Red Wine Vino tinto
+
+Rosé Wine Vino rosé
+
+Rosé: Guzzelle Rosado: Guzzelle
+
+Rum and eCola Ron con eCola
+
+Rum Cocktail Cóctel de ron
+
+Rum Runner
+
+Scotch on the Rocks Whisky con hielo
+
+Shot Chupito
+
+Snowbird
+
+Steamboat Beer Cerveza Steamboat
+
+Stronzo Beer Cerveza Stronzo
+
+Sunrise Mimosa Mimosa Sunrise
+
+Tamarro Spritz
+
+Tequila
+
+Tequila Shot Chupito de tequila
+
+Tequila Soda Refresco de tequila
+
+Tequila Sunrise
+
+Twisted Desire Merlot Merlot Twisted Desire
+
+Valley Bike Chardonnay Chardonnay Valley Bike
+
+Vodka
+
+Vodka Soda Vodka con soda
+
+Vodka Sprunk Fuel Vodka con Sprunk Fuel
+
+Vodka Tonic Vodka con tónica
+
+Vézelay Bordeaux Burdeos Vézelay
+
+Vézelay Montrachet Montrachet Vézelay
+
+Watermelon Martini Martini de melón
+
+Whiskey Whisky
+
+Whiskey Bullet Shot Whisky Bullet Shot
+
+Whiskey Shot Chupito de whisky
+
+Whisky
+
+White Wine Vino blanco
+
+Food 47
+
+Bagel
+
+BBQ Gator Tail Sandwich Sándwich de cola de caimán a la barbacoa
+
+BLT Bagel Bagel BLT
+
+Boneless Rib Sandwich Sándwich de costilla deshuesada
+
+Breakfast Muffin Magdalena de desayuno
+
+Breakfast Waffle Sandwich Sándwich de gofre de desayuno
+
+Burger Hamburguesa
+
+Catalan Bay Shrimp Roll Bocadillo de gambas de la bahía Catalana
+
+Cheeseburger Hamburguesa con queso
+
+Chicken Sandwich Hamburguesa de pollo
+
+Chicken Waffle Sandwich Sándwich de gofre de pollo
+
+Cluckless Wonder Maravilla despollada
+
+Crawfish Po-Boy Po-Boy de cangrejo de río
+
+Cuban Pizza Pizza
+
+Cuban Sandwich Sándwich cubano
+
+Double Cheeseburger Hamburguesa doble con queso
+
+Elusive Chicken Sandwich Hamburguesa de pollo escurridizo
+
+Empanada
+
+Fish Tacos Tacos de pescado
+
+Griot Pork Sandwich Sándwich de cerdo Griot
+
+Hamburger Hamburguesa
+
+Hot Dog Perrito caliente
+
+Jamaican Patty Empanada jamaicana
+
+Maize Balls
+
+Margherita Pizza Pizza Margarita
+
+Paella
+
+Patty Empanada
+
+Pepperoni Pizza Pizza de pepperoni
+
+Pizza
+
+Plant Based Tacos Taco vegetariano
+
+Prairie Sandwich Sándwich Pradera
+
+Rebel Rooster
+
+Red Snapper Sandwich Hamburguesa de pargo rojo
+
+Regular Big Ball Big Ball normal
+
+Reverse Chicken Sandwich Sándwich del revés de pollo
+
+Sandwich Sándwich
+
+Seafood Ravioli Ravioli con marisco
+
+Steak Sub Sandwich Bocadillo de bistec
+
+Sub Sandwich Bocadillo
+
+Surf and Turf Mar y montaña
+
+Swamp Dog Perrito del pantano
+
+Taco Classico Taco clásico
+
+Tacos Taco
+
+Torta Sandwich Torta mexicana
+
+Vegan Big Ball Big Ball vegano
+
+Vegan Burger Hamburguesa vegana
+
+Wagyu Gold Leaf Burger Hamburguesa de wagyu Gold Leaf
+
+Soft drinks, juices and shakes 56
+
+Banana Shake Batido de plátano
+
+Berry Blitz Slushsquatch Slushsquatch de explosión de mora
+
+Berry Smoothie Batido de mora
+
+Blitz Berry Smoothie Batido Blitz de mora
+
+Blitz Green Smoothie Batido Blitz verde
+
+Blue Buddy Juice Zumo Blue Buddy
+
+Bubblegum Slushsquatch Slushsquatch de chicle
+
+Candyfish Juice Zumo de pez golosina
+
+CBD Soda Refresco de CBD
+
+Cheesecake Slushsquatch Slushsquatch de tarta de queso
+
+Chocolate Shake Batido de chocolate
+
+Coconut Slushie Granizado de coco
+
+Coconut Water Agua de coco
+
+eCola
+
+eCola Big Chug Big Chug de eCola
+
+eCola Ice Cream Big Chug Big Chug de helado de eCola
+
+eCola Ice Cream Soda Refresco de helado de eCola
+
+eCola Lite Soda Refresco eCola Lite
+
+eCola Multipack Multipaquete de eColas
+
+eCola Soda Refresco eCola
+
+eCola Sub Zero Sub Zero de eCola
+
+Energy Drink Bebida energética
+
+Fizzazz Soda Refresco Fizzazz
+
+Green Smoothie Batido verde
+
+Heart & Sole Juice Zumo Heart & Sole
+
+Juice Zumo
+
+Junk Big Chug Big Chug de Junk
+
+Junk Soda Refresco Junk
+
+Lemonade Limonada
+
+Mango Juice Zumo de mango
+
+Milkshake Batido
+
+Mr Enigma Big Chug Big Chug de Mr. Enigma
+
+Mr Enigma Diet Soda Refresco Mr. Enigma Diet
+
+Mr Enigma Soda Refresco Mr. Enigma
+
+Mr Enigma Sub Zero Sub Zero de Mr. Enigma
+
+Médaillon Soda Refresco Médaillon
+
+Orange Juice Zumo de naranja
+
+Orange Slushie Granizado de naranja
+
+Pineapple Juice Zumo de piña
+
+Protein Shake Batido de proteína
+
+Rainé Water Agua Rainé
+
+Root Beer Cerveza de raíz
+
+Sawgrass Smoothie Batido de Sawgrass
+
+Slushie Granizado
+
+Smoothie Batido
+
+Soda Refresco
+
+Sprunk Big Chug Big Chug de Sprunk
+
+Sprunk Fuel Multipack Multipaquete de Sprunk Fuel
+
+Sprunk Fuel Soda Refresco Sprunk Fuel
+
+Sprunk Light Big Chug Big Chug de Sprunk Light
+
+Sprunk Light Soda Refresco Sprunk Light
+
+Sprunk Soda Refresco Sprunk
+
+Sprunk Sub Zero Sub Zero de Sprunk
+
+Strawberry Shake Batido de fresa
+
+Sweety Hollows Sub Zero Sub Zero de Sweet Hollows
+
+Water Agua
+
+Gear and clothing 3
+
+Binoculars Prismáticos
+
+Body Armor Blindaje
+
+Old Rock Band T-Shirt Camiseta de grupo de rock vieja
+
+Snacks and sweets 27
+
+Bocadillos Chips Nachos Bocadillos
+
+Boiled Peanuts Cacahuetes cocidos
+
+Candy Bar Chocolatina
+
+Candy Fish Glaze Donut Rosquilla con glaseado de pez golosina
+
+Candybox Milk Chocolate Chocolate con leche Candybox
+
+Chips Patatas fritas
+
+Chocolate
+
+Chocolate Chip Ice Cream Helado de chocolate
+
+Croissant Cruasán
+
+Donut Rosquilla
+
+Energy Bar Barrita energética
+
+Flaming O's Chili Chips Nachos de chili Flaming-Os
+
+Fuel Tank Protein Bar Barrita proteica Fuel Tank
+
+Glazed Donut Rosquilla glaseada
+
+Gumball Chicle
+
+Ice Cream Helado
+
+Meteorite Bar Barrita Meteorite
+
+Muffin Magdalena
+
+Pastry Repostería
+
+Peanuts Cacahuetes
+
+Phat Chips
+
+Popsicle Polo
+
+Protein Bar Barrita proteica
+
+Quads Chips Nachos Quads
+
+Strawberry Ice Cream Helado de fresa
+
+Throb Protein Bar Barrita proteica Throb
+
+Vanilla Ice Cream Helado de vainilla
+
+Meals and combos 20
+
+Breakfast Muffin and Cappuccino Magdalena de desayuno y capuchino
+
+Breakfast Waffle and Coffee Gofre de desayuno y café
+
+Burger Meal Menú de hamburguesa
+
+Chicken Sandwich Meal Menú de hamburguesa de pollo
+
+Chicken Waffle Sandwich and OJ Sándwich de gofre de pollo y zumo de naranja
+
+Cluckless Wonder Meal Menú Maravilla despollada
+
+Double Big Ball Meal Menú Big Ball doble
+
+Double Cheeseburger Meal Menú de hamburguesa doble con queso
+
+Empanadas & Pindayho Empanadas y Pindayho
+
+Margherita Pizzas & Rum Runners Pizzas Margarita y ron Runners
+
+Muffin Meal Magdalena y guarnición
+
+Prairie Sandwich Meal Menú de sándwich Pradera
+
+Rebel Rooster Meal Menú Rebel Rooster
+
+Reverse Chicken Sandwich Meal Menu de sándwich del revés de pollo
+
+Sandwich Meal Menú de sándwich
+
+Steak Sub and Shake Bocadillo de bistec con batido
+
+Taco Classico Meal Menú de taco clásico
+
+Vegan Big Ball Meal Menú Big Ball vegano
+
+Waffle Meal Menú de gofre
+
+Wagyu Gold Leaf Burgers & Champagne Hamburguesas wagyu Gold Leaf y champán
+
+Other services and payments 7
+
+Bribe Sobornar
+
+Clear Heat Despejar alerta
+
+Clear Wanted Eliminar nivel de búsqueda
+
+Ferry Ferri
+
+Jukebox Gramola
+
+Tip Propina
+
+Toll Charge Peaje
+
+Coffee and tea 15
+
+Cafecito
+
+Café Con Leche Café con leche
+
+Candyshot Coffee Café Candyshot
+
+Cappuccino Capuchino
+
+Coffee Café
+
+Espresso
+
+Green Tea Té verde
+
+Herbal Tea Infusión
+
+Iced Latte Latte helado
+
+Iced Tea Té helado
+
+Key Lento Iced Tea Cayo Lento iced tea
+
+Large Latte Latte grande
+
+Regular Latte Latte normal
+
+Sweetgrass Tea Té de hierba dulce
+
+Tea Té
+
+Vehicle services 14
+
+Car Wash Autolavado
+
+Charge Vehicle Cargar vehículo
+
+Recover Recuperar
+
+Refuel Repostar
+
+Remove Quitar
+
+Remove Advanced Tracker Retirar localizador avanzado
+
+Remove Standard Tracker Retirar localizador estándar
+
+Repair Reparar
+
+Repair and Remove VIN Reparar y retirar el número de bastidor
+
+Request Tow Llamar grúa
+
+Request Tow and Follow Llamar grúa y seguir
+
+Respray Vehicle Pintar el vehículo
+
+Restore Engine Restaurar el motor
+
+Restore Finish Restaurar el acabado
+
+Tobacco and vapes 6
+
+Cigar Puro
+
+Cigarette Cigarrillo
+
+Cigarettes Cigarrillos
+
+Driip Vape Vape de Driip
+
+Macizo Cigars Puros Macizo
+
+Vape Vapeador
+
+Vehicle supplies 2
+
+Coolant Refrigerante
+
+Engine Oil Aceite de motor
+
+Thirty cold eCola 2
+
+Two texts about an order of thirty cold eCola ("needs to be so cold"). eCola is in the drinks above (Rum and eCola). The text doesn't say who's ordering. Not counted in the 292 in the title. In alphabetical order.
+
+Thirty cold ecola coming up. How are you feeling?Marchando treinta ecolas frías. cómo vas?
+
+ecola. thirty ecola. cold. needs to be so cold.
+
+More of a Sprunk guy 1
+
+A reply turning something down: "I'm more of a Sprunk guy". Sprunk is in the drinks above. The text doesn't say who says it. Not counted in the 292 in the title.
+
+I'm more of a Sprunk guy, thanks.Yo es que soy más de Sprunk, gracias.
+
+Source
+
+Names and descriptions come from the text in the game files of GTA VI (version 1.0.2.1, Xbox Series), with the Spanish (Spain) text where the game has it. Groups are ours, made from the wording.
+
+Spotted a mistake? Tell us on Discord.
+
+More lists
+
+More challengesStunt jumpsDrug labsMore placesMissing personsHome lifeRacesGarages and vehiclesMore unique carsBuckMe bankMemesPetsWellnessMore tipsCryptoFurriesMagazinesNavy ORCAsPranks and challengesBooksJournals and notesWinesComicsBurg IndustriesAhol Sniffs GlueCamila FuentesKirk and Mr MangroveAbandoned placesBeefslapValentinaKilltelligencePreppersMattia and KatPresident RussoDodos Rising1010 muralsFire tower logsHalifaxGiorgioPeeweesTyroneNavarro familyWymanKordellAbeCalRaulBrian and DonnieBoobieDunkFOILEDReal DimezBillyKentonNo FlushersCellericaPapa AudacityRules and quick tipsGangs and gang operationsGyms and fitnessCar thefts and robbery jobsSide activitiesWAiNK app descriptionsFishing guideControls: every buttonCheatsUnique cars and where to find themWildlife field guideTrading cardsNews articlesTV news broadcastsTreasure: doubloons and meteoritesHow to play, in the game's own wordsRobbery targets and gang hideoutsBars, food and storesArcade perks (zombie survival)ChallengesActivities: races, mini golf, shooting ranges and moreShops and what they sell
+

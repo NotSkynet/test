@@ -1,0 +1,87 @@
+PAGE: Hair, beards and fur: every groom in 3D
+Source: https://six.mics.dev/characters/hair
+========================================================================
+GTA VI · Built from the game files
+
+Hair, beards and fur: every groom in 3D
+
+GTA VI draws hair, beards, eyebrows, eyelashes and animal fur from strand data called grooms. We found 4,894 different grooms in the game files and show each one here, 2,958 of them head hair. The guide strands are the game's; the extra strands between them, the colours and the groups are ours, see the notes below. Which character wears which hair is not in the data we can read, so every piece is just "Hairstyle" and a number.
+
+Try them on Jason and Lucia in the outfit customizer.
+
+Go to Hairstyle # Made for any heada head like Jason'sa head like Lucia'sOrder fullest firstfile order
+
+Loading...
+
+Sign in to see it in 3D
+
+The 3D view, pictures and videos are for signed-in members. Sign in with Discord (free) to turn the hair around and try colours.
+
+Hairstyle
+
+Show on
+
+Hair colour (not from the game)
+
+Shine (our option)
+
+Breeze (our option)
+
+Length (our option)
+
+Curl (our option)
+
+Grey (our option)
+
+Volume (our option)
+
+Light (our option)
+
+About this groom
+
+What is exact and what is ours
+
+From the game files: the guide strands of every groom (the shape and position of each guide hair) and the triangles that link the guides, read with our own reading of the groom format. A groom has from 3 to about 5,000 guides. We list the 4,894 grooms in full detail once each, in the order they are stored; lower detail copies are left out.
+
+The extra strands are ours. The game fills the space between the guides with many more hairs while it draws them. We do the same in a simple way: each extra strand is a random mix of the three guides of one guide triangle. The strands are drawn as thin flat ribbons. The real hair is thicker, softer and shaded differently.
+
+Colour values are our pick. The hair colour is not stored in these files in a way we can read. The colour buttons carry hair colour names from the game's barber text, but the colour each name stands for is our pick (an ombré goes from the first colour at the roots to the second at the tips, our reading of the name; highlights and balayage paint some strands in the second colour, which strands is our random pick); the thumbnails use one brown for all and show head grooms on the head they were made for (Jason's or Lucia's, our render).
+
+Who wears what is unknown. The names of these files are not readable to us, so we cannot say which character or street person uses a groom. Two runs are marked as a guess: Hairstyle #4761 to #4811 "possibly Lucia's" and #4812 to #4836 "possibly Jason's". They sit in the file order where the two player characters' grooms should be, and every one of them fits that character's head model. That is a guess, not a fact.
+
+Length is ours: the Length buttons hide the outer part of every strand, so each strand keeps the same share of its own length. It is a quick trim of our own, not a haircut from the game.
+
+Curl is ours: Wavy, Curly and Coily bend every strand around its own line while you watch; the groom's own shape from the game stays underneath, and As made shows it unchanged.
+
+Grey is ours: the Grey buttons draw a share of the strands grey-white; which strands turn grey is our random pick.
+
+Volume is ours: Fuller and Big push every strand out from the middle of its roots, more towards the tip, so the roots stay where the game put them.
+
+Heads: head grooms are stored for one of two head shapes. Their roots lie on Jason's or Lucia's head model (from the outfit customizer) within a few millimetres, without moving them; that is how we say "made for a head like Jason's". To show one on the other head we scale and shift it with a fit between the two head models (ours).
+
+The groups are ours, made from the shape and position of each groom:
+Group | Grooms | How we decide
+
+Short head hair | 2,353 | roots on the scalp; the ends stay above the chin
+
+Long head hair | 605 | roots on the scalp; the ends hang below the chin
+
+Beards and moustaches | 263 | roots on the face below the eyes
+
+Eyebrows | 24 | short strands rooted just above the eyes
+
+Eyelashes | 30 | very short strands rooted on the eyelids
+
+Body hair | 62 | roots on a human body below the neck (chest, back, arms, legs)
+
+Animal fur | 1,476 | a long run of grooms in animal body shapes (manes, whiskers, four-legged bodies)
+
+Other | 81 | not on Jason's or Lucia's head as stored (another origin or another body shape)
+Many grooms are one part of a hairstyle (a fringe, a ponytail, a bun, the short hair at the neck), so a part can look odd on its own. "Other" holds grooms that are stored with another starting point or for another body shape, so we cannot place them on a head.
+
+Source
+
+Groom strand data from the GTA VI game files (version 1.0.2.1, Xbox Series), read with our own tools; head models from our outfit customizer. The groups, the extra strands, the colours, the head fit and the guesses about Lucia and Jason are ours.
+
+Spotted a mistake? Tell us on Discord.
+

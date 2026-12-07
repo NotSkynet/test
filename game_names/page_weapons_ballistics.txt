@@ -1,0 +1,821 @@
+PAGE: Weapon ballistics
+Source: https://six.mics.dev/weapons/ballistics
+========================================================================
+GTA VI · From the game's weapon files
+
+Weapon ballistics
+
+Penetration, bullet speed, spread, recoil recovery, lock-on range, reload speed, weight and hit force for the 62 weapons you can use, read from the game's weapon data. Click a column to sort, or pick a class.
+
+Damage, headshot multiplier, magazine size, effective and maximum range (and explosions) are on Weapon stats, so they are not repeated here. Each weapon name opens its own page.
+
+All weapons (62)
+
+Base values of each weapon. Two weapons that share one entry in the game files (a full and a short version, for example) show the same base numbers here; what differs between them is under Variant modifiers. The units under each heading are our reading: the files store plain numbers.
+
+62 weapons shown
+
+| | | | | | | | |
+
+Duke 1922.45 Cal | Pistols | 1.2 | 2,000* | 2 | 1 | 40 | 1 | 1 | 95 | 40
+
+Fairview Kalinga .50.50 Magnum | Pistols | 5 | 2,000* | 3 | 1.5 | 40 | 1 | 1 | 125 | 150
+
+Girardi ES189mm · same base data as Girardi ES9 | Pistols | 1.2 | 2,000* | 2 | 1.35 | 40 | 1 | 1 | 85 | 30
+
+Girardi ES99mm · same base data as Girardi ES18 | Pistols | 1.2 | 2,000* | 2 | 1.35 | 40 | 1 | 1 | 85 | 30
+
+Klose K179mm · same base data as Klose K17 MCD | Pistols | 1.2 | 370 | 3 | 1 | 40 | 1 | 1 | 85 | 30
+
+Klose K17 MCD9mm · same base data as Klose K17 | Pistols | 1.2 | 370 | 3 | 1 | 40 | 1 | 1 | 85 | 30
+
+Schlamm DRX9mm | Pistols | 1.2 | 2,000* | 2 | 1 | 40 | 1 | 1 | 95 | 40
+
+Scorpio Nipper .38.380 Cal | Pistols | 1.2 | 2,000* | 3 | 1 | 40 | 1 | 1 | 85 | 30
+
+Duke Mustang .357.357 Magnum | Revolvers | 4 | 310 | 2 | 1 | 40 | 1 | 2 | 125 | 125
+
+Hawk & Little .38.38 Special | Revolvers | 4 | 250 | 2 | 1.2 | 40 | 1 | 2 | 125 | 100
+
+Hawk & Little Morgan.44 Magnum | Revolvers | 4 | 310 | 2 | 1 | 40 | 1 | 2 | 125 | 100
+
+Scorpio Akulus.44 Magnum | Revolvers | 5 | 310 | 2 | 1 | 40 | 1 | 2 | 125 | 175
+
+Wortham WCR1.38 Special | Revolvers | 2 | 310 | 3 | 1 | 40 | 1 | 2 | 125 | 80
+
+AdB PD-905.7×28mm | SMGs | 1.2 | 540 | 2 | 1 | 40 | 1 | 3 | 125 | 40
+
+BZI Vatra9mm | SMGs | 1.2 | 250 | 2.5 | 1 | 40 | 1 | 2 | 125 | 40
+
+Deever Tech DSG9mm | SMGs | 1.2 | 250 | 2.5 | 1 | 40 | 1 | 2 | 125 | 40
+
+Schlamm DW-99mm | SMGs | 1.2 | 540 | 2 | 1 | 40 | 1 | 3 | 125 | 40
+
+Vom Feuer VF59mm · same base data as Vom Feuer VF5C | SMGs | 1.2 | 540 | 2 | 1 | 40 | 1 | 3 | 125 | 40
+
+Vom Feuer VF5C9mm · same base data as Vom Feuer VF5 | SMGs | 1.2 | 540 | 2 | 1 | 40 | 1 | 3 | 125 | 40
+
+Wortham W-109mm | SMGs | 1.2 | 250 | 2.5 | 1 | 40 | 1 | 2 | 125 | 40
+
+Zhang Wu Type 99mm | SMGs | 1.2 | 540 | 2.5 | 1 | 40 | 1 | 2 | 125 | 40
+
+AdB FRA7.62×51mm | Assault rifles | 2 | 720 | 2.5 | 1.25 | 80 | 1.3 | 4 | 100 | 80
+
+Duke 5565.56×45mm | Assault rifles | 2 | 720 | 2.5 | 1 | 80 | 1.3 | 3 | 100 | 50
+
+Hillinger Heathen5.56×45mm | Assault rifles | 2 | 720 | 2 | 1.35 | 80 | 1.3 | 4 | 100 | 60
+
+Kozlov Hind7.62×39mm · same base data as Kozlov KZ-59 | Assault rifles | 2 | 420 | 2.5 | 1.15 | 80 | 1.3 | 4 | 100 | 50
+
+Kozlov KZ-597.62×39mm · same base data as Kozlov Hind | Assault rifles | 2 | 420 | 2.5 | 1.15 | 80 | 1.3 | 4 | 100 | 50
+
+Vom Feuer VF-G15.56×45mm | Assault rifles | 2 | 720 | 2.5 | 1 | 80 | 1.3 | 3 | 100 | 50
+
+Hawk & Little Mediator9mm | Tactical rifles | 5.4 | 830 | 2 | 1 | 80 | 1.3 | 5 | 100 | 100
+
+Hillinger M3067.62×51mm · same base data as Hillinger M306 TMR | Tactical rifles | 5.4 | 830 | 2 | 1 | 80 | 1.3 | 5 | 100 | 150
+
+Hillinger M306 TMR7.62×51mm · same base data as Hillinger M306 | Tactical rifles | 5.4 | 830 | 2 | 1 | 80 | 1.3 | 5 | 100 | 150
+
+Wortham W-145.56×45mm | Tactical rifles | 5.4 | 2,000* | 2 | 1 | 80 | 1.3 | 4 | 100 | 100
+
+Wortham W-22.22 LR | Tactical rifles | 1 | 2,000* | 2 | 1 | 80 | 1.3 | 4 | 100 | 100
+
+Fairview FF-50.50 BFG | Sniper rifles | 8.5 | 860 | 3 | 1 | 200 | 1 | 7 | 275 | 175
+
+Fairview FF-SR.338 Magnum | Sniper rifles | 8.5 | 860 | 3 | 1 | 200 | 1 | 7 | 175 | 200
+
+Fortune & Son Laird 3506.5mm | Sniper rifles | 6 | 4,000 | 2 | 1 | 200 | 1 | 7 | 175 | 200
+
+Shrewsbury SM-697.62×51mm · same base data as Shrewsbury SMS-01 | Sniper rifles | 6 | 4,000 | 2.5 | 1 | 200 | 1 | 7 | 175 | 200
+
+Shrewsbury SMS-017.62×51mm · same base data as Shrewsbury SM-69 | Sniper rifles | 6 | 4,000 | 2.5 | 1 | 200 | 1 | 7 | 175 | 200
+
+Fortune & Son Gorse 42512-Gauge · same base data as Fortune & Son Moreland 850 | Shotguns | 0.01 | 200 | 2 | 1 | 30 | 1 | 3 | 250 | 40
+
+Fortune & Son Moreland 85012-Gauge · same base data as Fortune & Son Gorse 425 | Shotguns | 0.01 | 200 | 2 | 1 | 30 | 1 | 3 | 250 | 40
+
+Girardi AZ120012-Gauge · same base data as Girardi Verro | Shotguns | 0.01 | 200 | 2 | 1 | 30 | 1 | 3 | 250 | 30
+
+Girardi Super40012-Gauge | Shotguns | 0.01 | 200 | 2 | 1 | 30 | 1 | 3 | 250 | 30
+
+Girardi Verro12-Gauge · same base data as Girardi AZ1200 | Shotguns | 0.01 | 200 | 2 | 1 | 30 | 1 | 3 | 250 | 30
+
+Goodwin Comshot 1212-Gauge | Shotguns | 0.01 | 200 | 2 | 1 | 30 | 1 | 3 | 250 | 30
+
+Kozlov KVGA-1212-Gauge | Shotguns | 0.01 | 200 | 2 | 1 | 30 | 1 | 3 | 250 | 30
+
+Mason & Keen Longshot12-Gauge · same base data as Mason & Keen Shortstraw | Shotguns | 0.01 | 200 | 2 | 1 | 30 | 1 | 3 | 250 | 40
+
+Mason & Keen Shortstraw12-Gauge · same base data as Mason & Keen Longshot | Shotguns | 0.01 | 200 | 2 | 1 | 30 | 1 | 3 | 250 | 40
+
+Shrewsbury Drifter12-Gauge · same base data as Shrewsbury Hobo | Shotguns | 0.01 | 200 | 2 | 1 | 30 | 1 | 3 | 250 | 40
+
+Shrewsbury Hobo12-Gauge · same base data as Shrewsbury Drifter | Shotguns | 0.01 | 200 | 2 | 1 | 30 | 1 | 3 | 250 | 40
+
+AdB M3505.56×45mm | Heavy weapons | 7.5 | 810 | 2 | 1 | 40 | 1.3 | 12 | 200 | 80
+
+Goodwin LMG 67.62×51mm | Heavy weapons | 5.4 | 810 | 2 | 1 | 40 | 1.3 | 12 | 200 | 80
+
+Deever Tech GLR4040mm Grenade | Launchers | – | 510 | 2 | 1 | 25 | 1.3 | 2 | 100 | 1,100
+
+Hauners H-AT66mm Rocket | Launchers | – | 510 | 2 | 1 | 45 | 1.3 | 14 | 100 | 1,100
+
+Hillinger Boomer40mm Grenade | Launchers | – | 510 | 2 | 1 | 25 | 1.3 | 2 | 100 | 1,100
+
+Flash Grenade | Thrown | – | – | – | – | 35 | – | 1 | 50 | 0
+
+Frag Grenade | Thrown | – | – | – | – | 35 | – | 1 | 50 | 0
+
+Molotov | Thrown | – | – | – | – | 35 | – | 1 | 50 | 0
+
+Sticky Bomb | Thrown | – | – | – | – | 35 | – | 1 | 50 | 0
+
+Baseball Bat | Melee | – | – | – | – | 20 | – | – | 110 | 0
+
+Brass Knuckles | Melee | – | – | – | – | 11.5 | – | – | 120 | 0
+
+Machete | Melee | – | – | – | – | 20 | – | 1 | 100 | 0
+
+Pool Cue | Melee | – | – | – | – | 10 | – | 1 | 110 | 0
+
+Switchblade | Melee | – | – | – | – | 20 | – | – | 100 | 0
+
+– = not stored, or not meaningful for that kind of weapon (melee and thrown weapons have no bullet). * = speed 2,000, which 8 of these weapons share with every melee and thrown weapon: probably a default (our reading). Metal Detector is left out: it is a tool, and its numbers look copied from the launchers.
+
+By class
+
+The range of each value within a class (lowest–highest, our summary of the table). Speeds of 2,000 are left out of the ranges.
+
+Pistols (8)
+
+Penetration
+
+1.2–5
+
+Bullet speed
+
+370 m/s?
+
+Spread
+
+2–3
+
+Recoil recovery
+
+1–1.5 ×
+
+Lock-on
+
+40 m?
+
+Reload anim
+
+1 ×
+
+Weight
+
+1 class?
+
+Force vs peds
+
+85–125
+
+Force vs vehicles
+
+30–150
+
+Most penetration: Fairview Kalinga .50 (5) · Hardest push on vehicles: Fairview Kalinga .50 (150)
+
+Duke 1922, Fairview Kalinga .50, Girardi ES18, Girardi ES9, Klose K17, Klose K17 MCD, Schlamm DRX, Scorpio Nipper .38
+
+Revolvers (5)
+
+Penetration
+
+2–5
+
+Bullet speed
+
+250–310 m/s?
+
+Spread
+
+2–3
+
+Recoil recovery
+
+1–1.2 ×
+
+Lock-on
+
+40 m?
+
+Reload anim
+
+1 ×
+
+Weight
+
+2 class?
+
+Force vs peds
+
+125
+
+Force vs vehicles
+
+80–175
+
+Most penetration: Scorpio Akulus (5) · Hardest push on vehicles: Scorpio Akulus (175)
+
+Duke Mustang .357, Hawk & Little .38, Hawk & Little Morgan, Scorpio Akulus, Wortham WCR1
+
+SMGs (8)
+
+Penetration
+
+1.2
+
+Bullet speed
+
+250–540 m/s?
+
+Spread
+
+2–2.5
+
+Recoil recovery
+
+1 ×
+
+Lock-on
+
+40 m?
+
+Reload anim
+
+1 ×
+
+Weight
+
+2–3 class?
+
+Force vs peds
+
+125
+
+Force vs vehicles
+
+40
+
+Most penetration: AdB PD-90 (1.2)
+
+AdB PD-90, BZI Vatra, Deever Tech DSG, Schlamm DW-9, Vom Feuer VF5, Vom Feuer VF5C, Wortham W-10, Zhang Wu Type 9
+
+Assault rifles (6)
+
+Penetration
+
+2
+
+Bullet speed
+
+420–720 m/s?
+
+Spread
+
+2–2.5
+
+Recoil recovery
+
+1–1.35 ×
+
+Lock-on
+
+80 m?
+
+Reload anim
+
+1.3 ×
+
+Weight
+
+3–4 class?
+
+Force vs peds
+
+100
+
+Force vs vehicles
+
+50–80
+
+Most penetration: AdB FRA (2) · Hardest push on vehicles: AdB FRA (80)
+
+AdB FRA, Duke 556, Hillinger Heathen, Kozlov Hind, Kozlov KZ-59, Vom Feuer VF-G1
+
+Tactical rifles (5)
+
+Penetration
+
+1–5.4
+
+Bullet speed
+
+830 m/s?
+
+Spread
+
+2
+
+Recoil recovery
+
+1 ×
+
+Lock-on
+
+80 m?
+
+Reload anim
+
+1.3 ×
+
+Weight
+
+4–5 class?
+
+Force vs peds
+
+100
+
+Force vs vehicles
+
+100–150
+
+Most penetration: Hawk & Little Mediator (5.4)
+
+Hawk & Little Mediator, Hillinger M306, Hillinger M306 TMR, Wortham W-14, Wortham W-22
+
+Sniper rifles (5)
+
+Penetration
+
+6–8.5
+
+Bullet speed
+
+860–4,000 m/s?
+
+Spread
+
+2–3
+
+Recoil recovery
+
+1 ×
+
+Lock-on
+
+200 m?
+
+Reload anim
+
+1 ×
+
+Weight
+
+7 class?
+
+Force vs peds
+
+175–275
+
+Force vs vehicles
+
+175–200
+
+Most penetration: Fairview FF-50 (8.5)
+
+Fairview FF-50, Fairview FF-SR, Fortune & Son Laird 350, Shrewsbury SM-69, Shrewsbury SMS-01
+
+Shotguns (11)
+
+Penetration
+
+0.01
+
+Bullet speed
+
+200 m/s?
+
+Spread
+
+2
+
+Recoil recovery
+
+1 ×
+
+Lock-on
+
+30 m?
+
+Reload anim
+
+1 ×
+
+Weight
+
+3 class?
+
+Force vs peds
+
+250
+
+Force vs vehicles
+
+30–40
+
+Pellet spread
+
+0.05–0.09
+
+Most penetration: Fortune & Son Gorse 425 (0.01)
+
+Fortune & Son Gorse 425, Fortune & Son Moreland 850, Girardi AZ1200, Girardi Super400, Girardi Verro, Goodwin Comshot 12, Kozlov KVGA-12, Mason & Keen Longshot, Mason & Keen Shortstraw, Shrewsbury Drifter, Shrewsbury Hobo
+
+Heavy weapons (2)
+
+Penetration
+
+5.4–7.5
+
+Bullet speed
+
+810 m/s?
+
+Spread
+
+2
+
+Recoil recovery
+
+1 ×
+
+Lock-on
+
+40 m?
+
+Reload anim
+
+1.3 ×
+
+Weight
+
+12 class?
+
+Force vs peds
+
+200
+
+Force vs vehicles
+
+80
+
+Most penetration: AdB M350 (7.5)
+
+AdB M350, Goodwin LMG 6
+
+Launchers (3)
+
+Bullet speed
+
+510 m/s?
+
+Spread
+
+2
+
+Recoil recovery
+
+1 ×
+
+Lock-on
+
+25–45 m?
+
+Reload anim
+
+1.3 ×
+
+Weight
+
+2–14 class?
+
+Force vs peds
+
+100
+
+Force vs vehicles
+
+1,100
+
+Deever Tech GLR40, Hauners H-AT, Hillinger Boomer
+
+Thrown (4)
+
+Lock-on
+
+35 m?
+
+Weight
+
+1 class?
+
+Force vs peds
+
+50
+
+Force vs vehicles
+
+0
+
+Flash Grenade, Frag Grenade, Molotov, Sticky Bomb
+
+Melee (5)
+
+Lock-on
+
+10–20 m?
+
+Weight
+
+1 class?
+
+Force vs peds
+
+100–120
+
+Force vs vehicles
+
+0
+
+Baseball Bat, Brass Knuckles, Machete, Pool Cue, Switchblade
+
+What the columns mean
+
+The game field each column comes from (exact names) and what we think it does. The explanations and units are ours.
+
+Column | Game field | Meaning (ours)
+
+Penetration | Penetration | How far a bullet goes through cover and bodies. No unit is stored; higher looks like it goes through more (our reading). Shown for bullet weapons only; the others store 0.
+
+Bullet speed | Speed | Speed of the bullet or projectile. We read it as metres per second. 2,000 (marked *) is also stored on every melee and thrown weapon, so on guns it is probably a default, not a real muzzle speed (our reading).
+
+Spread | AccuracySpread | Base aim spread from the weapon's accuracy table. No unit stored; lower looks tighter (our reading).
+
+Pellet spread | BatchSpread | Shotguns only: how widely the pellets of one shot spread (each shotgun shell fires several pellets). Shown in the class view.
+
+Recoil recovery | recoilrecoveryrate | A weapon stat modifier (exact name). 1 is the usual value; we read higher as the aim settling faster after a shot.
+
+Lock-on | LockOnRange | How far away the game will lock aim onto a target. We read it as metres.
+
+Reload anim | AnimReloadRate | Speed multiplier on the reload animation (1.3 = 30% faster, our reading). The game's own ReloadTime is −1 (use the animation) on almost every weapon.
+
+Weight | weight | A weapon stat modifier (exact name): 1 for pistols up to 12 for machine guns and 14 for the rocket launcher. Looks like a weight or handling class, not kilograms (our reading).
+
+Force vs peds / vehicles | ForceHitPed / ForceHitVehicle | The push a hit gives a person or a vehicle (WeaponForce). No unit stored.
+
+Variant modifiers
+
+Each weapon in the game files has one or more variants (weaponspec_*), and each variant carries a short list of stat modifiers that change the base weapon. Most stat names are stored only as hashes we could not resolve, so they are shown as hex (grey); clipsize and weaponwheelcategory are exact names. The op number is stored too; its meaning is not (op 0 looks like "set to this value", our reading).
+
+What stands out: every "short" variant (the Kozlov Hind, Vom Feuer VF5C, Mason & Keen Shortstraw, Fortune & Son Gorse 425, Shrewsbury Hobo, Girardi Verro) sets 0x45505782 to 0.5 where the full version has 1, and adds 0x706c839d = 1.1. 0xbbbadb98 (op 2) is on 54 variants with values from about 1.05 to 1.36. What these stats are is not in the data. Listed: the 15 weapons with more than one variant.
+
+Variant | Modifiers
+
+weapon_autorifle_assault
+
+Kozlov KZ-59weaponspec_autorifle_assault_default
+0xbbbadb98 op 2 = 1.225
+
+0x45505782 op 0 = 1
+
+Kozlov Hindweaponspec_autorifle_assault_short
+0x706c839d op 0 = 1.1
+
+0x45505782 op 0 = 0.5
+
+0xbbbadb98 op 2 = 1.195
+
+weapon_autorifle_special
+
+Vom Feuer VF-G1weaponspec_autorifle_special_default
+0xbbbadb98 op 2 = 1.21
+
+0x45505782 op 0 = 1
+
+unnamed variant0xa13bcf8e
+0x4345cba4 op 0 = 1.25
+
+0xdf045541 op 0 = 1.25
+
+clipsize op 0 = 40
+
+0x706c839d op 0 = 1.1
+
+0xa8dffe2b op 0 = 0xb574126a
+
+weapon_launched_rpg
+
+Hauners H-ATweaponspec_launched_rpg_default
+0xbbbadb98 op 2 = 1.35
+
+unnamed variant0x5ddf8e20
+0xbbbadb98 op 2 = 1.35
+
+weapon_melee_bat
+
+Baseball Batweaponspec_melee_bat_default
+no modifiers
+
+unnamed variantweaponspec_melee_bat_metal
+no modifiers
+
+unnamed variant0x2edafb4b
+0xa8dffe2b op 0 = 0xbe29902b
+
+weaponwheelcategory op 0 = 0xe2e6a20d
+
+0xb60a5655 op 0 = 0x74ce06c5
+
+unnamed variant0x57df654f
+0xa8dffe2b op 0 = 0x8f142ca4
+
+0xb60a5655 op 0 = 0x87a82c79
+
+unnamed variant0x44b3e022
+0xa8dffe2b op 0 = 0x8f142ca4
+
+0xb60a5655 op 0 = 0x050b66c5
+
+unnamed variant0xdc972f17
+0x98bde8f9 op 0 = 0x5a4bc0f4
+
+0xb60a5655 op 0 = 0x87a82c79
+
+weapon_pistol_fiftycal
+
+Fairview Kalinga .50weaponspec_pistol_fiftycal_default
+0xbbbadb98 op 2 = 1.16
+
+0x45505782 op 0 = 1
+
+unnamed variant0x7f0243fe
+clipsize op 0 = 8
+
+0xa8dffe2b op 0 = 0x1e1f1744
+
+weapon_pistol_military
+
+Girardi ES9weaponspec_pistol_military_default
+0xbbbadb98 op 2 = 1.08
+
+0x45505782 op 0 = 1
+
+Girardi ES18weaponspec_pistol_military_burst
+0x706c839d op 0 = 0.8
+
+0x45505782 op 0 = 1
+
+0xbbbadb98 op 2 = 1.09
+
+weapon_pistol_polymer
+
+Klose K17weaponspec_pistol_polymer_default
+0xbbbadb98 op 2 = 1.075
+
+0x45505782 op 0 = 1
+
+Klose K17 MCDweaponspec_pistol_polymer_auto
+0xbbbadb98 op 2 = 1.1
+
+0x45505782 op 0 = 1
+
+weapon_shotgun_assault
+
+Goodwin Comshot 12weaponspec_shotgun_assault_default
+0xbbbadb98 op 2 = 1.3
+
+0x45505782 op 0 = 1
+
+unnamed variant0xe33bf980
+0xd28e2be0 op 0 = 1
+
+0xd65cf44f op 0 = 0x41bf4b25
+
+clipsize op 0 = 7
+
+0xa8dffe2b op 0 = 0x3138f422
+
+weapon_shotgun_double
+
+Mason & Keen Longshotweaponspec_shotgun_double_default
+0xbbbadb98 op 2 = 1.25
+
+0x45505782 op 0 = 1
+
+Mason & Keen Shortstrawweaponspec_shotgun_double_short
+0x706c839d op 0 = 1.1
+
+0x45505782 op 0 = 0.5
+
+0xbbbadb98 op 2 = 1.18
+
+weapon_shotgun_pumpaction
+
+Fortune & Son Moreland 850weaponspec_shotgun_pumpaction_default
+0xbbbadb98 op 2 = 1.22
+
+0x45505782 op 0 = 1
+
+Fortune & Son Gorse 425weaponspec_shotgun_pumpaction_short
+0x706c839d op 0 = 1.1
+
+0x45505782 op 0 = 0.5
+
+0xbbbadb98 op 2 = 1.19
+
+weapon_shotgun_sbs
+
+Shrewsbury Drifterweaponspec_shotgun_sbs_default
+0xbbbadb98 op 2 = 1.25
+
+0x45505782 op 0 = 1
+
+Shrewsbury Hoboweaponspec_shotgun_sbs_short
+0x706c839d op 0 = 1.1
+
+0x45505782 op 0 = 0.5
+
+0xbbbadb98 op 2 = 1.18
+
+weapon_shotgun_semiauto
+
+Girardi AZ1200weaponspec_shotgun_semiauto_default
+0xbbbadb98 op 2 = 1.21
+
+0x45505782 op 0 = 1
+
+Girardi Verroweaponspec_shotgun_semiauto_short
+0x706c839d op 0 = 1.1
+
+0x45505782 op 0 = 0.5
+
+0xbbbadb98 op 2 = 1.175
+
+weapon_smg_compact
+
+Vom Feuer VF5weaponspec_smg_compact_default
+0xbbbadb98 op 2 = 1.165
+
+0x45505782 op 0 = 1
+
+Vom Feuer VF5Cweaponspec_smg_compact_short
+0x706c839d op 0 = 1.1
+
+0x45505782 op 0 = 0.5
+
+0xbbbadb98 op 2 = 1.155
+
+weapon_sniper_hunter
+
+Shrewsbury SM-69weaponspec_sniper_hunter_default
+0xbbbadb98 op 2 = 1.3
+
+0x45505782 op 0 = 1
+
+Shrewsbury SMS-01weaponspec_sniper_hunter_adv
+0xbbbadb98 op 2 = 1.27
+
+0x45505782 op 0 = 1
+
+weapon_tacrifle_marksman
+
+Hillinger M306weaponspec_tacrifle_marksman_default
+0xbbbadb98 op 2 = 1.26
+
+0x45505782 op 0 = 1
+
+Hillinger M306 TMRweaponspec_tacrifle_marksman_adv
+0xbbbadb98 op 2 = 1.225
+
+0x45505782 op 0 = 1
+
+Source
+
+Penetration, speed, accuracy spread, pellet spread, lock-on range, reload animation rate, weapon force, the stat modifiers and the variant lists come from the weapon data in the game files of GTA VI (version 1.0.2.1, Xbox Series). Weapon names, classes and calibres are from our weapon pages. The units, the meaning of each column, the "probably a default" mark, the class ranges and the layout are ours. Damage, magazine and range: Weapon stats.
+
+Spotted a mistake? Tell us on Discord.
+

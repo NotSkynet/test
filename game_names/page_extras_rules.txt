@@ -1,0 +1,739 @@
+PAGE: Rules and quick tips
+Source: https://six.mics.dev/extras/rules
+========================================================================
+GTA VI · From the game's own text
+
+Rules and quick tips
+
+The short messages GTA VI shows when you hit a limit or learn something new: what you can and can't do, and its quick tips, grouped by topic. For the longer help texts see How to play.
+
+How to play
+
+Fishing (3)
+
+You can't cast out if the boat is traveling too fast.No puedes lanzar el sedal si la embarcación va demasiado rápido.
+
+You can't cast out when standing in deep water.
+
+You can't cast out when standing too high above water.No puedes lanzar estando a tanta altura del agua.
+
+Cash and banking (11)
+
+Tip: Money added to the BuckMe Family Savings is secure, but it can't be withdrawn or used.
+
+Tip: Pocket cash is more vulnerable if you're busted or wasted. Deposit cash into your BuckMe account to keep it safer.Consejo: Tu dinero en efectivo está más indefenso si te arrestan o mueres. Ingresa dinero en tu cuenta de BuckMe para mantenerlo a buen recaudo.
+
+Tip: Progress through the story to increase your BuckMe checking account limit.
+
+You can also press to view your cash and items you can pick up from the store.
+
+You can now deposit cash into BuckMe at an ATM instead of using your stash.
+
+You can now use CHIP food stamps to buy Ballioniare Megaroller Lotto tickets!
+
+You can only carry up to $10,000 in your wallet.
+
+You can't carry any more cash. Deposit some into your stash at home or at an ATMNo puedes llevar más dinero. Guarda algo en el alijo de tu casa o en un cajero.
+
+You can't carry any more cash. It will be safer in your BuckMe account via an ATMNo puedes llevar más dinero. Estará más seguro en tu cuenta de BuckMe, a la que puedes acceder desde un cajero.
+
+You can't carry any more cash. Stash some at home or make a BuckMe deposit at an ATM
+
+You can't carry any more cash. Store some in your stash in your houseNo puedes llevar más dinero. Guarda algo en el alijo de tu casa.
+
+Stolen goods and fences (16)
+
+Tip: Check the map index to see which fence will pay the most for any stolen goods you have.
+
+Tip: Take jewelry to Yasmani for the best price.
+
+Tip: Take marked bills to Yasmani for the best price.
+
+Tip: Take narcotics to Tyrone for the best price.
+
+You can call Dook to arrange a pick-up for the take you're carrying, but a small cut will be taken.
+
+You can call the Vape & Smoke Shop to arrange a pick-up for the take you're carrying, but a small cut will be taken.
+
+You can get sticky bombs from Yasmani or by purchasing them at an Ammu-Nation
+
+You can now drop off stolen goods at Dunk's trailer
+
+You can now sell narcotics and jewelry to Dunk at his trailer.Ahora puedes vender narcóticos y joyas a Dunk en su caravana.
+
+You can sell any collectible cards you find at a pawn shopPuedes vender cualquier cromo coleccionable que encuentres en una casa de empeños.
+
+You can stash stolen goods to sell to Yasmani in his old cars. He'll send a guy to collect them for a little extra cut.
+
+You can store these stolen goods in a personal vehicle until you find a place to sell them.Puedes guardar estos bienes robados en un vehículo personal hasta que encuentres dónde venderlos.
+
+You can use Yasmani's tow truck
+
+You can't drop off stolen goods while cops are nearby.No puedes entregar bienes robados si hay policías cerca.
+
+You can't drop off stolen goods while enemies are nearby.
+
+You can't drop off stolen goods while wanted by the cops.
+
+Robberies (14)
+
+Tip: Bank vaults are only unlocked when a security van arrives for a pick-up. Tail a van then wait for the right moment.
+
+Tip: Before starting a robbery, look at a guard and hold to tag them and keep track of their location.
+
+Tip: Before starting a robbery, look at a guard and press to tag them and keep track of their location.
+
+Tip: Keep an eye on clerks during a bank robbery so they don't set off an alarm.
+
+Tip: Keep your eye on any guards during a robbery. You can threaten them to keep them in line.Consejo: Presta atención a los guardias durante los atracos. Puedes amenazarles para mantenerles a raya.
+
+Tip: Rob banks and other targets with your partner for a greater chance of success.
+
+Tip: Well-planned bank jobs are more likely to succeed. Case the location, choose your loadout, and prepare an escape route.
+
+You can also rob some locations now, either solo or together.Ahora también puedes atracar algunas ubicaciones, en solitario o en pareja.
+
+You can hit jewelry stores and pawn shops across Leonida. The take will vary, and a bigger payout usually means more security. Smash the glass cases to grab any jewelry and fill your stash bags. Some locations may have extra valuables in a safe in the back. Check the Robberies section of the map index for locations to hit. Robbing a location repeatedly before they can restock may limit the take. Tip: Smash 'n' grabs are easier with your partner. You may need the backup to handle security and grab more jewelry.
+
+You can hold and release to call for backup if you plan to rob this location.
+
+You can hold to call for backup if you plan to rob this location.Puedes mantener pulsado para pedir refuerzos si planeas robar en este lugar.
+
+You can now use the cut-off tool to break into Scoop shipping containers.
+
+You can now use the snap gun to break into locked doors quietly.
+
+You can't enter The Vault while the cops are nearby or in pursuit.
+
+Vehicles, trackers and Pay 'n' Spray (77)
+
+This vehicle can't be resprayed or repaired.
+
+This vehicle can't be stored while it has heat
+
+This vehicle contains a standard tracker and can't be parked.Este vehículo tiene un localizador estándar y no se puede aparcar.
+
+This vehicle contains an advanced tracker and can't be parked.
+
+This vehicle could be lost unless you register it at a Pay 'n' Spray
+
+This vehicle could be lost unless you register it for a discounted price at a Pay 'n' Spray
+
+This vehicle could be lost unless you register it with Moses
+
+This vehicle could be lost unless you register it with Moses or at a Pay 'n' Spray
+
+This vehicle has a military tracker installed. Cops will always be able to locate it.
+
+This vehicle has a standard tracker installed. You can't add your own.
+
+This vehicle has an advanced tracker installed. Cops will be able to track you if you drive too slowly
+
+This vehicle has an advanced tracker installed. You can't add your own.Este vehículo cuenta con un localizador avanzado. No puedes añadir otro tuyo.
+
+This vehicle is fitted with an immobilizer and will not start without a key signal.Este vehículo tiene instalado un inmovilizador y no arrancará sin una señal de activación.
+
+This vehicle is registeredEste vehículo ya está registrado.
+
+This vehicle is stolen and can't be saved as a personal vehicle.
+
+This vehicle is suitable to take to Moses WatkinsPuedes llevarle este vehículo a Moses Watkins.
+
+This vehicle is too big to store here.Este vehículo es demasiado grande para guardarlo aquí.
+
+This vehicle is too big to use the car wash.Este vehículo es demasiado grande para usar el autolavado.
+
+This vehicle is too damaged to use the car wash.Este vehículo está demasiado dañado para usar el autolavado.
+
+This vehicle is wanted by RandyRandy quiere este vehículo.
+
+This vehicle will return here unless you store it in a garage or register it at a Pay 'n' Spray
+
+Tip: Call Joey from your Contacts to have your vehicle repaired or delivered.
+
+Tip: Cops can track vehicles with advanced trackers if you drive too slowly.
+
+Tip: Cops may have details about your vehicle after a crime. Find a new one or visit a Pay 'n' Spray to stay undetected.
+
+Tip: Disabling a pursuing cop vehicle without casualties will contribute toward a hardened criminal profile.
+
+Tip: If your vehicle lands on its side or roof, push it and hold to try and shove it back onto its wheels.
+
+Tip: Park any vehicle at your safehouse to temporarily save it. Unowned vehicles can still be lost when taken out.
+
+Tip: Purchase garages from the Vice City Real Estate app to store extra vehicles.Consejo: Compra garajes desde la aplicación de Vice City Real Estate para guardar más vehículos.
+
+Tip: Registering a vehicle at a Pay 'n' Spray will remove its tracker.
+
+Tip: Take a vehicle with a standard tracker to a Pay 'n' Spray to sell or register as a personal vehicle
+
+Tip: Take vehicles to a Pay 'n' Spray to sell or register as a personal vehicle
+
+Tip: Take vehicles without trackers to any Pay 'n' Spray to sell or register as your own.Consejo: Lleva los vehículos sin localizador a cualquier Pay 'n' Spray para venderlos o registrarlos a tu nombre.
+
+Tip: Use the Scooter Bros app to have a personal vehicle delivered or repaired.Consejo: Usa la aplicación Scooter Bros para pedir o reparar un vehículo personal.
+
+Tip: While driving a boat, double tap to leave the steering wheel but maintain course.Consejo: Puedes pulsar dos veces mientras gobiernas una embarcación para soltar el timón sin dejar de mantener el rumbo.
+
+Tip: While flying a plane, hold or to yaw left or right.Consejo: Cuando pilotas un avión, mantén pulsado o para virar a izquierda o derecha.
+
+Tip: While in a boat, open the vehicle menu to drop an anchor and stay stationary.
+
+Tip: While landing a plane, press to lower the landing gear.
+
+Tip: While landing a plane, use to level out.Consejo: Al aterrizar un avión, nivélalo con.
+
+Tip: While using Cinematic Camera in a vehicle, hold to enable Auto Drive and travel to your destination.
+
+Tip: You can store and access extra weapons in your personal vehicle's trunkConsejo: Puedes almacenar y acceder a tus armas desde el maletero de tu vehículo personal.
+
+Tip: You can take a vehicle to a Pay 'n' Spray to add a tracker and make it yours
+
+You can also use your vehicle's trunk to access any of your owned weapons.También puedes usar el maletero de tu vehículo para acceder a las armas de tu propiedad.
+
+You can call Paradise Taxi from your Contacts to get a ride anywhere, like to your house or vehicle
+
+You can get your vehicle delivered to you using the Scooter Bros appPuedes usar la aplicación Scooter Bros para pedir que te envíen tu vehículo.
+
+You can now change plates at your safehouse.
+
+You can now freely fly drones from this Top Fun van.Ahora puedes desplegar drones a tu aire desde la furgoneta de Top Fun.
+
+You can now save vehicles that contain a standard tracker
+
+You can now save vehicles that contain an advanced tracker
+
+You can now use garages to save vehicles.Ya puedes usar garajes para guardar vehículos.
+
+You can only have one active personal vehicle Your was sent to another garage.Solo puedes tener un vehículo personal activo. Se ha enviado tu otro vehículo a otro garaje.
+
+You can sell your current vehicle to Moses
+
+You can sell your current vehicle to Randy.Puedes vender tu vehículo actual a Randy.
+
+You can store Lucia's clothes in your vehicle to take when you meet her.Puedes guardar la ropa de Lucía en tu vehículo para dársela cuando la veas.
+
+You can use Giorgio's vehicles in his Sky Garage There's additional space to store your own vehicles.
+
+You can use the RydeMe app to order a ride.
+
+You can use the Scooter Bros app to get your vehicle repaired and delivered.
+
+You can use the Scooter Bros app to retrieve your vehicle from the impound.Puedes usar la aplicación Scooter Bros para recuperar tu vehículo del depósito.
+
+You can't bring a vehicle with an advanced tracker into this compound as it will alert the cops.
+
+You can't enter a Pay 'n' Spray in a vehicle with a trailer.
+
+You can't enter a Pay 'n' Spray when the cops are nearby or in pursuit.No puedes entrar en un Pay 'n' Spray con la policía cerca o persiguiéndote.
+
+You can't enter a Pay 'n' Spray while towing another vehicle.No puedes entrar en un Pay 'n' Spray mientras remolcas otro vehículo.
+
+You can't enter a mod shop in a heat area while in a known vehicle.
+
+You can't enter a mod shop in a vehicle with a trailer.No puedes entrar en un taller en un vehículo con remolque.
+
+You can't enter a mod shop while towing another vehicle.
+
+You can't enter a mod shop while wanted as a known suspect.
+
+You can't recover your vehicle while swimming.
+
+You can't rent this vehicle right now.
+
+You can't rent this vehicle while wanted.
+
+You can't rent this vehicle with a disturbance nearby.
+
+You can't store rented vehicles.No puedes guardar vehículos de alquiler.
+
+You can't store this vehicle here.
+
+You can't use the Pay 'n' Spray with a 6-star wanted level.No puedes usar el Pay 'n' Spray con un nivel de búsqueda de 6 estrellas.
+
+You can't use the car wash in this vehicle.No puedes usar el autolavado en este vehículo.
+
+You can't use the car wash until it has been cleared.
+
+You can't use the car wash with a trailer attached.
+
+You can't use the drive-thru in this vehicle.
+
+You can't use these services with rented vehicles.No puedes usar estos servicios con vehículos de alquiler.
+
+Weapons and loadout (17)
+
+Tip: Check your ammo before starting a task. You never know when you might get into a fight.
+
+Tip: Hold with a weapon equipped to compare its stats with a weapon on the ground.Consejo: Con un arma equipada, mantén pulsado para comparar sus atributos con los de un arma que haya en el suelo.
+
+Tip: Openly carrying a weapon may draw attention from cops
+
+Tip: Suppressors and tactical flashlights can be equipped and removed in your loadout.
+
+Tip: Unowned weapons will be lost when you're busted or wasted. Purchase weapons at Ammu-Nation to guarantee their safety.Consejo: Las armas sin propietario se perderán si te detienen o mueres. Compra armas en Ammu-Nation para garantizar que están a salvo.
+
+Tip: You can carry two sidearms and two longarms in your loadout at any one time.Consejo: En tu arsenal puedes llevar en todo momento dos armas cortas y dos largas.
+
+Tip: You can quick swap a weapon while aiming by pressing
+
+You can carry and access up to two sidearms and two longarms from your loadoutPuedes llevar hasta dos armas cortas y dos largas y acceder a ellas desde tu arsenal.
+
+You can equip a mask from your loadout before a crime to conceal your identity
+
+You can manage your loadout in your trunk or any Ammu-Nation ahead of a job.
+
+You can only carry one of each weapon. Switch between weapons and unique variants at a locker
+
+You can only store one unowned weapon of each model. The stored weapon will be lost if replaced by what you're carrying.Solo puedes guardar un arma sin propietario de cada modelo. Perderás el arma guardada si la sustituyes por la que llevas.
+
+You can only store one unowned weapon of each model. Your stored weapon will be lost if replaced.Solo puedes guardar un arma sin propietario de cada modelo. Perderás tu arma guardada si la sustituyes.
+
+You can recover owned longarms from a weapon locker after you die in a populated area.Puedes recuperar las armas largas desde un armero tras fallecer en una zona poblada.
+
+You can recover owned longarms from your trunk after you die in a populated area.
+
+You can store and put on body armor at your trunkPuedes guardar y ponerte blindaje corporal desde el maletero.
+
+You can't equip a weapon while in your neighborhood.
+
+Cops, wanted level and places you can't enter (30)
+
+Tip: Focus to spot if any cops are nearby.
+
+Tip: If the cops are looking for a couple, split up to lose the heatConsejo: Si la policía busca a una pareja, dividíos para perder la alerta.
+
+Tip: To lose pursuing cops, try hiding, going off-road, or driving down back streets.Consejo: Para dar esquinazo a la policía, prueba a salirte de la carretera o circular por calles secundarias.
+
+Tip: When escaping the cops on foot, find a spot to lie low or keep moving to lose them.
+
+Tip: Your wanted stars will flash when the cops have lost visual on you.
+
+You can now listen in on cop radio frequencies and will be notified of dispatch areas.
+
+You can't enter Ajax Gym while the cops are nearby or in pursuit.No puedes entrar en el gimnasio Ajax mientras la policía te persiga o esté cerca.
+
+You can't enter Big House Storage while the cops are nearby or in pursuit.No puedes entrar en Big House Storage mientras la policía te persiga o esté cerca.
+
+You can't enter Courtyard Bar while the cops are nearby or in pursuit.
+
+You can't enter Delights Cabaret while the cops are nearby or in pursuit.
+
+You can't enter NINE1NINE while the cops are nearby or in pursuit.
+
+You can't enter Pegassi Residences while wanted. Come back when it's safe.
+
+You can't enter Pegassi Residences with a disturbance nearby. Come back when it's safe.
+
+You can't enter Rodgers Ranch while the cops are nearby or in pursuit.
+
+You can't enter the Bayside Apartment while wanted. Come back when it's safe.
+
+You can't enter the Bayside Apartment with a disturbance nearby. Come back when it's safe.No puedes entrar al apartamento en Bayside cuando hay altercados cerca. Vuelve cuando sea seguro.
+
+You can't enter the Jack of Hearts while the cops are nearby or in pursuit.No puedes entrar en el Jack of Hearts mientras la policía te persiga o esté cerca.
+
+You can't enter the Mud Club while the cops are nearby or in pursuit.
+
+You can't enter the Rusty Anchor while the cops are nearby or in pursuit.
+
+You can't enter the Starlet Motel while wanted. Come back when it's safe.
+
+You can't enter the Starlet Motel with a disturbance nearby. Come back when it's safe.
+
+You can't enter the Y Hotel while wanted. Come back when it's safe.No puedes entrar al Hotel Y mientras te buscan. Vuelve cuando sea seguro.
+
+You can't enter the Y Hotel with a disturbance nearby. Come back when it's safe.
+
+You can't lose a 6-star wanted level. The cops won't give up until you're hunted down.
+
+You can't start a task while you're wanted by the cops.No puedes iniciar una tarea mientras te persigue la policía.
+
+You can't use the planning room while wanted. Come back when it's safe.
+
+You can't use the planning room with a disturbance nearby. Come back when it's safe.
+
+You can't use your safehouse while wanted. Come back when it's safe.No puedes usar el piso franco mientras te buscan. Vuelve cuando sea seguro.
+
+You can't use your safehouse with a disturbance nearby. Come back when it's safe.
+
+You can't visit Kenton while the cops are nearby or in pursuit.
+
+Criminal profile, focus and health (21)
+
+Tip: Certain actions will affect your criminal profile and inhibit your ability to relate to others.
+
+Tip: Check the Fitness app for information on how to extend your health, stamina, and focus.
+
+Tip: Consistently exercise during your workout window to get results. Check the Fitness app for more info.
+
+Tip: Extend your focus bar by completing activities like meditationConsejo: Aumenta tu concentración participando en actividades como la meditación.
+
+Tip: Extremely violent behavior will contribute toward a psycho criminal profile.
+
+Tip: Focus to highlight people, animals, and objects you can interact with.
+
+Tip: Focus to pinpoint the source of sounds.
+
+Tip: Hold and release to check your criminal profile.Consejo: Mantén pulsado y suelta para consultar tu perfil criminal.
+
+Tip: Hold to check your criminal profile.
+
+Tip: Hold to interact with people, animals, and items.
+
+Tip: Indiscriminate violence will contribute toward a violent criminal profile.
+
+Tip: Most animals will flee at the sound of gunfire.
+
+Tip: Press to find cover and safely take Zombix or Adrenaline.
+
+Tip: Press to interact with people, animals, and items.
+
+Tip: Running, swimming, cycling, and kayaking can all help improve your stamina
+
+Tip: Stock up on Zombix at any convenience storeConsejo: Abastécete de Zombix en cualquier minisúper.
+
+Tip: Taking out enemies non-lethally will contribute to a hardened criminal profile.
+
+Tip: Use combat focus while aiming a firearm to slow time and highlight vulnerable areas.Consejo: Usa la concentración en combate mientras apuntas con un arma de fuego para ralentizar el tiempo y resaltar zonas vulnerables.
+
+Tip: Use the Fitness app to track your health. It will let you know if you need to eat or get some sleep.Consejo: Usa la aplicación Fitness para hacer un seguimiento de tu salud. Te ayudará a saber si necesitas comer o dormir.
+
+Tip: While out of sight, focus to check if anyone is investigating you or anything suspicious nearby.Consejo: Cuando nadie te vea, utiliza la concentración para comprobar si te están investigando o si están investigando algo sospechoso cerca.
+
+You can now revisit past meditation spots anytime.
+
+Saving, controls and other tips (50)
+
+Tip: Check the Brief for any dialogue, help text, or objective text you've missed.
+
+Tip: Check the Brief via the map for any dialogue, help text, or objective text you've missed.Consejo: Consulta los informes en el mapa para repasar diálogos, mensajes de ayuda u objetivos que no hayas podido leer.
+
+Tip: Cops may have details about your facial appearance after a crime. Change accessories to throw them off.
+
+Tip: Cops may have details about your outfit after a crime. Change clothes to keep them off your tail.Consejo: La policía podría conocer detalles sobre tu indumentaria después de cometer un delito. Cámbiate de ropa para quitártelos de encima.
+
+Tip: Explore the Help menu for more tips and guidance.
+
+Tip: Hold and press to enter Cinematic Camera.Consejo: Mantén pulsado y pulsa para iniciar la cámara cinematográfica.
+
+Tip: Hold and press to more closely inspect your surroundings.
+
+Tip: Hold and release and press to enter Cinematic Camera.Consejo: Mantén pulsado y suelta. Luego, pulsa para iniciar la cámara cinematográfica.
+
+Tip: Hold and release to set a destination or switch camera views.Consejo: Mantén pulsado y suelta para fijar un destino o cambiar la vista de la cámara.
+
+Tip: Hold and release to switch characters or interact with your partner. Interaction choices change depending on your situation.Consejo: Mantén pulsado y suelta para cambiar de personaje o interactuar con tu pareja. Las opciones de interacción dependen de tu situación en el momento.
+
+Tip: Hold behind an enemy to grab them, and repeatedly tap to perform a stealth takedown.
+
+Tip: Hold to block melee attacks. Press before an incoming attack to counter.
+
+Tip: Hold to set a destination or switch camera views.
+
+Tip: Hold to switch characters or interact with your partner. Interaction choices change depending on your situation.
+
+Tip: Press and press to more closely inspect your surroundings.
+
+Tip: Press at any time to reveal the HUD.Consejo: Pulsa en cualquier momento para ver la interfaz.
+
+Tip: Press to find cover and hide from enemies and gunfire.Consejo: Pulsa para ponerte a cubierto y ocultarte de tus enemigos mientras disparas.
+
+Tip: Press to run and again to sprint.
+
+Tip: Press to run. Hold or repeatedly tap again to sprint.
+
+Tip: Press to run. Repeatedly tap to sprint.Consejo: Pulsa para correr. Pulsa repetidamente para esprintar.
+
+Tip: Save found accessories at your wardrobe to avoid losing them.Consejo: Guarda en tu armario los accesorios que encuentres para no perderlos.
+
+Tip: Shoot gate controls to open them in a hurry.
+
+Tip: Spending time with your partner will improve your relationship
+
+Tip: Threat Indicators will display on-screen when you're about to be detected or when in combat.
+
+Tip: While flying a helicopter, hold or to perform a turn left or right.Consejo: Cuando pilotas un helicóptero, mantén pulsado o para girar a izquierda o derecha.
+
+Tip: With help from your partner, you can carry up to four stash bags at a time.
+
+Tip: You can retry a checkpoint or restart a mission at any time from the Options menu.
+
+You can adjust any settings options later in the game.Puedes ajustar cualquier opción más adelante durante la partida.
+
+You can also hold and release to view nearby locations and set a destination.
+
+You can also hold to view nearby locations and set a destination.
+
+You can buy guns at Hamlet TradersPuedes comprar más pistolas en Hamlet Traders.
+
+You can call Andy through the Contacts appPuedes llamar a Andy con la aplicación Contactos.
+
+You can hold and press to switch characters.Puedes mantener pulsado y pulsar para cambiar de personaje.
+
+You can hold and release then press to switch characters.
+
+You can manually save from the Pause menu or wait until the game autosaves successfully. Quitting the game before saving may result in lost progress.Puedes guardar manualmente desde el menú de pausa o esperar a que la partida se guarde automáticamente con éxito. Si sales del juego antes de guardar, podrías perder tu progreso.
+
+You can pick up Lucia from work.
+
+You can quickly travel to various areas of the hotel using the elevator.Puedes viajar rápidamente a diversas zonas del hotel mediante el ascensor.
+
+You can reset these to their default values at any time.
+
+You can save custom outfits and add them to your trunk from your wardrobe.
+
+You can sell this animal to BretPuedes venderle este animal a Bret.
+
+You can sleep at your house to restore energy and wait until Lucia is released tomorrow.
+
+You can't afford the service fee.No te puedes costear el servicio.
+
+You can't afford to rent a FAN-E.No tienes dinero para alquilar una FAN-E.
+
+You can't buy fuel right now.Ahora mismo no puedes comprar gasolina.
+
+You can't currently carry this. Make sure your hands and shoulders are free.No puedes llevar esto en este momento. Asegúrate de no tener las manos y los hombros ocupados.
+
+You can't start this task as Jason.No puedes iniciar esta tarea como Jason.
+
+You can't start this task as Lucia.
+
+You can't start this task with your partner.
+
+You can't start this task.
+
+You can't visit Kenton while you're in combat.
+
+More on Ammu-Nations and weapons (21)
+
+In alphabetical order. The grouping is ours.
+
+A new Ultimate Edition unique weapon variant is available at any Ammu-Nation weapon locker.Hay una nueva variante de arma única de la Ultimate Edition disponible en el armero de todos los Ammu-Nation.
+
+A unique variant you bought has replaced a weapon you were carrying. Switch between them at a locker
+
+A weapon you bought has replaced a unique variant you were carrying. Switch between them at a locker
+
+Ammu-Nations only accept cash for minor purchases.En Ammu-Nation solo aceptan metálico para compras pequeñas.
+
+Ammu-Nations sell guns, mods, ammo, and more.En los Ammu-Nation venden armas, modificaciones, munición y más.
+
+Ammu-Nations will expand their stock as you purchase more weapons.
+
+Body armor is sold at Ammu-Nations While equipped, your health is protected from gunshots or explosive damage until it fully breaks. To manage body armor on the move, hold and press to access it. Select the armor and press to equip or unequip it. Tip: You can store extra body armor in your trunk when purchasing it at Ammu-Nations.
+
+Hold and release to open your loadout. You can carry two sidearms and two longarms in your loadout at one time. There is also room for explosives, a melee weapon, and equipment like binoculars and a flashlight. Tip: Manage your loadout and swap weapons at a weapon locker in an Ammu-Nation, or use your personal vehicle's trunkMantén pulsado y suelta para abrir el arsenal. Puedes llevar dos armas cortas y dos armas largas en el arsenal a la vez. También puedes llevar explosivos, un arma cuerpo a cuerpo y equipamiento como prismáticos y una linterna. Consejo: Gestiona tu arsenal o cambia de armas en el armero de Ammu-Nation, o usa el maletero de tu vehículo personal.
+
+Hold to open your loadout. You can carry two sidearms and two longarms in your loadout at one time. There is also room for explosives, a melee weapon, and equipment like binoculars and a flashlight. Tip: Manage your loadout and swap weapons at a weapon locker in an Ammu-Nation, or use your personal vehicle's trunk
+
+Longarms get moved to your weapon locker after you die in a populated area.Las armas largas se trasladan a tu armero tras fallecer en una zona poblada.
+
+Most Ammu-Nations have a weapon locker. Use it to recover owned weapons, manage your loadout, or select weapon variants Tip: You can also move weapons to your personal vehicle's trunk for easier access on the go.
+
+Owned weapons are purchased from Ammu-Nations around Leonida. Buying a weapon will give it to both Jason and Lucia, and can be modified and equipped independently. If dropped or lost, they can be recovered from your trunk or a weapon locker Tip: Buying more weapons will expand the range of products offered at Ammu-Nations.
+
+Purchase, modify, and manage your weapons at Ammu-Nations across Leonida.
+
+The workshop on the lower floor has a weapon locker you can use to manage your loadout.
+
+To access the locker, discard any carried unowned weapons.
+
+Unique variants are bespoke weapons discovered while exploring, and can't be modified. Once picked up, a unique variant is permanently unlocked for both characters. Switch between customizable owned weapons and any unique variants you've found at a weapon locker Tip: Track which unique variants you've discovered using the Weapons section of the Progress menu.
+
+Unowned weapons are lost after you die in combat or get arrested.
+
+Unowned weapons are lost if dropped. Any you own can be recovered from a weapon locker.
+
+Unowned weapons you pick up will be lost if dropped. They will also be lost if you're arrested or die.
+
+Your unowned weapons were lost after being arrested.Has perdido tus armas sin propietario después de que te detuvieran.
+
+Your unowned weapons were lost after dying.
+
+More on cops, heat and being recognized (18)
+
+In alphabetical order. The grouping is ours.
+
+After losing the cops, you'll still have heat in the area around your last known location, marked on the map. If you're spotted or commit another crime in that area, you'll regain your wanted level. Leave the area or find a good spot to lie low and avoid being seen. Tip: Change your appearance or vehicle to help reduce your chance of being recognized.
+
+CCTV footage can be destroyed if it's on site. Cloud CCTV can't be destroyed and will eventually raise an alarm.Puedes destruir las grabaciones de las cámaras de vigilancia si están almacenadas en el sitio. Las grabaciones en la nube no se pueden destruir y darán la alarma en cualquier momento.
+
+Change to remove appearance heat
+
+Changing your accessories or hairstyle will make you harder to recognize
+
+Cops will recognize you faster in areas with heat if you haven't changed your appearance and clothingLa policía te reconocerá antes en las zonas en alerta si no cambias de aspecto y de ropa.
+
+Equipping this item will unequip your. Your previous outfit will be recognized by cops.
+
+Further criminal activity will result in a 6-star wanted level. If this happens, the cops won't give up until you're hunted down.
+
+Getting a wanted level doesn't affect your criminal profile, but how you choose to deal with the cops will.Los niveles de búsqueda no afectan a tu perfil delictivo, pero sí la forma en la que elijas ocuparte de la policía.
+
+Heat will die down after a while. Use the map in the Pause menu to see areas where you still have heat.
+
+Heat will eventually die down. Use the map to see areas where you still have heat.La alerta desaparecerá con el tiempo. Utiliza el mapa para ver en qué zonas aún hay alerta.
+
+Put on accessories or steal a new outfit to make it harder for cops to recognize you
+
+Some businesses use CCTV to protect their premises. If you're recorded committing a crime, the cops can use this footage to identify you once they arrive. Regular CCTV recordings are stored on site and can be destroyed. Tip: If the CCTV footage is stored on the cloud you won't be able to destroy it, and an alarm will eventually go off.
+
+The cops are coming for you. They have visual on you and your identity is known. The more serious your offenses, the higher your wanted level and the harder the cops will come after you. Tip: You're more likely to get away if you focus on slowing the cops down rather than shooting to kill. Shooting out cop car tires will slow their pursuit, and helicopters may retreat if shot at.
+
+The cops don't have a visual description of you, your partner, or your vehicle. They will have little to immediately spot you as a suspect, but will still be on the lookout in the area with heat. Tip: Keep a low profile. Commit a new crime in the area and you run the risk of being recognized and regaining your wanted level.
+
+Wait for your team to lose their heat or leave the areaEspera a que tu equipo se libre de la alerta o abandone la zona.
+
+When together, hold and release at any time to split up from your partner and go solo again. After a robbery together, if your partner has any stolen goods on them or in their trunk when you split, they will also fence the goods for cash. However, they might not get the full value if you don't go with them. Tip: In a police pursuit, you can ask to split up and have them distract the cops to reduce some of the heat on both of you.Cuando estéis juntos, mantén pulsado y suelta en cualquier momento para separaros e ir por tu cuenta. Tras un atraco juntos, si tu pareja tiene objetos robados encima o en el maletero cuando os separéis, los venderá en el perista. Sin embargo, puede que no le den el valor total si no vais juntos. Consejo: En una persecución policial, podéis separaros y que tu pareja distraiga a la policía para reducir la alerta que tenéis.
+
+When together, hold at any time to split up from your partner and go solo again. After a robbery together, if your partner has any stolen goods on them or in their trunk when you split, they will also fence the goods for cash. However, they might not get the full value if you don't go with them. Tip: In a police pursuit, you can ask to split up and have them distract the cops to reduce some of the heat on both of you.
+
+You now have a 6-star wanted level. Escape is impossible, and the cops won't give up until you're hunted down.Ahora tienes un nivel de búsqueda de 6 estrellas. Huir es imposible y la policía no se rendirá hasta atraparte.
+
+The loadout (16)
+
+Help text about what you carry and wear. In alphabetical order. The grouping is ours.
+
+All motorcycles, scooters, and bicycles come with a helmet. Access it by opening your loadout then press Tip: You can set your helmet to auto equip in the Gameplay tab of the Settings menu.
+
+Change in and out of your swimwear from your loadout or at the cabana.Ponte y quítate el traje de baño desde tu arsenal o en la cabaña.
+
+Equip headphones from your loadout. Hold and release then press to turn them on or off.
+
+Equip headphones from your loadout. Hold then press to turn them on or off.
+
+Hold and release to open your loadout
+
+Hold and release to open your loadout, then press to view your items. The loadout will show anything you're carrying, including smokes and drugs, accessories, and gear. You can press to put on or take off any accessories and to swap the wear style of certain items of clothing. Tip: Change your accessories to prevent the cops from recognizing your appearanceMantén pulsado y suelta para abrir el arsenal, luego pulsa para ver tus objetos. El arsenal mostrará todo lo que lleves encima, incluidos los cigarrillos y las drogas, los accesorios, y el equipo. Pulsa para ponerte o quitarte accesorios y pulsa para cambiar el estilo a la hora de llevar puestas ciertas prendas de vestir. Consejo: Cambia de accesorios para evitar que la policía te reconozca por tu aspecto.
+
+Hold to open your loadout, then press to view your items. The loadout will show anything you're carrying, including smokes, accessories, and gear. You can press to put on or take off accessories and to swap the wear style of certain items of clothing. Tip: Change your accessories to prevent the cops from recognizing your appearanceMantén pulsado para abrir el arsenal, luego pulsa para ver tus objetos. El arsenal mostrará todo lo que lleves encima, incluidos los cigarrillos, los accesorios y el equipo. Pulsa para ponerte o quitarte accesorios y pulsa para cambiar el estilo a la hora de llevar puestas ciertas prendas de vestir. Consejo: Cambia de accesorios para evitar que la policía te reconozca por tu aspecto.
+
+Manage your body armor from your items loadout
+
+Open your loadout and use to select a gun
+
+Press while aiming to swap to another weapon without opening your loadout. Tip: If you run out of ammo, swapping weapons can be faster than reloading.Pulsa al apuntar para cambiar de arma sin abrir el arsenal. Consejo: Si te quedas sin munición, cambiar de arma puede ser más rápido que recargar.
+
+Purchase headphones at any electronics store Access them by opening your loadout then pressing Headphones allow you to listen to the radio on foot. Hold and release to select a station, and press to turn them on or off. Tip: Getting into a fight can knock off your headphones. Be sure to pick them up afterwards if you get in an altercation.
+
+Purchase headphones at any electronics store Access them by opening your loadout then pressing Headphones allow you to listen to the radio on foot. Hold to select a station, and press to turn them on or off. Tip: Getting into a fight can knock off your headphones. Be sure to pick them up afterwards if you get in an altercation.Compra auriculares en cualquier tienda de electrónica. Puedes acceder a ellos abriendo el arsenal y pulsando después. Los auriculares te permiten escuchar la radio cuando vas a pie. Mantén pulsado para seleccionar una emisora, y pulsa para encenderlos o apagarlos. Consejo: Meterte en una pelea puede hacer que los auriculares se te caigan. Asegúrate de recogerlos del suelo después de un altercado.
+
+Throwaway outfits will be lost if you're arrested or die. Take it off anytime from your items loadout.
+
+Use the adrenaline from your loadout to overpower your health stamina and focus for a short time.
+
+While in a vehicle, hold and release to open the radio. Vehicles will have other functions you can control, like headlights, windows, and more. Hold and release then use to view the available options. Tip: You can buy headphones at an electronics shop to listen to the radio on foot.Mientras estás en un vehículo, mantén pulsado y suelta para usar la radio. Los vehículos tendrán más funciones que podrás ajustar, como los faros y las ventanillas, entre otras. Mantén pulsado y suelta, y luego usa para ver las opciones disponibles. Consejo: Puedes comprar auriculares en una tienda de electrónica para escuchar la radio cuando vayas a pie.
+
+While in a vehicle, hold to open the radio. Vehicles will have other functions you can control, like headlights, windows, and more. Hold and use to view the available options. Tip: You can buy headphones at an electronics shop to listen to the radio on foot.
+
+Saving and settings (15)
+
+The game's messages about saved games, autosave and settings. In alphabetical order. The grouping is ours.
+
+Autosave has been turned off. You can turn it back on in the Settings menu.Se ha desactivado el autoguardado. Puedes volver a activarlo en el menú Ajustes.
+
+Choose another saved game or start a new one.
+
+More files than expected in the saved game folder for this profile.En la carpeta de partidas guardadas de este perfil hay más archivos de los esperados.
+
+More options available in the Settings menu.Hay más opciones en el menú Ajustes.
+
+Saved game data file is not of the expected size. Load failed.El archivo de datos guardados no tiene el tamaño adecuado. Error al cargar.
+
+Some settings changes couldn't be loaded and may have been reverted. Your saved games haven't been affected.
+
+The selected slot contains damaged saved game data. Do you want to overwrite the data in this slot with your current progress?
+
+The version number of this saved game file does not match the version number of the game.
+
+Two saved game files with the same name exist in this folder.
+
+View the HUD and current objective at any time by pressing The HUD will display other important info, like health stamina focus and more. Tip: The HUD will show relevant information in the moment, like your money before making a purchase. You can adjust what appears on the HUD in the Settings menu.Para ver la interfaz y el objetivo actual en cualquier momento, pulsa. La interfaz mostrará información importante, como la salud, resistencia y concentración, entre otros. Consejo: La interfaz mostrará información relevante en el momento, como el dinero que tienes antes de efectuar una compra. Puedes ajustar qué aparece en la interfaz en el menú Ajustes.
+
+You can only have one autosave at a time. Overwrite "" () or turn autosave off. If you turn autosave off, you'll need to save your game manually.No puedes tener más de un archivo de autoguardado a la vez. Sobrescribe «» () o desactiva el autoguardado. Si desactivas el autoguardado, tendrás que guardar la partida de forma manual.
+
+You did not create this saved game data. File can't be loaded.
+
+You'll need an extra KB to save your progress. Check your console storage or delete some of your saved games.
+
+Your current autosave is damaged. Overwrite it or turn autosave off. If you turn autosave off, you'll need to save your game manually.
+
+Your saved game has been permanently deleted.Tu partida guardada se ha borrado de forma permanente.
+
+The map index and Story+ (14)
+
+In alphabetical order. The grouping is ours.
+
+Cheat was unlocked! See Progress menu for details.
+
+Check the Story section in the map for tasks to do next.
+
+Check the Story section in the map via the Pause menu for tasks to do next.
+
+Check the map index for tasks and things to do.
+
+Check the map index to view tasks and locations you've found across Leonida.Consulta el índice del mapa para ver las tareas y las ubicaciones que has descubierto en Leónida.
+
+Check the map index via the Pause menu for tasks and things to do.Consulta el índice del mapa en el menú de pausa para ver tareas y cosas que hacer.
+
+Check the map index via the Pause menu to view tasks and locations you've found across Leonida.
+
+Collectible cards you find can be viewed here, but will be removed if sold. You can always view them in the Progress menu.
+
+Continue to Story+ to be returned to the pre-finale, with an opportunity to wrap up loose ends and progress toward 100% completion.
+
+Fences will offer different prices for narcotics jewelry and marked bills at their drop-offs. Before selling your stash, check how much each available contact will pay you in the Robberies section of the map index. Tip: Fences will buy your whole stash, not just what they value most.
+
+Multiple fences are available and will offer different prices. Check your drop-offs in the Robberies section of the map index.Hay múltiples peristas y todos ellos ofrecen sumas distintas. Consulta los puntos de entrega en la sección Atracos del índice del mapa.
+
+Open the map in the Pause menu then press to view the index. The index shows all the tasks and locations you've discovered. Explore the different sections and hover over a task or location to learn more about it. You can also hold and release to view tasks or locations nearby. Tip: Check the map regularly for new opportunities. Anything new will be marked on the index
+
+Open the map in the Pause menu then press to view the index. The index shows all the tasks and locations you've discovered. Explore the different sections and hover over a task or location to learn more about it. You can also hold to view tasks or locations nearby. Tip: Check the map regularly for new opportunities. Anything new will be marked on the indexAbre el mapa en el menú de pausa y luego pulsa para ver el índice. El índice muestra todas las tareas y ubicaciones que has descubierto. Explora las diferentes secciones y pasa el cursor sobre una tarea o ubicación para obtener más información. También puedes mantener pulsado para ver las tareas o ubicaciones cercanas. Consejo: Mira el mapa regularmente para ver nuevas oportunidades. Cualquier entrada nueva se marcará como tal en el índice.
+
+Your stash is recoverable. Check the map via the Pause menu to locate it.
+
+One more notice (1)
+
+Not counted in the 323 in the title. A notice that you have to keep stolen goods until you find somewhere to sell them.
+
+You'll need to hold on to these stolen goods until you find a place to sell them.
+
+What you can lose (1)
+
+One more line like the cash tips above: weapons, pocket cash and other items are at risk when you're arrested or killed. Not counted in the 323 in the title.
+
+You'll risk losing weapons, pocket cash, and other items when you're arrested or killed.Si te detienen o te matan, puede que pierdas el dinero en metálico y las armas que lleves encima, así como otros artículos.
+
+Can't sell, can't withdraw (2)
+
+Two notices like the cash tips above: a sale blocked because the value is over the balance limit, and Jason's "rainy day fund" that can't be taken out yet. Not counted in the 323 in the title. In alphabetical order.
+
+Cannot sell. Value exceeds maximum balance limitNo se puede vender. El valor supera el límite del saldo máximo.
+
+This is Jason's rainy day fund. You can't take it out right now.
+
+The wallet limit, number left out (1)
+
+The wallet notice again, with the amount missing: the game fills it in, like the $10,000 version above. Not counted in the 323 in the title.
+
+You can only carry up to in your wallet.
+
+A private cabana (2)
+
+Two lines about relaxing in a private cabana by the pool. A tip above says you can change into swimwear at the cabana; the text doesn't say where these two appear. Not counted in the 323 in the title. In alphabetical order.
+
+Hang out together by the poolside in your own private cabana.
+
+Relax by the pool in your private cabana.
+
+Source
+
+Every line comes from the text in the game files of GTA VI (version 1.0.2.1, Xbox Series), with the Spanish (Spain) text where we could pair it. Some lines leave a gap where the game inserts a button or a value. The groups and headings are ours.
+
+Spotted a mistake? Tell us on Discord.
+
+More lists
+
+More challengesStunt jumpsDrug labsMore placesMissing personsHome lifeRacesGarages and vehiclesMore unique carsBuckMe bankMemesPetsWellnessMore tipsCryptoFurriesMagazinesNavy ORCAsPranks and challengesBooksJournals and notesWinesComicsBurg IndustriesAhol Sniffs GlueCamila FuentesKirk and Mr MangroveAbandoned placesBeefslapValentinaKilltelligencePreppersMattia and KatPresident RussoDodos Rising1010 muralsFire tower logsHalifaxGiorgioPeeweesTyroneNavarro familyWymanKordellAbeCalRaulBrian and DonnieBoobieDunkFOILEDReal DimezBillyKentonNo FlushersCellericaPapa AudacityRobberiesGangs and gang operationsGyms and fitnessCar thefts and robbery jobsSide activitiesWAiNK app descriptionsFishing guideControls: every buttonCheatsUnique cars and where to find themWildlife field guideTrading cardsNews articlesTV news broadcastsTreasure: doubloons and meteoritesHow to play, in the game's own wordsBars, food and storesArcade perks (zombie survival)ChallengesFood and drinksActivities: races, mini golf, shooting ranges and moreShops and what they sell
+

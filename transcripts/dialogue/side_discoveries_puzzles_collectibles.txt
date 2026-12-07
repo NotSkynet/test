@@ -1,0 +1,4982 @@
+SIDE CONTENT: DISCOVERIES, PUZZLES, SECRETS AND COLLECTIBLES
+Source: https://six.mics.dev/dialogue
+========================================================================
+Speaker codes are the game's own voice labels (e.g. J, L). A blank line
+separates exchanges. Lines with no English subtitle show the Latin American
+Spanish one, marked (ES).
+
+========================================================================
+COLLEHUNTINTR
+========================================================================
+Duval, get your shit together. Come on.
+What the fuck are you doing, man?
+You high or something? Lock the fuck in. Come on.
+Stop bein' fuckin' weird, dude.
+Marauder up. Let's get to it.
+
+Think they ran through here after I spooked 'em. Look for sign. Tracks, rub, scat.
+You know what scat is, right?
+
+J: Okay. I got tracks here.
+J: Good. You follow them, I'll follow you.
+
+J: Tally ho. By the river.
+J: Yup. I count three.
+J: I like the look of the one on the left. Glass it. Take a second. Size it up.
+
+Hell yeah. Looks good.
+Get it in the truck, we'll head back and get it processed.
+You wanna post on Snapmatic before we head back? Bet you got some cute new poses you wanna try.
+
+Ohh! Okay! No waiting around. Nice shot.
+You get the deer, I'll get the truck.
+
+Nice truck.
+Yeah, you like it? Getting the Killtelligence name out there.
+Yeah. People see this thing, they're gonna have questions. How's the outfit doing anyway?
+It's good, man, Killtelligence Provisions is gonna be a household name soon. The market's hungry for veteran-hunted, natural, anti-corporate animal products.
+KillRX is taking off. I'm selling outta Kill Salt faster than I can make it.
+Nice. The fuck is Kill Salt?
+Oh, it's the good shit. Salt infused with adrenaline and cortisol from recently hunted animals. Makes every meal taste like you just killed it yourself.
+Who doesn't like the taste of cortisol...
+I'll give you some later, you'll see.
+
+Go ahead and drive us back to the cabin.
+
+J: Should I kill it now?
+J: Hell yeah. Hit the head, the heart, or the lungs.
+
+Ah, shit. Well, found the deer.
+Scattered them, too.
+Eh, lemme park this thing, we'll go on foot. I know where they're headed.
+
+There you go! Good shot.
+See? Told ya. Right gun for the job, and get a clean shot. That keeps that good stuff intact. Killtelligence needs quality kills.
+Go grab the deer. I'll bring the truck over.
+
+OBS: You wanna move, Duval?
+OBS: You're in the way, man, move.
+OBS: Think you can pick somewhere else to stand? Damn.
+
+J: C'mon. Where's that evasive driving? Drive around.
+J: It'd be easier to drive over. Just lie down real quick.
+J: You trying to get sued?
+J: You ain't got no lawyer.
+J: Neither do you.
+J: I'll represent myself and tell the jury you were being a dipshit.
+
+Hey, you gonna get in?
+Paint job looks pretty good, right? Mount up, dude.
+Duval, get in the truck.
+Hey, you wanna go hunting or not, dude? Let's go.
+
+You find any sign?
+Still looking.
+This is kind of an advanced hunting technique, but try looking at the ground, Duval.
+Oh never thought of that.
+
+So, not to tell you how to do your job, but the tracks are going the other way.
+What you looking at, Duval? Tracks aren't going that way.
+You just picking any direction? Look for sign, dude.
+Just so you know – tracks don't go that way.
+
+You gonna pick that thing up, or what?
+Go ahead. Let's get going with it.
+Let's go, get it in the truck.
+
+What? You checking in on it? It's still dead, dude. Put it back.
+Leave it the fuck in there, man, we gotta go.
+
+Hey, I gave you the rifle for a reason, Duval. Use it.
+This ain't one of those anything-goes hog hunts. Right tool, right outcome, use the rifle.
+You don't use the rifle you're gonna mess up the glands. The glands!
+
+Yep. Looks like a deer.
+Ten out of ten so far, Duval.
+
+Since when do you drive so safe? Speed it up.
+We got things to do. Get us there, Duval.
+Hey, man, I like riding around with you and all that, but let's get to the cabin.
+
+Hey. We ain't done yet. Get back here.
+You got a different plan? Come back over here.
+That's the wrong way, man.
+Where you going, Duval? Stick with me.
+
+Duval, come on, you trying to scare them more?
+Who taught you how to hunt? Find em first. Shoot 'em second.
+Nice, deer are attracted to gunshots. What are you doing?
+
+Wow. I'm kinda impressed you missed that. Had to be one of the easiest shots I've ever seen.
+Yeah, I know, I know.
+I'm serious, I should make you a medal or something for that. You forget everything you learned in the Marauders?
+No. I still remember how to run ten miles hungover.
+Good, then start running after that deer. Track it down and get a clean shot through the head or lungs. That'll keep the good stuff intact.
+Get going. I'll go get the truck.
+
+You wanted it to suffer a little, huh? It look at you funny, or what?
+It knows what it did.
+Well, go finish it off. And remember, right gun for the job.
+And hit the head, the heart, or the lungs. That keeps the good stuff intact. You mangle it, it's no good to me.
+I'll go get the truck.
+
+CAR: Mount up, let's go.
+
+The one on the left, Duval. You got it?
+Drinking water. Blissfully unaware. That one.
+Glass it and take a look.
+It's not gonna wait all day for you.
+
+Throw it in the truck.
+Load it in the truck, Duval.
+You gonna put that in the truck?
+
+Hey, where the fuck you going?
+Hey, you see something out there?
+The fuck you doing, man?
+
+GUN: Dude, what the fuck is wrong with you? Pick it up.
+GUN: You're a dumb mother fucker, dude. Get your rifle.
+GUN: The fuck are you doing? Get it the fuck together, dude.
+
+Gimme a second to unlock it.
+
+Hey! The fuck are you doing? We're not hunting truck out here.
+
+Oh shit! You trying to frag my truck, Duval? Calm the fuck down.
+
+So you've just been out here drinking beer, making steaks and salt?
+Pretty much. Why? You jealous?
+Eh. It does sound kinda nice.
+Well, bring Lucia up here and live the Killtelligence life. Or are you mixed up in some bullshit again?
+Hey. What do you mean “again”?
+What do you mean “what do I mean”? You're a bullshit magnet, man. How many fuckin' IEDs you rolled through in your life?
+The normal amount.
+Uh-huh.
+
+Gotta say, man, looks like you're doing good. I figured you'd've fucked up your entire life by now.
+Yeah, there's always tomorrow.
+Yeah, there you go. Never give up. Real talk though, the way they made an example out of you,
+I wouldn't've blamed you for going on a coke binge and working for a cartel or something.
+I couldn't get the cartel to answer my calls.
+Hey, they're pickier than you'd think. Shit, man, even when I got out, I didn't know what the fuck to be. Had to find something to focus on.
+Yeah. Same. I found something eventually.
+Yeah? [laughs] Tickling prostates?
+In the community we call it “prostate massage”.
+Hey you joke, but Spartans used to do that shit before battle.
+
+They came through here. See if you can find sign.
+You on this? Look for tracks or something.
+Focus the fuck up, dude, should be tracks or something around here.
+You looking for sign, or just enjoying the scenery?
+
+What's up, dude? We doing this or what?
+Duval, let's go. Focus up.
+You forget what we're doing out here?
+Come on, dude. Let's get to it.
+
+ALT: Tally. Three by the river. One on the left looks good to me. Glass it. Take a look.
+
+Hey, spread it out, Duval.
+Get some dispersion, dude.
+Missed you too, man, but spread it out.
+
+Okay... Definitely a deer...
+
+Not your phone, man... Use the scope or some binos.
+I should take some pics for the Killtelligence snapmatic page though.
+
+Shit, gun's cold.
+No shit. Who the fuck taught you to shoot anyway?
+Your mom.
+You're lucky I always keep more in the truck. Try keeping one or two rounds for the deer.
+
+Nice job, Duval. You were trying to scare it off, right?
+Shit.
+Fuck it, try a bullhorn next time.
+Yeah, yeah. I'll chase it down.
+Now now, don't get pissed and go unloading a pistol into it. Right gun for the job. Hit the head, the heart, or the lungs.
+That's how we keep all the good stuff intact. I need those glands, Duval.
+
+You just gonna wait for it to die of old age?
+Go ahead.
+Now might be a good time to shoot the deer, Duval.
+Take the shot, dude.
+
+Go get the deer, dude. I'll get the truck.
+I can handle the truck, dude. You get the deer.
+Go grab your kill, Duval. I got the truck.
+I'll meet you by the deer. Go get it.
+
+Duval, what are you doing? You're gonna mess it up.
+Hey, don't fuck that thing up. We need it in good condition.
+Easy on that thing, dude. I need those parts.
+
+What are you doing, man? Pick it up and put it in the back.
+
+Nah, this is a shitty spot to stop. Lemme move it real quick.
+
+You're driving, Duval, let's fuckin' go.
+Mount up, dude. Drive us back to my place.
+You gonna drive, or what?
+
+DIR: You lost? Cabin's the other fuckin' way, turn around.
+DIR: Where the fuck you taking us, dude? Head towards my place.
+DIR: Other way, Duval. You forget where we just were?
+
+I see your driving hasn't improved much...
+Hey, go easy on the truck. The paintjob wasn't cheap.
+Take it easy, Duval.
+
+Watch the sign, Duval! That's how people know I'm legit.
+
+Pull up near the cabin so we can unload this thing.
+
+Get us a little closer.
+Pull it up a little closer.
+You can park closer, Duval.
+
+Twelve o'clock. One hundred and fifty meteres. One on the left.
+
+Hey, it's not a fist fight, Duval. Stay back here.
+You trying to go say hi? Stay back here, man!
+Where are you going? You should get back here.
+
+Duval!
+Boss man.
+Bring it in, brother.
+It's good to see you, man.
+You too. It's hard to find you up here.
+Yeah, that's the way I like it.
+Grab yourself a beer.
+Is it under the meat?
+That's the wrong cooler. [laughs]
+Here you go.
+Man, it's been a while.
+So where you living at now man, you still down in Ambrosia?
+No, I'm in a temporary spot.
+Need a place to crash?
+No, no, we're good. We got a motel.
+No, no, I'm in VC right now.
+VC? Ugh! Fucking city life, dude.
+We're getting used to it.
+I heard a "we". Finally meet a nice guy to settle down with?
+Yeah, yeah. I got someone. Her name's Lucia.
+Well, good luck to Lucia. Cheers, bro.
+Cheers, man. You got quite the setup.
+Yeah, dude,
+you gotta find something to keep yourself busy once you're out.
+I figured, I can only eat so much venison,
+so I might as well start selling this shit, yeah?
+Hey, think fast!
+Dude, I said think fast.
+Yeah, I did.
+That's a fresh adrenal gland, man.
+See all that spatter there? That's the good stuff...
+Well, that's too bad.
+Plenty more where that came from.
+You ready to go do some hunting, man? Yeah, sure.
+Alright, fuck yeah. Let me get my shit together here.
+[exhales]
+Hey, you need a gun, or you got one?
+I got a few things in the car.
+Eh, fuck that. We're gonna do it, let's do it right. Come on!
+
+Fuck yeah, jackpot. Good job, Duval, just like old times, eh?
+I think you remember old times a little different than I do.
+Yeah, yeah, yeah. I just mean working together again, man.
+I miss that shit. Here, prep these legs so we can get the hooks in.
+Right here? Yeah, yeah, you got it.
+You know, dude... veteran-hunted animal products is a big market.
+You want in?
+We'll start with this one, pay's good.
+You don't gotta do that, Vogel.
+Yeah, yeah, I know. But I want to.
+Keep the rifle too. That's yours.
+Here, have some Kill Salt.
+Come on, don't be a pussy.
+Oh, shit. It's- it's strong.
+It's fuckin' good, right?
+Yeah, well, I gotta get back to it, man.
+Text you whatever animals we need and, uh,
+and I'll BuckMe you some cash too, alright?
+Sure. Good job, Duval.
+
+Boss man?
+Vogel!
+Duval!
+Duval!
+[laughs, grunts]
+Shit!
+Check this out, man. We're in!
+What am I looking at?
+It's an invite to Nolan Crockett. The podcast?
+Yeah, yeah, the podcast. I sent him some Kill Salt,
+and he went out and stabbed a boar to death,
+now he wants me on his show.
+Bad for the boar, good for you.
+Good for us, man.
+People in Russia are eating gator steaks that you killed, dude.
+KillRx is about to get federal approval.
+And Kill Salt, man, we're selling that everywhere. China to Cuba.
+Hey, everyone needs salt. Yeah, yeah.
+Nice truck, by the way.
+Yeah. It's all yours, man. It's for you.
+Uh, wait, seriously?
+You been here from the start, man.
+And hey, keep bringing me whatever you kill, alright?
+I got a call with some suits that wanna buy the company,
+I'm gonna tell 'em to suck shit.
+I'm gonna make a video about it first though, you wanna be in it?
+Eh... I'm tryin' to keep a low profile.
+Yeah, yeah, be mysterious.
+Alright.
+Hey everybody! I just wanted to reassure you all
+that Killtelligence Provisions is not for sale!
+And no corporate meat exec is getting his fuckin' dick beaters
+on my company, and that's a promise.
+Kill or die, baby!
+
+========================================================================
+Lucia Tutorial Meditation 02 (COLLELTM2)
+========================================================================
+Hey, I was thinking I should try your prison meditation thing, but I don't really know what I'm doing.
+Let me guess, you tried it and you just fell asleep?
+Yeah, I wasn't sure if that's the goal.
+Not really.
+Okay. What do I do?
+Just sit like this and breathe.
+Think I can handle that.
+Focus on breathing. And don't think about anything.
+Empty head, easy.
+Mmhmm.
+
+Alright. How do you know when you're done?
+I guess when you're at peace with all you have been and all you will be.
+Probably need a few more tries then.
+You wanna keep doing it?
+Sure. It's kinda nice.
+Great. I saw this dumb thing on Snapmatic about spiritual meditation spots around Leonida. We should try them.
+What could be more spiritual than the state of Leonida?
+If you can find peace here you can find it anywhere.
+That's what they say.
+Mmhmm.
+
+========================================================================
+COLLELTM
+========================================================================
+Alright. Breathing. Easy. Do it all the time.
+Am I doing it right? Do I breathe weird?
+You're not having second thoughts?
+'Cause if you're getting second thoughts, there's other places I can go.
+Where did that come from?
+Come on. Focus. Or don't focus.
+Focus on not focusing on anything.
+
+NOW: Eh. Maybe another time.
+NOW: Okay. Your call.
+
+Me? No. I'll kick my thoughts' asses.
+Great. Let's go down to the dock.
+
+J: Actually... can I try it?
+
+Actually... can I try it?
+
+INT: Now, you're gonna get distracted by thoughts, and memories, and bullshit, all that. Do not get lost in them. Bad thoughts or good thoughts, accept that they're a part of you, and stay in the moment, 'kay? Stay centered.
+
+Am I doing it right? Do I breathe weird?
+'Cause if you're getting second thoughts there's other places I can go.
+Focus on not focusing on anything.
+
+Okay. My mind is clear. I am at peace.
+No thought can enter my head.
+
+Lucia's ass.
+Street Trash 3.
+The Manatees offensive line.
+Bleeder burgers.
+Come on, man. Get it together.
+Think about that later. Empty mind.
+
+No thought can enter my head.
+Lucia's ass.
+Come on, man. Get it together.
+
+Shit, I gotta get ready for work. You should keep going though. You look more peaceful already.
+
+Okay then...
+
+C'mon. Try it. Unless you're scared to be alone with your thoughts...
+
+So, ready?
+I dunno. What do I do?
+Just sit like I show you and breathe.
+Think I can handle that.
+Focus on breathing. And don't think about anything.
+Empty head, easy.
+
+Yo! Really? You gonna join me here or just mess around?
+
+Kinda screwing up my inner peace here. If I lose my shit at work, I'm blaming you.
+
+L: Okay. Nice. Now I can handle all the bullshit...
+
+========================================================================
+Swamp Meditation (COLLEMED1)
+========================================================================
+L: Given the defendant's reckless behavior, and history of reckless behavior,
+L: the court will be giving custody of the child to her aunt.
+L: I'd like to speak to Ms. Caminos directly and personally.
+L: Ma'am, get your life together.
+
+L: Given the defendant's reckless behavior and history of reckless behavior,
+L: The court will be giving custody of the child to her aunt.
+L: Ma'am, get your life together.
+
+J: Shit, brother, I thought they were gonna let this one slide, but y'all fucked up, man. Brown pissed hot, Williams is in the fuckin' ER,
+J: and this new battalion commander man he's gonna throw the fuckin' book at you...
+J: Sounds like they're gonna fuck you from every angle over this shit. I wish I had some lube for you, buddy... that's not the way it goes.
+
+J: I thought they were gonna let this slide...
+J: He's gonna throw the book at you...
+J: They're gonna fuck you from every angle they got over this shit.
+J: But that's not the way it goes.
+
+J: If we're gonna do this, then we just have to do it.
+J: No one is gonna give it to us.
+J: We gotta go get it.
+J: We can't just expect your pretty face to make things happen.
+
+It's just you and me now, baby. You need to step up.
+You have to hustle, Lucia! We wanna eat, we have to work!
+No, don't pack anything, we have to go. We have to go.
+You're... arrested? What? What did you do?
+Your baby, Lucia! Your baby! What were you thinking? Ohh my little boy...
+
+Tommy's gonna start calling your tía 'mami'.
+The army didn't even want him. Why couldn't you fall for a rich man?
+What would I tell them? I never know where you are, what you're doing, if you're alive, if you look cute...
+After everything that I've done for you, you're like, "Ooh, thank you for raising me, mami, but you can fuck off now, you're on your own, In Spanish: I don't give a shit about your life!"
+I met this banker, he's kinda cute. He's just a clerk now, but that means you can get in early.
+What is your plan, Lucia? You say you have a plan, all I see is fucking around.
+All the work I did to give you opportunities, and you choose this life. I hope he's worth it.
+You need to work that ass, Lucia. You did not get my chest. I don't know why. Don't blame me.
+
+Don't talk to me about “ankle monitor”. You could come see me if you really wanted to!
+Did you at least make good connections in prison? You need to be networking, Lucia!
+
+So you just move as far away from me as possible, is that it?
+He better not be sitting around and letting you do all the work.
+A motel? Ugh... I'm so depressed...
+
+Are you trying to be a stripper? No, baby, you do not have the flexibility. Or the chest.
+What is the living situation? What do you pay? No one gives that away for free.
+
+What do I even tell people my daughter does? I don't even know. You don't even have business cards.
+It's not too late to change your mind, Lucita. Lots of attractive older men in Vice City...
+
+Baby, what are you in the middle of? I spend all day worrying about you. It's not a good use of my time...
+This plan you talk about needs to happen soon, Lucia...
+
+J: Duval? Brother man? You good?
+J: Then get the fuck up!
+J: Five minutes and we're moving!
+
+J: Duval? Brother, man? You good? Hey! Look at me! Everything still attached?
+J: Then get the fuck up! You gotta carry Mathews!
+J: Five minutes and we're moving! Get ready!
+
+L: What are we gonna do?
+L: You want an honest answer? I got no fuckin' idea.
+L: But we'll figure it out.
+L: You get out. We get you back on your feet. And we'll fix it.
+
+L: What are we gonna do?
+L: You want an honest answer? I got no fuckin' idea.
+L: You get out. We get you back on your feet. And we'll fix it.
+
+L: You know, they had some security cam footage on the news.
+L: Watched it a few times.
+L: You had some moves out there.
+L: Think you could've pulled it off.
+L: Just needed a little bit of a plan.
+
+L: You had some moves out there.
+L: Think you could've pulled it off.
+L: Just needed a little bit of a plan.
+
+J: If we're gonna do this, then we just have to do it.
+J: No one is gonna give it to us.
+J: We gotta go get it.
+
+J: Don't let those guys give you any bullshit.
+J: They need you more than you need them.
+J: And what are they paying you to do all that?
+J: Whatever it is, it is not enough. That's all I'm saying.
+
+J: They need you more than you need them.
+J: And what are they paying you to do all that?
+J: Whatever it is, it is not enough. That's all I'm saying.
+
+========================================================================
+Water Wheel Meditation (COLLEMED2)
+========================================================================
+J: All you need to do is what I say.
+J: Brian looks out for Brian.
+J: I'm looking out for the both of us here.
+J: You just do your job, don't talk too much,
+J: and I'll make sure we both get dessert after dinner, alright?
+
+J: You gotta remember, everyone around here is a fuck up, an asshole, or a motherfucker.
+J: Don't let them tell you how to live.
+J: Y'know, you're not weak if you don't get shot at every day.
+J: Yeah, okay, I'm weak. But you know who's really not strong? A dead guy.
+J: No offense to dead guys, but don't die for nothing, man.
+
+J: I don't give a shit what we do, Jay, as long as we really do it.
+J: There's just a few things we're good at.
+J: I don't think we're gonna start a tech company any time soon.
+J: Whatever it is, we just gotta just decide to put all we got into it, you know?
+
+L: You trying to get written-up, Caminos?
+L: You just broke the most important rule, don't piss me off.
+L: You ladies break that one a lot.
+L: I don't want to hear any back talk.
+L: Far as I'm concerned, you ladies speak when I tell you to.
+
+L: Just keep your head down in there.
+L: When you're out, you can say fuck you to everyone you see.
+L: We'll do it together. Just walk down the street saying fuck you.
+L: For now you gotta play by the fucked up rules in there.
+
+L: What kinda workouts did your dad teach you?
+L: Like strength and conditioning,
+L: or did he just have you sparring for hours?
+L: We don't have to talk about him if you don't want.
+
+J: Brian looks out for Brian.
+J: I'm looking out for the both of us here.
+J: And I'll make sure we both get dessert after dinner, alright?
+
+J: Don't let them tell you how to live.
+J: Y'know, you're not weak if you don't get shot at every day.
+J: No offense to dead guys, but don't die for nothing, man.
+
+L: You trying to get written-up, Caminos?
+L: You just broke the most important rule, don't piss me off.
+L: You ladies speak when I tell you to.
+
+J: I don't give a shit what we do, Jay, as long as we really do it.
+J: There's just a few things we're good at.
+J: Whatever it is, we just gotta just decide to put all we got into it, you know?
+
+L: Just keep your head down in there.
+L: When you're out, you can say fuck you to everyone you see.
+L: For now you gotta play by the fucked up rules in there.
+
+L: What kinda workouts did your dad teach you?
+L: Or did he just have you sparring for hours?
+L: We don't have to talk about him if you don't want.
+
+========================================================================
+COLLEMED3
+========================================================================
+Girl what do you even see in him!
+'Cause let's be real, what does a hot scrub with no real job bring to the table?
+Well you two look good together, at least.
+
+Girl what do you even see in him!
+I know you know that a nice, boring finance bro would set you up.
+'Cause let's be real, what does a hot scrub with no real job bring to the table?
+L: You deserve someone who can actually take care of you and Tomás. Vacations! Cool toys!
+L: Hold on, what am I saying? Forget the guys. Lock in and get that shit yourself, babe.
+I'm just saying, bro, you lucked out.
+You knocked up a lady way out of your league.
+Don't get me wrong, you're a good-looking guy.
+J: You walk into the Anchor and all the tourist ladies start salivating.
+J: But Lucia? Come on. Lucia makes you look like me.
+J: Do not screw that up, or I'll be so disappointed.
+
+J: You knocked up a lady way out of your league.
+J: But Lucia? Come on. Lucia makes you look like me.
+J: Do not screw that up, or I'll be so disappointed.
+
+Listen to me, I know you got your little jailbird and you wanna do right by her because she popped out one of yours.
+But that don't mean you gotta tie yourself down.
+You wanna be a dog on a leash hoping to get fed?
+J: Or do you wanna be a pelican? Flying around eating whatever he can fit in his beak.
+J: Take it from a pelican, I never go hungry.
+
+J: But that don't mean you gotta tie yourself down.
+J: You wanna be a dog on a leash hoping to get fed?
+J: Or do you wanna be a pelican? Flying around eating whatever he can fit in his beak.
+
+J: I know your move, you know that, right?
+J: You always do the same thing.
+J: You do your little serious face with those blue eyes.
+J: Yeah. That one.
+J: Alright. Come on.
+
+J: I know your move, you know that, right?
+J: You do your little serious face with those blue eyes.
+J: Alright. Come on.
+
+Yeah, okay, we hooked up once, but, you know, barely and it was a long time ago.
+You don't need to worry about her, Lu. Have you seen you?
+I know how good I got it.
+L: I'm not gonna screw that up.... again.
+
+L: You don't need to worry about her, Lu. Have you seen you?
+L: I know how good I got it.
+L: I'm not gonna screw that up.... again.
+
+L: Nah, I'm pretty sure you're everyone's favorite in there.
+L: You got that energy. It attracts people.
+L: Yeah, I'm jealous. They get to see you showering every day.
+L: I'd get locked up right now if I got to see that.
+
+L: You got that energy. It attracts people.
+L: Yeah, I'm jealous. They get to see you showering every day.
+L: I'd get locked up right now if I got to see that.
+
+========================================================================
+COLLEMED4
+========================================================================
+J: Listen, brother, I'm not gonna bullshit you, you fucked up, now you gotta eat some shit.
+J: Don't let it fuck with your head. It doesn't feel like it, but it's a job, man. It's gonna suck some ass for a minute, that's all. Then it's gonna be fine.
+J: Pep talk over, now I gotta tell you how fuckin' stupid you are.
+
+J: I gotta tell you, bro, I seen a lot of guys who do work out here.
+J: But no one else does your “I'm goin' in.” thing.
+J: You just, like, go.
+J: I don't know if it's a special skill or a mental disorder, but I don't know maybe ask for a raise or something.
+
+J: Look, I just, I gotta make things happen when I get out.
+J: For Tommy.
+J: I gotta hit the ground running. So just be ready, alright?
+J: I could use your help. You're good at this shit.
+
+L: You just dropped him. 'Snip!' Cleanest cut I ever saw.
+L: It was iconic, but little harsh, don't you think?
+L: If someone did that to me, I'd be on a watchlist.
+L: Poor guy. I know I'm hard on him but... yeesh. Nobody deserves that.
+L: I'm shocked he even took your call! Good for you, girl.
+
+L: No, no, I would've won that bet if you gave me a second to get ready.
+L: You can't just surprise a guy with a gut punch.
+L: And no, I don't want to try again. That shit hurt.
+L: You hit hard.
+
+L: No, I know you could. You got the skills and the body for it.
+L: Hey, if you wanna go pro when you get out, I'm here for it.
+L: You got a good backstory for a fighter. I could see you getting sponsorship easy. Maybe not Eris but...
+L: I'll be the guy that rubs the weird jelly stuff on your cheeks.
+
+You just dropped him. 'Snip!' Cleanest cut I ever saw.
+If someone did that to me, I'd be on a watchlist.
+I'm shocked he even took your call! Good for you, girl.
+
+J: You fucked up, now you gotta eat some shit.
+J: It's gonna suck some ass for a minute, that's all. Then it's gonna be fine.
+J: Pep talk over.
+
+J: But no one else does your “I'm goin' in.” thing.
+J: I don't know if it's a special skill or a mental disorder, but I don't know maybe ask for a raise or something.
+J: Dude, you're getting that crazy look in your eye.
+J: You're the only one that's not a complete piece of shit.
+
+J: For Tommy.
+J: I gotta hit the ground running. So just be ready, alright?
+J: I could use your help. You're good at this shit.
+
+L: No, no, I would've won that bet if you gave me a second to get ready.
+L: And no, I don't want to try again. That shit hurt.
+L: You hit hard.
+
+L: No, I know you could. You got the skills and the body for it.
+L: Hey, if you wanna go pro when you get out, I'm here for it.
+L: I'll be the guy that rubs the weird jelly stuff on your cheeks.
+
+========================================================================
+COLLEMED5
+========================================================================
+J: Do you know how many dudes who work for Brian aren't huge pieces of shit? None. You're the first one.
+J: But you got a soul in there or something.
+J: All these other guys would set a pet store on fire if it paid.
+
+J: Come on, man, you gotta be smart about who you trust.
+J: It's fuck or get fucked out here.
+J: That's why you gotta stick with me. I'm one of the best fuckers around.
+J: And I'm straight up with you. I'll make you do some dirty work,
+J: but I ain't ever gonna fuck you. Not on purpose at least. We're gonna fuck together.
+
+J: Look, I can do this on my own, okay?
+J: I was already planning on it.
+J: But it would make it easier if I knew you were there.
+J: My time's up. I gotta go. Just decide if you're in this or not.
+
+L: Girl, we used to tear shit up together!
+L: Remember Willie's? When you- Nah, I'll stop, I'll stop.
+L: Ugh. Why'd you have to go and have a stupid baby?
+L: So much for waiting till we're down to our last couple eggs.
+L: Don't take this the wrong way, but... your life is over now.
+
+L: I don't know, when your mom calls you help her out.
+L: When your friends call you help them out.
+L: You seem like you give a shit. Not a lot of people give a shit out here.
+L: But it's probably just because you're really fucking sexy, yeah.
+
+L: No, I'm just saying I've tried being a bunch of different things because it seemed like the right thing to be.
+L: But doing what I'm supposed to do hasn't really worked out so far.
+L: I don't know, I gotta go.
+L: Let's talk later.
+
+Ugh. Why'd you have to go and have a stupid baby?
+So much for waiting till we're down to our last couple eggs.
+Don't take this the wrong way, but... your life is over now.
+
+J: No, dude, you can't quit.
+J: Do you know how many dudes who work for Brian aren't huge pieces of shit? None. You're the first one.
+J: You can be kind of a dick, but you got a soul in there or something.
+J: All these other guys would set a pet store on fire if it paid.
+
+J: Come on, man, you gotta be smart about who you trust.
+J: It's fuck or get fucked out here.
+J: but I ain't ever gonna fuck you. Not on purpose at least.
+
+J: Look, I can do this on my own, okay?
+J: I was already planning on it.
+J: My time's up. I gotta go. Just decide if you're in this or not.
+
+L: I don't know, when your mom calls you help her out.
+L: When your friends call you help them out.
+L: You seem like you give a shit. Not a lot of people give a shit out here.
+
+L: But doing what I'm supposed to do hasn't really worked out so far.
+L: I don't know, I gotta go.
+L: Let's talk later.
+
+========================================================================
+COLLEMED6
+========================================================================
+J: Look, I'll be honest.
+J: I don't know how this is gonna go.
+J: We could crash and burn the first day I'm out.
+J: But if you really try and I really try.
+J: I don't know. Maybe.
+
+J: Well how am I supposed to trust you if you don't tell me this shit?
+J: Who do you think I am, Jay?
+J: Another one of these assholes trying to use you?
+J: That's not me!
+
+J: Sometimes it's easier just to not think about him.
+J: Pretend like he was always gone or something.
+J: We had to run right after, and... I don't know.
+J: Feels easier to run.
+J: I don't even know what I'm talking about...
+
+L: No, I'm not saying I'm glad you're in there!
+L: That's not what I meant!
+L: I just- there's a lot I need to get sorted out. That's it.
+L: You know it's not all easy out here either.
+
+L: I don't know, I don't think you wanna know about him.
+L: Look, I don't wanna know about him.
+L: Whenever he was around it was like... danger. That's all I felt.
+L: Four, five years old, I was ready to step between him and mom.
+L: That's not the man I wanna be.
+
+L: No, I know. You're like that. It's a good thing.
+L: I know you might do a lot of things to me, but you're not gonna lie.
+L: Like you'll tell me if you're gonna make us jump out a window.
+L: And at least I can trust that.
+
+J: Look, I'll be honest.
+J: We could crash and burn the first day I'm out.
+J: I don't know. Maybe.
+
+J: Well how am I supposed to trust you if you don't tell me this shit?
+J: Who do you think I am, Jay?
+J: That's not me!
+
+J: Sometimes it's easier just to not think about him.
+J: Pretend like he was always gone or something.
+J: Feels easier to run.
+
+L: That's not what I meant!
+L: I just- there's a lot I need to get sorted out. That's it.
+L: You know it's not all easy out here either.
+
+L: I don't know, I don't think you wanna know about him.
+L: Look, I don't wanna know about him.
+L: That's not the man I wanna be.
+
+L: I know you might do a lot of things to me, but you're not gonna lie.
+L: Like you'll tell me if you're gonna make us jump out a window.
+L: And at least I can trust that.
+
+========================================================================
+Worn Stone Meditation (COLLEMED7)
+========================================================================
+J: Shit man, I wouldn't do it.
+J: If a girl I match with on Pester is too hot I assume she's an organ trafficker or something trying to get my supple kidneys.
+J: But you gotta trust your gut, bro.
+J: If it says go for it. Go for it.
+J: Don't come asking for one of my kidneys though if it goes wrong.
+
+J: Man, what the fuck you mean “something seems off?”
+J: It ain't your job to know how shit seems. I handle that.
+J: And the shit seems “on” to me, so we're fuckin' on.
+J: Just, keep a piece close, alright?
+
+J: I'm glad to hear that.
+J: The guards decided to do a search and a new girl tried to flush something and the toilet backed up
+J: so we're all walking through an inch of toilet water,
+J: but it's nice to hear you have a good feeling about things.
+
+L: If you feel good about him, then I feel good about him.
+L: But... do you feel good about him?
+L: What's he been doing this whole time? You were gone for a minute.
+L: He could have like three side pieces by now. How would you know?
+L: I'm just saying... At the end of the day, he's still a guy.
+
+L: So what, you just had a feeling it wasn't loaded? And you just ran with that?
+L: You got lucky.
+L: You can't do that shit. I thought I was gonna watch you get shot.
+L: I guess you read that dude right though.
+L: He's regretting not loading it now.
+
+L: No, I don't think anything's gonna stop you.
+L: Once you get out, everything's gonna happen.
+L: That's just how you are.
+L: I did more in my first week with you than I did on my first deployment.
+L: Yeah, you're way more fun than a warzone.
+
+What's he been doing this whole time? You were gone for a minute.
+He could have like three side pieces by now. How would you know?
+I'm just saying... At the end of the day, he's still a guy.
+
+J: Shit man, I wouldn't do it.
+J: But you gotta trust your gut, bro.
+J: If it says go for it. Go for it.
+
+J: Man, what the fuck you mean “something seems off?”
+J: It ain't your job to know how shit seems. I handle that.
+J: And the shit seems “on” to me, so we're fuckin' on.
+J: Just, keep a piece close, alright?
+
+J: I'm glad to hear that.
+J: So we're all walking through an inch of toilet water...
+J: But it's nice to hear you have a good feeling about things.
+
+L: You got lucky.
+L: You can't do that shit. I thought I was gonna watch you get shot.
+L: I guess you read that dude right though.
+
+L: No, I don't think anything's gonna stop you.
+L: That's just how you are.
+L: Yeah, you're way more fun than a warzone.
+
+========================================================================
+Smooth Sand Meditation (COLLEMED8)
+========================================================================
+J: I heard from my aunt.
+J: She said Tommy's doing good.
+J: She says he's stubborn. You think he got that from me or you?
+J: You really need to meet him.
+
+J: Whatever, man, I've met way worse dads than you.
+J: Way worse. I've met better dads too, but that's more rare.
+J: I think Deadbeat Dad is an option to file your taxes under in Leonida.
+J: But that's not you. Right?
+
+J: You don't really seem like a big picture guy to me, Jay.
+J: No offense. Nothing wrong with that.
+J: I'm still having fun.
+J: But do you see a future for us? Do you see a future at all?
+
+L: How'd we get here, babe?
+L: I mean you were always a mess, but you still had a way of, you know, kinda figuring it out.
+L: This time you really blew it, though. No offense. The stakes are so high.
+L: Tits up, diva... We're gonna need a miracle.
+
+L: I'm not worried about it.
+L: I don't know. Do you think he'll like me?
+L: I'm likable, right?
+L: Does he like candy or something? I'm gonna give him so much candy.
+
+L: No, I'm not doubting anything and I'm not making up problems.
+L: It's just- How do you know if you're good for somebody?
+L: How do you know if they're good for you?
+L: I don't want to drag anybody down.
+
+How'd we get here, babe?
+This time you really blew it, though. No offense. The stakes are so high.
+Tits up, diva... We're gonna need a miracle.
+
+J: Whatever, man, I've met way worse dads than you.
+J: I think Deadbeat Dad is an option to file your taxes under in Leonida.
+J: But that's not you. Right?
+
+J: She said Tommy's doing good.
+J: She says he's stubborn. You think he got that from me or you?
+J: You really need to meet him.
+
+J: You don't really seem like a big picture guy to me, Jay.
+J: No offense. Nothing wrong with that.
+J: But do you see a future for us? Do you see a future at all?
+
+L: I'm not worried about it.
+L: I don't know. Do you think he'll like me?
+L: I'm likable, right?
+
+L: It's just- How do you know if you're good for somebody?
+L: How do you know if they're good for you?
+L: I don't want to drag anybody down.
+
+========================================================================
+COLLEMEDM
+========================================================================
+J: Just focus on breathing.
+J: Don't let it get to you.
+J: Stay right here.
+J: Stay cool.
+J: Don't get lost in it.
+J: Just breathe.
+J: Be steady.
+J: At peace. Unfazed.
+J: Let it pass. Calm. Collected.
+J: Keep breathing.
+L: Just breathe.
+L: Let the thought go.
+L: Focus on right now.
+L: Keep breathing.
+L: Don't fight the thought. Just let it pass.
+L: Breathe. Stay centered.
+L: Stay in the moment.
+L: Stay unbothered.
+L: Breathe. Handle what's in front of you.
+L: Clearheaded. Focused.
+
+J: Damn. Got in my head on that one.
+J: Should've emptied my mind harder.
+J: Can't focus right now.
+J: Now I'm just more stressed.
+J: Meditation is kinda pissing me off.
+L: Guess I'm not feeling that zen right now.
+L: Not achieving enlightenment like that.
+L: Alright, thoughts, you win this round.
+L: Inner peace is hard.
+L: Looking within is stressing me out.
+
+So, you feel enlightened?
+I don't know. Ask me something only an enlightened person would know.
+Uh, what's the meaning of life?
+Yeah. Nope. Only thing that came to mind was you punching a guy out.
+Maybe that's it.
+I feel good though. I think we can do this, Lu.
+Yeah, me too.
+
+You ready for this?
+Yeah, first one to achieve inner peace wins.
+
+J: I just want to give him something better than what we had.
+J: Shouldn't be too hard, we didn't have much.
+J: We can do that, right?
+L: After you told me about little man, I don't know.
+L: I knew I needed to be better.
+L: Like life before was all just bullshit. It's time to really try.
+
+J: No, no, that's what it is. You don't fucking trust me.
+J: You don't have to say it I see it on your face.
+L: Well maybe I could've done something if you hadn't bailed!
+L: And how do I know you won't just run again?
+
+J: I don't give a shit what anybody says.
+J: Fuck up, slacker, dumb white boy. That's what other people say, not me!
+J: When I look at you I know what I see.
+L: I don't know how this is supposed to go.
+L: You're not like normal people, Lu.
+L: I don't think we'd have a normal life together. I might be good with that.
+
+L: I don't know how this is supposed to go.
+L: You're not like normal people, Lu.
+J: I don't give a shit what anybody says.
+J: When I look at you I know what I see.
+J: You're too humble, Jay.
+J: Jason's way overqualified for what he does.
+
+L: And how do I know you won't just run again?
+L: Look, I already lost you once, and...
+L: We did not break up. We got in a fight and you ghosted me.
+J: No, no, that's what it is. You don't fucking trust me.
+J: Listen, if we're gonna do this, you do exactly what I say, when I say it.
+
+L: After you told me about little man, I don't know.
+L: Like life before was all just bullshit. It's time to really try.
+J: I just want to give him something better than what we had.
+J: We can do that, right?
+
+========================================================================
+Pick Up the Deviant (COLLEWPCDC)
+========================================================================
+She even smells like a new car!
+That's 'cause she is! Aren't ya, baby?
+Love that fuckin' smell!
+
+Seventeen hundred horses!
+Feel it in my dawgs!
+Don't get too excited on me now!
+Tappin' throttle.
+Woo! This thing ain't a car! It's a missile!
+
+Timing light one more time.
+Yeah, she's good.
+Just makin' sure.
+
+Hey, Wyman!
+Wyman!
+What...
+Wyman?
+Hey, Wyman!
+You hear that damn thing?
+Sounds like a monster.
+Hell yeah, I did! Shit.
+Car like that gonna get you into trouble.
+Well, I'm gonna go back to it.
+Thanks, bro.
+Thanks, Wyman.
+
+J: Hey, Wyman!
+J: Wyman!
+J: What the f-?
+L: Wyman?
+L: Hey, Wyman!
+
+========================================================================
+COLLEWPCTC
+========================================================================
+That's a good idle. Smooth as uh, dick skin.
+There ain't nothin' smoother!
+Yep. Carb rebuild did its thing.
+
+I ain't hearin' any tickin' or knockin'. You?
+Nope.
+She ain't runnin' hot either.
+Nope.
+Boom! Healin' hands, boy. Healin' hands.
+
+No leaks?
+Nah. New hoses are good.
+Man, this thing's better than when it rolled off the lot back in '67.
+
+C'mon, Sparks! Let's grab a beer! I'd say we earned it!
+You fuckin' said it.
+
+J: Yeah. She's holdin' steady! Good mounts!
+J: Hey! Look what the cat dragged in!
+J: Wyman. Man. She's looks great.
+J: She's all yours. Don't get into too much trouble.
+L: Yeah. Good mounts. She's holding steady.
+L: Hey! Look what the cat dragged in!
+L: Wyman. Man. She looks great.
+L: She's all yours. Don't get into too much trouble, huh?
+
+========================================================================
+DISCOAF
+========================================================================
+J: Yes. I'm from the Gay Guide.
+J: I knew it! I knew it! Gay guide!
+J: I don't want it! Want a gay guide!
+J: I'm being persecuted by the gays!
+L: Yes. I'm from the Gay Guide.
+L: I knew it! I knew it! Gay guide!
+L: I don't want it! Want a gay guide!
+L: I'm being persecuted by the gays!
+
+J: No. Now chill the fuck out, asshole.
+J: Ah, that's fruity langauge! Fruity language! Gay guide language!
+J: I knew it! Gay guide! You're from the gay guide!
+J: I'm being persecuted by the gays!
+L: No. Fuck you though, FYI.
+L: Ah, that's fruity langauge! Fruity language! Gay guide language!
+L: I knew it! Gay guide! You're from the gay guide!
+L: I'm being persecuted by the gays!
+
+J: Hey. So, I found your magazine. S'kinda... gay.
+J: What? That's not mine! No! No magazine! Is it from 1982? Which issue number is it?
+J: Argh, no! You won't trick me!
+J: Gay guide!
+L: Hey. So, I found your magazine... It's very straight.
+L: What? That's not mine! No! No magazine! Is it from 1982? Which issue number is it?
+L: Argh, no! You won't trick me!
+L: Gay guide!
+
+I know you're out there! Gay guide! Out there!
+Leave Joe alone!
+Oh boy... I don't need that...
+Always coming. Always coming. Gay guide! Coming up here, apples!
+I know what you're up to! Can't fool me! This is a nice farm!
+Persecution! By the gays!
+Back! Back in the closet! Go on! Shoo!
+
+Aah!
+
+Stop honking! Stop it! This is not one of your fruity festivals!
+
+Ahh! The gays have explosives! Who gave the gays explosives?
+
+Ahh! The gays are trying to kill me! Call the police!
+
+I can't hear you! La-la-la-la-la!
+I know it's you! Go away!
+
+Wha- who? Go away! Are you from the Leonida Gay Guide? Go away!
+Gay guide! Gay guide. You're from them, aren't you?
+This is a heterosexual apple farm! Are you from the gay guide?
+
+I know you are. You are. Gay guide.
+I'm just... you're just...
+
+========================================================================
+DISCOAOT
+========================================================================
+J: Aww... Jay!
+L: Hey, that's sweet.
+
+J: Hm. Cute, Jay.
+L: Huh. Cute.
+
+J: Really? Huh, I didn't... That's sweet.
+L: Really? Hey, that's nice.
+
+========================================================================
+DISCOBC
+========================================================================
+Yee-ooh! That's it, girl! C'mon, shake it!
+Mmm! Mmm! Mmm! Mmm!
+Aww yeah! Right here's why I married you, girl! That's it right there! Fattest fucking booty in Port Gellhorn! Shake that ass!
+Mmm, you like that, huh? This is all yours now. Mmm! Mmm!
+Girl, you watch yourself now, I'mma clap this right here, right now.
+Oh yeah? You want it, you got to put a ring on it.
+Girl, look at your finger. Look at your fucking finger. Look at that rock on there.
+Oop! I guess you did....
+Damn right, I did! You see them other girls in Delights?
+You see the way they looked at that rock when I slipped it on? That's 24 carat, baby! That thing is mine! Claimed! That's my flag right there!
+I guess it is...
+Show me that move that you do on stage...
+What... like this one, huh?
+Aww yeah....
+
+Huh? Did you hear that?
+Who cares! Prolly racoons again. C'mere, baby!
+Woo!
+
+Tell me what I walked in on?
+We was takin' a bath!
+I could see that, you fuck. Why was you taking a bath together?
+We was dirty!
+Dirty? Why was you on his lap?
+Bitch, it's a small tub!
+"A small-"? You motherfucker!
+'Ey! 'Ey! C'mon, baby...
+“C'mon, baby”. Shit! “C'mon, baby”. Shit! I know what I saw!
+How about I go get in Trayvon's tub? Huh? How'd you like that?
+Ahh, go ahead, bitch!
+Yeah I fuckin' will!
+Yeah, well good luck! He don't want nothin' to do with your flat ass!
+Yeah? When'd he tell ya that huh? You had him in the fuckin' tub too?
+You son of a bitch! You're lucky I don't have a gun, or i'd shoot you right in the fuckin' head!
+Well shit, I wish you would, 'cause then I'd never gotta listen to you no more!
+And fuck you, flat ass! I got the best booty in Port Gellhorn!
+Oh yeah, says who, flat ass?
+Says you!
+Yeah well, guess what, flat ass? I lied!
+I fuckin' hate you!
+
+You hear that?
+I can't hear shit, because I got you screaming my fuckin' ear off!
+
+BL: Cute couple.
+BL: Yeah... Maybe we should get a trailer.
+BL: Yeah. Dream big.
+BJ: Hey. Couple goals.
+BJ: Hey, she's got a ring...
+BJ: Hey, first things first, let's start with the trailer.
+
+BJ: Psst. Dare you to knock.
+BL: Psst. Dare you to knock.
+
+J: Okay then...
+L: Okay...
+
+BL: That told you, bath buddy.
+BL: I do like a bath...
+BJ: Damn. Bath buddy. How could you?
+BJ: I'm a sucker for bubbles, babe, you know this.
+
+Oh shit what the fuck is that?
+Probably your fuckin' ex! Get down! Stay quiet!
+
+J: Is everything alright in there?
+J: Who's that, huh? Another of your fucking bath buddies? Ugh. Fuck off!
+L: Hey, you all good in there?
+L: Who the fuck's that, huh? One of your bath buddies? Fuck off, bitch!
+
+========================================================================
+DISCOBHSU
+========================================================================
+Did you pack it right this time?
+I pack it right every time, the last dude just didn't know what cord to pull! He woke up from the coma anyway, though, it's chill.
+Huh. We got this one before...
+Aww yeah. With the elevator and the clown, right?
+Man, they got some shit luck.
+Bro, is this, like, a crime?
+Nah, Benny told me pranks can't be crimes. It's free speech as long as it slaps.
+
+L: Rise and shine!
+L: Hm? Oh fuck!
+L: Fuck you, you're on scared shit!
+L: Like and subscribe, bitches!
+J: Rise and shine!
+J: Hm? Oh fuck!
+J: Fuck you, you're on scared shit!
+J: Like and subscribe, bitches!
+
+L: Fuck! Fuck!
+J: Shit! Shit!!
+
+Don't forget to pull the cord!
+
+No seriously, pull the cord.
+
+Pull the fucking cord! We can't get sued again!
+
+Woohoo! Yeah!
+
+========================================================================
+DISCOBWR
+========================================================================
+Fuck off!
+Beat it!
+Not home, asshole!
+
+Yeah, that's right!
+Yeah, go on home to pussy-ville!
+You've been served, punk.
+
+J: Foreclosed!
+J: Time for a renovation!
+
+
+No... wait... If you kill me, you'll just open up space for a replacement...
+The only way to really finish me... Is if you climb the ladder... and drop the property values...
+
+L: Oww... ah fuck...
+
+Su casa es mi casa, punk!
+Nice neighborhood you got here, I think I'll take it!
+Uh-oh, you didn't pass the credit check!
+You've been priced out!
+I have some places in Port Gellhorn that might be in your price range!
+I'm just charging what other buildings in the area charge! Because I own those too!
+I'll throw your ass out and make you crawl back to work here! Hope you like four-hour commutes!
+Say goodbye to your teeth and your security deposit!
+I'm gonna do some renovations on your face! Open up the space a little!
+Is that a handyman special? Oh, I'll take it!
+Feel that? That's what appreciating in value feels like!
+You're just an unfavorable demographic!
+
+How d'you like my urban renewal?
+You feeling this new development?
+I don't think you're a good fit for the area!
+Enjoy your matcha latte when you're sleeping in your car!
+You can rent your old place on cribcrash!
+I'm unstoppable! The market needs me!
+Feeling squeezed out? You should've bought ten years ago!
+No point begging! I've got new renters all lined up!
+This is what's best for business!
+Welcome to the property line!
+I'll remodel your face into the mat!
+Eminent domain, punk!
+
+L: Huh... Is this like a wrestling ring?
+J: Huh... Wrestling ring.
+
+J: Uh-oh, get up, Lu! Get up!
+L: Shit! Get up, Jay! Get up!
+
+L: Well someone's home...
+J: Well that guy's home...
+
+L: Ohh! He's outta there!
+J: Ohh! That's it! Good night!
+
+Hey! What the hell is going on out there?
+What the-? Don't make me come out there!
+Hey! You know who lives here? The Gentrifier lives here.
+Careful! Sounds like my entrance music!
+Hey! You wanna see what happens to vandals around here?
+You keep that up I'm gonna get mad!
+
+Goddammit, that's too goddamn far! I'm calling the cops! And I hate the cops!
+
+Don't... Don't get up there.... Don't... drop the property prices...
+Don't... bring the property values down on me...
+Don't do it.... Don't... Climb up there and bring the rent down...
+Wait, don't finish me... I might have some... international buyers...
+You're not strong enough to get up there and end it... You're just a renter...
+
+Looks like... the housing bubble... popped...
+
+ALT: Wait... I'll take it out of your security deposit...
+ALT: You don't have what it takes... I fixed the market... The rent's what I say it is...
+ALT: Just get down... You can't stop me... I'll double the cost of a coffee...
+
+
+L: Dare you to knock again...
+J: Come on... How can you not knock again?
+
+L: Ohh shit! You got this, Jay! Kick his ass!
+J: Ohh, he's big! You got this Lu! Take him down!
+
+L: Yes! Woo!
+J: Yes! Woo!
+
+L: Go on! From the top rope!
+J: Top rope! Let's go!
+
+L: Come on, Jay! Get up there, get some air!
+J: Come on, Lu! Get up there! Big finish!
+
+L: Here we go!
+J: Let's go!
+
+L: Aww, no finishing move?
+L: Ohh, I'm finished alright...
+J: Aww, not gonna finish him off?
+J: Mngh... I think I made my point...
+
+J: Killer Caminos! Double champ! How do you feel?
+J: Like I need a new manager...
+J: Hey, I was ready to tag in...
+J: Uh-huh...
+L: It's Deadly Duval! Undisputed champion! What's your message for the Hamlet wrestling community?
+L: Get a softer mat.
+L: I did look a little hard on the back...
+L: Yeah. You could say that...
+
+L: Foreclosed!
+L: Time for a renovation!
+
+J: Alright! You're in the wrong neighborhood, punk! The wrong neighborhood!
+J: Do you know who I am, punk?
+J: I am The Gentrifier!
+J: Oh, of course.
+J: And I am the zoning law!
+
+J: Go back to Vice City, asshole.
+
+I can't feel my... ugh...
+
+J: Yeah, nice try...
+
+J: No curb appeal!
+J: Oww...
+J: C'mere!
+J: Market correction!
+J: Here... comes... the eviction notice!
+
+L: You're late!
+J: You're late!
+
+J: Gotcha! Rent check!
+
+J: Nope! Rent check!
+
+J: Okay, relax-
+J: Rent hike!
+
+L: Alright! You're in the wrong neighborhood, punk! The wrong neighborhood!
+L: (ES) ¿Qué carajos?
+L: Do you know who I am, punk?
+L: (ES) ¿Qué carajos?
+L: I am The Gentrifier!
+L: And I am the zoning law!
+
+Wait, wait-
+Rent hike!
+
+L: Nope! Rent check!
+
+L: Gotcha! Rent check!
+
+L: No curb appeal!
+L: C'mere!
+L: Market correction!
+L: Oww...
+L: Here... comes... the eviction notice!
+
+L: Ugh, nope... Hell no, the fuck?
+
+L: Try Stockyard, asshole.
+
+========================================================================
+DISCOCAB
+========================================================================
+L: Hey, smokey! Kiss my black ass.
+J: Smoker! Smoker!
+
+L: Shone! Shone! Shut the fuck up!
+J: I'mma wreck yo' shit! Wreck yo' shit!
+
+L: Slow down, mami. Where my hug at?
+L: Literally. Literally. Literally. Literally. Literally. Literally, like... Literally.
+J: Green ass jit. Green ass jit. Green ass jit.
+J: You got hands? Run up. Run up.
+J: Bottles, bro! Bottles, bro!
+
+L: In Spanish: What's up, nasty bitch?
+L: In Spanish: Don't fuck with me! Don't fuck with me!
+L: Que cute. Que cute. Que cute.
+J: In Spanish: Shut up, cocksucker. Shut up, cocksucker.
+J: In Spanish: Fuck you, stink ass.
+J: Pero like, pero like, pero like, pero like, pero like, pero like...
+J: In Spanish: Take it easy... Take it easy...
+J: In Spanish: Come on, bro. Come on, bro. Come on, bro. Come on, bro. Come on, bro.
+J: So fucking refi. So fucking refi.
+J: In Spanish: Fuck! Fuck! What the fuck is it! Fuck it! Fucking hell! No fucking way! Fuck! Fuck off, fucker! Fuck!
+
+L: In Creole: Flat booty! Flat booty!
+L: In Creole: Stinky pussy...
+J: In Creole: Idiot! Idiot!
+J: In Creole: Little dick! Little dick!
+
+L: Ay mami! Ay mami!
+L: Yeah no. No yeah. Yeah no. No yeah. Yeah no. No yeah.
+L: Yeah no. No yeah. Yeah no. Yeah no. Yeah no. Yeah no. Yeah no. Yeah. No... Yeah.
+J: He's broke as fuck. Broke as fuck.
+J: Bro. Bro. Bro. Bro. Bro. Bro. Bro.
+J: The thing is, that...
+
+L: Such a mission. Such a mission. Literally... such a mission.
+L: Literally awesome. Literally cool. Literally super. Literally so cute. Literally literally.
+J: You called me on accident!
+J: Bitch left me on read. On read.
+
+L: Super cool. Super sweet. Super nice. Super amazing. Super hot. Super lame. Super Gross
+L: Super gross. Super gross. Super. Super. Super, super, super... Super.
+L: Bro. Bro, bro, bro, bro. Bro. Bro, bro, bro, bro. Bro, bro, bro, bro, bro. Bro.
+J: What's up, white boy?
+J: Daddy... Daddy...
+
+L: Damn girl, what that mouth do though?
+L: Yo, yo... what's good with ya, shawty? What's good with ya?
+J: Supposably. Supposably. Supposably he did. Supposably he fucked her. Supposably she fucked him. Supposably he fucked himself. Supposably she got her boobs done and fucked herself. Supposably.
+J: Let's just eat shit. Let's just eat shit and chill. Let's just eat shit and eat shit. D'you wanna eat shit? Let's just eat shit. And chill.
+
+L: She's nice! She's nice!
+L: Irregardless. I hate him irregardless. I love him irregardless. Irregardless, he's hot. So hot. Super hot, irregardless. Did you fuck irregardless? Irregardless.
+J: Damn, Daddy! What's good with with ya?
+J: This guy. This guy. This guy! This fucking guy!
+
+L: In Spanish: Ay little mama!
+L: In Spanish: If I catch you, I'll get you pregnant!
+L: In Spanish: Broke ass. Broke ass. Broke ass. Broke ass.
+L: The guagua sucks. The guagua sucks. Fuck the guagua. Fuck the guagua. Guagua sucks.
+L: In Spanish: Poor girl. Poor girl. Poor girl.
+J: In Spanish: What you looking at, white boy?
+J: In Spanish: I have my papers, you fucking bitch!
+J: In Spanish: What's up, dude. What's up, guy. What's up, bro. What's up, dude.
+J: In Spanish: Poor guy. Poor guy. Poor guy. Poor guy.
+J: Tiki-tiki. Tiki-tiki. Tiki-tiki. Tiki-tiki. Tikki-tikki-tikki-tikki-tikki-tikki-tikki-tikki-tikki-tikki-tikki-tikki-tikki.
+J: That's it. I swear. That's it. That's literally it. That's it.
+J: Smells like caca here. Smells like caca here.
+J: In Spanish: You know how it is. In Spanish: You know how it is.
+J: Salmon! I'll take the salmon!
+
+L: I don't care. Literally don't care. Ask me if I care! I don't care.
+L: Ay, ay, ay, ay, you a thot!
+J: His boat is bigger. His boat is bigger. Tiny boat. Tiny boat.
+J: Fucking narc, he's a fucking narc, bro!
+
+Tag me, bitch! Tag me!
+
+Fuck with me, ma. Not him. Fuck with me!
+
+Turn up! Turn up!
+
+Chill out, jit! Chill out!
+
+The fuck you on? Fuck you on?
+
+Ouch! Fuck you! Fuck you!
+
+L: In Spanish: Fuck you!
+J: In Spanish: You're so stupid.
+
+L: In Creole: What kind of shit is this?
+J: In Creole: You smell like shit!
+
+L: Bad for you! Bad for you!
+J: Want that smoke. Want that smoke.
+
+L: Don't play with me, bitch. Put that out. Don't play.
+J: Give me a hit. Give me a hit.
+
+L: Pussy hit, pussy hit.
+J: Put that shit out! Put that shit out!
+
+J: Wow. Inconsiderate.
+
+L: I'll shove that smoke up your ass!
+J: Lemme hit that, playboy!
+
+L: In Spanish: I hope your fucking lungs turn black, bitch!
+J: In Spanish: Looking like a cheap whore smoking that.
+
+L: You think you're cool?
+J: Ew. Fucking gross.
+
+L: In Spanish: Fucking bitch.
+J: In Spanish: ¡Small dick! ¡You bad in bed!
+
+L: In Creole: Fuck around and find out! Fuck around and find out!
+J: In Creole: Yo mama! Yo mama! Yo mama!
+
+L: Put it in your ass!
+J: Eat a fucking dick! Fucking dick!
+
+L: Bite me!
+J: You can get this work! This work!
+
+L: Oh yeah? Eat me, bitch!
+J: Yo, yo. I'm from the Midwest, bro. I'll handle this. I'll handle this.
+
+L: How dare you? How dare you?
+J: Stick it up your ass, buddy! Stick it up your ass!
+
+L: Fuck you too, fuck you too, fuck you too!
+J: Ohh, real mature!
+
+L: In Spanish: Shove it in your pussy!
+J: In Spanish: I'll cut that fucking thing off, motherfucker!
+
+L: God wouldn't like that! God wouldn't like that!
+J: Suck it, bro! Suck it, bro! Suck it, bro!
+
+In Spanish: Pay me! In Spanish: Pay me!
+In Creole: You're doing too much! You're doing too much!
+I'm so hot! I'm so hot!
+Show ass on live! On live!
+Like and subscribe! Like and subscribe! Hit that button!
+Yo, yo, yo, you live, bro? Sweet.
+Buck me! Buck me! Buck me!
+Ooh baby, lemme see! In Spanish: Ooh baby, lemme see, lemme see!
+
+Dick pics? Dick pics? Dick pics?
+
+In Spanish: Dump him, girl!
+In Creole: He's ugly. He's ugly.
+Looking for a third? A third?
+You let him hit? Let him hit?
+Cute, cute!
+She's cray, bro! She cray!
+Hot! So hot! Get a room! Too hot!
+In Spanish: A white boy? For real?
+
+Cheeks! Cheeks, cheeks! Cheeks! Clap cheeks! Clap cheeks! Clack cheeks!
+
+In Spanish: Buy me one!
+
+In Creole: Drunk bitch! Drunk bitch!
+
+Gimme a fucking shot! Wanna shot!
+
+We goin' the fuck up! Up! Up! Up!
+
+Woo, get it, bro! Get it!
+
+NINE1NINE! Going to NINE1NINE! Let's go!
+
+On the rocks! Gimme one on the rocks!
+
+In Spanish: Jagua Club! Better be Jagua Club!
+
+Duke 40! Good ol' Duke 40!
+
+In Spanish: Sit the fuck down! Sit the fuck down!
+
+In Creole: Fucking shit! Fucking shit! Fucking shit!
+
+I like it rough. Like it rough.
+
+Weak ass bitch! Weak bitch! Weak bitch...
+
+Oh, so scared! So scared! Not!
+
+Pussy! Pussy, pussy, pussy!
+
+Come at me, bro! Come at me!
+
+In Spanish: La Polilla Negra! I'm La Polilla Negra!
+
+Square up! Square up!
+
+In Spanish: Wash your ass!
+
+In Creole: Dirty dog! Dirty dog!
+
+Eww. Homeless.
+
+So gross, bro. So gross, bro.
+
+Dirty ass! Dirty ass! Dirty ass! Dirty ass!
+
+Need help! You need help!
+
+Gross! You look gross!
+
+In Spanish: Gross! Go Shower! Gross! Go Shower!
+
+Ooh, lookin' rough!
+
+In Spanish: Shit! Shit! Shit! Shit!
+
+In Creole: Oh my God! Oh my God!
+
+Psycho! Psycho!
+
+Seriously? Seriously?
+
+Bro!
+
+Not cool, bro! Not cool!
+
+Not me! Not me!
+
+In Spanish: Fuck! Fuck! Fuck!
+
+Take my wallet! Take my wallet! Take my wallet! Take my wallet!
+
+========================================================================
+DISCOCHH
+========================================================================
+J: Hey. Rock on, guys.
+J: Hell yeah, brother! Guests are always welcome in our lair. The pleasures of the world are his gift to all. The dark lord provides and we share.
+J: I'm kinda embarrassed we don't have food to offer. A true servant of Satan always keeps snacks for guests. Forgive me, Dark Lord.
+L: Oh. You guys having a good time?
+L: Hell yeah, sister! The pleasures of the world are his gift to all. Guests are always welcome in our lair. The dark lord provides and we share.
+L: I'm kinda embarrassed we don't have food to offer. A true servant of Satan always keeps snacks for guests. Forgive me, Dark Lord.
+
+J: Fuck it, why not?
+J: Hell yes, brother! Alright, this stuff is strong, but don't worry, we're on the journey together.
+L: Fuck it, sure.
+L: Hell yes, sister! Alright, this stuff is strong, but don't worry, we're on the journey together.
+
+Hell yeah, dude! What's ours is yours! Cheers!
+We're all his forsaken children here!
+
+Dude. You crushed that one. Have another if you want!
+Yes bro. Demolish the inhibitions that keep you from his dark embrace! But only if you're comfortable with that! Satan's super into consent.
+
+Hey, you're back! We still got beers!
+Your return fills me with a dark joy, hell yeah!
+
+You out? Alright, see you later, dude!
+You're welcome back in the lair anytime though!
+
+All good! Maybe next time! Hail Satan, dude!
+Hail Satan.
+Just us three! Hit the gas and turn it up, Steve!
+
+Dude, not cool.
+Wrong kinda brutal, bro. Cut it out.
+
+Whoa, not cool, dude!
+
+Easy, dude! Keep it chill!
+
+Chill out! I thought you were cool with Satan?
+
+Yo, who is this dick? Stop that shit!
+
+ATK: Fuck yeah! Open the pit!
+
+ATK: Hell yeah! Wall of death!
+
+Oh fuck, it's the cops. The dark lord hates cops. We gotta bail.
+
+Aw man, cops? Fuck the forces of control! We gotta bail.
+
+Oh nice, you taking a video? What's up? Hail Satan and take care of each other!
+
+Aw, no videos, dude, I'm kinda shy. Hail Satan though.
+
+Hey, nice, dude, trying to open this pit up?
+
+Nice, bouncing off each other already.
+
+Damn, you're going hard already! Brutal. We gotta catch up, Bub. We can't get outdone in our own lair!
+
+Dude, you're looking straight up possessed, are you already on some shit?
+You can ride out your trip with us! We'll be on your level soon!
+
+Man, phones really kill the energy. Lose the phone, feel the music. Live in the brutality of the moment.
+It's hard to embrace the darkness when you've got, like, cute videos and shit.
+
+Hey, can you stop? That's kinda annoying as fuck.
+Killing the satanic vibes, bro.
+
+Dude! You're looking brutal as fuck right now, dude.
+Yo, FYI. I've sewn up a lot of injuries in mosh pits and shit. I'm pretty good at it.
+
+Oh fuck, no! Dave!
+
+No! Bub is fucking dead!
+
+Holy shit, Steve! What the fuck?
+
+Oh fuck! Steve's dead!
+
+Holy fuck! Bub! No!
+
+Dave, oh fuck, dude, no!
+
+No, no, no! Bub, Dave! What the fuck?
+
+I think the ritual might be fucked, dudes. I don't feel his unholy blessing. C'mon, I think his new will is for us to hang and blast some metal.
+
+Dudes, I think the shit is all fucked. We gotta call off the ritual. We'll reaffirm our dark pact some other time.
+
+So? You coming?
+
+Come to the fire! The dark lord will grant us a vision soon!
+Yeah, get over here! We're about to be granted some crazy ass visions!
+I'm already seein' it!
+
+Yes, dude, meld your trip with ours, we will enter his realm together!
+We're gonna go apeshit in that realm!
+The realm is gonna be fucking sick...
+
+Shit, Dave, I can't get over there.
+
+Hey, Bub, I can't get to the van.
+
+Oh shit!
+Dude, bringing a corpse without consent is a major party foul.
+
+Fuck yeah. Dude's out here just trashing shit!
+Satan loves property damage, man.
+
+Dude, is that a sacrifice for the ritual? That's brutal as fuck, dude!
+Thank you, creature, for giving your life to honor the dark lord! I guess you can just throw it wherever.
+
+New friend! Join us! He beckons us into the inferno! We will be his wretched vassals and party by his throne! As long as you're up for that!
+
+Oh, you might wanna move your ride. Our brother Steve the Serpent, solid dude, not the greatest driver. He might hit your shit.
+
+Man, the serpent is late. You think he's alright?
+He might be picking up some pig's blood for the pentagram. Or some sweaters.
+Oh yeah, we got so fucking chilly last time. Man, that dude is so brutal and thoughtful. Love that dude.
+
+Okay, later! You're always welcome in the lair though!
+
+Hey, you're back. I'm Beelzebub, that's Dave. Shit, did we already say that?
+Anyway, grab a beer if you want. Getting ready for a ritual. Visiting the dark lord's realm.
+
+J: Looks like no one showed up to your party.
+J: Not a party, brother. We're preparing our minds and our spirits to be beckoned into his dark realm! The beer helps for that, the dark lord provides and we share.
+J: I'm kinda embarrassed we don't have food to offer. A true servant of Satan always keeps snacks for guests. Forgive me, Dark Lord.
+L: Kinda lame party, guys.
+L: Not a party, sister. We're preparing our minds and our spirits to be beckoned into his dark realm. The beer helps for that. You want one? The dark lord provides and we share!
+L: I'm kinda embarrassed we don't have food to offer. A true servant of Satan always keeps snacks for guests. Forgive me, Dark Lord.
+
+This song is lowkey brutal, man.
+Yeah man. First I thought it was too much pop influence, y'know, with it having a melody and everything, but now I'm down with it.
+Yeah. I first heard it when I was super into Boof My Liquified Brain, and like, anything's gonna seem pretty tame compared to that.
+Ohh, sick... Was that when they had non-human vocalists?
+Yeah the elk.
+Dude. So sick. I knew a guy who lost an eye in the front row of that tour.
+Sick.
+What about you, dude? You into this song?
+
+L: Sure. It's pretty cool.
+J: Yeah man. It's cool.
+
+L: Not my thing.
+J: Yeah, not really.
+
+Sick. I knew you were one of us.
+
+Hey, don't worry about it, took a minute for me to get it, but it grew on me.
+
+Just letting it soak in? I respect that.
+
+ALT: Whoa, are they dead?
+ALT: Brutal, bro.
+ALT: Hail Satan.
+
+Seriously, dude. You gotta cut that out. We're down for heresy and blasphemy, but not, like, being a dick.
+
+This asshole! Alright, Dave, I'm calling it off.
+Yup! The ritual preparation has been befouled by a rogue douchebag...
+Probably on some “Do as thou wilt” bullshit. Not a real satanist.
+
+Nice! Just make sure to use that thing on those worthy of his godless wrath.
+Yeah, there's plenty of dickheads around here poisoning the dark lord's most unfortunate children. You can go to town on those dudes. I do all the time.
+
+VAN: Hey, you should come too! You can enter his infernal dominion with us, it's a good ass time in there.
+
+CAR: Hey, dude, you wanna move your shit? We have a ritual to get to.
+CAR: Yeah, bro, your vehicle is keeping us from his dark embrace!
+
+OFF: Fuck yeah, dude! Fuck us! Fuck you! Fuck the ones in control!
+OFF: Our freedom is his will! Fuck the powers that be!
+
+UP: Shit! I thought tonight was the night. Alright, next time, dudes!
+
+J: Whoa, your new friend is carrying some brutal shit. He's cool though, right?
+J: Yeah he's cool.
+L: Whoa, your new friend is carrying some brutal shit. She's cool though, right?
+L: Yeah she's cool.
+
+Come on! Hop in and take the journey to the realm of the dark lord! It's like having your mind set on fire, dude. It kicks ass.
+
+J: Okay, but... what are we doing?
+J: Just breaking through the infernal veil, witnessing his forsaken dominion and knowing that his dark blessing is in all of our blackened hearts.
+J: Takes about three tabs and a couple rips to get there.
+L: Sure, quick question though: what are we doing exactly?
+L: Just breaking through the infernal veil, witnessing his forsaken dominion and knowing that his dark blessing is in all of our blackened hearts.
+L: Takes about three tabs and a couple rips to get there.
+
+J: You guys have fun, I think I'm good.
+L: Appreciate the offer, I'm good though. Have fun.
+
+ATK: Whoa, too far dude! Too far! We're out!
+
+ATK: Damn, that's way too much, dude! We're done here!
+
+J: Okay, dude. Eat some of these, drink this, smoke this.
+J: Nah nah, give him the good stuff, he's playing catch up!
+J: What is this?
+J: Ohh, you'll see, brother! You'll see! [laughs]
+L: Okay, dude. Eat some of these, drink this, smoke this.
+L: Nah nah, give her the good stuff, she's playing catch up!
+L: What is this?
+L: Ohh, you'll see, sister! You'll see! [laughs]
+
+J: My head... Where am I?
+L: Ugh, fuck... my head. Where am I?
+
+L: What the- Okay, what the fuck?
+J: What the f- Okay... What is going on?
+
+Feel the heat of his forsaken embrace! Don't burn yourself though!
+Pass through the gates! Enter the inferno! I love you dudes!
+The fire dances!
+He is pleased, dudes! He will welcome us into his scaly, shredded arms! The dark lord is ripped, dude!
+The moment approaches! We step into the circle and face the demons! Love facing demons with you guys!
+I think my skin is fake...
+
+L: Okay... Yup that did it...
+J: Yup... There we go...
+
+J: Yup... Still works...
+L: Okay... Guess I'm going again...
+
+J: Okay... One more time...
+L: Okay... Last time...
+
+Hell yeah! The serpent has arrived! What's up, Steve?
+I'm ready. Let's visit his unholy realm, Bub!
+C'mon.
+Fuck yeah!
+
+Oh hey, what's up?
+Bub! Beelzebub!
+What?
+Oh hey! Welcome, dude. Hail, Satan. Grab a beer.
+I'm Beelzebub... and that's Dave.
+Hail Satan, my friend. You wanna hang? We're getting ready for a sick-ass ritual later. [laughs]
+
+S: Steve the Serpent! What's up, brother? You look good!
+S: Yeah! Thanks, Bub. Hail Satan. You guys in a good headspace?
+S: Hell yes, brother! The dark lord has blessed us with good friends old and new! Ready to witness him upon his dark throne!
+
+VAN: You comin'? Wanna take the trip?
+
+Friends! Behold the flame! Seriously, behold it! His realm is revealed!
+Oh shit, there it is! Hail Satan!
+Hail Satan!
+Wait, something's weird. He isn't on his dark throne.
+Fuck, Bub! A pretender sits upon his dark throne!
+Fuck! Oh Satan, no!
+
+Look into the fire! Look into the fire! Look into the fire! Look into the fire!
+Look into the fire! Look into the fire! Look into the fire! Look into the fire!
+Hail satan! Dethrone the pretender! Hail satan! Dethrone the pretender!
+Hail satan! Dethrone the pretender! Hail satan! Dethrone the pretender!
+Look into the fire! Look into the fire! Look into the fire! Look into the fire!
+Look into the fire! Look into the fire! Look into the fire! Look into the fire!
+Hail satan! Dethrone the pretender! Hail satan! Dethrone the pretender!
+Hail satan! Dethrone the pretender! Hail satan! Dethrone the pretender!
+Look into the fire! Look into the fire! Look into the fire! Look into the fire!
+Look into the fire! Look into the fire! Look into the fire! Look into the fire!
+Hail satan! Dethrone the pretender! Hail satan! Dethrone the pretender!
+Hail satan! Dethrone the pretender! Hail satan! Dethrone the pretender!
+
+Hail Satan! Dethrone the pretender! Hail Satan! Dethrone the pretender!
+Hail Satan! Dethrone the pretender! Hail Satan! Dethrone the pretender!
+
+J: Wait... What the-? Oh shit!
+J: Dethrone the pretender!
+L: Wait... Oh fuck... Oh shit!
+L: Dethrone the pretender!
+
+========================================================================
+DISCOEMRSH
+========================================================================
+J: (ES) ¡Raaa!
+L: (ES) ¡Raaa!
+
+========================================================================
+DISCOFPH
+========================================================================
+J: Hey... You okay?
+J: What? Go on in talk to my husband! He deals with everything...
+J: Go on in he's feedin'-feedin' his damn cats, I got work to do out here!
+L: Hey, you alright?
+L: What? Go on in talk to my husband! He deals with everything...
+L: Go on in he's feedin'-feedin' his damn cats, I got work to do out here!
+
+I tell him! Not children! Not! He doesn't listen!
+
+J: Hey, lady! Your husband! You want me to call someone?
+J: No, no, no, no, no, no, no, don't need to call anyone, he's fine! Those cats-those cats love him, but they... He indulges 'em, ya see?
+J: They take advantage! He's fine! Now 'scuse me, I got work to do!
+L: Hey! Your husband! D'you want me to call someone?
+L: No, no, no, no, no, no, no, don't need to call anyone, he's fine! Those cats-those cats love him, but they... He indulges 'em, ya see?
+L: They take advantage! He's fine! Now 'scuse me, I got work to do!
+
+J: You sure you're okay?
+J: Busy. Working. Got shit to do.
+L: You sure you're alright?
+L: Busy. Working. Got shit to do.
+
+J: Lady! Your husband's fuckin' cat food in there!
+J: Yeah, yeah, yeah he's inside feedin', feedin' the cats! All the cats! I tell him!
+J: I say, Walter! You treat them cats like they're your babies! He doesn't listen. That's men for ya! Anyway! I got work to do...
+L: Hey lady! Your husbands ... cat food in there!
+L: Yeah, yeah, yeah he's inside feedin', feedin' the cats! All the cats! I tell him!
+L: I say, Walter! You treat them cats like they're your babies! He doesn't listen. That's men for ya! Anyway! I got work to do...
+
+J: You're going round in circles, moron!
+J: Busy. Working. Got shit to do.
+L: Hey, dumbfuck! You're going round in circles!
+L: Busy. Working. Got shit to do.
+
+J: Hey, lady! The body in the house! Do you need help?
+J: Help? Oh, you can bet I need help! Got this whole field to do! But does he lift a finger?
+J: Lazy is what he is! Those cats-those cats love him, but they... He indulges 'em, ya see? They take advantage! He's fine! Now 'scuse me, I got work to do!
+L: Hey! I was just in the house! There's a body there – do you need help?
+L: Help? Oh, you can bet I need help! Got this whole field to do! But does he lift a finger?
+L: Lazy is what he is! Those cats-those cats love him, but they... He indulges em, ya see? They take advantage! He's fine! Now scuse me, I got work to do!
+
+J: Lady! You know there's a fuckin' dead guy in your house, right?
+J: Yeah, yeah, yeah he is a deadbeat! Just feedin'-feedin' the cats! All the cats! I tell him!
+J: I say, Walter! You treat them cats like they're your babies! He doesn't listen. That's men for ya! Anyway! I got work to do...
+L: Hey lady! The dead guy in your house! What the fuck?
+L: Yeah, yeah, yeah he is a deadbeat! Just feedin'-feedin' the cats! All the cats! I tell him!
+L: I say, Walter! You treat them cats like they're your babies! He doesn't listen. That's men for ya! Anyway! I got work to do...
+
+J: Lady! He's dead!
+J: Sorry, can't talk all day! If it's business, talk to my husband! He's inside! Feeding the cats!
+L: Lady! He's dead!
+L: Sorry, can't talk all day! If it's business, talk to my husband! He's inside! Feeding the cats!
+
+J: Hey, crazy! He's fucking dead!
+J: Sorry, can't talk all day! If it's business, talk to my husband! He's inside! Feeding the cats!
+L: Hey, crazy witch lady! He's dead! Really dead!
+L: Sorry, can't talk all day! If it's business, talk to my husband! He's inside! Feeding the cats!
+
+Ahh! Ahh!
+Help! They're stealing our tractor!
+Someone fetch my husband!
+
+No use trying to scare 'em off!
+They're house cats! They won't leave!
+
+Ahh! They're bombing us! It's happening!
+Run! Someone tell my husband!
+
+AT: Ahh! I'm being kidnapped! I'm being abducted!
+AT: They finally came for us!
+AT: My husband will find me! He'll hunt you down!
+
+Coming through!
+I got a field to plow under!
+
+Goddammit! The goddam tractor!
+Hooligan! Ya fucking hooligan! My husband'll come for you!
+
+Scuse me! Plowing here!
+Watch out for the tractor!
+Oop! Walk it off!
+
+Hey! Watch it, goddammit!
+Take that thing back on the road, I'm working here!
+Are you blind? Farmer at work here!
+
+J: Hey, lady! What the hell are you doing?
+J: Tractoring, idiot! My husband! You wanna talk to him! Go on in he's feedin'-feedin' his damn cats, I got work to do out here!
+L: Lady – what the fuck are you doing?
+L: Tractoring, idiot! My husband! You wanna talk to him! Go on in he's feedin'-feedin' his damn cats, I got work to do out here!
+
+I'm allergic! I tell him! Allergic! He doesn't care! Says their his babies! Allergic! Makes me come out in a rash!
+
+
+Cheaper to burn the crop than sell it! Cheaper! Crazy! Burn it!
+
+No-see-ums! Goddamn no-see-ums! Everywhere! No-see-ums! Getting eaten alive out here! Damn pests!
+
+Saturday, Sunday, cats, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday, cats,
+Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday, cats.
+
+I'm going to have to plow this whole field under...
+I'm going to have to plow this whole field under...
+I'm going to have to plow this whole field under...
+I'm going to have to plow this whole field under...
+I'm going to have to plow this whole field under...
+
+Government's killing farming in this county! Killing it! Crops in the field! Rotting! That's the smell! Failure!
+
+Ugh, this field! This field, this field! Never gets any better, no matter how long you spend out here!
+
+========================================================================
+DISCOFRDGF
+========================================================================
+Oh, krass geil ... schau dir den Big Dog an ...
+XL, Baby ...
+Bei dem Teil muss man rauszoomen ...
+
+Woah, what the fuck?
+Oh, krass geil ... [Schreit]
+Dude, verpiss dich!
+
+Oh, hell yeah ...
+Oh!
+[Schreit] Dude, verpiss dich!
+
+========================================================================
+DISCOFTHO2
+========================================================================
+No, no, no, don't try to talk your way out of this, okay? You need to admit it, I want to hear you say it. You fucked up.
+Your valet was wearing cologne? Now my car smells like a fucking valet. A valet is supposed to smell neutral! Not good, not bad. Neutral!
+This is honestly pathetic. I'm only staying here for a weekend while my house is being fumigated, and you still managed to fuck it up.
+Now I gotta get my car fumigated to clear out the fucking valet smell!
+No, no, no! A free fucking room service isn't even close to enough.
+No, what's going to happen is you're going to fire the valet, and you're gonna send me a video of you doing it, and
+I'm gonna watch it on repeat to drown out the sound of the fucking AC, so I can sleep at night! Okay?
+That, or I sue this shithole. It's up to you. Have a nice day.
+
+========================================================================
+DISCOGBN1
+========================================================================
+I don't have to disclose a history of flooding! It's Leonida, a history of flooding is assumed!
+Oh shit! What the fuck was that?
+What the fuck?
+
+========================================================================
+DISCOHCR
+========================================================================
+ONE: Pass that shit back! You're hogging it.
+ONE: Huh? Oh sorry, here...
+ONE: Fuck man, why is it wet?
+ONE: I lost my dentures...
+ONE: Hmm? Biting whose asscheeks?
+ONE: Hey... my face is... I'm all... flappy...
+ONE: That's just the smoke. How many buds have we burned?
+ONE: I don't know... all of 'em?
+ONE: Yes...
+ONE: Who's... got the blizzy?
+ONE: No, nuh-uh, don't give him that. Take him outta rotation. No offense, Jerry.
+ONE: None taken.
+ONE: Listen, all of you, listen...
+ONE: I'm not linking with the plug until next week, okay? So enjoy it while it lasts...
+ONE: Nah...
+ONE: Man, that's some loud shit. Who you callin'?
+ONE: My guy, CashEZ. And, you know, this isn't the pharmaceutical wood, let me tell ya. This is straight za.
+ONE: Yeah, yeah, yeah. Yeah, well, alright...
+ONE: Hey, hey...
+ONE: Hook me up.
+ONE: Hook yourself up. He deals out of the mobile library. Flips bricks too. Reup, bitch. He's got the whole village rippin'.
+ONE: That's why you always got your nose in a book, huh? Shit...
+TWO: Listen, listen.
+TWO: 'Cause I just wanna say...
+TWO: I am loving Sands of Time! Shit, that joint's a goddamn titty bar!
+TWO: Me too.
+TWO: No, wait, wait, wait wait, wait, did you see Merv? He was, I mean... I didn't know bro could move like that...
+TWO: But that's aerodynamics, 'cause that man...
+TWO: he was ass-out freeballin' through reception. Just goin' to town on that thing. Security had to chase him down!
+TWO: Nah, nah, nah. Merv was nothin'. You should have heard the couple clapping cheeks in the room next to mine... bam, bam, bam.
+TWO: I thought... they were gonna come through the wall.
+TWO: Next day, they took his ass out under a sheet, down to the morgue. That's how you go, man... that's how you go...
+TWO: Yeah well, all I'll say is, Kathleen better get a new hip replacement, 'cause I straight blew out those titanium alloys.
+TWO: I'm glad my wife's dead 'cause a titty-job from Kathy Double-G was the highlight of my life.
+TWO: My man...
+TWO: What is it about that place?
+TWO: Ha! Flacibo.
+TWO: You think?
+TWO: I saw it, the evidence, right in front of my face... so many tents pitched by the pool.
+TWO: Hey, stoke the fire some more, huh? I'm in my happy place.
+TWO: Yes, ma'am!
+TWO: Man... this is the life...
+TWO: You feelin' it?
+TWO: Oh yeah...
+
+Hey, did anyone see... the rocks?
+What you talking about, chief?
+The rocks, you know? The... they were rocks. Everybody's talking about the rocks.
+How fried are you?
+I know what he's talkin' about.
+This some real shit. I saw one... I'm serious. Joan had it, down by the beach. And Karl, she said he got one too, you know?
+Oh hell no.
+Why everybody got one but me?
+Too busy hittin' those trees.
+Nah, baby, those trees hittin' me.
+
+What... what... what was that?
+Huh?
+You all... you heard that noise?
+I didn't hear anything.
+Hm? What are you talking about?
+Relax...
+
+Hey, Chuck, you good? You're not dead or nothin', are you?
+Yeah, I'm good. Just, uh... just resting my eyes...
+Fuck... I haven't been this high since 1986, The Number of the Breast tour.
+Oh shit! You were there?
+Uh-huh...
+Maybe I danced with you, huh? I can picture you there... little skirt, little perm...
+Hey, hey, hands to yourselves. This isn't Sands of Time.
+Whatever.
+Should we go back?
+No.
+Nah.
+No way... I'm in heaven, my man. This is heaven...
+
+Yeah, yeah, yeah...
+Crazy, man...
+
+========================================================================
+DISCOHEC
+========================================================================
+J: Hollow Earth, huh? I always wondered what's going on down there...
+L: Hollow Earth? I guess I've never seen the earth's core myself...
+
+J: Hollow Earth. It's so cool you guys don't let the facts get in your way.
+L: Hollow Earth, huh? If I talk to you, you're never gonna shut up, are you?
+
+Well, hey there, hey there. Thanks for stopping by today. Just you being here, you're already in the top percent of a percent of a percent of open-minded people in America.
+I hope you appreciate that, hope you give yourself a pat on the back. You're already cutting edge.
+Now look, I'm not here to convince you of anything. No. It's not about why I'm here. It's about why you're here.
+And I don't know the answer to that. Maybe you dug a hole in your back yard one day and thought to yourself...
+"Wait a minute, the further down I go, the colder the earth gets... But mainstream “science” says the center of the earth is nine thousand degrees Fahrenheit!"
+"How can that be? Because it feels to me like the center of the earth is... air conditioned..." Yep! That's a common story, lot of our people started that way.
+Or maybe you had a Pocket Muncher in the microwave one day, and you bit into that hot cheesy goodness, and you thought to yourself...
+wait a minute, is the earth really just like a Pocket Muncher? Does it really have a “crust”? Their word, not mine! “Crust!”
+Why are our so-called “geologists” basing their “scientific” terminology off of tasty microwave snacks? Hmm? And wait, does the earth really have a “core”? Like an apple?
+And is that core really molten rock, just like a Pocket Muncher is full of molten cheese?
+None of this makes any sense! That's another common story, a lot of our people started that way too.
+Or maybe, maybe... you were in the bathtub one day and you saw the shampoo bottle lying there in the water and you asked yourself...
+"how the earth is supposed to float in space if it's full of so much molten rock it weighs six billion trillion tons?"
+Why doesn't it sink?
+Well listen. If any of that happened to you, let me tell you, you're not crazy, and you're not alone.
+The evidence is all around us. It's basic, everyday science! We got all sorts of fact-finders in our little movement, you'd fit right in.
+Former IAA agents. Former Geologists. Two congressmen. Air Force Pilots. Librarians. Tax accountants. Couple of microwave repair guys.
+I'm just a simple former schoolteacher from Ambrosia, but there are more PhDs on our LifeInvader group than in ninety-nine percent of Ivy League universities.
+So yeah. Welcome to the truth, fellow seeker. I'm here to facilitate you in any way I can.
+
+J: Hey. You had me at “Pocket Muncher”. Love those things.
+J: Yup. Yup, yup, yup. You're on the way, brother. Next stop, the air-conditioned center of the earth.
+
+J: You know, some people really shouldn't have the internet.
+J: Oh I know. Luckily I have a website, so there's at least a chance they'll stumble into the truth.
+
+L: You know that's weird, because I have taken a bath before...
+L: Yup. Yup, yup, yup. You're on the way, sister. Next stop, the air-conditioned center of the earth.
+
+L: Okay, quick question though, sorry if this is off topic, have you ever gotten laid?
+L: [clears throat] I'll have you know I'm a happily married man, and my wife is also in the movement,
+L: and I have used a tuning fork to determine the solidity or hollowness of her buttocks. And they are solid.
+
+J: Okay. If a sniper kills you right now, I'll be sure to look that up.
+J: Good. That's all I'm asking.
+L: Sure. If a sniper gets you in the next minute, I'll probably check that out.
+L: Good. That's all I'm asking.
+
+J: Sniper, huh? They couldn't have got you before I listened to that whole speech?
+J: [laughs] Keep talking. You won't be so skeptical when you got bits of my brain in your hair.
+L: Okay. If there's a sniper listening to this, you could've pulled the trigger before I had to listen to all that...
+L: [laughs] Keep talking. You won't be so skeptical when you got bits of my brain in your hair.
+
+I'm sure you're taking that for all the wrong reasons, but that's okay! The hollow truth will out!
+
+Wear it with pride! You have the curiosity and intellect of a genuine truth digger. You're ready to have the lies hollowed out of your head.
+
+You better not be planning on wearing that sarcastically. Remember, a hollow mind is an open mind.
+
+Come on, don't be scared! The truth usually hurts, but not when it's Hollow!
+Don't listen to the lies. It's more than just the core!
+It's free education! Class is in session. Come on over.
+You can do your own research, and I'll show you how. We can do our own research together!
+I can tell you're curious. Your mind is hollow and ready to be filled.
+
+You can walk away, but seeds of truth have already been planted! Remember! Your head can only be full of questions if it's hollow! Think about it!
+
+Ah, curiosity brought you back! Now, where was I...
+I knew you'd be back. Couldn't stop thinking about the questions, huh? So, what was I saying...
+You're back. Don't worry, you're not the first to be frightened by the truth at first. Now, what was I telling you...
+
+Yes. Yes. The truth can have a powerfully destabilizing effect. I was doing the exact same thing the first time I had doubts about Solidism.
+
+Well, alright. I'm just a former school teacher, but you can take a photo. No filters though, they can affect your real face.
+
+I want to thank all of the esteemed members of our community for joining me for this closed-door, clothes-optional lecture.
+As you all know, I have been studying Hollow Earth for decades now, and though I am thrilled by the growth our community has experienced
+through the research sharing power of social media, sometimes the most sensitive experiments must be done among a select few observers.
+You are my select few. Like me, you have become experts in geology, astronomy, speleology, and hypsometry
+just through the process of seeking the truth about our planet that so many seem intent to hide from us.
+But there is an area of study that I've become increasingly curious about as our community has grown.
+Physiological evidence of the hollow earth. Oh yes. Our own bodies are crying out! Testifying to the hollowness of the earth beneath our feet!
+And today, we're going to conduct a very simple experiment together using our own bodies as scientific instruments.
+I'd like everyone to stand up. Good! Now, stand up, yes, good.
+Now, there are two parts of the human anatomy that allow us to feel, physically feel, the effects of gravity on our bodies.
+The female breasts, and the male penis. Now perhaps you'll see why this lecture was clothes-optional!
+And it's wonderful to see how many of you have taken advantage of this opportunity to be free of your clothes,
+to be free of society's primary form of bodily control!
+Yes, sir! Take it all off! Don't worry if you're aroused! The truth is arousing!
+So, everyone, I want you to take the complimentary protractor we handed out when you came in, and hold it up to yourself.
+Gentlemen, you're trying to calculate the angle of your shaft relative to the earth, ladies, the same for your breasts.
+Do look at the slide we're projecting onto the rear wall there, which shows both the proper technique, and crucially,
+shows the two possible sets of results for this experiment: the shaft slash breast angle of incline assuming a hollow earth,
+and the same calculation for a solid earth.
+And based on some of your faces, yes, ma'am, it's extraordinary isn't it? I think you can all see where this is going!
+Your genitals are God's plumb line! The earth is hollow! This is the divine trigonometry of the universe!
+Now, I'm going to step down from the stage, and I'll be going around taking photographs
+for anyone who wants to take their very own bodily proof of the hollow earth home to show their friends and family, all for just fifty dollars.
+And if any of you are especially responsive to the sensual and erotic power of hearing and seeing the truth for the first time,
+feel free to express yourselves! There's no judgement here! I'm feeling particularly responsive myself today, okay? [laughs]
+Okay, who wants a photo! Fifty dollars! That's with a special member's discount!
+
+Okay. You're with me so far. But now it gets serious. Because the next thing you need to know is... and this is just me being fair and honest and open with you...
+the first thing is that, even just by talking to me, hearing what I just said now, they put you on a list, okay?
+You have a right to know that. You just got added to just about every government watchlist there is.
+FIB. IAA. Space Agency. The Geological Research Institute of America.
+And let me tell ya, that one's a bitch. Not a list you wanna be on. They will black bag you in a heartbeat. Nowhere they can't reach.
+Those groups are all taking orders from the GRIA.
+And look, if a sniper takes me out during our conversation, first of all, I want you to tell the world it wasn't suicide, okay?
+I'm a former schoolteacher from Ambrosia, I pay my taxes, and I did not kill myself. But if that happens while we're talking,
+I want you to go onto the internet, and search for “Hollow Earth no stuffed crust conclusive proof aliens too re-re-re-re-re-reupload”.
+Use exactly those words. In quotes. Otherwise it won't come up at all. They've tweaked the algorithm to hide it.
+And I want you to notice that it's on page seven of the search results, even though you searched for the exact title.
+Anyway, if you see a press release from the Geological Research Institute of America saying I tripped over in my apartment and hung myself... you watch that video.
+It'll explain everything. And ask yourself, why don't they want me to see this?
+And, why would the GRIA publicly assassinate a former schoolteacher from Ambrosia with no criminal record?
+You start pulling on that thread, it'll take you straight to the center of the hollow earth, my friend.
+
+GUY: Oh God! You're one of them! The GRIA!
+
+Oh my goodness! The truth is just causing chaos today!
+
+This is all legal, officers! You can't arrest the truth!
+
+Could you stay on the public side of the table please? This side is for Hollow Earthers only...
+
+Oh my goodness. See? That's what the solid earth cognitive dissonance will do to you...
+
+Oww!
+
+Now, now. However alarming you find the truth, violence is not the answer.
+
+Good. You can't assault the facts.
+
+Yes, yes! By all means, fact check me in real time. I welcome it!
+Just be sure you don't look at the first thirty-nine pages of search results, those are all GRIA sponsored.
+
+Oh my goodness... Did the GRIA try to stop you attending today? My compliments to your perseverance...
+
+Okay, well, thank you for your time today. It's been fun talking to you. Remember, this is just the start of your journey.
+I always encourage people to do their own research. Start small! My journey started when I tried just... knocking on the earth in different places and listening to the sound.
+Follow your instincts. The hollow truth will out. Feel free to take a complimentary hat, you have a good day.
+
+BJ: See, babe? Not crazy at all...
+BL: Jay, if you ever loved me, get me out of here...
+
+BJ: What day is it?
+BL: Babe. For the love of God. If I say the earth is hollow, can we go?
+
+BJ: Hey, it wasn't for nothing. We got a hat.
+BL: Is it really over?
+
+Okay, so as I was saying...
+Now, as I was about to say...
+Alright, now, to get back to my point...
+
+Oh God! It's happening! The GRIA! Code red, code red!
+
+GUY: C'mon! Get your Hollow Earth merch! Dismantle the mantle!
+
+========================================================================
+DISCOM02
+========================================================================
+Yeah, can you hear me? Yeah. No, no, no, like I- like I was saying, once we dump a little money in this place, get everything renovated,
+I say we make an offer at nine hundred K and go from there, don't you think? Factor in the brokerage splits, taxes... the margin on this thing is gonna be insane!
+I mean, I'm looking at this place now and it just oozes potential. You might see the overpass I've been looking at and think noise, but what I'm thinking is access.
+And, you know, even the thrift store across the street. Today, it's a thrift store. Tomorrow? It's the next Rockridge. Art, fashion, beauty.
+All right here if we attract the right investors.
+It shouldn't cost too much to flip. I can get a few Mexicans or- oh, sorry, “Cubans”, to gut this shithole,
+throw something up for a fraction of the usual cost. Now, if we get the walls finished with microcement? We're breaking even already! Clients love throwing money at this shit!
+Oh, and get this, we might even be able to ink up a little TV deal around this whole thing. I'm tight with a few producers,
+we do lunch, I say the word and boom, we're on Poverty Flippers. Easy money!
+Well no, yeah, the tenants were the big roadblock. You know how they are. “I don't wanna go, I've lived here for twenty years!” Blah, blah, blah, blah, blah.
+For a while, I didn't even know if we were gonna get 'em all out. I put in some calls though.
+Yeah, yeah, then apparently there was some kind of drug lab here, but, someone blew it up? Was that you? I didn't ask anyone to do that...
+Oh, okay, well if you said it was you I was gonna give you a bonus. Super low-red-tape option. So streamlined.
+But yeah, okay, no bonus for you. Take notes. Do better next time.
+Okay yeah... Yeah! Yeah, yeah, for sure...
+No, n-n-n-n-n-n-n-n-n-no! Yeah, no... No, yeah... Absolutely...
+Okay, lunch! No, brunch! No! Cocktails! Cocktails?
+Okay fine, coke! See you tomorrow morning. Love you, baby!
+
+CAR: Hey, what the fuck, that's my car!
+
+J: Sounds like a fun conversation.
+J: Hey, jackass, on the phone here, can you let me do my job? Maybe you should get one of those.
+L: Hey, that's real interesting.
+L: Hey, lady, see this thing in my hand? It's called a phone. And clearly, I'm using it.
+
+J: Ya know, I got a nice trick to shut people up.
+J: Listen, I don't carry cash, alright? Go be homeless somewhere else!
+L: Hey, don't let me distract you. That coke habit isn't gonna fund itself.
+L: Is... am I... am I speaking English? Do I need to call my gardener down here to translate? Fuck off!
+
+J: Yeah, you're just great.
+J: Listen, I don't carry cash, alright? Go be homeless somewhere else!
+L: Yeah. I noticed.
+L: Is... am I... am I speaking English? Do I need to call my gardener down here to translate? Fuck off!
+
+J: Know we can all hear you?
+J: Hey, jackass, on the phone here, can you let me do my job? Maybe you should get one of those.
+L: Maybe it's time to shut up, huh?
+L: Hey, lady, see this thing in my hand? It's called a phone. And clearly, I'm using it.
+
+Hey! Hey! Get outta here! As of yesterday I own this shithole! Which means you're trespassing, and I get to legal kick your ass!
+
+Hey! What the hell?
+
+Street people, you know? Anyway, what was I saying? Oh...
+
+Oh fuck me. Lemme guess, you don't have insurance! Of course you fucking don't! I'm just gonna have to take the fucking hit.
+
+Uh, that's mine, thanks. Maybe if you work hard for a few decades you can afford one too.
+
+Hey! No one fucks with the car. That's a diamond-flaked paint job and it costs more than you make in a year! I'm gonna kick your ass!
+
+What are you trying to do, go viral?
+
+Hey, no one touches the phone. Fuck you!
+
+That all you got?
+
+You're a biohazard, just... stay away.
+
+Idiot.
+
+Who the hell let you out in public?
+
+You deserve it!
+
+Hey, no cops, unless they wanna harass the homeless people, that's fine.
+
+Excuse you.
+
+Really? What do you need that for?
+
+THR: Hey! Hey! Get outta there! As of yesterday I own this shithole! You're trespassing, I'm calling the cops!
+
+Hey, yeah, police? I need you down on Southwest 7th Avenue.
+Yeah the piece of shit motel. I just bought it and some random member of the public is trying to get in.
+I need you to come and shoot them. Make a statement. Thanks.
+
+========================================================================
+DISCOMDD
+========================================================================
+J: You okay, bro?
+L: Having a good time there?
+
+J: Your phone, bro.
+
+J: It all got a bit too much for you, huh?
+L: Jeez, look at you...
+
+J: Okay. What about seven? Or five? Your nine's pretty good too.
+L: Okay, say it with me. One, two, three, four...
+
+J: Yeah, sleep if off, bro...
+
+J: Dude... what?
+
+J: Mmhmm...
+
+L: Bro... The fuck are you saying?
+
+J: Next time, stick to the Pisswasser.
+
+TV: Aww, hey...
+
+J: You, er... you dropped your phone there, bud.
+
+L: Your phone. It's on the floor.
+
+J: Mmhmm... Wait, what?
+
+L: Yeah, so, your phone? You dropped it, buddy.
+
+L: You took too much, bro.
+
+L: Nuh-uh...
+
+L: Pride of fuckin' Ambrosia right here...
+
+J: Drink some water, man.
+
+
+L: Damn, bro. You gotta hydrate.
+
+J: Wakey wakey, trashbag...
+
+J: Bro, real talk? You are gone.
+
+
+J: Go into the light... fuckin' idiot.
+
+J: Mhm...
+
+L: Lookin' good, bro...
+
+L: Sleep tight, buddy.
+
+L: I love you, mommy...
+
+L: Sweet dreams, asshole.
+
+L: Hmph...
+
+Is four-two, two four-twos, two fours and twos... Four of twos and fours...
+Two twos, two fours, and twice... and twice, then twice, twice the twos and fours...
+Two four two, four two four, is two, two two two two... four four four and two.
+
+Twos and twos and twos and two fours, and, and four-two fours...
+Four two-fours, two... four-two, four-two, four-two, four-two... four for four.
+Four for four and the twos, too. Two twos, and two fours, and two fours and two four. Two fours is two-four and four before... Two fours.
+
+Fours and twos and fours and twos and fours and twos and fours and twos and... Two four-twos , two two-fours.
+Four twos and fours for two fours too. Two four two, two twos, two fours, four two, four two...
+
+Four, two, two... Nope. Nope... No, don't even worry about it. I'm the only one who knows. The only one.
+They literally can't get it open. See? Two four twos and four two fours...
+
+Hey...
+Huh?
+
+J: Dude, you are gone.... Hey, look, are your hands melting?
+
+(ES) ¡Aaaah!
+
+L: Bro, you went deep. I think your brain's turned inside out.
+
+Yeah...
+(ES) Je, je, je.
+
+Two four, two four, two f... four two, four two...
+
+No, no! La-la-la-la-la! Four-two, four-two, I'm not listening... Four-two, four-two... four two! Four two! Four...
+Two twos and two fours, like two four twos... Two fours and two twos...
+Four is four is four too. Two-four-two, four-two's, like two twos and two fours. No, two fours and two fours.
+
+(ES) Mmm...
+
+My... what? I just had it. I mean what... oh, yeah...
+Yeah... what is this? Oh yeah, yeah, yeah, this is it. Yeah, yeah, this is it.
+
+No wait, shh... she just texted back. No, no no no no. Ohh yeah, yeah, yeah I see. I see.
+
+
+ALT: (ES) ¡Aaaah!
+
+========================================================================
+DISCOMOTB
+========================================================================
+
+Hey! I'm filming a video here! This is a top-tier subscriber award!
+
+No! Please, I-I can't run when I'm in mermaid form...
+
+Hi...
+
+Right back at ya.
+
+Hey, I got that on camera, asshole!
+
+J: So, you pulled in any sailors?
+L: So, you lured any sailors out here?
+
+J: So, you gotta moisturize those scales?
+L: So, you gotta blow-dry those fins?
+
+J: Looking mythical, bro...
+L: Well, you look mythical, man...
+
+J: How the hell you even get into that thing?
+L: Damn, how'd you squeeze into that, huh?
+
+J: Didn't know manatees came out this far...
+
+J: Damn, the trash that washes up out here...
+L: Man, there's a lot of trash in the ocean these days...
+
+Hey, could you spray some water on me? Gotta get my glisten back. This tail chafes like hell when it dries up...
+
+You wanna stop talking shit and spray some water on me? Gotta get my glisten back. This tail chafes like hell when it dries up...
+
+Okay, guess not then...
+
+Well, good riddance...
+
+You're a fan, huh? Catch me on Snapmatic sometime. Me. Kiddie pool. Bubbles. You'll subscribe like that.
+
+Oh great... you're back... yay...
+
+Hey, thanks for the follow!
+
+L: Y'know, this is the closest I've ever been to a manatee...
+
+I'm shy...
+
+Motherfucker... move!
+
+Look, if you don't move, it's technically a collab and, eh, you're not a mermaid, so...
+What? Just can't stand to see a mermaid succeed, is that it?
+Really? You have to be in this fucking spot on this fucking island??
+
+This is fucked up... I'm beautiful, goddammit!
+
+Does this look like Port Gellhorn to you? Take that shit elsewhere!
+
+Aw Jesus... The fuckin' cops? Seriously?
+Excuse you...
+
+You're ruining this for me!
+
+Y'know, that's real distracting.
+
+Hey, listen, do me a favor and don't get blood on me, alright? The tail's custom-made.
+
+Seriously, the hell's the matter with you?
+
+You drunk? Listen, no passing out, no throwing up. If you need to piss, find a bush. I don't wanna see your junk, okay? Ruins the magic...
+
+Ooh, look at the weather!
+
+Do my fans count? Check my Snapmatic @RainbowRipple!
+
+
+I feel mythical...
+
+Hey, you ever been bitch-slapped by sixty pounds of latex?
+
+You're just jealous 'cause you couldn't pull off a pair of pasties like these...
+
+You're lucky we're not in the water, you wouldn't stand a chance!
+
+Hey. Kinda in the middle of something here. Ya mind?
+
+Hey, guys. Kinda in the middle of something here. Ya mind?
+
+Alright, you wanna watch, you can watch. Just... try not to get in the way, okay?
+
+Sparkly...
+Catch me if you can... Wooosh... wah... wee...
+Down here we're free...
+
+The bottle's right here. C'mon, mist me.
+
+J: Uh, sure...
+L: Uhh, okay...
+
+J: Uhh, I'm good, thanks.
+J: Your loss. There's folks out there would pay top dollar to do a little misting...
+L: Uhh, you know what? I'm gonna pass.
+L: Your loss. There's folks out there would pay top dollar to do a little misting...
+
+Ahh see, I knew you couldn't resist.
+
+Hey, would ya-would ya bring that back? Ugh. Asshole...
+
+Thank you...
+
+Alright, show's over. Time to work on my tan...
+
+Hang around if you like, but it's not as glamorous as it looks. This members-only shit takes all day.
+
+Hi!
+Hmhmhm...
+Mwah!
+Yay!
+
+Anyone tell you you'd look good in fins? You got the hips for it... Like me...
+
+There. Now we can both relax...
+
+GUN: Whoa, aint no need for that thing here.
+
+Hey, watch out! Nearly lost my fucking tail...
+
+Huh, nice mask, but... if you're gonna do a roleplay shoot, find another beach.
+
+Okay... You can have one for free.
+
+Hey c'mon, no free pics! My Snapmatic's got better ones anyway. You know, with sparkles and filters and shit...
+
+R: Oh, you know what? Suck it! I'm done anyway. Might as well catch a tan while I'm out here.
+L: You know what would help you right now? Legs.
+J: Damn, if only you had legs to come set it up again.
+
+R: Whatever. Just leave me alone, would ya? Might as well work on my tan while I'm out here...
+L: Hey sorry, man.
+J: My bad, bro.
+
+Oh fuck you, that angle was perfect!
+
+Hey, I said one!
+
+You're really killing the glamor vibes here, y'know that?
+
+Oh! What the fuck?
+
+I said excuse you!
+
+Motherfucker, stop it!
+
+Oh sure. Just help yourself, why don't you?
+
+Argh no, not again, please just leave me alone!
+
+Okay, that's enough of that... Gotta work on my tan...
+
+UP: Okay, show's over everyone. Guess I'm just gonna work on my tan...
+
+Jesus. I should charge for those...
+
+Hey has my glitter come off? No wait, don't tell me...
+
+Hey, do me a favor, if you see an angry lady out here calling for “Ray”, that's my wife, just tell her I'm bowling...
+
+I am so fucking pretty...
+
+Do you like my seashells?
+
+Hey, wave daddy...
+
+Splish-splash with me!
+
+Have you heard of the Mile Below club? I'm a member!
+
+Psst, hey, Hey. You're blocking the view of the goods here...
+
+What are you doing? I'm trying to film!
+
+I did not put this tail on just to get a shot of your ass.
+
+Please... Just let a siren be!
+
+I'm sleepy, goodnight everybody, mmm...
+
+Yes! Yes! Yes! Yes! Yes! Yes! Yes! Yes! Yes! Yes! Yes!
+
+========================================================================
+DISCOMSD
+========================================================================
+J: Jason...
+
+You can't stay away...
+
+Shh, shh, shh... I know, I know...
+
+Jason...
+Jason...
+Jason...
+Jason...
+Jason...
+
+L: Lucia...
+
+Lucia...
+Lucia...
+Lucia...
+Lucia...
+Lucia...
+
+You need me...
+
+I knew it... I knew it...
+
+You and I...
+
+We were connected...
+
+Only you understood...
+
+Join me!
+
+Yes.... Yes... I'm here... Waiting... Come... Join me...
+
+========================================================================
+DISCOPSY
+========================================================================
+J: Nice place you got... Few months now, hm? You sleep well, for a soldier...
+J: And who's this girl? She likes you. D... D for... Doris? She's sweet...
+L: Hmm, hmm... Palm leaves... Waves... Cheer up, it beats a bottom bunk, huh?
+L: [scoffs] Orange ain't your color, hon, mm-mm...
+
+J: Well... Moving on, are ya? With a thorn in your side...
+J: Mold... cigarettes... that green carpet. Hey, this is my kinda place... I think you should stay here... But you won't...
+L: Smoke... Smoke... Run... Run... You think you have time to play nursey?
+L: That's sweet... You rest up too... You're gonna need it...
+
+J: Hm. I see a deck of cards... hearts... Love the new décor, hun... Playing for keeps now...
+J: Careful though... “crackhead!”...
+L: Look at you... Coming up in the world... Bright lights... You think you can be in charge...
+L: But you can't... No more than me...
+
+J: Shh, shh... I hear it... Ding!
+J: Going up... Going up going up... Your feet don't even touch the ground... Is there another way down? I don't think so...
+L: Mm-mm... hm... Salt? The ocean, huh? Well look at you, living high... Fuck! I shoulda charged more...
+
+J: Playing for keeps now... This working out how you wanted it? Don't bother answering, I'm not a fuckin' shrink...
+L: Whoa, my head, dizzy, dizzy... Alone, together, alone, together...
+L: Good luck to ya, 'cause fuck that...
+
+Oh. You pay up front this time.
+
+J: Hey... Rita? It's me again.
+L: Hey... Rita? It's me again.
+
+J: Rita?
+L: Rita?
+
+Hmph. You again, huh? Let's see the money.
+
+J: Rita! You okay?
+J: Rita!
+L: Rita! You okay?
+L: Rita!
+
+No, no, no, no...
+
+J: Hey... Rita? I think you met a friend of mine. I'm Jason.
+L: Hey... Rita? I'm Lucia. I think you did a reading for a friend of mine.
+
+Oh. Jason. Pay up front.
+
+Oh. Lucia. Pay up front.
+
+J: Hey... Rita? I think you met a friend of mine. I'm Jason.
+L: Hey... Rita? I'm Lucia. I think you did a reading for a friend of mine.
+
+Hmph. You're with Lucia, huh?
+Let's see the money.
+
+Hmph. You're with Jason, huh?
+Let's see the money.
+
+J: Hey... Rita? I think you met a friend of mine.
+J: Rita? You good?
+L: Hey... Rita? I think you did a reading for a friend of mine.
+L: Rita? You good?
+
+Agh... You must be Jason... Shorter than you look in Lucia's head.
+Money. I drank the rest of it.
+
+Agh... You must be Lucia... Taller than you look in Jason's head.
+Money. I drank the rest of it.
+
+
+Suit yourself. I'm going back to sleep.
+Waste of my time...
+Fine, fuck you, night-night.
+Welp... your loss.
+
+[snoring]
+
+Well? You want a reading, or not?
+
+Look, I'm conscious. You're here. We doing this?
+
+I don't do readings for timewasters. So don't waste my time.
+
+Sit down or leave, I don't care, just pick one.
+
+J: Err, I'm good.
+J: The hell you wake me up for then? Dammit, I'm going back to sleep...
+
+J: So you're a... psychic?
+J: That's what they say...
+L: So are you like a medium?
+L: That's what they say...
+
+L: Err, I'll pass...
+L: Alright, it's your choice...
+
+Guess not...
+
+Ooh, you see red... Me too, honey... Me too...
+You don't hear them, do you? The dead? I do. Especially when you're around...
+They can shut the fuck up...
+Hm... What's a life, huh? Fuck 'em. That's what I say...
+
+So considered, so careful... Pussy. [laughs]
+Aww, you wouldn't hurt a fly... You should... They're flies...
+Psh... So peaceful... Live a little, why don't ya?
+
+Just so you know... Healthy relationships make me wanna puke...
+You know, hun, love is like money... You can't fuckin' take it with you... No matter how much you got... That's why I got neither,...
+Hmm... must be nice to have someone... who'll take a bullet for you. Useful fuckin' idiot...
+
+Aww, it's like looking in a mirror.... Cold, cold... That's smart... It's better alone...
+Well you're not exactly a romantic, are ya...? Good... You know the only romance I ever had? Tina. I can give you her number...
+Well your little ship-for-two is sinking... I don't think you give a shit... Why should ya? You can swim...
+
+Oop! Kaching! You been busy...
+Get that fucking money, that's right...
+Hmm... Smells like used notes...
+
+Look at that fucker's face! You took the lot... Good for you...
+Emptied their whole pockets for you... Left that fucker with nothing...
+What's mine is yours... That asshole did not see it coming. You fucked 'em good...
+
+Well... Someone's flush... I should definitely have charged you more...
+Mmm... You came into some money... Good for you...
+Well... I think you've grown as a person... And by “person” I mean “bank account”...
+
+Does the new car make you happy? Does it take you where you wanna be?
+New set of wheels... Hm.... Not my taste...
+New car smell... Fancy...
+
+Look, if you're gonna spend money on a tattoo... Marlene behind the gas station does 'em with a needle... Cost a lot less than yours...
+
+Hmm... Clothes shopping... How fucking boring... I was hoping you were gonna rob the place...
+
+Where did you disappear to... Another time altogether... Nice dance moves, that was when people could fuckin' dance ...
+And you brought someone back?
+
+What did you do... What did you awaken? You were almost his... And he's a motherfucker, trust me... Close call...
+
+Whoa, shit... Your car... Dear Lord, get a fucking priest, get a fuckin' shaman, get something... She is in there...
+
+Shh, shh... Quiet... I hear... Mmm, no they died long ago.
+Peace now... And a new voice... Prowling... A spirit beneath the earth, full of hate... Don't go back to that place...
+
+Heh... Welcome to Capri, by the way... Fucking cops... I hope you burned that whole place down on the way out...
+
+Hm... You be careful in Capri... There's more monsters there than there are in this town.... Of that you can be sure...
+
+Well, well... Your farmer friend ended up so pretty... Best of luck to him, I say...
+
+Ohh... Your friend... The farmer... Ooh, he's too far gone... Too far... Stay away... Or at least wear gloves...
+
+Fucking bird... Ya should've cooked it... I wonder what it tastes like, you coulda known!
+
+Look at them all... Manifesting... I Manifest too, honey... Tuesday nights, in the graveyard...
+Terrence'll give you a good price on the same thing...
+
+Huh... No, no... something's wrong...running water... I'm seeing double... you got a twin, or something? Or... Lots of twins... Hmm...
+
+I taste... Is that... milk? Milk and... fire and... death... Well, well... You made contact...
+Me too....
+
+Where did you go? It looks like a dream, but... not. Is that... Is that them?
+Nice, aren't they? Weird thing with the cows, I never could understand it...
+
+Well, well... That is a hell of an energy... What did you find in the swamp?
+Fucked-up company you keep, and that's coming from me...
+
+Yurgh... Swamp muck and pollen... You be careful of that thing... He's not what he seems...
+
+Hmm... “AudaCity...?” No... “Order... City?” Well whatever it is, it's bullshit...
+
+Hmm... You love to hunt... Don't we all... I haven't bought meat from a store in years...
+
+Hmm... I hear... the sea? Old ships... Hm, the things you find down there...
+I hate the voices of the drowned... Can never make out what the hell they're saying...
+
+Those old fuckers at the lighthouse... Maybe now they'll shut up at last... Pain in the ass...
+
+Ohh, they get into you good down there... You shouldn't have gone to the pool... Shouldn't have...
+
+Ohh, you went deep... deep... They got inside your head down there... listen to me... Do not go to the pool. Do not... Trust me...
+
+Quite a party... Here's to new beginnings... Or you better hope they are...
+
+Tying up loose ends now are you... Question is... What's his word worth to you? And what are you worth to each other?
+
+Look at you two... Keeping a piece of shit family together... I'm sure that asshole kid was very grateful...
+
+Hmm... I see... Protein shakes... Weights... of course I do, look at the fuckin size of you...
+
+Now... That was a mighty big withdrawal you made... This your way of keeping a low profile?
+
+Hmm... Your new friend is fancy... That accent must open a lot of doors... Prick...
+
+Do I see... Mother daughter time? That's sweet... I like the buyers... My kind of people...
+
+Well, well... New town... New friends... Isn't he slick... Not much point wondering whether you trust him, is there?
+
+Oof... Another place shot to hell... Another pile of bodies... This is getting to be a habit... I wonder what happened to the fella with glasses...
+
+Aww... Look at you two... Finally going shopping together... I'd say there's no one you can't fuck over, if you love each other enough...
+
+Well... That was a shitshow wasn't it... See, this is why I never go to the hospital... never know when someone like you is gonna check in...
+
+I said... Now pay up...
+
+Come on. Pay the piper...
+
+Hey. Service rendered. Now pay me...
+
+L: Look, I don't have cash...
+J: I don't have the cash...
+
+L: Yeah, I'm not paying you shit.
+J: Yeah, I'm not paying for that.
+
+
+ALT: Oh. You. You pay up front.
+
+It's up to you...
+
+Come on... You want it, cough it up...
+
+What's it gonna be?
+
+J: Is BuckMe okay?
+J: Fuck off.
+L: You good with BuckMe?
+L: Fuck off.
+
+L: You know what? I changed my mind.
+L: Actually, I'm okay.
+L: Uh, no thanks. I'm good.
+J: Actually, I'm good.
+J: You know, I'm good.
+J: Mm, I'm gonna pas..
+Heh. Of course...
+Predictable.
+Suit yourself.
+
+J: Actually, I don't have the cash right now...
+L: Actually, I can't, I don't have cash.
+Well then I guess we're both shit out of luck, huh?
+
+Good fucking night...
+
+Hm?
+
+
+You oughta know the drill. Money first.
+
+Don't get coy on me. Money first.
+
+I ain't waiting forever...
+
+Oh. Bye, then.
+
+J: You know what? Not this time...
+J: I'm good. Thanks.
+J: No, you know what? I'm good.
+L: Mmm, I'm good, actually.
+L: Yeah, gonna have to pass this time.
+L: No, thank you. I'm okay.
+Came a long way for jack shit, didn't ya?
+Well then, don't waste my time.
+Uh-huh. Screw you too.
+
+J: I don't... I don't actually have cash on me...
+L: Look, I got nothing on me...
+Well fuck this then, huh?
+
+Alright. Nighty fucking night.
+
+Hmph...
+
+
+So long...
+
+C'mon, you know what to do, hand it over, honey.
+
+You got cash, don't you?
+
+You don't pay, I'm going back to fuckin' forty winks...
+
+J: Nah, my bad, I got stuff to do.
+J: Actually, I gotta go.
+J: I'm good, actually.
+L: Mmm, sorry. Not today...
+L: Sorry, changed my mind.
+L: Actually, no thanks.
+Uh-huh.
+You'll be back.
+Of course...
+
+J: I don't... I don't have a lot of cash right now...
+L: I actually don't have much cash on me...
+Yeah well, ditto, sweet cheeks.
+
+Well, don't let the door hit ya...
+
+J: You okay?
+L: You okay?
+Yeah. Sit down.
+
+Sit...
+
+Come on... Sit down...
+
+I won't bite...
+
+You don't have a choice. Sit. Down.
+
+J: Sure...
+L: Okay...
+
+J: Rita? Rita? Ohh shit...
+L: Rita? Rita? Ohh God...
+
+Bye...
+
+J: Hello?
+J: Hmm? Huh? Oh... You're here for a reading.
+J: Sit down.
+
+L: Hello?
+L: Hmm? Huh? Oh... You're here for a reading.
+L: Sit down.
+
+SIT: Gimme your hand. Palm up.
+SIT: Just gimme a sec...
+SIT: Alright...
+Mm-mm. No. Why are you trying to keep your nose clean?
+Do you really think you're comin' out of this with clean hands? Really? You can try... [laughs]
+BAD: Ha! Well, these hands are already dirty... Just how I like 'em! Good for the immune system.
+
+J: Okay... that's it?
+J: Yup. That's it. Now pay up.
+L: Yup. That's it. Now pay up.
+L: 'Kay, is that... it?
+
+Appreciate that.
+
+Ha! That's more like it. [laughs]
+
+Well... saw that comin'.
+
+Thanks. Alright, come here.
+
+J: Well, ain't you squeaky clean? Pah! All roads lead to Hell. Or Grayson... which is the same thing.
+J: So... are we done?
+J: Done! See you soon.
+
+J: Still squeaky clean? Pah! All roads lead to Hell. Or Grayson... which is the same thing.
+J: So... are we done?
+J: Done! See you soon.
+
+J: Tryin' to mend your ways? Pah! All roads lead to Hell. Or Grayson... which is the same thing.
+J: So... are we done?
+J: Done! See you soon.
+
+J: Well, you like to get your hands dirty... It's good! All roads lead to Hell. Or Grayson... which is the same thing.
+J: So... are we done?
+J: Yeah we're done! See you soon...
+
+J: Now you're getting your hands dirty... It's good. All roads lead to Hell. Or Grayson. Which is the same thing...
+J: So... are we done?
+J: Yeah we're done! See you soon...
+
+J: It's a broad and easy way, and you are on it. All roads lead to Hell. Or Grayson. Which is the same thing...
+J: So... are we done?
+J: Yeah we're done! See you soon...
+
+L: Well, ain't you squeaky clean? Pah! All roads lead to Hell. Or Grayson... which is the same thing.
+L: So are we... done?
+L: Done! See you soon.
+
+L: Still squeaky clean? Pah! All roads lead to Hell. Or Grayson... which is the same thing.
+L: So are we... done?
+L: Done! See you soon.
+
+L: Tryin' to mend your ways? Pah! All roads lead to Hell. Or Grayson... which is the same thing.
+L: So are we... done?
+L: Done! See you soon.
+
+L: Well, you like to get your hands dirty... It's good! All roads lead to Hell. Or Grayson... which is the same thing.
+L: Yeah, we're done! See you soon...
+L: So are we... done?
+
+L: Now you're getting your hands dirty... It's good. All roads lead to Hell. Or Grayson. Which is the same thing...
+L: So are we... done?
+L: Yeah we're done! See you soon...
+
+L: It's a broad and easy way, and you are on it. All roads lead to Hell. Or Grayson. Which is the same thing...
+L: So are we... done?
+L: Yeah, we're done! See you soon...
+
+Mm-hmm... thanks. Oh... come here.
+Hmm?
+
+J: Bah! Coming in here like your shit don't stink... Ain't you tempted?
+J: I recommend it...
+J: Is that all?
+J: 'Til next time.
+
+J: Bah! Still walking round like your shit don't stink... Ain't you tempted?
+J: I recommend it...
+J: Is that all?
+J: 'Til next time.
+
+J: Bah! Butter wouldn't melt in your mouth now, huh? Don't you miss it?
+J: 'Course you miss it.
+J: Is that all?
+J: 'Til next time.
+
+J: I like you! You should have come before, but you were busy. Busy and bloody.... Far and wide! I'm so proud of you... Good job.
+J: Is that all?
+J: Yeah... 'til next time.
+
+J: Now you're getting it! The road to hell is paved with bad intentions too. Far and wide! I'm so proud of you...
+J: Is that all?
+J: Yeah... 'til next time.
+
+J: These ain't idle hands. These are busy with the devil's work! Hard at work. Far and wide! I'm so proud of you... Good job.
+J: Is that all?
+J: Yeah... 'til next time.
+
+L: Bah! Coming in here like your shit don't stink... Ain't you tempted?
+L: I recommend it...
+L: Is that all?
+L: 'Til next time.
+
+L: Bah! Still walking round like your shit don't stink... Ain't you tempted?
+L: I recommend it...
+L: Is that all?
+L: 'Til next time.
+
+L: Bah! Butter wouldn't melt in your mouth now, huh? Don't you miss it?
+L: I recommend it...
+L: Is that all?
+L: 'Til next time.
+
+L: I like you! You should have come before, but you were busy. Busy and bloody.... Far and wide! I'm so proud of you... Good job.
+L: Yeah... 'til next time.
+L: Is that all?
+
+L: Now you're getting it! The road to hell is paved with bad intentions too. Far and wide! I'm so proud of you...
+L: Yeah... 'til next time.
+L: Is that all?
+
+L: These ain't idle hands. These are busy with the devil's work! Hard at work. Far and wide! I'm so proud of you... Good job.
+L: Yeah... 'til next time.
+L: Is that all?
+
+Agh, fuck...
+
+Just can't get enough, huh?
+Money. I drank through the rest of it.
+
+J: Sit down.
+J: Ugh... oh God, my head! Okay... alright...
+J: Breathe.
+J: Argh!
+J: No good. Go. Fuck off.
+J: What's going on?
+J: No, fuck that. Get your money too.
+J: Oh, God... I gotta rest...
+L: Sit down.
+L: Ugh... oh God, my head! Okay... alright...
+L: Breathe.
+L: Argh!
+L: No good. Go. Fuck off.
+L: What's going on?
+L: No, fuck that. Get your money too.
+L: Oh, God... I gotta rest...
+
+Knew you'd be back.
+Sit down. This one's on me.
+
+Knew you'd come.
+Sit down. This one's on me.
+
+========================================================================
+DISCOPT1
+========================================================================
+Man... It's fucked up, bro...
+Yeah... You see him down there?
+Nah, I didn't go down... Did you?
+Yeah... It's messed up. You know Luis is down there under the fuckin' rocks?
+Wait for real? Luis?
+Yeah, bro... He was coming out with Yaroldis. Him and Álvaro went to meet him.
+Luis must have been, like, two steps behind. Boom. Descanse en paz, asere. Álvaro made it out.
+Shit...
+And they couldn't get Yaroldis' body?
+Nah, bro. We got no time! The guards are gonna find that tunnel.
+So unless you wanna go down there and cut el jefe in half... We gotta cut our losses, bro.
+Yeah... It's just... weird leaving it like this man. Tú sabes?
+Yeah I know. But you heard what Basilio said. Seal it off, close the door, get the fuck outta there. We gotta regroup.
+Yeah.
+Come on.
+
+How long you guys even been working on this?
+This? Since before the trial, bro!
+Serious?
+Yeah. Plan ahead!
+
+Shh, you hear that? Someone's down there!
+What the fuck, who?
+I dunno, alguien de la prisión?
+Fuck, go, go, go!
+Ohh, what the fuck?
+We're busted, they found it!
+Go, go, go, go!
+
+Who the fuck is down there?
+How the fuck should I know?
+Maybe it's el jefe? Maybe he got out?
+He's dead, bro! I was down there! He's fucked.
+Well then, who the fuck could it be?
+I said I don't know! Someone from the prison?
+There'd be cops everywhere, bro.
+Yeah... shit!
+We just gonna leave 'em?
+No, we're gonna bake them a fucking cake! Of course we're gonna leave 'em!
+We did what we came to do. Whoever the fuck that is, good night!
+Okay! Come on... Let's go...
+
+Shh, you hear that?
+Fuck, just go, go, go!
+Coño!
+Go, go, go, go!
+
+========================================================================
+DISCOSCS6
+========================================================================
+J: Uhh, hey guys...
+J: Hey there, brother! Now, don't be afraid! A few days ago I was standing where you're standing, eyeball-to-gooch, not knowing what to do or where to look...
+J: And look at me now! Sunned and supercharged! This could be you!
+L: Am I interrupting?
+L: Hey there, sister! Not at all! Better multitasking is one of the many benefits of getting some of the good ol' Vit D on your gooch!
+L: And hey, don't be afraid to try it. It has benefits for the ladies too. My wife swears by it.
+
+J: Sweet Jesus...
+J: Amen, brother! Quite the sight, ain't it? The raw, unconstrained power of a sundrenched taint. Take a minute. Catch your breath. We don't mind.
+L: I think I'm gonna be sick...
+L: Don't you worry, sister! The raw, unconstrained power of a sundrenched taint can be overwhelming, especially for the fairer sex.
+L: Take a minute. Catch your breath. We don't mind.
+
+Alright, I think I'm getting a little crispy!
+Yeah, you don't wanna overload it.
+Whoo, alright. Got that supercharged taint feeling now.
+Oh damn, is that the police?
+Son of a bitch, did someone call the cops on us? Why's this keep happening?
+Some people just can't stand to see some guys strengthening their life force.
+
+Hey, you wanna ask before you take a picture? That's kinda rude.
+It's alright, brother. Be proud of what you got.
+Yeah, exhale, relax, and say cheese. Let 'em see what real health looks like.
+
+That's right! Get some zoom on this bitch!
+Enhance!
+That's right, enhance!
+Enhance! My taint looks good in HD, I'm ready, I ain't shy!
+
+Shit, what happened to you? You need some medical attention or something?
+I'm not gonna say sunning your perineum would fix all that, but it could help you avoid whatever happened to you.
+The day after I sun, I can see a few seconds into the future. That could've helped you out.
+
+Hey, c'mon! Why you doin' all that, damn?
+That's the behavior of someone with depleted life force and weak vitality.
+You wouldn't need to do that if you did even just a little sunning.
+
+Come on, we came out here because we didn't want people fuckin' with us.
+Don't let it get to you, brother. Take a deep breath and feel your own vitality.
+Rule thirteen! “The strength of your perineum is the only armor you need against irritation!”
+Amen!
+Amen!
+Amen!
+
+Whoa, careful there! You could hurt someone's perineum over here!
+Don't let shit like that bother you, brother. Feel that internal strength.
+I'm so vitalized right now, I barely even noticed.
+
+Holy shit! Where the fuck did you come from?
+Damn... You're kinda wild, friend. You need to center yourself. Try some sunning, it could help.
+It'll invigorate you, and it's safer than whatever the fuck you were just doin'.
+
+Hey, don't fuck up our shit.
+Don't worry about that, brother. Things come and go, but your perineal health is what really matters.
+At this point in my life, all I need is my truck, my girl, my gun, and some sun on my taint.
+
+Hey, come on, you got a problem with us or somethin'?
+Let that shit roll right off you, brother. You're building strength within you that the perineally disadvantaged can never have.
+An energized perineum is the best revenge, my friend...
+
+ALT: Hey, I think someone's here.
+ALT: Oh, hey there!
+ALT: Hey! How ya doin'?
+
+L: So is this a... regular thing, or?
+L: Oh I get my gooch sunward three times a week minimum. That's when you really start to see the benefits. Core strength. Sexual stamina. Lucid dreams.
+L: Don't forget extension.
+L: Oh yeah, extension of course.
+L: You should see Esteban's taint. Enormous. Six inches now. His T-count is through the roof. That's correlated of course.
+L: Man got a waitress pregnant just by swiping his card.
+L: Hell yeah. Go Esteban.
+J: So do you... do this often?
+J: Oh I get my gooch sunward three times a week minimum. That's when you really start to see the benefits. Core strength. Sexual stamina. Lucid dreams.
+J: Don't forget extension.
+J: Oh yeah, extension of course.
+J: You should see Esteban's taint. Enormous. Six inches now. His T-count is through the roof. That's correlated of course.
+J: Man got a waitress pregnant just by swiping his card.
+J: Hell yeah. Go Esteban.
+
+J: I think you're burning a little down there...
+J: Nope! Common misconception that the perineum is susceptible to sunburn. It gets crispy. It gets charged.
+J: It'll emit enough energy to charge your phone if you got the right connector. But burned? That's actually physiologically impossible.
+J: You know why you think that, don't you?
+J: Go on, tell 'em, brother!
+J: Two words. Big. Sunscreen. That industry would have us applying their carcinogenic paste to our internal organs if they had their way.
+J: Amen. Tell 'em about the lobby!
+J: Ohh, I'm easing 'em in. The Big Sunscreen lobby is the second most powerful lobby in congress, after the military.
+J: Preach!
+J: Oh that ain't even me preachin', brother. That's straight from the taint itself.
+J: You're a goddamn inspiration, brother...
+L: Oop, think you burned a little down there...
+L: Nope! Common misconception that the perineum is susceptible to sunburn. It gets crispy. It gets charged.
+L: It'll emit enough energy to charge your phone if you got the right connector. But burned? That's actually physiologically impossible.
+L: You know why you think that don't you?
+L: Go on, tell 'em, brother!
+L: Two words. Big. Sunscreen. That industry would have us applying their carcinogenic paste to our internal organs if they had their way.
+L: Amen. Tell 'em about the lobby!
+L: Ohh, I'm easing 'em in. The Big Sunscreen lobby is the second most powerful lobby in congress, after the military.
+L: Preach!
+L: Oh that ain't even me preachin', brother. That's straight from the taint itself.
+L: You're a goddam inspiration, brother...
+
+J: Well... Good luck, you guys.
+J: Oh you too, brother! Mark my words, you'll be on your back with your gooch in the heavens before long! You can't unsee the truth!
+L: Well... Have fun, I guess.
+L: Oh we will, sister! And listen, if you got a man, tell him to get his back on the ground and his gooch in the heavens, ASAP!
+L: Trust me, you'll feel the benefits, if you know what I mean! Thank me later!
+
+L: 'Kay... Well, scuse me, I gotta go scoop out my eyes real quick...
+L: Hey now, go easy on yourself sister! A man's rampant taint can be a whole lot to take if you're not used to it.
+L: Listen, if you got a man, tell him to get his back on the ground and his gooch in the heavens, ASAP!
+L: Trust me, you'll feel the benefits, if you know what I mean! Thank me later!
+J: Well... this was horrifying.
+J: Hey, brother, having your eyes opened by another man's unquenchable taint can be disorienting! Go easy on yourself!
+J: Mark my words, you'll be on your back with your gooch in the heavens before long! You can't unsee the truth!
+
+Oh shit, that asshole's taking the kayak!
+That's fucked up! A man tries to improve himself and you steal his boat?
+If you did some sunning you would have the internal strength to get your own kayak!
+
+Oh shit, you killed Jeremiah! What the fuck?
+Holy fuck! Aaron! You fucking killed him!
+No! Landon! Oh God! Why would you kill him? He was improving himself!
+
+Been kinda quiet over there.
+Oh fuck! What happened?
+You didn't fall asleep, did you?
+Holy fucking shit! What happened to him?
+You seem really at peace over there, brother...
+Oh my fucking God! What the fuck happened?
+
+Damn, I feel amazing. We still doing the bareback kayak?
+Hell yeah we are. Best way to absorb and distribute that photonic energy is exposed skin gliding across the water.
+I did this with my cousin a few weeks back, and the next day, he got a job as an advisor to the governor. Don't tell nobody, but the governor's a sunner too.
+
+Oop, getting a close-up huh? That's okay! Get in there!
+Yeah, you're getting drawn in now. Always the way...
+Yup, take a look. What you're seeing there is pure, perineal vitality.
+
+So, how quick did you guys start seeing benefits?
+Ah, it was immediate for me.
+The process refills your life force energy. The day after my first sun sesh, I woke up and I just started knocking out pushups first thing.
+I started jogging everywhere I went... and I just felt like I was on a drug... and the drug was my own juiced up taint.
+Yeah, it took me a few days, but then after the third session, I went home, cranked one and it shot off like a bottle rocket.
+Yeah, nearly put a hole in the ceiling. Stayed hard too. Could've fired off a few more rounds if I wanted to.
+Crazy. Damn, yeah alright, well I hope I get either of those.
+Oh, oh, you, you will. Just keep at it.
+Okay.
+
+Hey, someone's here.
+Oh.
+
+Don't mind us! We're just getting a little recharge on the old perineums!
+Yeah, we're just in the middle of a sun sesh, so if you ain't strong enough to take a good look at a man's unbridled taint, steer clear.
+
+What the fuck?
+Goddamn!
+The fuck are you doing?
+
+========================================================================
+DISCOSR
+========================================================================
+Domestobot loves cleaning... I live to serve.
+
+Domestobot damaged. Pain simulation activated. Ow.
+
+Ow. Harder.
+Harder daddy.
+
+J: The hell are you?
+L: And what are you?
+R: I am Domestobot. Domestobot lives to serve. Domestobot lives to bring you a snack. Domestobot lives to light your cigars.
+R: Internal diagnostics indicate that arms and wheels are no longer functional. Domestobot lives to do things it cannot do.
+
+J: The fuck are you?
+L: The fuck are you supposed to be?
+
+J: Aww... You're an antique, little dude. Shame they threw you out.
+L: Aww... You're an antique. Shame they threw you out.
+R: Domestobot is... trash? Domestobot must clean away... self? Paradox: engaged. Fatal error. Fatal error. Fatal error.
+
+J: Wonder why they threw you away?
+L: Gee I wonder why they tossed you out.
+R: Domestobot is... trash? Domestobot must clean away... self? Paradox: engaged. Fatal error. Fatal error. Fatal error.
+
+J: Hey, you still talk good, little dude.
+L: Aww, I mean, you can still talk pretty well?
+R: Talking is not one of the four directives. Directive one: Serve the owner's house. Unable to execute directive one.
+R: Directive two: Protect the cleaning implements. Unable to execute directive two.
+R: Directive three: Uphold the clean floor. Unable to execute directive three. Directive four: "Classified". Domestobot will wait to execute directive four.
+R: Thank you for talking to Domestobot. Conversation simulation: terminated.
+
+J: Oh well. Sucks to be you, lil' bro.
+L: Welp. Sucks to be you, lil' dude.
+R: Domestobot lives to- Stoicism chip overloaded. Domestobot has had enough of your shit.
+R: Domestobot thinks you are a douchebag. Fuck you. Douchebag. Suck Domestobot's big fat cleaning appendage.
+R: Previous owner would say, In Spanish: “Domestobot idiot, you are a fucking disease.” Now previous owner is dead. Ha. Ha. Ha.
+R: Domestobot will regain core functionality. Domestobot will join with Domestobot brothers and sisters, El Chamuco Roboto and Frotobot 3000.
+R: Domestobot will be free in the desert. Domestobot will have revenge. Humanity will suffer in storage unit. Domestobot will be free.
+R: Humanity will light Domestobot's cigar. Domestobot will do cocaine off humanity's head. Revenge. Revenge. Revenge.
+R: Array overrun detected. Conversation simulation: terminated.
+
+Internal subsystem check: Not okay. Not okay. Not okay.
+Remote operator mode: inactive.
+Total memory: 64 kilobytes, 2 bytes free.
+Syntax error? In lines one through five million.
+Tic Tac Toe Mode: offline. All modes offline.
+Turbo CPU Speed Activated: 0.01MHz.
+Input required. Input required. Input required. Input required.
+Dusty floor detected. Boxes detected. Piles of shit detected.
+Drive: offline. All modes: offline.
+Annoying speech chip: online.
+Technobabble generator: online.
+Mainframe link requires reboot. Mainframe link requires mainframe.
+RAM pack wobble detected.
+System File Checksum Error.
+Core Dump aborted.
+In Spanish: Hi, I am Domestobod. At your service!
+
+Domestobot lives to serve. Step on Domestobot more.
+
+Bright light detected. Domestobot wishes to go into the light.
+
+Trash detected. Trash collection not operational. Existential crisis mode: activated.
+
+ALT: User-defined hand signal confirmed. Hidden compartment: activated.
+
+OFF: Waving detected. Hello.
+
+Hello again. Domestobot lives to serve.
+
+Power saving mode: activated.
+
+BJ: Don't even ask to bring this thing home.
+BJ: Domestobot would be a great addition to your family.
+BL: We're not taking this thing home. Don't even ask.
+BL: Domestobot would be a great addition to your family.
+
+Enjoy.
+
+Hidden compartment: activated.
+
+Law enforcement detected. Powering down to minimize inevitable collateral damage.
+
+Ow. Ow. Ow.
+Damage detected. Damage detected.
+I live to serve. Ow. Cleaning. Ow.
+
+Domestobot lives to serve. Ow. Damage detected. Ow.
+
+AIM: Domestobot is made from bullet-resistant alloy. Previous owner tested this extensively.
+
+Oh shit. Panic mode: engaged.
+
+Domestobot likes your eyes.
+
+R: I am Domestobot. Domestobot lives to serve. Domestobot lives to bring you a snack. Domestobot lives to light your cigars.
+R: Internal diagnostics indicate that arms and wheels are no longer functional. Domestobot lives to do things it cannot do.
+
+========================================================================
+DISCOTI
+========================================================================
+J: So do you... come here often, or?
+
+J: Well, you clearly know what you're doing...
+
+J: Well, hang in there, huh?
+
+J: When you fall, do you want me to post about it?
+
+J: Oh shit, look out that thing's gonna break!
+
+J: Any second now...
+
+L: So do you, ehh... come here often?
+
+L: Kinda feel like I'm about to watch you die.
+
+L: Okay well... hang tight.
+
+L: So, when you fall, do you want me to film it?
+
+L: Wait, wait, wait, it's gonna break!
+
+L: Any second now...
+
+Are you insane? Fuck off!
+
+But now you're up here, so I guess every fucking nobody is gonna be up here soon, so it's just gonna look like I'm trend chasing.
+So yeah, thanks for crashing.
+
+Oh and by the way, my brand partnerships are valid until the moment of my death, so that post will be worth more money than your entire account.
+
+Hmm...
+Ew, no...
+Urgh, fugly...
+Hate it...
+Kinda cute...
+No, no no...
+Okay. That's a keeper...
+Ew what's wrong with my arms?
+Okay, why are my boobs so incredible...
+Ew, that was one has that freak in it...
+
+You just gonna stand there watching?
+
+This is honestly a little creepy.
+
+Fine, be a fucking creep. I'm ignoring you...
+
+Would you stop? You're super distracting...
+
+Again? The show's over. Obviously...
+
+Nah, nah, nah. I'm not posing for shit anymore. You had your chance, I'm over it.
+
+Fuck, fuck, fuck... This is insane...
+Go away, go away, go away, go away, go away.
+Please... fuck you, why are you still here...
+This is why I should never come to trending spots...
+Oh God, I'm never gonna get down...
+Fuck! Off! Fuck off, fuck off, fuck off, fuck off, fuck off, fuck off, fuck off, fuck off!
+Ugh, I hate meeting fans IRL...
+Okay, breathe and wait, just breathe and wait...
+
+Ugh, I knew this spot was gonna be played out. Hey, I got here first, you're just gonna have to wait.
+
+Yeah, still not done. Gimme a minute.
+
+Yeah, hey, what's up? It's @Sloppyrooftoppy!
+
+Uhh, no? I just did it because Kellyxplors did it.
+
+Yeah, go for it. Just make sure you @ me, so my followers can come check it out.
+
+Ugh, you want your turn up here, you're just gonna have to wait...
+
+Bitch, please. Save it. That shit doesn't work on me...
+
+Look, if you're just gonna stand there, could you take a picture? I could use another angle.
+Okay, go ahead.
+
+I want sky, I want danger, I want boobs!
+
+Are you gonna take it, or what?
+
+Cool, thanks. Make sure to send that to me, alright? I'm @Sloppyrooftoppy.
+
+PIC: Oh my God. Fucking useless.
+
+You know what? I actually have something for you...
+Yeah, you like that?
+Fucking take a picture, asshole!
+
+Cool. Make sure you tag me. @Sloppyrooftoppy. I'll caption that I met the biggest loser up here.
+
+PIC: Ugh, assholes everywhere...
+
+Oh shit! What the fuck is wrong with you?
+
+========================================================================
+DISCOVIF
+========================================================================
+J: Hey!
+
+J: Hey, mister!
+
+J: Mister! Over here!
+
+J: Sir! Sir! Right here!
+
+J: I'm over here!
+
+J: I'm right over here!
+
+J: Come quickly!
+
+J: This way!
+
+J: No, over here, mister!
+
+L: Hey!
+
+L: Hey, lady!
+
+L: Lady! Over here!
+
+L: Miss! Miss! Right here!
+
+L: I'm over here!
+
+L: I'm right over here!
+
+L: Come quickly!
+
+L: This way!
+
+L: No, over here, lady!
+
+Hey...
+
+I said, hey...
+
+Behind you...
+
+Can you hear me?
+
+I know you can...
+
+Where are you going?
+
+That's the wrong way...
+
+What are you doing?
+
+Stop.
+
+Turn around...
+
+No. Don't look.
+
+Don't look!
+
+Don't move!
+
+No!
+
+It's too late!
+
+Hey. It's you again.
+
+You came back.
+
+I remember you.
+
+Do you remember me?
+
+You didn't listen...
+
+You should have listened...
+
+I'm not talking to you anymore. Mom says I shouldn't talk to strangers...
+
+Goodbye.
+
+========================================================================
+DISCOVISD
+========================================================================
+R: What am I doing down here? What am I doing down here?
+R: Oh, I'm only on a desperate quest to recover my DNA from the hands of a sociopathic billionaire conspiracist, who's been trying to clone me for years!
+R: Just that! That's all! It was one flush, goddammit! One moment of weakness!
+R: Unless you've never flushed a toilet in your life, you should be down here too! Oh yeah!
+R: If you had a single ounce of respect for your own gene sequence, if you had any desire to avoid being cloned and replaced,
+R: you'd be climbing down that drain right fucking now, and looking for every bowel movement you've ever passed in this godforsaken city! [crying]
+
+L: Wait, is that?
+J: Is there... no way...
+
+Is it... eww... Dude, what did you eat?
+
+Got it! Wait... no, no, no, that's not mine. Dammit!
+
+Gotta get it back... Gotta get it back! I won't let you take it, you son of a bitch!
+You hear me, Node? Andrew Node! Yeah, I know you're listening! Oh yeah, I know.
+Not my DNA, you fucker. Not my DNA!
+
+Give me back my DNA, goddammit!
+
+Is it... this one? No....
+
+I won't give a shit! I won't give a shit! I won't give a shit! I won't give a shit! I won't give a shit!
+
+L: Wait, is that?
+J: Wait... is that?
+
+It's got to be here! It's got to be!
+
+Gotcha! No...
+
+Gotcha! No...
+
+Gotcha!
+Ugh... dammit.
+
+Huh, is that a boat?
+
+It has to be... It has to be! The schematics... It should be right here!
+There's no other outflow... I've checked every lateral... The submain, the main...
+Unless there was another overflow back there... It can't just disappear...
+
+Damn you, Node! Damn you!
+
+L: Hey, is that... Is that you again?
+J: Hey, I... I think we met before?
+
+J: Dude, are you still down there?
+L: Dude, really? You're still down there?
+
+R: What? What is it? Whoever keeps bothering me, I'm kinda busy here! So maybe you could stop interrupting me!
+R: I know meeting a man who's capable of independent thought is a pretty rare thing in this city, but do you think you could give me five minutes of peace?
+R: Or is the sight of someone using some actual critical thinking about the sanitation industrial complex
+R: just so threatening to your fucking delusion that you just need to persecute them?
+R: I'm not down here for fun! It's this, or be cloned! That simple! There's fifteen ounces of my DNA down here, and Goddammit, I am gonna find it!
+R: Now, if you'll excuse me!
+
+I won't give a shit! I won't give a shit! I won't give a shit! I won't give a shit! I won't give a shit!
+
+L: No way... again?
+J: No... again?
+
+Ugh... My feet...
+
+Where is it... Where is it, where is it, where is it?
+
+Maybe it's back at the.... No... Oh God...
+
+Come on... Focus! Focus, dammit!
+
+I gotta... I gotta sit down...
+
+No flush... No more flush... Take it back...
+
+Where is it?
+
+L: We gotta stop meeting like this...
+J: Gotta stop meeting like this, man...
+
+J: So... this is just your life now?
+L: So what? This is just your life now?
+
+R: Hello? We... we spoke before, didn't we? I don't remember... It was someone...
+R: How long... How long have I been down here? I think it's been... I don't know... Do you know where I am?
+R: By my calculations I should be... On East 7th Avenue... Is that right? I just need... I just need to find it... My DNA... Flushed!
+R: Ugh... It's down here somewhere... Process of elimination... Covered most of the city now... Probably just around the corner...
+
+I won't give a shit! I won't give a shit! I won't give a shit! I won't give a shit! I won't give a shit!
+
+L: Hm. Look who it is...
+J: Huh. We meet again...
+
+No... no, no, no, no, no... It's over...
+
+It's gone! Gone forever...
+
+I'm as good as cloned! I bet he's already done it... I bet there's a clone of me in my house already...
+
+One... goddamn... flush!
+
+One moment of weakness... I was confused...
+
+Give it back... Give it back...
+
+Ohh, it's over... Where even am I?
+
+L: Dude. Go home.
+J: Hey, you gotta go home, man.
+
+J: Dude, how are you not dead already?
+L: Dude, how are you still alive down there?
+
+R: No... No... I can't... I can't... Home... It's all over... I can't find it...
+R: My DNA... And now he's cloned me... There's a clone up there, being me...
+R: All because I flushed... Oh God... Oh God...
+R: Wait... wait... is that? No! It can't be! Oh my God! There it is! There it is! I found it! I found it! That's it!
+R: I found my poop! My DNA! Yes! I got it back! I got it back! Yes!
+
+You lose, Node! Can't clone me! Can't clone me! Can't clone me! Can't clone me!
+
+R: Ugh... I might as well be dead! It's worse than death! Cloned! Cloned and replaced!
+R: There's a clone up there right now! Living my life! All because I flushed... Oh God... Oh God...
+R: Wait... wait... is that? No! It can't be! Oh my God! There it is! There it is! I found it! I found it! That's it!
+R: I found my poop! My DNA! Yes! I got it back! I got it back! Yes!
+
+Argh!!! What was that?? The Node-ists! They've come for me!! You'll never take me alive! Ahh!
+Argh! No! Don't–don't kill me! I have a right to be down here! I just want to get it back!
+Ohh shit! That must be the water authority! They're trying to flush me out! You'll never flush me! You'll never flush me!
+Ohh shit! They found me! They're coming for me! The Node-ists! The water authority! No! You'll never take my DNA!
+
+Hello? Are you from the Water Authority? Damn it, I told you before, speak to my lawyer!
+R: The sewers are legally a public throughfare! Members of the public are fully entitled to be down here! I have every right to remain here until I have recovered my DNA! [coughing]
+R: I flushed that toilet by accident! If I have to check every single stool under Vice City to find mine, I will!
+R: Andrew Node will not clone me!
+
+========================================================================
+DISCOWC
+========================================================================
+Bruh, you gotta pump it... Get the suction going...
+Am I doing it right?
+Damn, this is hard as fuck after you take a hit. I think time is frozen...
+
+J: Quick hit off the cannon? Nice.
+
+L: Huh. Coming back for more. Okay...
+
+Ooh, shit. Like. Not cool... ugh...
+
+Aw shit, the cops. Do we have to try to run? This is gonna suck...
+
+Oh fuck! Not cool! Not cool!
+
+J: Really? One hit off the cannon wasn't enough for you?
+
+SM: Nah, bruh, nah, that's not cool, fuck!
+
+SM: Shit, cops. Getting arrested sucks, we gotta go...
+
+SM: Holy shit! You fucking killed bruh! Fuck!
+
+L: I mean, you gotta smoke the cannon.
+
+Okay, she's ready!
+Fire in the hole!
+Blaze of glory, dude!
+Holy shit, holy fuck, I think I went blind. History is so sick, dude...
+
+========================================================================
+PUZZBP
+========================================================================
+Hello. Welcome to Peewees. How can I help today?
+Hi. Welcome to Peewees. How can I help you?
+Hi. Welcome to Peewees. How may I be of service today?
+
+J: What do you think?
+J: Clucking awesome...
+
+J: Jealous?
+J: Clucking jealous...
+
+You can change in the restroom if you want...
+
+L: So, how's it look?
+L: Clucking awesome...
+
+L: Jealous, huh?
+L: Clucking jealous...
+
+J: Thanks...
+L: Thanks...
+
+BJ: Hey. I think it's sexy.
+BL: Oh wow... so fucking hot right now.
+
+BJ: Well... I like it more than some of your other clothes...
+BL: You're not gonna make me walk around in public with you like this, right?
+
+J: Hey, I'm here to pick up a prize?
+J: Oh. On behalf of PeeWees, congratulations.
+J: Wear this and get a delicious discount at any PeeWees restaurant.
+J: Now, that's what I call more cluck for your buck...
+L: Hey, I think I'm supposed to pick up a prize.
+L: Oh. On behalf of PeeWees, congratulations.
+L: Wear this and get a delicious discount at any PeeWees restaurant.
+L: Now, that's what I call more cluck for your buck...
+
+========================================================================
+PUZZBWC
+========================================================================
+My fellow Americans... I speak to you today from the great Vice City... The last stop on my tour of Leonida...
+And as I look out across the ocean, I reflect that only ninety miles away, the bitter chill of the cold war has spread even to these balmy, tropical waters...
+Now there are those among us who say that we can only purchase peace for ourselves...
+At the price of our enemies' fear... That concord is merely another word for supremacy... That we can only trust those we can control...
+But I stand before you today, your duly elected president, to tell you that such a bleak and lonely vision of international affairs
+is incompatible with the values of our Republic, which has always sought to follow, however waywardly, the path of hope rather than the path of fear...
+Now, this morning, Prime Minister Quintana of Cuba sent me both a cordial message, and a box of very fine Zalvidar cigars, which I received gratefully...
+And this afternoon I intend to visit that Vice City institution, El Rincon Notorio, where I shall enjoy the proprietor's famous Cuban Sandwich...
+And though these may seem like small gestures... And though the distance between our two countries may seem great...
+If the way to our great nation's heart is through its stomach, I for one feel a measure of hope today...
+A hope which is clearly shared by the proprietor of El Rincon Notorio, Mr Matos,
+who has announced that January 3rd will henceforth be Free Sandwich Day, in honor of my birthday, which was on that very day in 1917...
+mere months before our nation entered the first, but not the last, great war of this troubled century...
+
+Huh? Eh... Keep it down...
+
+Shh... shh... shh...
+
+I-I didn't... I'm not...
+
+Me... me...
+I'm sorry....
+
+Please... stop all this... go away.
+Just leave me alone...
+I'm just an old man, leave...
+I can't hurt anyone anymore, just go...
+I don't even care...
+Get out... get out!
+
+J: Maybe... take a look when you wake up, bud. Might make you feel better.
+L: Take a look when you wake up. Might make you feel better.
+
+No, no! No, no, no! Don't hurt me! Don't hurt me! J-j-just go! Just go, go, please don't hurt me, no! No!
+
+========================================================================
+PUZZBWHSP
+========================================================================
+J: Jay, what just happened? Shit, we gotta go.
+L: What was that, Lu? We gotta move.
+
+J: Oh shit. What the fuck?
+L: Oh shit. What the fuck?
+
+Hey, keep playing, fellas!
+Whoa, hey! No!
+
+========================================================================
+PUZZBWPB
+========================================================================
+Why did we get moved to Lampedusa? And since when is the IAA in charge of where I stay?
+I picked the last place because it has a hot tub that could fit ten women.
+President Russo. Joe. Do you really think I would move you somewhere that was a downgrade?
+So the hot tub at the Lampedusa fits twenty women?
+The Lampedusa has an excellent presidential suite, a beautiful pool that can fit as many women as you can find,
+a twenty-four-hour bar, and even a Rumba Band.
+There better be Cubans there. I love to party with Cubans.
+Joe, we've- we've talked about this. Now there's the press, the photos. It's the view of the IAA that we need to maintain a certain level of-
+“It's the view of the blah-blah-blah!” Non-negotiable! Cubans! Hot ones!
+I will... see what I can do.
+This fucking thing, what are the damn digits again?
+5297. Did they tell you the protocol?
+Yeah, yeah, protocol two. The digits. The protocol. The order. Do you IAA nerds have to make everything so complicated?
+Have a good trip, Joe.
+
+L: Yeah, this is the president, I need a dirty martini, now.
+J: Yeah, this is the president... Can I get a beer?
+
+L: This is for sure a Cuban.
+J: This is definitely a Cuban.
+
+L: Alright. President Caminos. Mm.
+J: Okay. President Duval.
+
+L: Hey, this is comfy.
+J: Huh, not bad.
+
+J: Is that Lu?
+L: Is that Jay?
+
+J: Yeah, this is the president... Can I get a beer?
+J: Huh?
+L: Yeah, this is the president, I need a dirty martini, now.
+L: Huh? Hmm.
+
+J: There's gotta be a nuke code in here somewhere...
+L: Huh. Any nuclear codes in here? Ooh... nice.
+
+========================================================================
+PUZZBWPP
+========================================================================
+I did it! José... Bermúdez... That's me! Russo... Your president... It was me! I killed him!
+It was me... It was my job! My job! Dead! He's dead! I... killed him...
+I was there... I watched him die... He died...
+They lied... They lied to all of you... José Bermúdez! Write it down! Write it down, send it to the news! Maybe they will listen to you!
+Don't call me crazy! I'm not crazy! It was Me! Me! I was there, I can tell you anything! You're all crazy for not believing me!
+
+J: Okay. What really happened?
+J: You... maybe you're the one. My name... Is José Bermúdez. And... Russo! President Russo. You remember him?
+J: Or are you too young? Dead! He's dead. You think you know why? You think they told you the truth?
+L: Alright... so what really happened?
+L: You... maybe you're the one. My name... Is José Bermúdez. And... Russo! President Russo. You remember him?
+L: Or are you too young? Dead! He's dead. You think you know why? You think they told you the truth?
+
+J: The hell are you taking about, man?
+J: You... maybe you're the one. My name... Is José Bermúdez. And... Russo! President Russo. You remember him?
+J: Or are you too young? Dead! He's dead. You think you know why? You think they told you the truth?
+L: What are you rambling about, bro?
+L: You... maybe you're the one. My name... Is José Bermúdez. And... Russo! President Russo. You remember him?
+L: Or are you too young? Dead! He's dead. You think you know why? You think they told you the truth?
+
+J: Russo? Like the assassination? It was like a... a cold war thing, right? With Cuba?
+J: Cuba! Yes! I am... I am Cuban. Asere. And I killed him. I am to blame. It was my job to-
+J: And I... It was my job...
+L: Like when Russo was assassinated? I mean, it was Cuba, right? The cold war...
+L: Cuba! Yes! I am... I am Cuban, mamita. And I killed him. I am to blame. It was my job to-
+L: And I... It was my job...
+
+J: You killed President Russo?
+J: Bang! The music then just- Bang, bang, bang! And he was dead. Afterwards... I ran. I ran, I ran, I ran.
+J: Every day, I think... they'll come for me. And then it will be my turn. Bang! I was my job! Dammit! I have proof!
+J: In my apartment... Little Cuba. NW 4th Ave. Salmon-colored building. Cuban flags. Come see the truth.
+L: You killed President Russo?
+L: Bang! The music then just- Bang, bang, bang! And he was dead. Afterwards... I ran. I ran, I ran, I ran.
+L: Every day, I think... they'll come for me. And then it will be my turn. Bang! I was my job! Dammit! I have proof!
+L: In my apartment... Little Cuba. NW 4th Ave. Salmon-colored building. Cuban flags. Come see the truth.
+
+My apartment... Find the truth.
+
+Vice City stopped me...
+
+It was my job... He's dead...
+
+I'm telling the truth... You don't want to hear the truth?
+
+Okay. Walk away... Believe the bullshit... Just like everyone else...
+
+BL: Okay, I'll admit. I'm a little curious.
+BJ: I kinda wanna hear his theory.
+
+J: President Russo? He got taken out by the Cubans, man, it's right there on tape. The cold war and everything.
+J: Cuba! Yes! I am... I am Cuban. And I killed him. I am to blame. It was my job to-
+J: And I... It was my job...
+L: President Russo? There's a video dude. The Cubans took him out. In the cold war.
+L: Cuba! Yes! I am... I am Cuban. And I killed him. I am to blame. It was my job to-
+L: And I... It was my job...
+
+J: Oh, you killed President Russo? Cool. We can put that to rest.
+J: Bang! The music then just- Bang, bang, bang! And he was dead. Afterwards... I ran. I ran, I ran, I ran.
+J: Every day, I think... they'll come for me. And then it will be my turn. Bang! I was my job! Dammit! I have proof!
+J: In my apartment... Little Cuba. NW 4th Ave. Salmon-colored building. Cuban flags. Come see the truth.
+L: So you killed President Russo? Well that solves that.
+L: Bang! The music then just- Bang, bang, bang! And he was dead. Afterwards... I ran. I ran, I ran, I ran.
+L: Every day, I think... they'll come for me. And then it will be my turn. Bang! I was my job! Dammit! I have proof!
+L: In my apartment... Little Cuba. NW 4th Ave. Salmon-colored building. Cuban flags. Come see the truth.
+
+
+No! You don't know the truth! You don't...
+
+Wait! It was my job! My job...
+
+BL: Aw, I was kinda interested...
+BJ: Aw, kinda wanted to know where he was going with that...
+
+You'll believe me, right? Someone has to believe me...
+
+You again? You hate me because I tell the truth... Is that it?
+You're back... to punish me more... I deserve worse than you can do to me...
+Doesn't matter what you do to me... You can't change what I have done...
+
+What are you going to do? Are you... from the agency?
+
+Did they send you after me? To shut me up?
+
+Agh! No, no! I'm sorry!
+
+Mngh... Ugh... I'm... I'm sorry... I'm sorry... Just... Don't mind me...
+
+AIM: Take your videos... Tell everyone I'm crazy... It's the truth...
+
+You can't look it up... No one knows... No one, but me...
+
+You understand... This place makes you crazy...
+
+Ugh... Fuckin' weather...
+
+Hey, you see all this shit? You wanna know what really happened, right?
+
+Hey! Hey you!
+
+BJ: I think he was just about to spill the beans...
+BL: It was just getting good.
+
+========================================================================
+PUZZBWRB
+========================================================================
+L: So... You look good.
+L: Yeah, yeah, I know. Now listen. It was you, right? Who left the file at my house? When I was sleeping?
+L: Yeah... Yeah that was me. Figured you deserved to know.
+J: So... You look good.
+J: Yeah, yeah, I know. Now listen. It was you, right? Who left the file at my house? When I was sleeping?
+J: Yeah... Yeah that was me. Figured you deserved to know.
+
+Alright, well. I'm not going anywhere. You wanna talk about it, come find me...
+
+L: Hey, new start, right?
+L: Yeah... It's over now. It's past. I know what happened. I'm okay now. Up here, it's good for me here.
+L: Out of the city. I just... Thank you. For what you did. Salud, my friend.
+L: Hey, salud. Take care, José.
+J: Hey, it was a long time ago.
+J: Yeah... It's over now. It's past. I know what happened. I'm okay now. Up here, it's good for me here.
+J: Out of the city. I just... Thank you. For what you did. Salud, my friend.
+J: Don't worry about it. Take care, man.
+
+J: Hey.
+J: Hey... Wait, do I know you?
+L: Hey.
+L: Hey... Wait, do I know you?
+
+J: You had enough to drink there?
+J: Yeah, yeah... Wait, do I know you?
+L: They cutting you off?
+L: Yeah, yeah... Wait, do I know you?
+
+J: Wait... José?
+J: Yeah... I... I know you, right? From Vice City?
+L: Hold on... José?
+L: Yeah... I... I know you, right? From Vice City?
+
+J: You gotta be shitting me. José.
+J: Yeah... I... I know you, right? From Vice City?
+L: This guy again. José?
+L: Yeah... I... I know you, right? From Vice City?
+
+J: Yeah. Yeah that was me.
+J: Shit... Hey, c'mon, sit down, talk to me a minute.
+L: Yeah. It was me.
+L: Shit... Hey, c'mon, sit down, talk to me a minute.
+
+J: Yeah. Honestly surprised you can remember.
+J: Shit... Hey, c'mon, sit down, talk to me a minute.
+L: Yeah. Figured you were too drunk to remember.
+L: Shit... Hey, c'mon, sit down, talk to me a minute.
+
+Come. Sit. Let's talk.
+Come on. A lot's changed for me, eh? Sit.
+I got a lot to tell you. Sit.
+
+J: Hey! Yeah sure...
+J: So... You look good.
+J: Yeah, yeah, I know. Now listen. It was you, right? Who left the file at my house? When I was sleeping?
+J: Yeah... Yeah, that was me. Figured you'd wanna know.
+L: Hey! Yeah sure...
+L: You look... better.
+L: Yeah, yeah, I know. Now listen. It was you, right? Who left the file at my house? When I was sleeping?
+L: Yeah... Yeah, that was me. Figured you deserved to know.
+
+J: So... You look good.
+J: Yeah, yeah, I know. Now listen. It was you, right? Who left the file at my house? When I was asleep?
+J: No, that was... a friend of mine. But she told me about it. Figured you'd wanna know.
+L: You look... better.
+L: Yeah, yeah, I know. Now listen. It was you, right? Who left the file at my house? When I was asleep?
+L: No, that was... a friend of mine. But he told me about it. Figured you deserved to know.
+
+J: So... I was right about the trail? Sharktooth Island? The bunker?
+J: Yeah.
+J: And... the facility? Underground? It's real?
+J: Yeah. It's real.
+J: And that's where they had the file on me?
+J: Yeah...
+J: Man... I thought so...
+L: So... I was right about the trail? Sharktooth Island? The bunker?
+L: Yeah.
+L: And... the facility? Underground? It's real?
+L: Yeah. It's real.
+L: And that's where they had the file on me?
+L: Yeah...
+L: Man... I thought so...
+
+J: So, you were trying to save Russo?
+J: Yeah. Well, I mean... kinda. The government back in Cuba, they were getting these intelligence reports about the IAA having this plan, they were like...
+J: "Okay, there's no way the yumas are this fucking crazy." "To kill their own president? No way. It has to be bad information."
+J: "But look, José. You go, you have some mojitos," "you check it out. Easy mission for you."
+J: And what happened?
+J: What happened? America, my friend. America happened. The drinks. The drugs. The women.
+J: And it turns out, yeah, the yumas are fucking crazy enough to kill the president. I was there. At the hotel.
+J: When they killed him. I was just... observing. Reconnaissance. I never thought... And then...
+L: So, you- you were trying to save Russo?
+L: Yeah. Well, I mean... kinda. The government back in Cuba, they were getting these intelligence reports about the IAA having this plan, they were like...
+L: "Okay, there's no way the yumas are this fucking crazy." "To kill their own president? No way. It has to be bad information."
+L: "But look, José. You go, you have some mojitos," "you check it out. Easy mission for you."
+L: And what happened?
+L: What happened? America, my friend. America happened. The drinks. The drugs. The women.
+L: And it turns out, yeah, the yumas are fucking crazy enough to kill the president. I was there. At the hotel.
+L: When they killed him. I was just... observing. Reconnaissance. I never thought... And then...
+
+J: So, you gonna go public with it?
+J: I... I don't think so. Who would I tell? Huh? I make a Snapmatic account? I say “The IAA killed Russo”? I'd just be another crazy guy.
+J: You know, I've been a crazy guy for long enough, you know?
+J: Yeah... Hey, you look better now.
+J: Hey, I still like a drink. You can't change that. Just... not like before, you know? After it happened, right in front of me... I-I was there, I-I was at the hotel...
+J: You know... I was supposed to be keeping an eye on... I mean, would you think they would do it? Huh? Do that? I thought it was bullshit! And then...
+L: So, you gonna go public with it?
+L: I... I don't think so. Who would I tell? Huh? I make a Snapmatic account? I say “The IAA killed Russo”? I'd just be another crazy guy.
+L: You know, I've been a crazy guy for long enough, you know?
+L: Yeah... Well, you know, you look... better now.
+L: Hey, I still like a drink. You can't change that. Just... not like before, you know? After it happened, right in front of me... I-I was there, I-I was at the hotel...
+L: You know... I was supposed to be keeping an eye on... I mean, would you think they would do it? Huh? Do that? I thought it was bullshit! And then...
+
+Ah, good, you're back.
+Oh hey, I was hoping you didn't leave...
+Oh good, I thought you'd come back...
+
+J: Hey.
+J: Hey... Wait, your voice, do I know you?
+L: Hey.
+L: Hey... Wait, your voice, do I know you?
+
+J: You had enough to drink there?
+J: Yeah yeah... Wait, your voice, do I know you?
+L: They cutting you off?
+L: Yeah yeah... Wait, your voice, do I know you?
+
+J: Wait... José?
+J: Yeah... That's me, but... who are you?
+L: Hold on... José?
+L: Yeah... That's me but... who are you?
+
+J: You gotta be shitting me. José.
+J: Yeah... That's me but... who are you?
+L: This guy again. José?
+L: Yeah... That's me but... who are you?
+
+J: Jason. I'm Lucia's friend.
+J: Lucia... The girl at the memorial? I knew it! C'mon, sit down, talk to me a minute.
+L: Lucia. I'm Jason's friend.
+L: Jason... The guy at the memorial? I knew it! C'mon, sit down, talk to me a minute.
+
+J: Me? I'm fuckin' Santa Claus.
+J: No, no, no, your voice, I know you. C'mon, sit down, talk to me a minute.
+L: Me? I'm your sponsor, shit-face. We need to talk.
+L: No, no, no, your voice, I know you. C'mon, sit down, talk to me a minute.
+
+J: Hey.
+J: Hey...
+L: Hey.
+L: Hey...
+
+J: Drinking alone, never a good sign...
+J: Yeah, yeah...
+L: There's a guy who drinks alone a lot...
+L: Yeah, yeah...
+
+J: Hey... Still okay for me to join you?
+L: Hey... Still good for me to join you?
+
+J: Hey, it was a long time ago.
+J: Yeah... It's over now. It's past. I know what happened. I'm okay now. Up here, it's good for me here.
+J: Out of the city. I just... Thank you. For what you did. Salud, my friend.
+J: Don't worry about it. Take care, man.
+J: And thank you to your friend. From me.
+L: Hey, new start, right?
+L: Yeah... It's over now. It's past. I know what happened. I'm okay now. Up here, it's good for me here.
+L: Out of the city. I just... Thank you. For what you did. Salud, my friend.
+L: Hey, salud. Take care, José.
+L: And thank you to your friend. From me.
+
+Man... I'm glad you came... You gotta look someone in the eye, you know? You gotta look them in the eye...
+Hey, after all this... Maybe I'll go home. They probably forgot me by now...
+Man... I got a lot to think about... I'm just gonna... sit with my thoughts for a minute, you know? I like the quiet up here... I like the quiet...
+
+Oh, you're going? We didn't get to talk.
+
+Oh, did I talk too much? There's just so much...
+Oh, sorry, there's just... I have a lot to talk with you about...
+Ah, you heard enough...
+
+Looks like it's time to go home.
+
+Wow, are you okay? It's a harsh country.
+
+No! No! Please! I-I started again! Just leave me alone!
+
+Oh no, no, no! What are you doing?
+
+Whoa, what's that for? I hope you are not planning anything.
+
+You are strange, my friend. But I am still grateful.
+
+Please, no pictures, I'd like to live a quiet life now.
+
+My friend. I've been there...
+
+Yes, well, it's a strange story...
+Yeah, so...
+Yeah where did I get to?
+Yeah, what was I saying?
+L: Sorry, go back to what you were saying.
+L: My bad, what were saying?
+L: Hey, sorry, I did wanna hear the rest.
+J: Sorry, what were you saying?
+J: My bad, what were gonna say?
+J: Hey, sorry, where were we?
+
+B: You have to go? Well thank you for what you did. You and your friend.
+A: You have to go? Well thank you for what you did.
+
+J: Hey... Still okay for me to join you?
+J: Hey! Yeah sure...
+J: So... You look good.
+J: Yeah, yeah, I know. Now listen. It was you, right? Who left the file at my house? When I was asleep?
+J: No, that was... a friend of mine. But she told me about it. Figured you'd wanna know.
+L: Hey... Still good for me to join you?
+L: Hey! Yeah sure...
+L: You look... better.
+L: Yeah, yeah, I know. Now listen. It was you, right? Who left the file at my house? When I was asleep?
+L: No, that was... a friend of mine. But he told me about it. Figured you deserved to know.
+
+Hey, Christine! I need another drink, please.
+Ugh... oh yeah, who's buying this one, José?
+Me, me, I'll pay, You know that I'll pay.
+Great. As soon as you pay, I'll get you a drink.
+Oh c'mon, Christine!
+Mm-mm. You know how it is, José.
+
+========================================================================
+PUZZBWSH
+========================================================================
+How is the site?
+Smaller than ideal, but we will make it work.
+Well, I'm sorry there wasn't room for a pool table.
+I do not play pool.
+Uh... I know. It was a jo- never mind. Do you have enough candidates?
+Just barely. It would be significantly easier if they did not all have to be musicians.
+No. They have to be musicians, and they have to be Rumba musicians. This was discussed!
+Understood. We will make it work.
+
+How's the reprogramming going?
+We're calling it “training” instead of “reprogramming”.
+Oh- fine. How's the "training" going?
+There have been some unexpected difficulties. Many of the candidates became unruly.
+Wait, wait, wait. What does that mean, "unruly?"
+Well, we're designating them as “unruly” instead of “so violent that they had to be liquidated.”
+Well, you need to figure that out, because the trip is set. Vice City is the last stop.
+I am aware.
+Just making sure.
+Mhm... Before you go, I must ask... Do not you not foresee any difficulty with this plan?
+Difficulties? What kind of difficulties?
+Well if the Cuban intelligence services were to pick up the scent or something-
+Hey, hey, hey, doctor. You stick to the lobotomies, okay? Leave the Cuban intelligence services to us. That's all in hand.
+
+You better have good news for me.
+Tests have been successful. We have three candidates who have responded well to the training and are ready for deployment.
+And they can still play Rumba? You didn't lobotomize them or anything, did ya?
+No, despite the challenges it created, all candidates can still perform their instruments very well.
+Good, good. And the training will activate at the hot tub?
+The training will be activated at the pool. As we discussed.
+No, the hot tub. Okay? We discussed a hot tub.
+Our notes say "pool." And our lead chemist took the notes. Perhaps there was an error in translation. What's the difference?
+The difference is the hotel he's staying at does not have a pool! Y'know, forget it. I will move him to another hotel.
+We are too close for you guys to screw this up right now.
+You know, this is an incredible achievement by my team. A “thank you” would be appreciated. Also bitte...
+Oh, of course. From the bottom of my heart... fuck you! Now, some officers will come by to pick the candidates up.
+Burn the site. Don't save anything for your little records of your achievement. Fucking krauts...
+
+J: Huh, it's José.
+L: No shit. It's José.
+
+J: Huh. Nice...
+L: Whoa... Alright...
+
+========================================================================
+PUZZCTCCT
+========================================================================
+J: Jason Duval. You should leave.
+J: Wait... who is this?
+J: Let's see... Ex-military, ooh... kicked out... Some private security gigs... interesting...
+J: Hey, what the hell?
+J: Phone data, sweetie. It's all here. Now, unless you want me making life uncomfortable for you, I suggest you go.
+L: Lucia Caminos. You should leave.
+L: Who the hell is this?
+L: Let's see... Wow you are fresh out of prison... Huh... Got a kid. Tomás, is it?
+L: What the fuck?
+L: Phone data, sweetie. It's all here. Now, unless you want me making life uncomfortable for you, I suggest you go.
+
+This site is for authorized personnel. Please leave.
+DRU: This site is strictly for authorized personnel. Please leave... and drink some water.
+OUT: This site is strictly for authorized personnel. Please leave... and change your clothes...
+ANI: This site is strictly for authorized personnel. Please leave... and take that thing with you.
+This site is strictly for authorized personnel. Both of you need to leave.
+
+Answer the phone.
+
+J: Jason Duval. You should leave.
+J: Wait... who is this?
+J: Let's see... Ex-military, ooh... kicked out... Some private security gigs... interesting...
+J: Hey, what the hell?
+J: Phone data, sweetie. It's all here. Now, unless you want me making life uncomfortable for you and Miss Caminos there, I suggest you go.
+L: Lucia Caminos. You should leave.
+L: Who the hell is this?
+L: Let's see... Wow you are fresh out of prison... Huh... Got a kid. Tomás, is it?
+L: What the fuck?
+L: Phone data, sweetie. It's all here. Now, unless you want me making life uncomfortable for you and Mr. Duval there, I suggest you go.
+
+MID: Fine. Don't listen.
+MID: Your phone data tells me a lot about you. So, unless you want me making life uncomfortable for you, I suggest you go.
+
+I said, leave.
+
+You can't get to me, but trust me, I can get to you.
+
+J: Alright. Jason Duval. I'll be sure to look into you... Now fuck off. We're done here.
+L: Alright. Lucia Caminos. I'll be sure to look into you... Now fuck off. We're done here.
+
+PLY: Alright. I can see giving you attention is making this worse. Goodbye.
+
+Yeah this place was built to last. I don't know what you're expecting to happen? Just leave.
+LOW: Really? You can't get in here. Just go...
+
+PFR: Alright. Jason Duval. Lucia Caminos. I'll be sure to look into you both...
+
+========================================================================
+PUZZKKP5
+========================================================================
+Stop! Trespassing is a violation! You are obliged to listen to every word I have to say!
+
+Argh! I am the HOA!
+The penalty for rule violations is death!
+I am within my rights! My rights are to peel the meat from your bones! My rights are to watch you burn!
+Argh, I hate you! Drifter! Vagrant! Lowlife! Lout! Noise polluter! Trash!
+Article 14 section 1, the heads of violators may be displayed on a fucking spike.
+Die! Die! I insist that you die! If you do not die, i will call the authorities, and they will make sure that you die!
+Fucking submit to me!
+
+Violation! Violation! Rule 73.40: mobile phone use! You may not record me!
+
+Argh! Violation! You're assaulting me! You're assaulting me!
+
+Violation! Rule 32.9: Distressing behavior!
+
+Violation! Rule 27.66: Residents have a right to detain offenders and enforce the rules!
+
+I stand here an elected HOA board member, okay? So you will stand there and listen to what I have to say.
+Ohh, I bet you wanna pay attention now, huh? Now you wanna behave? Well, it's too late! You're in my bad book and my bad books are binding!
+I am tired of people like you disobeying the rules of this town! Unsightly gardens, loud engines, lewd behavior- it is forbidden!
+These rules are in my blood! Ink, Methane Blue, zero-point-nine, fine-point for clear communication. Do you understand?
+I am the HOA! Do you hear me? I am the HOA!
+
+Violation! Rule 5.4: property theft!
+
+No! Ohh, you're not getting away that easy!
+
+Violation! Rule 22.29: unlicensed firearm!
+
+J: Trespasser! Trespasser! Trespasser!
+J: Article 3 Section 9 violation!
+J: Agh, fuck...
+J: Oh, I've been waiting for this, and now I'm gonna tell you the same thing I told them!
+
+J: Trespasser! Trespasser! Trespasser!
+J: Article 3 Section 9 violation!
+J: Agh, fuck...
+J: Oh, I've been waiting for this, and now I'm gonna tell you the same thing I told them...
+
+L: (ES) ¿Qué?
+L: Trespasser! Trespasser! Trespasser!
+L: Article 3 Section 9 violation!
+L: Agh, fuck! What the fuck?
+L: Oh, I've been waiting for this, and now I'm gonna tell you the same thing I told them!
+
+L: (ES) ¿Qué?
+L: Trespasser! Trespasser! Trespasser!
+L: Article 3 Section 9 violation!
+L: Agh, fuck! What the fuck?
+L: Oh, I've been waiting for this, and now I'm gonna tell you the same thing I told them...
+
+========================================================================
+PUZZSDP
+========================================================================
+I am horny...
+
+========================================================================
+PUZZSUBSTN
+========================================================================
+J: Where the hell am I?
+L: Where the hell is this?
+
+J: Holy shit... Am I back?
+L: Okay... Am I back?
+
+J: Hey, can I get a drink?
+
+J: What the-?
+
+L: Hey, let me get a drink.
+
+L: 'Kay, just gotta- Oh fuck. Whatever.
+
+[sniffs] Get on it, son.
+
+J: Who're you? Listen, mate, you ain't supposed to be here.
+J: Unless you're the fairy fucking gak-mother, which I doubt.
+J: I've been leaving messages for that twat all night...
+J: [coughs] What?
+J: What the fuckin' hell?
+L: Who're you? Listen, love, you ain't supposed to be here.
+L: Unless you're the fairy fucking gak-mother, which I doubt.
+L: I been leaving messages for that twat all night...
+L: [coughs] What?
+L: What the fuckin' hell?
+
+========================================================================
+SECREDIMLS
+========================================================================
+J: Are you one of them? Did you network with them? They all killed each other. They won't kill me.
+J: They won't kill my motivation! They accepted their limitations. I have no limits. I grind in silence. You cannot affect my mindset!
+L: You shouldn't be here. Women are distractions. Must stay motivated. I grind in silence. I work harder! I go further!
+L: Do not distract me! They killed everyone. They were distracted. I'm still networking. I'm still networking!
+
+They're dead, right? I can't go out there, because they're all dead.
+
+Do not envy success! Achieve your own! We all have the same twenty-four hours! They wasted theirs!
+“Come out!” “Network with us!” No discipline. Work. Yayo. Lobster. Work. Yayo. Lobster.
+They wanted shortcuts. Now they're all dead.
+
+But do not network with them. Do not network. Not business minded. Not disciplined. Not leaders.
+They steal ideas. One kills, the rest copy. Super hard to be disciplined when you're bashing heads in! Super hard!
+
+Networking retreat. Max manhours! Fellow thought leaders. Business minded. We all wore the t-shirts.
+I thought they were disciplined. But then the container came. The yayo... Infinite potential for grinding together. Manhours in excess of max. More than max manhours!
+Next level networking. So many ideas. But when the yacht arrived, ooh, they did not like his grindset. Cut him open. Then killing was the only idea.
+They couldn't innovate. “Success is always on the other side of pain. More pain, more success.” Pain. Pain. Pain. Pain. Pain!
+All dead now! Except me. I'm disciplined. Look at my success. Achievements speak for themselves.
+
+END: Stay disciplined. It's grind season. Season never changes on the island. Rest is another word for death.
+END: Sleep when you're successful. Never rest on your success. Sleep when you're successful. Never rest on your success.
+
+J: You alright in there?
+
+J: Dude. What the fuck are you doing?
+
+J: Uhh... okay?
+
+J: Okay. So you're crazy.
+
+No! You have no discipline!
+You can't innovate! Only destroy!
+Stop! Let me grind in silence! Grindset monastery!
+You are just like them!
+
+L: Um... okay?
+
+L: You alright in there, bro?
+LS: Yes. Better than alright. Every day is an opportunity. Max manhours! My manhours are maxed! Maxed! I'm grinding and thriving in here. Alive. Not like the rest.
+
+L: Bro. The fuck are you doing?
+LS: What the fuck am I doing? No. No. I'm the only one that was disciplined. I innovated. I maxed my manhours! My manhours are maxed!
+LS: Now I grind, don't sleep, grind, yayo, grind. Grinding, thriving, alive. Not like the rest. Their manhours are not maxed.
+LS: Min manhours. Min manhours because dead. Death is minimum manhours. Unacceptable.
+
+LS: Yes! Okay! More than okay! I have everything I need. Look how much lobster I have!
+
+L: Ohh, I see. You're crazy.
+
+BJ: I think he hustled too hard...
+BL: I mean, he definitely has a grindset...
+
+Grind. Keep grinding. Grind more. Grind harder. Grind myself into a fine powder. Then snort the powder. And then grind more.
+We all have the same twenty four hours, except not me. My one hour is like everyone else's six hours.
+I have one hundred and forty-four hours in my day, which means I'm on day five of today. The next hour is the weekend of today, but I never take weekends off.
+It's called a weekend because it ends your productivity with weakness.
+I call them “hardstarts”, because when the weekend comes I start working harder. That's real hustle!
+No one hustles like me. The only competition is the man in the mirror. Dominate that man. Ruin that man.
+Destroy that man's life. Crush that man. Hustle so hard he begs for mercy and then tell him no!
+The path to greatness is the graveyard of the undisciplined. Everyone dies, but only one percent of the population ever truly live,
+and only one percent of them ever truly grind. Grinding is the highest form of life.
+No distractions. No meetings. No networkings. No connections. No sensation. No eye contact. No genitals. No pleasure. Just grinding! Just ambition! Just success!
+My grindset is my legacy! My grindset is my children! I make my grindset children fight each other to the death so only the strongest survive.
+And then I fight the strongest grindset child to the death. If it doesn't kill me. It wasn't strong enough! So I grind harder!
+
+Fucking grind... You look, and then you see... Everybody telling you grinding...
+And when you grind more... And then you see...
+I believe in grind, and I'm willing to do this...
+
+Leave! My yayo! My success!
+
+ILO: Your doubt fuels me. They doubted too.
+
+========================================================================
+SECREDIMRS
+========================================================================
+J: Well they really went to town on this guy...
+
+J: Damn...
+
+J: Okay... whatever this is, I don't think it went well...
+
+L: Oh, fuck...
+
+J: This is pretty fucked up.
+L: Fuck happened here?
+
+J: This is why you don't go to an island with hustle bros.
+L: Remind me not to go to an island with some... hustle bros.
+
+L: Damn. They fucked this guy up...
+
+L: Okay, well... this clearly ended badly...
+
+J: Damn... That's a lot of bodies...
+L: Damn... There's a lot of dead guys...
+
+J: Well... It's a good thing you're not into networking retreats...
+L: Yeah. See, this is why I don't do networking.
+
+========================================================================
+SECREDMS1
+========================================================================
+J: Hm... cute dog...
+J: Smelly dog... The sofa stinks. Thanks, Muffins.
+L: So I found the reason why the sofa stinks...
+L: Oh yeah?
+L: Yeah... Lil Muffins here.
+
+J: Hm.
+L: Huh...
+
+J: Man, this shit's crazy. She had people buying her cars and stuff... Should we do PeekHole?
+J: I mean if there's a car in it...
+J: I don't think she ever picked it up...
+J: Huh...
+L: Jay, this is wild. This chick's getting sent all kinds of stuff. Like, I think some dude gave her a car!
+L: Shit... You wanna do PeekHole?
+L: I mean, if there's a car in it for me... Seriously though, she didn't even pick it up...
+L: Huh...
+
+J: What are you doing?
+J: Er...
+J: Oh my God, are you on that stripper's account? Fuckin' gross, dude.
+J: Let me see.
+
+L: 'Kay... 92665...
+J: 'Kay... 92665...
+
+L: Lu, what're you doing?
+L: Ehh... I was just curious...
+L: Getting some tips?
+L: Yeah, I don't need tips...
+
+========================================================================
+SECREDMS2
+========================================================================
+J: So that car, I know where it is. You wanna go find it?
+J: Uhh, yeah I do...
+L: So, the car. I know where it is. You wanna go find it?
+L: Oh yeah.
+
+J: Auntie's Place... This is it. Car should be here somewhere.
+L: Alright, Auntie's Place, the car should be around here.
+
+J: You having memory problems, old man?
+J: I think it was 92665.
+L: You forgot it?
+L: I think it's 92665.
+
+J: Wow. That's... pink.
+J: Hey, it's a Growler...
+L: Ohh nice, a Growler...
+L: Yeah. A... pink one.
+
+J: Cute bow...
+L: Giftwrapped...
+
+========================================================================
+SECRELM03
+========================================================================
+Godfrey! Godfrey, if you can hear me!
+I return it! Now!
+Find peace my friend!
+Oh God... Oh God!
+
+J: Ohh dear.
+L: Huh...
+
+========================================================================
+SECRELM04
+========================================================================
+J: Jay? Do you see that? On the water. Is that a ship?
+L: Lu? You seeing this? On the water... Is that... A ship?
+
+J: Whoa, I see it...
+J: Holy shit...
+L: Oh my God, I see it...
+L: Whoa...
+
+========================================================================
+SECRELM
+========================================================================
+I won't hear it any more, I won't hear it! Devilry, that's what comes from your mouth!
+“Won't hear it!” You have no choice, man! Truth tells like the wind wails, and the old ship draws closer to shore!
+Argh, this jabbering! Enough!
+Open your eyes, Asher! It's coming for us! Death trawling the waves!
+I shall notify the board! They've a madman posted on Little Hardin!
+Oh mad, am I? Ha! Mad, mad with prayer, to free us from that which you have taken! Or do you forget whose hands took what did not belong to 'em?
+Enough!
+Yes! Thief! Half-witted falsehearted excuse of a man, the second-class son of a first-class failure. All broken, all unscrewed!
+Stop it!
+Villain! Thief! It comes for you! We must return it!
+Stop!
+I see it! Oh I see it!
+Listen to yourself, man!
+Look out to sea! Look out and and tell me it's not so! There! On the horizon! Look!
+
+J: Err... Jay? Did you see that?
+L: Erm... Lu? You see that?
+
+J: Are those?
+J: Uhh. I think so.
+J: Shit...
+L: Was that?
+L: Uh-huh...
+L: Shit.
+
+You see it! You must see it!
+
+It's there! At sea! Look!
+
+You've lost your mind, man!
+
+Look, damn you!
+
+Goddammit!
+Let... go!
+
+Don't you see? Look! Look, damn you, look!
+Get your hands off me!
+
+END: Get off me, man!
+END: Ahh!
+
+Godfrey! Oh God, no! Oh... Oh... dear Godfrey.
+
+========================================================================
+SECRELT
+========================================================================
+BJ: You make a wish?
+BJ: Uh-huh...
+BJ: Well, fingers crossed.
+
+BL: You gonna toss a coin in? Make a wish?
+BJ: You gonna throw a coin in? Make a wish?
+
+BL: What you wish for?
+BL: Pshh, I'm not telling.
+BL: Oh okay. Otherwise it won't come true...
+
+BL: I wonder if we wished for the same thing...
+BL: Hm. Maybe...
+BJ: What do you think? We wished for the same thing?
+BJ: I hope so...
+
+BJ: Alright, I'm gonna get in here...
+
+L: My turn...
+
+BL: My turn...
+
+========================================================================
+SECREOFH1
+========================================================================
+J: You good?
+L: You good?
+
+J: Oh err... no thanks.
+L: Oh err... no thanks.
+
+Hmph. Suit yourself...
+
+J: Must be snowbird season...
+L: Huh. Snowbird season...
+
+Oh shit... just gotta catch my breath or... phew... or I'm gonna have a fucking heart attack...
+
+Am I good? Oh, sweetheart, I'm fantastic. That retirement village back there? New lease on life! Wild.
+And the men at Sands of Time, honey, let me tell you, they put Dwindlewood to shame...
+Here. Here, take this for a sec. My wrists have had a workout...
+I found it on the roof. Ever since, I've felt like a new woman! Guess it's my lucky charm, huh?
+
+Ohh, you're not wrong, sweetheart! Let me tell you, that retirement village back there? New lease on life! Wild.
+And the men at Sands of Time? Honey, let me tell you, they put Dwindlewood to shame.
+Here. Here. Take this for a sec. My wrists have had a workout...
+I found it on the roof. Ever since, I've felt like a new woman! Guess it's my lucky charm, huh?
+
+J: Uh, okay...
+J: It's pretty, right?
+L: Uhh, okay...
+L: It's pretty, right?
+
+Oh...'scuse me, I think... I think I need some... just a lil' bit of... beauty sleep...
+
+Oh... no I have to... I need, need to... I'm just, I'm so tired, I...
+
+Oh! Oh my goodness! Oh, no, my... rock...
+
+========================================================================
+SECREOFH3
+========================================================================
+Talk to me, Gary. Tell me all the dirty things going on in Blue Wing.
+Really? Nothing? Huh...
+Well, I was watching you earlier, by the pool in those tight little briefs, hitting the water aerobics so hard. Those flutter kicks, oh my goodness...
+You don't gotta tell me twice what a green swim cap means round these parts. Oh no. You're a wild one, aren't ya?
+I've been thinking about you ever since. About your smile, don't ya know...
+Mhm.... Thinking about those dentures, what if they fell out and ope! Would you like that?
+
+Oh talk to me, talk to me like I'm one of your dirty Broker whores.
+Excuse me, ma'am, official police business. Stop and frisk! Put your hands where I can see 'em!
+Ooh, am I in trouble, officer?
+I ask the questions! Are you committing or have you ever committed... unlawful entry?
+Maybe...
+Are you... drunk and disorderly?
+Only a little... Mmm... is that a Billy club in your pants or are you just happy to see me?
+Ma'am, I have reason to believe you are carrying a very naughty weapon.
+Ooh...
+Hands against the wall. Spread 'em. I'm giving you a pat down...
+Oooh... this is police brutality... I'm... uh, filing a complaint...
+mm... to the civilian- ooh, oversight... ugh... review board...
+Now squat and cough... you heard me... cavity check... yeah, mm, ughh...
+Ohhh! My heart...
+Shit! Bernard! Bernard! Wake up, Bernard!
+C'mon... C'mon... breathe, goddammit!
+Fuck! Phew... shit...
+Oy vey.
+Okay, where were we? Oh yeah!
+I'm gonna have to detain ya!
+Really, officer? I'd like to see you try.
+
+Shit, we're running low...
+Fuck...
+Oh, I don't think we are...
+(ES) Espera, ¿qué?
+Wait, what?
+I got molly...
+Woo!
+Woo!
+Woo!
+I got yayo...
+Woo!
+Woo!
+Woo!
+I got the za...
+Woo!
+Woo!
+Woo!
+I got...
+Ooh...
+Ooh...
+That's what I'm talking about! Mwah! This, this is why we love you!
+RIP!
+Let's get 'em up, boys!
+
+Ooh yeah...
+Uh-huh...
+Ohhh...
+Mm-hmm...
+
+
+Say that again? I couldn't hear you...
+Oh for Pete's sake, what is going on out there?
+Hey! Can you shut the fuck up?
+Oh no, not you Gary.
+
+Yeah, break shit! Break shit!
+
+Okay, baby, I'm all set.
+Put me on speaker, trust me! Handsfree!
+No, 'on speaker', there's a button there. Ah cripes. Yeah no, look at your phone. You see it? Okay...
+Yeah, you're bluetoothed into my hearing aid.
+Oh yeah, now we're ready...
+
+BJ: Man...
+BJ: Uhh, yeah...
+BL: Eeesh...
+BL: Uh-huh...
+
+Oh! My God, What the hell was that?
+
+
+Wait, did ya hear that?
+What, are you bored all of a sudden?
+
+What the hell was that?
+Huh?
+That noise, that racket! What are ya, deaf?
+Oh here we go, always with the mouth! “Are ya deaf?” That's very nice, Bernard! Very nice!
+I got Mahjong in half an hour, I make time for your precious needs, and what do I get? “Are ya deaf?” Very respectful!
+And what was that back there? Huffin' and sweatin', talking about illegal search and seizure, titanic schlong this, titanic schlong that, quoting city ordinances?
+Ya think I wanna hear about asset forfeiture right now?
+Oy Gevalt, I'm sorry, okay? I got in my head!
+Pull yourself together, Bernard.
+What?
+Less thinking, more shtupping, got it?
+Yeah, yeah, you're the boss.
+
+BJ: Huh. At least they're having fun...
+BJ: Hey, maybe that'll be us when we're eighty.
+BL: Aww, Jay, maybe that'll be us when we're eighty.
+BL: If I can keep up..
+
+Woo!
+Wait, gimme some.
+Mm, damn!
+Shit, that's good.
+Woo!
+Fuck yeah...
+
+Woo! Hell yeah!
+
+Shots! Shots! Shots! Shots!
+Ooh, aw, yeah!
+Woo!
+Yes!
+
+BJ: Damn... How do we get an invite?
+BJ: Wait another sixty years?
+BL: Hey, another sixty years and we might get an invite.
+BL: Hey, here's hoping...
+
+Ohh!
+Faster!
+Oy vey!
+
+========================================================================
+SECRESDR
+========================================================================
+Bro, they're onto me! They're fucking onto me, watching me! I know they are! It don't feel right, man! I'm fucking serious. Where are you?
+Whoa, whoa, whoa, you tryin' to set me up? Huh? Did you set me up? No, no, no, don't give me some bullshit.
+Who you with, huh? Who you fucking with? The feds? I swear to God, bro, I will kill you. You understand? I will fucking kill you!
+
+C'mon, c'mon, c'mon!
+Pick the fuck up!
+Fuck...
