@@ -1,0 +1,1111 @@
+PAGE: Robbery targets and gang hideouts
+Source: https://six.mics.dev/extras/robberies
+========================================================================
+GTA VI · From the game's own text
+
+Robbery targets and gang hideouts
+
+Banks, stores, drug labs and stash houses as the game describes them, plus the gear and the people who buy the loot.
+
+Open the searchable list
+
+Targets 7
+
+Banks
+
+Popular Leonida-based bank with branches in various sizes. Larger branches hold more marked bills on site, but are better protected.
+
+Banco popular con sede en Leónida y sucursales de varios tamaños. Las mayores guardan más billetes marcados en sus instalaciones, pero cuentan con una mejor seguridad.
+
+Bank vaults
+
+Intimidate staff to get them to back down, or reach the vault undetected for a stealthier approach.
+
+Intimida al personal para que se aparte o llega hasta la cámara sin que te descubran si prefieres hacerlo de forma sigilosa.
+
+Payday loans stores
+
+Payday loans stores tend to be small, independent businesses, but keep a significant amount of currency on site in marked bills.
+
+Los negocios de préstamos a corto plazo suelen ser empresas pequeñas e independientes, pero guardan una cantidad importante de billetes marcados.
+
+Jewelry stores
+
+Jewelry stores range from the affordable to the ultra high-end. A lucrative target for thieves, many protect their merchandise with in-store security guards.
+
+Existen joyerías más modestas y otras de lujo. Ya que son un objetivo muy goloso, muchas protegen su mercancía con guardias de seguridad en las instalaciones.
+
+Fast food restaurants
+
+Fast food joints are everywhere in Leonida. Thanks to their popularity, there's always cash in the register.
+
+Security vans
+
+Security vans transport valuables you can steal. Damage the back doors to break in.
+
+Los furgones blindados transportan artículos de valor que puedes robar. Daña las puertas de atrás para forzarlos.
+
+Gang locations
+
+A location with high gang activity that's worth searching for cash, weapons, and valuables.
+
+Una ubicación con gran actividad de bandas que merece la pena registrar en busca de dinero, armas y objetos valiosos.
+
+Gang hideouts and drug labs 16
+
+La Polilla Negra
+
+Locations operated by La Polilla Negra. Investigate for cash, weapons, and valuables.
+
+Ubicaciones controladas por La Polilla Negra. Inspecciónalas en busca de dinero, armas y objetos de valor.
+
+Final Chapter
+
+Locations operated by the Final Chapter. Investigate for cash, weapons, and valuables.
+
+Ubicaciones controladas por la banda de los Final Chapter. Inspecciónalas en busca de dinero, armas y objetos de valor.
+
+Kingfishers
+
+Locations operated by the Kingfishers. Investigate for cash, weapons, and valuables.
+
+Ubicaciones controladas por la banda de los Kingfishers. Regístralas en busca de dinero, armas y objetos de valor.
+
+Final Chapter biker bar
+
+A local Final Chapter biker bar with a members-only section in the back. Valuables are kept on site.
+
+Un bar de moteros local de los Final Chapter con una sección solo para socios en la parte de atrás. Hay objetos de valor.
+
+M7 weed compound, near Millport
+
+A compound of hydroponic tents with a few outbuildings in the woods outside Millport where M7 grow and bag up their weed. Valuables are kept on site.
+
+Un complejo de tiendas hidropónicas y algunos edificios auxiliares situado en el bosque de las afueras de Millport, en el que la M7 cultiva y empaqueta su hierba. Hay objetos de valor.
+
+M7 junkyard, Hamlet
+
+This junkyard on the edge of Hamlet is a front for the M7 who are using the back to receive meth for distribution around town.
+
+Este desguace en la periferia de Hamlet es una tapadera de la M7, que en realidad lo usa de punto de recepción y distribución de metanfetamina.
+
+San4San stash house
+
+San4San are using this old auto body shop as a front for their weed operation, importing large quantities by truck for storage and distribution around Vice City.
+
+San4San usa este viejo taller de chapa y pintura como tapadera para su operación de hierba, importando grandes cantidades en camioneta para almacenarla y distribuirla por todo Vice City.
+
+Guardia Brothers stash house, Little Cuba
+
+An abandoned building in Little Cuba, used by the Guardia Brothers as a stash house and meeting point. Cash is kept on site.
+
+Un edificio abandonado en Little Cuba, usado por los Guardia Brothers como narcopiso y punto de encuentro. Hay dinero en efectivo.
+
+Cartel residence, Rialto Islands
+
+A heavily guarded residence in Rialto Islands, and one of the first outposts in the city for a Dominican cartel. Cash and cocaine are kept on the premises.
+
+Mansion, Vespucci Island
+
+The owner of a heavily-guarded mansion on Vespucci Island has made a fortune in the narcotics trade.
+
+El propietario de una mansión bien custodiada en Isla Vespucci ha amasado una fortuna con el tráfico de drogas.
+
+Ecstasy lab, Ocean Beach
+
+A drug lab producing ecstasy, hidden in a garage in Ocean Beach. Cash and narcotics can be found on site.
+
+Un laboratorio en el que se produce éxtasis. Está escondido en un garaje de Ocean Beach. Hay dinero en efectivo y narcóticos.
+
+Weed factory, North Mariana County
+
+A factory in North Mariana County where a heavily armed group grows weed on an industrial scale. Cash and narcotics can be found on site.
+
+Una factoría en el norte del condado de Mariana, en la que un grupo armado hasta los dientes cultiva hierba a escala industrial. Hay dinero en efectivo y narcóticos.
+
+Meth gas station, Emerald Springs
+
+A gas station in Emerald Springs used as a front for a crystal meth operation. Cash and narcotics can be found on site.
+
+Una gasolinera de Emerald Springs que sirve como tapadera para una operación de metanfetamina. Hay dinero en efectivo y narcóticos.
+
+Weed hair salon, Port Gellhorn
+
+A hair salon in Port Gellhorn used as a front for a weed business. Cash and narcotics are kept on site.
+
+Pill lab, Grassrivers
+
+A sophisticated lab producing illegal Bull Gator Testosterone pills, hidden in a crumbling building in Grassrivers. Cash and narcotics can be found on site.
+
+Un sofisticado laboratorio en el que se fabrican pastillas ilegales de testosterona de caimán toro. Está escondido en un edificio medio en ruinas de Grassrivers. Hay dinero en efectivo y narcóticos.
+
+Radar base drug lab
+
+This crumbling radar base houses a sophisticated underground drug lab producing pills.
+
+Selling the loot 3
+
+Brian's lockup
+
+Brian will pay for any narcotics, jewelry and marked bills dropped off at his lockup.
+
+Brian te pagará si dejas en su escondite narcóticos, joyas y billetes marcados.
+
+Donnie's trailer
+
+Donnie will pay for any narcotics, jewelry and marked bills dropped off at his trailer.
+
+Donnie te pagará si dejas en su caravana narcóticos, joyas y billetes marcados.
+
+Yasmani's smoke shop
+
+Yasmani will buy stolen goods at his smoke shop, paying a good price for jewelry and marked bills.
+
+Yasmani te comprará bienes robados en su estanco y pagará un buen precio por joyas y billetes marcados.
+
+Gear 2
+
+Dye packs
+
+Dye packs are often hidden in stacks of marked bills and will ruin your take when they detonate.
+
+Suele haber bombas de tinta escondidas en los fajos de billetes marcados que estropearán tu botín al detonar.
+
+Dye pack jammer
+
+Automatically disables explosive dye packs. Essential equipment if you want to rob a bank or payday loans store.
+
+Desactiva automáticamente las bolsas de tinta explosivas. Indispensable para atracar bancos y negocios de préstamos a corto plazo.
+
+Banks, marked bills and dye packs 19
+
+Descriptions of banks and loan stores as targets, and the help text about marked bills, cash cassettes and the dye pack jammer. In alphabetical order. The grouping is ours.
+
+Any cash cassettes you find need to be broken open to get the marked bills inside.
+
+Break open the released cash cassettes to collect the marked bills.Rompe las cajas de caudales liberadas para hacerte con los billetes marcados.
+
+Cash cassettes contain marked bills and can be sold at a drop-off.
+
+Common retail bank. Small, single-teller Fleecas have relatively small quantities of marked bills on site. Larger branches present greater rewards with equivalent risks.
+
+Global bank with locations across Leonida. Smaller branches can be robbed faster and with less resistance, but have fewer marked bills in their registers.
+
+Head office with marked bills on site that contain dye packs, making it impossible to get away clean.
+
+Head office with marked bills on site. A viable robbery target now that you have a dye pack jammer.Sede central con billetes marcados. Un objetivo viable ahora que tienes un inhibidor de bombas de tinta.
+
+Large bank with marked bills on site that contain dye packs, making it impossible to get away clean.Banco grande con billetes marcados que contienen bombas de tinta, por lo que es imposible no ensuciarse las manos.
+
+Large bank with marked bills on site. A viable robbery target now that you have a dye pack jammer.Banco grande con billetes marcados. Un objetivo viable ahora que tienes un inhibidor de bombas de tinta.
+
+Large banks often catering to Leonida's wealthiest residents and corporations. They tend to keep a lot of currency on site in marked bills, but are also well protected.
+
+Loan store with marked bills on site that contain dye packs, making it impossible to get away clean.
+
+Loan store with marked bills on site. A viable robbery target now that you have a dye pack jammer.Local de préstamos con billetes marcados. Un objetivo viable ahora que tienes un inhibidor de bombas de tinta.
+
+Rob the security van or tail it to a bank to hit the vault.Atraca el furgón de seguridad o síguelo hasta un banco para robar la cámara acorazada.
+
+Small bank with marked bills on site that contain dye packs, making it impossible to get away clean.Banco pequeño con billetes marcados que contienen bombas de tinta, por lo que es imposible no ensuciarse las manos.
+
+Small bank with marked bills on site. A viable robbery target now that you have a dye pack jammer.Banco pequeño con billetes marcados. Un objetivo viable ahora que tienes un inhibidor de bombas de tinta.
+
+The dye pack jammer allows you to steal marked bills from banks and payday loans storesEl inhibidor de bombas de tinta te permite robar billetes marcados en bancos y negocios de préstamos a corto plazo.
+
+The safe is holding a high amount of marked bills
+
+Useful for carrying valuables to a drop-off, like marked bills, jewelry, and narcotics.
+
+You have some marked bills Take them to a drop-off to sell for usable cash.
+
+Fleeca and ShoreFront jobs 7
+
+Objectives and tip-off messages naming particular branches. The text doesn't say who sends the tips. In alphabetical order. The grouping is ours.
+
+Fleeca in Washington Beach. SW 4th and Vickery. Guard timetables have been temporarily disrupted. Comms in, get movin'.
+
+Last one. Fleeca on Thompson. Between Jasmina and Seaview.
+
+Rob the Fleeca in Ocean Beach.
+
+Rob the ShoreFront branch in Ambrosia.
+
+Rob the ShoreFront branch in Ocean Beach for marked bills. Be ready to deal with their security.Roba billetes marcados en la sucursal del ShoreFront de Ocean Beach. Prepárate para hacer frente a su seguridad.
+
+Second spot is Fleeca on OB. Huevo st. Between Thompson and Atlantic.El segundo lugar es Fleeca, en OB. Huevo Street. Entre Thompson y Atlantic.
+
+So, about the Fleeca in Ocean Beach. The safe will be in the back room. One guard, tops. Magic number 9283.
+
+Targets in Balsero 4
+
+Two target descriptions and two tip-off messages about crews in Balsero. The text doesn't say who sends the messages. In alphabetical order. The grouping is ours.
+
+A warehouse in Balsero used by an ex-military group for their illegal weapon export business. Cash is kept on site.Un almacén en Balsero utilizado por un grupo de exmilitares para su negocio ilegal de exportación de armas. Hay dinero en efectivo.
+
+Firearms of different kinds can be heard in use at this secure storage compound in Balsero.
+
+Wsg family. Got a couple more spots yall could pay a visit if you need some paper. Its a crew shippin roids outta Chemtrail over in Balsero. And somebody makin it snow down in Southside. Might have to take you a lil ski trip.
+
+Yo. Yall ever need more firepower its a place yall can hit in Balsero. Crew out there runnin some Jack Howitzer type shit thru a warehouse on Criollo and 27th
+
+Headlines about the raids 4
+
+News headlines from the game about bank robberies. In alphabetical order. The grouping is ours.
+
+Customers worry Fleeca not fit to bank with after Washington Beach raidLos clientes temen que Fleeca no sea de fiar tras el asalto en Washington Beach
+
+Customers worry Fleeca not fit to bank with after spate of robberiesLos clientes temen que Fleeca no sea de fiar tras una serie de robos
+
+Customers worry Fleeca not fit to bank with after two branches raidedLos clientes temen que Fleeca no sea de fiar tras el asalto a dos de sus sucursales
+
+ShoreFront robberies surely a front
+
+Where the Sanfos hang out 6
+
+Location descriptions that mention the Sanfos. The text doesn't say more about who they are. In alphabetical order.
+
+Some Sanfos pulled into this recording studio.
+
+Some Sanfos pulled up to this apartment building.Unos miembros de San4San han parado en este edificio de apartamentos.
+
+Some Sanfos pulled up to this garage.
+
+Some Sanfos pulled up to this house.
+
+The Sanfos are dealing out of a couple of rooms in this Rockridge apartment building.
+
+This auto body shop would look like a legit business if it weren't for all the Sanfos hanging around.Este taller de chapa y pintura podría parecer un negocio legítimo si no fuese por todos los miembros de San4San que lo frecuentan.
+
+Robbing Port Gellhorn together 5
+
+Objectives and tips about hitting pawn shops and other places in Port Gellhorn with your partner. In alphabetical order.
+
+After hitting a few places around Port Gellhorn together, plan more ways to make some money.
+
+Buck's Pawn in Port Gellhorn is full of cash and jewelry. It could be a good next target to rob together.La casa de empeños Buck's de Port Gellhorn está hasta arriba de dinero y joyas. Podría ser un buen objetivo que asaltar juntos.
+
+Explore Port Gellhorn Together
+
+Look for opportunities to make some money together in and around Port Gellhorn.
+
+Lucia suggested hitting Avery Pawn in Port Gellhorn together. It should have a lot of valuables to steal.
+
+A party at the Doigt d'Or 3
+
+Three versions of one tip: a party at the Doigt d'Or hotel with cash lying around. The text doesn't say who sends them. In alphabetical order.
+
+Just heard about this party at the Doigt d'Or Hotel. Bunch of assholes with lot of cash and other stuff lying around...
+
+Someone mentioned a party at the Doigt d'Or hotel. Check it out and see if there's anything worth stealing.Se comenta que hay una fiesta en el hotel Doigt d'Or. Investígalo y comprueba si hay algo interesante que robar.
+
+This girl just told me about a party at the Doigt d'Or Hotel. Apparently it's all massive assholes with a bunch of cash and other stuff...
+
+Searching for valuables 18
+
+The objective for each kind of place you rob, from body shops to trailers. The text doesn't say which jobs use which place. In alphabetical order.
+
+Search the area for valuables.Busca cosas de valor en la zona.
+
+Search the body shop for all the unique valuables.Inspecciona el taller de chapa y pintura en busca de objetos de valor.
+
+Search the bowling alley for all the unique valuables.Inspecciona la bolera en busca de objetos de valor.
+
+Search the building for all the unique valuables.
+
+Search the community center for all the unique valuables.Inspecciona el centro comunitario en busca de objetos de valor.
+
+Search the compound for all the unique valuables.Inspecciona el complejo en busca de objetos de valor.
+
+Search the facility for all the unique valuables.
+
+Search the garage for all the unique valuables.Inspecciona el garaje en busca de objetos de valor.
+
+Search the house for all the unique valuables.Inspecciona la casa en busca de objetos de valor.
+
+Search the illegal goods store for all the unique valuables.Inspecciona la tienda de mercancía ilegal en busca de objetos de valor.
+
+Search the junkyard for all the unique valuables.Registra el desguace en busca de objetos de valor.
+
+Search the recording studio for all the unique valuables.
+
+Search the room for all the unique valuables.Inspecciona la habitación en busca de objetos de valor.
+
+Search the shacks for all the unique valuables.
+
+Search the shipping yard for all the unique valuables.
+
+Search the storage unit for all the unique valuables.
+
+Search the storeroom for all the unique valuables.
+
+Search the warehouse for all the unique valuables.Inspecciona el almacén en busca de objetos de valor.
+
+How you hear about a target 32
+
+Short notes about a place worth robbing: what was seen or heard there, or who mentioned it. The text doesn't say which place each note belongs to. In alphabetical order.
+
+A car enthusiast's house was being fumigated. He left a card for a nearby hotel in Capri.La casa de un aficionado a los coches estaba siendo fumigada. Se dejó la tarjeta de un hotel cercano en Capri.
+
+A group of bikers delivered a bag to this junkyard.
+
+A heavily-armed group is using this factory to grow weed on an industrial scale.
+
+A junkie got thrown out of this house.
+
+A man emerged from the back room of this store after making a deal.Un hombre ha salido de la trastienda de esta tienda tras haber cerrado un trato.
+
+A man slipped into the back room of this store.Un hombre entró en la trastienda.
+
+A number of bikers were gathered at this warehouse.Un grupo de moteros se ha reunido en este almacén.
+
+A remote farm in Frogswater, used for growing and distributing illegal mushrooms. Cash and narcotics can be found on site.
+
+A supercar pulled into this shipping yard.
+
+Jason mentioned criminals were operating in this remote factory.
+
+Lucia mentioned criminals were operating in this remote factory.
+
+Lucia mentioned that pill dealers make use of this old bowling alley.Lucía dijo que hay traficantes usando esta antigua bolera.
+
+Overheard the cops talking about a locked safe somewhere in this house.
+
+Several bikers pulled into this isolated compound.
+
+Some bikers picked up a shipment of weed from this isolated compound.
+
+Some criminals are using this salon as a front for their weed business.
+
+Some supercars were delivered to this shipping yard.
+
+Some vans were being unloaded under armed guard at these docks.
+
+The coast guard was bragging on Snapmatic about a stash of pills at their Property Recovery Center.
+
+The cops were busting some junkies outside this house.La policía estaba arrestando yonquis fuera de esta casa.
+
+There were gunshots coming from this building.Ha habido disparos procedentes de este centro comunitario.
+
+There were gunshots coming from this warehouse.
+
+This compound is under armed guard.Este complejo está protegido por guardias armados.
+
+This fish warehouse is under heavy guard.
+
+This isolated house is under heavy guard.
+
+This old bowling alley is under heavy guard.Esta antigua bolera está muy vigilada.
+
+This remote factory has heavy security.Esta fábrica remota está muy protegida.
+
+Two women who needed a ride said this mansion would be a good place to rob.Las dos mujeres a quienes he acercado en coche decían que esta mansión sería buen lugar para robar.
+
+You drove a criminal to this old building and overheard him talking about a safe.Tras llevar a un delincuente a este viejo edificio, oíste que hablaba sobre una caja fuerte.
+
+You noticed a customer leaving the back of this salon.
+
+You overheard something about a pick-up in the back of this salon.Escuchaste que habría una entrega en la trastienda de esta peluquería.
+
+You saw a drug deal happening at this garage.Has visto como trapicheaban en este taller.
+
+Two more buyers 2
+
+Dealers who buy narcotics, as the text describes them. In alphabetical order.
+
+Dealer who buys narcotics and stolen goods from his apartment in La Perle.Traficante que compra narcóticos y bienes robados en su apartamento de La Perle.
+
+Small-time dealer who buys narcotics at his trailer in Port Gellhorn.Traficante de poca monta que compra narcóticos en su caravana de Port Gellhorn.
+
+Stores worth robbing 3
+
+The text's descriptions of three kinds of store as robbery targets. In alphabetical order.
+
+Leonida's convenience stores range from gas station minimarts to neighborhood bodegas, and there's always a cash register within reach.
+
+Liquor stores turn a good profit, and their minimal security measures make them a handy robbery target.
+
+With their range of medium-to-high-end rings, bracelets, earrings, watches, and other accessories, jewelry stores are an excellent robbery target.
+
+Robbing stores: what gets said 10
+
+Short lines said or sent while robbing stores and houses, two about moving on from registers to vaults, and two notices after a robbery. The text doesn't always say who says each. In alphabetical order.
+
+Gonna hit this store.Voy a atracar esta tienda
+
+Gonna see what they got in the register at this store.
+
+Hitting this store.Atracando la tienda
+
+Liking the look of this store...
+
+Seeing if this store's got some money for me.
+
+We're done with registers. We're trying to make some real moves here.Estamos hartos de cajas registradoras. Queremos dar golpes de los buenos.
+
+Where did you go?? We should be hitting the house togetherAdónde has ido?? Deberíamos entrar a la casa juntos
+
+Who said registers? I'm talking about vaults my friend.
+
+Your stashed bags were lost as you didn't successfully escape the cops after the robbery.Has perdido tu alijo de bolsas por no haber conseguido huir de la policía después del atraco.
+
+is currently closed due to a robbery or nearby disturbance.
+
+Pawn shops 1
+
+The text's description of pawn shops as a robbery target.
+
+Pawn shops provide a valuable service for Leonida residents. They also make an appealing target for anyone looking to steal cash and jewelry in a hurry.Las casas de empeños ofrecen un importante servicio a los residentes de Leónida. También son una buena opción para quienes busquen robar con prisas efectivo y joyas.
+
+Store robberies unlocked 1
+
+The message that says which places can now be robbed.
+
+Stores, gas stations, and fast food joints can now be robbed.
+
+Bank jobs: help text 4
+
+Help text about robbing banks, deposit boxes and security vans. In alphabetical order.
+
+Attempting Bank Jobs and other robberies discreetly can attract less attention and help avoid security.
+
+Open security deposit boxes by damaging them with a weapon or explosives.Abre las cajas de seguridad dañándolas con armas o explosivos.
+
+Security vans won't stop at closed banks. Keep following the van to an open bank or hit the van itself.
+
+Some banks have vaults which can't be accessed yet.
+
+Following the security van 4
+
+Messages about tailing a security van. The text doesn't name the senders. In alphabetical order.
+
+Done with the van. No vault tho?
+
+Followed them all the way but didn't hit the vault.
+
+Live location of the security van.Ubicación en tiempo real del furgón blindado.
+
+Pin with the location of the security van.Apuntador con la ubicación del furgón blindado.
+
+Drug stash tips 10
+
+Tips and objectives about stealing drugs from dealers and stashes. In alphabetical order.
+
+A dealer who got turned over by the cops said his drugs come from this convenience store.
+
+Crystal can be found in a known dealer spot in the trailer court.
+
+Find the dealer's apartment and steal the narcotics.
+
+Rumor has it that Chemtrail are shipping steroids inside their containers.
+
+Search the gas station for the crystalBusca el cristal en la gasolinera.
+
+Search the trailers for the crystalBusca el cristal en las caravanas.
+
+Search underwater for the cocaine
+
+Steal narcotics from the dealer's apartment.Roba los narcóticos en el apartamento del traficante.
+
+Steal narcotics from the dealers.Roba los narcóticos a los traficantes.
+
+The gas station is rumored to be a spot for local crystal dealers.
+
+Jewelry stores 6
+
+A jewelry store description, robbery objectives and texts about jewelry stores. The text doesn't name the senders. In alphabetical order.
+
+At a jewelry store. Browsing...
+
+Check the jewelry stores in the Shoreline Market. Get me the Covgari Plate chain, ok? No codes this time.Echad un ojo a las joyerías del mercado de Shoreline. Conseguidme la cadena de placas de Covgari, vale? Esta vez no hay códigos.
+
+High-end jewelry store and a good place to stick up for a big payout.
+
+Just wanted to take a look at one of the jewelry stores.
+
+Smash the glass cases to grab the jewelry
+
+The custom jewelry might be hereLas joyas personalizadas podrían estar aquí.
+
+Selling a stash 1
+
+Help text about selling a stash at a drop-off.
+
+Sell your stash at a drop-off. The value will depend on what a contact is after.Vende tu alijo en un punto de entrega. Recibirás más o menos dinero en función de lo que busque el contacto.
+
+Shipping containers 4
+
+Objectives and hints about a shipping container and a cargo container at Wild Hog Point. The text doesn't say what's in the Wild Hog Point one. In alphabetical order.
+
+In a cargo container at Wild Hog Point.
+
+It's in a cargo container at Wild Hog Point.
+
+Search the loading bay for the shipping container.
+
+Steal narcotics from the shipping container.
+
+More drug searches 5
+
+Hints and objectives about searching places for drugs. In alphabetical order.
+
+A gang have been dealing ecstasy on the rooftop of the Ocala Court in Ocean Beach.
+
+Find a way to the rooftop of the Ocala Court to search for the ecstasy.Busca una forma de llegar a la azotea de Ocala Court y encuentra el éxtasis.
+
+Search the Sheriff's Office for the shipment of drugs.Busca el cargamento de droga que hay guardado en la oficina del sheriff.
+
+Search the trailers for the pillsBusca las pastillas en las caravanas.
+
+Search this location for a lost drug shipment.Busca en esta zona un cargamento de droga perdido.
+
+More target clues 13
+
+More short notes like the ones above: what was seen or heard at a place worth robbing. The text doesn't say which place each note belongs to. In alphabetical order.
+
+A damaged van pulled into this heavily guarded old building in a hurry.Una furgoneta destartalada ha llegado a toda prisa a este viejo edificio que está custodiado.
+
+A few men were handling an exotic bird at the back of this liquor store.Unos hombres estaban lidiando con un pájaro exótico en la trastienda de esta licorería.
+
+A junkie wandered into this crumbling, heavily-guarded motel.
+
+A map had this location circled as part of a network of drug shipments.Esta ubicación aparecía señalada en un mapa como parte de una red de distribución de droga.
+
+A shady looking mechanic where vehicles go in, but don't come out.Un taller mecánico turbio donde los vehículos entran, pero no salen.
+
+A suspicious looking person was seen walking into the back room of the liquor store.
+
+A suspicious man rushed into the back room of this convenience store.
+
+Armed men dragged somebody into a building in this boatyard.Hombres armados han metido a alguien a rastras en un edificio de este varadero.
+
+Some criminals drove here after robbing a bank.Varios delincuentes se dirigieron aquí después de atracar un banco.
+
+Some criminals drove here after robbing an armored car.
+
+Some criminals pulled up to the back of this liquor store.Se ha visto a unos delincuentes en la parte trasera de esta licorería.
+
+Some men were unloading drugs in the garage of this apartment building.Había unos hombres descargando drogas en el garaje de este edificio de apartamentos.
+
+You overheard a conversation about gang operations outside this recording studio.
+
+The Shoreline Market job 2
+
+A text with the jewelry stores and their codes, including a Crowex watch to get, and a reply once it's done. The text doesn't name the senders, and linking the two is our reading. In alphabetical order.
+
+All good at Shoreline, I'll bring the chain later.Todo en orden en Shoreline, luego llevo la cadena.
+
+Here, stores and codes. My Crowex watch is in one of them, don't forget it ok? If I was u, I hit those fuckers back-to-back before they bring more guards. No pressure. Covgari - Code 0502 Roval - Code 7256 Blanc & Giroux - Code 1632
+
+More robbery help 2
+
+A tip about robbing with your partner and an objective at the coast guard's Property Recovery Center. In alphabetical order.
+
+Hit banks and payday loans stores with your partner as backup to boost your chances of success.
+
+Hit the coast guard's Property Recovery Center.
+
+More robbery objectives 3
+
+Three more robbery objectives. In alphabetical order.
+
+Recover the drugs from the helipad of the Leonard County Sheriff's Office.Recupera la droga que hay en el helipuerto de la oficina del sheriff en el condado de Leonard.
+
+Recover the narcotics from one of the motel rooms.
+
+Rob Rococo Rich in Ocean Beach.Atraca Rococo Rich, en Ocean Beach
+
+Even more target clues 11
+
+More short notes about places worth robbing, including some written as texts. The text doesn't say which place each belongs to. In alphabetical order.
+
+Followed a couple of guys here after they extorted a liquor store.He seguido a un par de tipos hasta aquí después de que atracasen una licorería.
+
+Heard its sum goin on around here.Me han dicho que aqi se cuece algo.
+
+Heard they set up shop around here.
+
+Jason noticed something unusual going on here.
+
+Loud music was coming from the back room of this liquor store, overheard something about cigars.
+
+Lucia noticed something unusual going on here.Lucía se dio cuenta de que aquí estaba pasando algo raro.
+
+Saw armed guards come back here.Vi a guardias armados volver aquí.
+
+Sum goin on in one of these apts.
+
+The clerk in this liquor store seemed distracted by something in the back room.
+
+The clerk in this liquor store was yelling at someone in the back.
+
+The stolen van has been parked here for a while, near the Decor District.
+
+Heavily guarded places 2
+
+Two places the text calls heavily guarded. In alphabetical order.
+
+This old, crumbling motel is heavily guarded.Este viejo y destartalado motel está muy bien protegido.
+
+This towing company lot is heavily guarded.
+
+Crank tips 2
+
+Two more texts pointing to places where crank is moving. In alphabetical order.
+
+Missin u soul sister U can always stop by if ur ever out my way. U should check out the motel too. Its like a tweakers paradise ever since those dealers moved in. Lotta crank moving through there
+
+So a friend of mine thinks somethings up at the 24/7 in Emerald Springs. Said he saw a buncha dudes goin in there askin for crank. Maybe they're dealin outta there?? Wouldn't be the first time
+
+A storage zone list 1
+
+A list of rows, tiers and section codes for Storage Zone Area 4. Linking it to the container jobs is our reading.
+
+STORAGE ZONE AREA 4 Row No. 21 Tier 2 — Section 1: JET32564 | Section 2/3/4: NAV32564 Tier 1 — Section 1: EAC52554 | Section 2/3/4: NAV32564 | Section 5: FRE63534 | Section 6: LAN63534 Row No. 22 Tier 4 — Section 4: SEP63534 Tier 3 — Section 1: EAC52554 | Section 2: NAV32464 | Section 3: BOX63534 | Section 4: SEP63534 | Section 5: BAT63534 Tier 2 — Section 1: JET35564 | Section 2: NAV32494 | Section 3: BOX63534 | Section 4: SEP63534 | Section 5: BAT63534 | Section 6: LAN63534 Tier 1 — Section 1: JET32544 | Section 2: SEP61434 | Section 3: BOX63534 | Section 4: SEP63534 | Section 5: FRE63939 | Section 6: LAN33834 Row No. 23 Tier 3 — Section 3: NAV32564 | Section 4: NAV32564 | Section 5: BOX83634 | Section 6: JET52534 Tier 2 — Section 1: BUL22354 | Section 2: SEP61434 | Section 3: SEP63534 | Section 4: FRE63939 | Section 5: BOX83634 | Section 6: JET52534 Tier 1 — Section 1: BUL52354 | Section 2: BIL62424 | Section 3/4: SEP63534 | Section 5: LAN33834 | Section 6: LAN23634 Row No. 24 Tier 3 — Section 5: BOX73894 Tier 2 — Section 4: BAT67574 | Section 5: BAT56574 | Section 6: LAN33934 Tier 1 — Section 4: BAT67574 | Section 5/6: FRE63939 Row No. 25 Tier 3 — Section 5: LAN66934 Tier 2 — Section 5: LAN66934 | Section 6: BAT36654 Tier 1 — Section 5: BAT26574 | Section 6: UNKNOWN! Row No. 26 Tier 1 — Section 6: BAT68654
+
+Break-in tools 3
+
+Descriptions and a tip for three break-in tools: the lockpick, a hand-held lock cutter and a sticky bomb on a safe. In alphabetical order.
+
+Attach a sticky bomb to a safe to blow it open without damaging the contents.
+
+Mechanical lockpick used to get past locked doors quietly and without tripping alarms. Takes a little patience, but attracts less attention than brute force.Aparato mecánico capaz de forzar cerraduras de puertas sin armar escándalo ni activar alarmas. Hay que tener algo de paciencia, pero no llama tanto la atención como abrirlas con fuerza bruta.
+
+Miniature, hand-held device used for cutting through locks on heavy-duty containers and certain vehicles. Not subtle, but effective.Pequeño dispositivo de bolsillo que corta cierres de contenedores industriales y algunos vehículos. Muy discreto no es, pero funciona bien.
+
+Yet more target clues 8
+
+More notes and objectives pointing to places worth robbing. Drip Drops is also on the Gangs page as a San4San front. In alphabetical order.
+
+Investigate the strange noises coming from the back rooms at Three Sheets Liquor in the Keys.Investiga los ruidos extraños que provienen de las habitaciones traseras de la licorería Three Sheets, en los cayos.
+
+The athletic clothes store, Drip Drops in La Perle, has some shady deals going on inside. Investigate the shop and look for anything valuable.
+
+There were gunshots coming from this island.
+
+There's a stash of pills somewhere in The Lost Vista trailer park.
+
+There's a stash of pills somewhere in the Lost Vista trailer park.
+
+There's some pounding music coming from this darkened garage.
+
+This is our Waning Sands spot. Check under a bridge.
+
+Track down the lost drug packages scattered around Pelican Valley.Busca los fardos de droga perdidos en el valle de Pelican.
+
+The radio scanner 1
+
+One more tool description.
+
+encrypted radio scanner that picks up frequencies from police comms
+
+Getaway messages 19
+
+Short messages about cops during or after a job: splitting up, losing them, selling the stuff. The text doesn't say who sends them or for which job. In alphabetical order.
+
+Cops are off me. Should I just sell the stuff?La poli no me sigue. Vendo esto?
+
+Cops really stacking up out here
+
+Don't bring those cops to the dropoff! Lose them!Cómo te vas a traer a la poli a una entrega? Despístalos!
+
+For real? Lose the cops first.En serio? Pierde a la pasma.
+
+Fuck... police chopper in the sky!
+
+Go take the stuff. See if any cops follow
+
+Lost the cops. Want me to sell the stuff?
+
+Ok, lots of cops. Could be problem
+
+Police heli in the air. Look out.
+
+Split up. Need to lose these cops. Meet up after.
+
+Split. Gotta lose the cops. Stay out the way then meet up.
+
+Take the goods. See if you can distract some cops
+
+Take the stuff. Gotta confuse these copsCoge las cosas. Hay que confundir a la poli.
+
+WTF you brought the cops here?!!Q COJONES has traído a la poli aquí?!!
+
+We gotta split the cops. Don't lose the loot!
+
+Yeah there's a whole lotta cops here
+
+Yo Jason, what happened? Call me when you lose the cops!
+
+Yo Lucia, what happened? Call me when you lose the cops!
+
+Yo there a ton of cops out here now!¡Aquí hay polis a punta de pala!
+
+Cops and recognition: help text 22
+
+Help texts about witnesses, being recognised and losing the cops. The text doesn't tie them to robberies; we put them here because they're about getting away after a crime. In alphabetical order.
+
+Adjust your hat and glasses to lower recognition
+
+Any suspicious behavior in a police search area could attract their attention.
+
+Appearance Recognition Cleared
+
+Change the vehicle color to reduce recognition.
+
+Control the crowd to prevent witnesses from calling the Cops.
+
+Cops will identify you faster when you're visibly carrying a weapon Drop or conceal them to lower suspicion.La policía te identificará más rápido si llevas un arma a la vista. Tírala u ocúltala para no despertar sospechas.
+
+Handy for hiding your face from the cops. Just remember to remove it when you're out of sight.
+
+If recognition is cleared, cops can't ID youSi te vuelves irreconocible, la policía no podrá identificarte.
+
+Journey can't be skipped while the cops are looking for you.No puedes omitir el viaje mientras la policía te busca.
+
+Leave the crime scene with no witnesses before the cops arrive to avoid being identified.
+
+Lose the cops before regrouping with your partner.Líbrate de la policía antes de reunirte con tu pareja.
+
+Lose the cops by hiding or escaping their search area.Para despistar a los polis que te persiguen, escóndete o sal de la zona de búsqueda.
+
+The cops are actively looking for you in this area.La policía te está buscando activamente en esta zona.
+
+The cops are searching for you and they have your descriptionLa policía está buscándote y tiene tu descripción.
+
+The cops aren't chasing you anymore, but they are still on alert. If they spot you they'll resume their pursuit.Los policías ya no te persiguen, pero permanecen en alerta. Si te ven, reanudarán la persecución.
+
+Try going off-road or along back streets to lose pursuing cops.
+
+Wait for your group to lose the copsEspera a que tu grupo despiste a la policía.
+
+Wait for your team to lose the cops or leave the areaEspera a que tu equipo despiste a la poli o abandone la zona.
+
+When the cops are looking for you, carrying a visible weapon may draw their attention
+
+You lost the cops, but they're still looking for you and have your descriptionHas despistado a la policía, pero todavía te está buscando y tiene tu descripción.
+
+You lost the cops, but they're still looking for you and have your vehicle descriptionHas despistado a la policía, pero todavía te está buscando y tiene la descripción de tu vehículo.
+
+You weren't identified by the cops Keep a low profile to avoid any attention.
+
+Where the cops are looking 3
+
+Three notices naming where the cops are searching after a crime. In alphabetical order.
+
+The cops are looking for you around Hank's Waffles after the robbery.
+
+The cops are looking for you around Port Gellhorn after the shootout.
+
+The cops are looking for you near the house after the incident.La policía te está buscando cerca de casa tras el incidente.
+
+Drone range: help text 3
+
+Help texts about how far a drone can fly; one mentions the van. That they belong to the security van jobs above is our guess. In alphabetical order.
+
+The drone has a limited signal range and will disconnect if it goes too far.
+
+You're getting close to the edge of the drone's range to the van. Turn back before it loses the signal.
+
+You're getting close to the edge of the drone's range. Turn back before it loses the signal.
+
+The pry bar 2
+
+Two texts about a pry bar for breaking open crates. The text doesn't tie it to robberies; we put it on this page with the break-in tools. In alphabetical order.
+
+You have found a pry bar. This can be used to break open crates.Has encontrado una palanqueta. Puedes usarla para abrir cajas.
+
+You need a pry bar to break open crates.
+
+Storage units 5
+
+Lines about storage units: a self-storage description, a search objective, a tip about one behind CHO Appliances and two versions of a message about a Store n' Bolt lock-up in Ambrosia. The text doesn't say they belong to robberies; we put them here with the storage zone list. In alphabetical order.
+
+Access and search the Storage Unit
+
+CHO Appliances. It's in a storage unit in the back.Electrodomésticos C.H.O. En un trastero de la parte de atrás.
+
+Secure self-storage facility with units in various sizes.Instalación de autoalmacenamiento segura con unidades de diferentes tamaños.
+
+Store n' Bolt Storage Lock Up, Willow Ave, Ambrosia #5. Take whatever you want. Thanks for the tip.
+
+Store n' Bolt Storage Lock Up, Willow Ave, Ambrosia #5. Whatever's left is all yours biiiiiitch. Thanks for the tip.
+
+Off to sell it 8
+
+Short texts about going to sell "this stuff", one about heading to the fence. The text doesn't say what is being sold or who sends them; that it's loot from a job is our reading, so we put them with who buys the loot. In alphabetical order.
+
+Do your thing. I'm gonna sell this stuff.Haz lo que tengas que hacer. Voy a vender esta mierda.
+
+Go have some fun. I'm gonna sell this shit. Text you later.
+
+I got away! Thinking I should sell this shit?Me he escapado! Estaba pensando que igual debería vender esto.
+
+I lost 'em. Want me to go sell this shit?Los he despistado. Quieres que vaya a vender esto?
+
+I'll take that as a yes to sell. See you later.
+
+I'm just gonna head to the fence now.
+
+I'm just gonna sell this shit. Text you laterVoy a vender esta mierda. Te escribo después.
+
+You do your thing. I'll go sell this stuff and see you later.Tú a lo tuyo. Voy a vender esto y ya nos vemos luego.
+
+Bags 12
+
+Texts and notices about bags: getting the last one, leaving one at the van, losing one, selling one, being paid for some stashed at a lockup, and that a bag you're holding can't be sold. The text doesn't say what's in them; that they're loot from jobs is our reading. In alphabetical order.
+
+A bag you are holding cannot be sold.
+
+Bags you are holding cannot be sold.
+
+Hey J, I bounced, you got that last bag, right?
+
+Hey J, I couldn't find a way up. I'll leave the bag at the van, we'll come back for it.
+
+Hey Lu, I bounced, you got that last bag, right?
+
+Hey Lu, I couldn't find a way up. I'll leave the bag at the van, we'll come back for it.Oye, Lu, no he averiguado cómo subir. Dejo la bolsa en la furgoneta. Ya vendremos luego a por ella.
+
+Meet up or see you later? Oh, and I sold the bag.
+
+Paid you for those bags you stashed at the lockup. Little less but that's how it's gotta be. Can't be dipping into my retirement funds for this shit.Os he pagado las bolsas que habéis dejado en el almacén. Es un poco menos, pero ahora es lo que hay. No puedo tocar mi plan de jubilación para esta mierda.
+
+Shit. Guess that shit's just gone. Dude couldn't even hold on to the bag.Mierda. Supongo que habrá palmado. El pobre no era capaz ni de sujetar la bolsa.
+
+The bag you are holding cannot be sold.
+
+There's another bag in the van. Maybe DON'T LOSE ANYMORE. Just sayinEn la furgo hay otra bolsa. NO LA PIERDAS. Lo digo por si acaso.
+
+Wanna meet up or just wait til later? I sold the bag.
+
+Waiting for D 4
+
+Four versions of one text: waiting at the Doigt d'Or bar to meet someone called D. The text doesn't say who D is or what the meeting is for; we put them next to the party at the Doigt d'Or, but that link is our guess. In alphabetical order.
+
+At the Doigt d'Or about to go meet D. You coming?
+
+At the Doigt d'Or by the bar. You around? Waiting on DEn el Doigt d'Or, donde el bar. Estás por aquí? Esperando a D
+
+Just got to the Doigt d'Or. Meeting D. Coming?
+
+Waiting on D at the Doigt d'Or. You heading over?
+
+More robbery objectives 6
+
+Objectives and notices that we read as robbery ones: safety deposit boxes, cash in a trailer, fleeing a compound, the Stick Up list and arming or disarming a security system. The text doesn't say which jobs they're from; the (/) is where the game puts a count. In alphabetical order.
+
+(Optional) Recover the cash from the trailer
+
+Check the Robberies section for Stick Up locations
+
+Flee the compound or continue robbing
+
+Player armed the security system.
+
+Player disarmed the security system.
+
+Rob the safety deposit boxes (/)
+
+Sold it 2
+
+Two texts saying "the stuff" has been sold. The text doesn't say what was sold or who sends them; that it's loot is our reading, as with the texts about going to sell it. In alphabetical order.
+
+Just sold the stuff. Wanna meet?
+
+Sold the stuff! Wanna meet up or nah?Lo he vendido! Quieres quedar o pasas?
+
+A Leonida Carrier warehouse 1
+
+Another target description about an ex-military group exporting illegal firearms, like the Balsero warehouse above, but naming a Leonida Carrier warehouse. The text doesn't say where it is or whether it's the same place.
+
+An ex-military group are using a Leonida Carrier warehouse to export illegal firearms.
+
+Got the ring 3
+
+Three short replies saying a ring or a Crowex watch has been picked up. The text doesn't name the senders; that they go with the jewelry store jobs above is our guess. In alphabetical order.
+
+Got that fancy ring. I'll be there soon.Tengo el anillito. Llego enseguida.
+
+Got the Crowex, I'll stop by later.Tengo el Crowex, luego me paso.
+
+Got ur ring. I'll stop by later.Tengo el anillo. Luego me paso.
+
+Cops everywhere 8
+
+More texts about the police: someone who has to leave because there are too many cops, a chopper, cops all over Lento, banks on high alert. The text doesn't say who sends them or which job they belong to; putting them next to the getaway messages is our choice. In alphabetical order.
+
+I have to go. There's too many cops. Any second one of them is gonna ask me why I'm sitting here.
+
+I think I'm having a panic attack. There's cop all over. I can't stay. I love you, I'm so sorry. Call me.
+
+Jay they've got a chopper out hereJay, tienen un helicóptero.
+
+Maybe later, let the heat die downMejor luego, vamos a esperar a que se calme la cosa
+
+Now all the banks in the area are gonna be on high alert. Downtown's gonna be a police state for the next month. Fuck, why now?!
+
+WTF? Cops are everywhere. I'm scared. I gotta go, sorry. I love you. I'm sorry.
+
+Yo, we need to make sure the cops don't come and fuck this all up.
+
+You guys need to lay low. Cops are all over Lento. You good?Tenéis que ser más discretos, pareja. Cayo Lento está hasta arriba de polis. Estáis bien?
+
+Three more objectives 3
+
+Two wordings of an objective to destroy the security tapes, and an unfinished one about a getaway vehicle (the text breaks off after "wait for"). The text doesn't say which job they belong to. In alphabetical order.
+
+Find and destroy the security tape
+
+Find and destroy the security tapes (/)
+
+Get a getaway vehicle and wait forConsigue un vehículo de huida y espera a.
+
+Split up 3
+
+Three more short messages like the getaway messages above. The text doesn't say who sends them or for which job. In alphabetical order.
+
+Followed them forever but nothing.
+
+Got to distract 'em. Split up!
+
+Split! Need to try something here.¡Sepárate! Tengo que intentar algo.
+
+D's shooting a video 1
+
+One more text about going to meet D, like "Waiting for D" above; this one says D is shooting a video. Who D is the text doesn't say.
+
+D's shooting this video. About to go meet him, you coming?
+
+Where D wanted to meet 2
+
+Two more texts about meeting D, like "Waiting for D" above, this time at a building or spot D picked. Who D is the text doesn't say. In alphabetical order.
+
+Hey, I'm over by the building where D wanted to meet. I'll hold up until you get here.Ey, estoy en el edificio en el q quería quedar D. Espero a q vengas.
+
+Lu, come to the spot where D wanted to meet. Waiting until you get here.Lu, ven donde D quería quedar. Te espero aquí.
+
+Which boxes, and the safe 2
+
+A text asking whether to go ahead without knowing which boxes to hit, and one saying the real money was in the safe. They fit the bank-job help about deposit boxes above; which robbery they belong to is our guess. In alphabetical order.
+
+So you put yourself through that for a couple hundred bucks? the real money was in the safe.
+
+You still want to do this if you don't know which boxes to hit? We can still call this off right?Sigues queriendo hacer esto sin saber qué cajas son? Aún podemos borrarnos, no?
+
+A trailer park tip 1
+
+One more crank tip, like the two above: a trailer park behind the Dirt Merchants off Orchard Ave. The text doesn't name the sender.
+
+Ok so u know that trailer park behind the Dirt Merchants off Orchard Ave? Heard some guys might be moving a little crank outta there...Vale, conoces el parque de caravanas que hay detrás de Dirt Merchants, en Orchard Ave? He oído que están trapicheando con cristal por allí...
+
+Breakfast waffles 1
+
+A story summary: after healing, Jason and Lucia rob the restaurant where they're having waffles, the start of a run of stick-ups across rural Leonida. It gives away a story event.
+
+After some time healing, Jason and Lucia head for breakfast waffles. After discussing their situation, the two decide to rob the restaurant, beginning a series of stick ups and robberies across rural Leonida.
+
+Looking at a bank 2
+
+Two texts about checking out a bank, "if you know what I mean". They fit the bank jobs above; the text doesn't name the bank or the sender. In alphabetical order.
+
+At a bank. Wanted to check it out, if you know what I mean...
+
+Looking at a bank... in case we wanna move accountsMirando un banco... por si nos apetece trasladar las cuentas
+
+The Doigt d'Or tagline 1
+
+A tagline for the Doigt d'Or, the hotel of the party tip above. The text doesn't say where it appears.
+
+Forever changing, forever the same: the timeless appeal of the Doigt d'OrEl encanto del Doigt D'Or permanece inmune al paso del tiempo
+
+The pry bar's description 1
+
+An item description for breaking into sealed crates to get "a bigger take on certain robberies". It doesn't name the item; that it's the pry bar above is our reading.
+
+Used for breaking into sealed crates. Can help you get a bigger take on certain robberies.Sirve para forzar cajas cerradas. En según qué atracos, puede hacer falta para sacar más tajada.
+
+Shoreline Market tonight 1
+
+A text about going to Shoreline Market later tonight and making "the reservation". That it's the Shoreline Market job above is our guess; the sender isn't named.
+
+This is for later tonight - We going to Shoreline Market. Make the reservation.
+
+We could talk about banks 1
+
+A reply: "We could talk about banks...". It fits "Looking at a bank" above; the text doesn't name the sender.
+
+If you say so... We could talk about banks...Si tú lo dices... Podríamos hablar de bancos...
+
+Criminals disbanded 1
+
+A notice: "Criminals temporarily disbanded". That it shows after you clear a gang hideout is our guess; the text doesn't say.
+
+Criminals temporarily disbandedLos delincuentes se han disuelto temporalmente
+
+Locked in a container 2
+
+Two texts about someone who locked themselves in a container. That it's one of the shipping containers above is our guess; the text doesn't say where or who.
+
+Next time you want to lock yourself in a container, don't.
+
+Why'd you lock yourself in a container?Por qué te has encerrado en un contenedor?
+
+More getaway texts 7
+
+Seven more short texts like "Getaway messages" and "Split up" above: lost them, shook them, you go one way and I'll go the other, finding my way out. The text doesn't say who sends them or for which job. In alphabetical order.
+
+Ayyyy I lost 'em. You wanna meet up?
+
+Fuck be quick there's lot of cars pulling upDeprisa, coño, que vienen muchos coches patrulla.
+
+Fuck it. Move on. Finding my way out. Don't get stoppedMierda, ya busco yo la forma. Que no te paren
+
+Had to split up, mami. Meet me here.Tuve que separarme, mami. Ven a verme aquí.
+
+I shook 'em haha. What's the plan now? We meetin up?
+
+This is fucked. You go one way I'll go the other.
+
+Yo, we got to try something. Let's split up.
+
+Next time we go in together 5
+
+Five texts from someone who left a place before the other one got there: "Next time we go in together. Clean em out", "tax these guys some other time", "Missed our window". That they're about places to rob is our reading; the text doesn't say which places or who sends them. In alphabetical order.
+
+Don't bother coming. I'm checking out. These idiots don't have a lot going on anywayNo te molestes es venir, me piro ya. Tampoco es que estos gilipollas tuviesen nada interesante.
+
+Got out of there. Next time we go in together. Clean em out.
+
+I'm gonna take off. I say we tax these guys some other time.
+
+Left that spot in case you're on your way. Next time we go together, fuck em allMe he ido, por si vienes de camino. La próxima vez vamos juntos y a la mierda
+
+Spoke to staff. Turns out these guys just left. Missed our window.He hablado con el personal y parece q esta peña se ha ido. Demasiado tarde.
+
+Lu's data on the TSS computers 3
+
+Three texts about getting Lu's data off the TSS computers: one where it worked, one where it didn't, and "Quicker we get LAN access the better". The text doesn't say what TSS is, whose computers they are or who sends the texts; that this is part of a job, and that the LAN text belongs with the other two, is our guess. In alphabetical order.
+
+Couldn't get Lu's info on the TSS Computers.No hemos podido meter los datos de Lu en el sistema de la TSS.
+
+Got Lu's data on the TSS computers.
+
+Quicker we get LAN access the better
+
+The emergency locks 1
+
+A text from someone who caught "you two" taking something: give it back, Erjon turned on the emergency locks, you aren't going anywhere. The text doesn't name the sender, Erjon or the place; putting it with the robberies is our choice.
+
+I should've known you were up to something stupid. Give me what you took. Erjon turned on the emergency locks. You two aren't going anywhere.
+
+Source
+
+Names and descriptions come from the text in the game files of GTA VI (version 1.0.2.1, Xbox Series), with the Spanish (Spain) text where the game has it. Groups are ours, made from the wording.
+
+Spotted a mistake? Tell us on Discord.
+
+More lists
+
+More challengesStunt jumpsDrug labsMore placesMissing personsHome lifeRacesGarages and vehiclesMore unique carsBuckMe bankMemesPetsWellnessMore tipsCryptoFurriesMagazinesNavy ORCAsPranks and challengesBooksJournals and notesWinesComicsBurg IndustriesAhol Sniffs GlueCamila FuentesKirk and Mr MangroveAbandoned placesBeefslapValentinaKilltelligencePreppersMattia and KatPresident RussoDodos Rising1010 muralsFire tower logsHalifaxGiorgioPeeweesTyroneNavarro familyWymanKordellAbeCalRaulBrian and DonnieBoobieDunkFOILEDReal DimezBillyKentonNo FlushersCellericaPapa AudacityRules and quick tipsGangs and gang operationsGyms and fitnessCar thefts and robbery jobsSide activitiesWAiNK app descriptionsFishing guideControls: every buttonCheatsUnique cars and where to find themWildlife field guideTrading cardsNews articlesTV news broadcastsTreasure: doubloons and meteoritesHow to play, in the game's own wordsBars, food and storesArcade perks (zombie survival)ChallengesFood and drinksActivities: races, mini golf, shooting ranges and moreShops and what they sell
+

@@ -1,0 +1,357 @@
+PAGE: Shops and what they sell
+Source: https://six.mics.dev/extras/shops
+========================================================================
+GTA VI · From the game's own text
+
+Shops and what they sell
+
+82 shop types from the game's own shop data, with the racks or services each one has and how many locations the data lists. Find them on the map under Places.
+
+Open the searchable list
+
+Stores 32
+
+247
+
+Racks: Masks, Sunglasses. 8 locations in the game's shop data.
+
+A&L Surf Mart
+
+Racks: Flip Flops, Eyewear, Hats, Graphic Tank Tops.
+
+ACPC
+
+Racks: Earbuds, Headphones, Phone Cases.
+
+Alpha Sports
+
+Racks: Sweatshirts, Bodysuits, Basic Sweatpants, Track Pants, Basic T-Shirts, Sweatpants, Outfit, Leggings, T-Shirt, Baseball Cap, High Top Sneakers, Tank Tops, Crop Tops, Graphic T-Shirts and more. 6 locations in the game's shop data.
+
+Basic Beach - Ocean Beach
+
+Racks: Sunglasses.
+
+Belville Electronics
+
+Racks: Phone Cases, Earbuds, Headphones.
+
+Blessed Market
+
+Racks: Sunglasses.
+
+Callus
+
+Racks: Heels, Sneakers, Slip-Ons, Sandals, Boots, Brogues, Tennis Shoes, High Top Sneakers. 5 locations in the game's shop data.
+
+De'Luge Swimwear
+
+Racks: Sandals, Eyewear, Crop Tops, Dresses, Tank Tops, Bikinis, Outfit, T-Shirts, Flip Flops, Cuban Shirts, Pants, Jewelry, Shirts, Swim Shorts and more.
+
+Eris
+
+Racks: Outfit, Sneakers, Basic Low Tops, Elite Low Tops, Basic T-Shirts, Basic Bodysuits, Origins Track Shirts, Basic Tank Tops, Elite Runners, Elite Bodysuits, Basketball Jerseys, Origins Leggings, Basic Hoodies, Customs High Tops and more. 2 locations in the game's shop data.
+
+Frontier Adventure Golf
+
+Racks: Frontier Adventure Golf T-Shirt.
+
+Globe Oil + Hucks
+
+Racks: Sunglasses.
+
+Hamlet Thrift
+
+Racks: Jacket, Sneakers, Denim Shirts, Baseball Caps, Jewelry, Tank Tops, T-Shirts, Jeans, Shirts, Denim Shorts, Sports Shorts, T-Shirt, Boots, Utility Pants and more.
+
+Hollow Earth Stall
+
+Racks: T-Shirts.
+
+Key Lento Kahuna
+
+Racks: Sunglasses, Masks, T-Shirts, Tank Tops, Swim Shorts, Baseball Caps, Long Sleeve Tops, Swimsuits, Flip Flops, Sweatshirts.
+
+Leroy's
+
+Racks: Masks, Long Sleeve Tops, T-Shirts, Baseball Caps, Tank Tops, Sunglasses.
+
+Little Cuba Souvenirs
+
+Racks: T-Shirts, Cuban Shirts, Fedoras, Long Sleeve Tops, Baseball Caps, Masks, Tank Tops, Sunglasses.
+
+LTD Gas Station
+
+Racks: Sunglasses. 2 locations in the game's shop data.
+
+MID
+
+Racks: Watches, Slip-Ons, Jeans, Crop Tops, Casual Shirts, Skirts, Baseball Caps, Lounge T-Shirts, Baggy Jeans, T-Shirts, Camisoles, Shirts, Denim Jackets, Bikinis and more. 3 locations in the game's shop data.
+
+Ramon's Groceries
+
+Racks: Sunglasses.
+
+Rico's Convenience Store
+
+Racks: Masks, Flip Flops, Tank Tops.
+
+RON Gas Station
+
+Racks: Sunglasses. 5 locations in the game's shop data.
+
+Simply Sound
+
+Racks: Headphones, Earbuds, Phone Cases.
+
+Slinger
+
+Racks: Sneakers, Skinny Jeans, Baseball Caps, T-Shirts, Outfit, Denim Shorts, Tank Tops, Mom Jeans, Corsets, Straight Jeans, Denim Jackets, Jacket, Sweatshirts, Slim Fit Jeans and more. 6 locations in the game's shop data.
+
+Super Friki Inc.
+
+Racks: Headphones, Earbuds, Phone Cases.
+
+The Rusty Anchor
+
+Racks: Merch. 2 locations in the game's shop data.
+
+This / That
+
+Racks: Track Pants, Linen Shirts, Sandals, Swim Shorts, Cargo Pants, Boots, Tailored Pants, Tank Tops, Wide Leg Pants, Denim Jackets, Straight Jeans, Halter Neck Tops, Linen Shorts, Shirt Jackets and more. 4 locations in the game's shop data.
+
+Thrillbilly Mud Club
+
+Racks: Swimwear, Hats, Shorts, Tank Tops, Eyewear, T-Shirts, Outfit. 3 locations in the game's shop data.
+
+Urban Legendz
+
+Racks: Graphic Sweatshirts, Graphic T-Shirts, Hoodies, Sweatpants, T-Shirts, Hats, Real Dimez Merch. 2 locations in the game's shop data.
+
+Waves
+
+Racks: Flip Flops, Masks, Swimsuits, Long Sleeve Tops, Tank Tops, Hats, Sunglasses, Swim Shorts, T-Shirt, Sweatshirts, T-Shirts.
+
+Xero Gas Station
+
+Racks: Sunglasses, 247 Tank Top, Eyewear, 247 T-Shirt, Masks. 10 locations in the game's shop data.
+
+XYZ Market
+
+Racks: T-Shirts, Flip Flops, Masks.
+
+Barbers and salons 14
+
+A Better You
+
+Barnacle Beauties
+
+Clip & Fade
+
+Cpt. Starlings Barber
+
+Crosstown Cutz
+
+Gabriel Wexler
+
+Hair By Clair
+
+Kurt's Barber Shop
+
+L. S. Hair & Beauty
+
+Onyx Salon
+
+Pearl Hair Salon
+
+Salon Belle
+
+Salon Pérez
+
+Sara's Unisex Salon
+
+Gyms 7
+
+Aichi
+
+Ajax Gym
+
+Racks: Tank Tops, Crop Tops. 2 locations in the game's shop data.
+
+Dynamix Fitness
+
+Racks: Tank Tops.
+
+Grand Majestic Gym
+
+Venus Fitness
+
+Racks: Merch.
+
+Vice Seven Gym
+
+Zenith
+
+Racks: T-Shirts, Tank Tops. 2 locations in the game's shop data.
+
+Gun stores 6
+
+Biff's Gun Supply
+
+Racks: Ammo, Pistols, Fishing Lures, Shotguns, Sniper Rifles, Tactical Rifles, Assault Rifles, Ammu-Nation, Neckwear.
+
+Gellhorn Outfitters
+
+Racks: Ammo, Pistols, Revolvers, Ammu-Nation, Assault Rifles, Tactical Rifles, Sniper Rifles, Fishing Lures, Shotguns, T-Shirts, Body Armor, Eyewear, Parachute, Headwear and more.
+
+Hamlet Traders
+
+Iron & Oak
+
+Racks: Pistols, Revolvers, Submachine Guns, Ammu-Nation, Ammo, Sniper Rifles, Tactical Rifles, Shotguns, Assault Rifles, Hats, Eyewear, Bandanas, T-Shirts, Boots and more.
+
+Vice City Firearms
+
+Racks: Pistols, Tactical Rifles, Ammu-Nation, Revolvers, Ammo, Assault Rifles, Shotguns, Sniper Rifles, Submachine Guns, T-Shirts, Parachute, Body Armor, Tank Tops, Neckwear and more.
+
+Woodhatch
+
+Racks: Shotguns, Tactical Rifles, Assault Rifles, Revolvers, Sniper Rifles, Pistols, Ammo, Fishing Lures, Ammu-Nation, Neckwear.
+
+Tattoo parlours 8
+
+Black Spot Tattoo
+
+Blood Sugar Tattoo
+
+Cross My Heart
+
+Dominion Ink
+
+Electric Fang Tattoo
+
+Freedom Tattoo
+
+Hyper Ink
+
+Twa Ponya Tattoo
+
+Vehicle mod shops 6
+
+Coastal Auto Care
+
+Racks: Sunglasses. 2 locations in the game's shop data.
+
+One Eyed Willie's
+
+Two Wheel Fury Motorsports
+
+Vice Auto Customs
+
+Vice Vinyl
+
+Racks: Baseball Caps, Sweatshirts, T-Shirts, Hoodies.
+
+Wasteland Off-Road
+
+Pay 'n' Spray 9
+
+Pay 'n' Spray - Balsero
+
+Pay 'n' Spray - Downtown
+
+Pay 'n' Spray - Grassrivers
+
+Pay 'n' Spray - Grayson
+
+Pay 'n' Spray - Key Lento
+
+Pay 'n' Spray - La Perle
+
+Pay 'n' Spray - Southwind
+
+Pay 'n' Spray - Stockyard
+
+Pay 'n' Spray - West Vice-Dale County
+
+Buying and carrying guns 7
+
+Gun store and shooting range descriptions, help text about owning and carrying weapons, and a challenge. In alphabetical order.
+
+Ammu-Nation distributor that stocks guns, mods, ammo, and equipment.Distribuidor de Ammu-Nation que vende armas, modificaciones, munición y equipo.
+
+Buy 3 sidearms and 3 longarms from Ammu-Nation.
+
+Head to Gellhorn Outfitters to buy a gun or recover an owned weapon from the weapon locker.
+
+Openly carrying a weapon can draw more attention from cops or civilians. You can quickly holster it by pressing Tip: Sidearms can be concealed, but longarms can't. Drop them or stow them in a vehicle's trunk to hide them from the cops.
+
+Owning a weapon allows both Jason and Lucia to modify their own version, but they don't share mods or ammo.
+
+Professional shooting range that also sells guns, mods, and essential equipment.
+
+Shooting range with various themed courses that also sells guns, mods, and essential equipment.
+
+More gun shop texts 6
+
+Lines about buying weapons, attachments and ammo. Some have a blank or a "?" where the game puts in a name or a price. That they come from the gun shop screens is our reading. In alphabetical order.
+
+A different is required to equip this attachment to your weapon. Buy both attachments for ?Necesitas diferente para equipar esta modificación de en tu arma. ¿Quieres comprar ambas modificaciones por ?
+
+Browse and modify your Klose K17 Pistol with a standard plus magazine attachmentBusca y modifica tu pistola Klose K17 con un accesorio de cargador estándar plus.
+
+Buy a selection of weapons traded in by locals or stock up on combat essentials like ammo and body armor.Compra armas utilizadas o productos esenciales para el combate como munición y protección.
+
+Equipping this weapon will permanently discard an unowned currently in your slot in order to make room.
+
+Requires compatible pistol grip
+
+Subscribe to GTA+ today and get discounts on all ammo in Ammu-Nations.Suscríbete hoy a GTA+ y consigue un descuento en toda la munición de los Ammu-Nation.
+
+Electronics shops 2
+
+An item description that says it's sold at electronics shops, without naming the item, and an objective to go back to the electronics shop. In alphabetical order.
+
+Allows you to enjoy audio entertainment while on foot, including live radio, playlists, and podcasts. Available at electronics shops.Imprescindibles para ir escuchando algo que amenice los paseos, ya sea una emisora, una lista de reproducción o un pódcast. Los venden en las tiendas de electrónica.
+
+Go back to the electronics shop
+
+Won't fit 3
+
+Three notices for when something can't be worn or fitted: a hat over scuba gear, socks with the wrong footwear and something that needs a compatible iron sight. In alphabetical order.
+
+Remove Scuba Gear to try on this hat.Quítate el equipo de buceo para probarte el gorro.
+
+Requires compatible iron sightRequiere una mira de hierro compatible
+
+Socks are not compatible with current footwear
+
+Paired item names 5
+
+Names that pair two things: three joined with "&" and two marked "(With Partner)". The text doesn't say what kind of item each one is or where it's sold. In alphabetical order.
+
+Amethyst Necklace (With Partner)
+
+Backyard Wrestler Belt & Luchadora
+
+Buffalo Skull Chain (With Partner)
+
+The Tower Tarot & The High Priestess TarotCarta de tarot la torre y carta de tarot la sacerdotisa
+
+Wandering Cowboy & Wandering Cowgirl
+
+Barber hint 1
+
+The hint for Barnacle Beauties, one of the barbers and salons above.
+
+Visit Barnacle Beauties to change your hairstyle or tidy up your beard.Ve a Barnacle Beauties para cambiar de peinado o arreglarte la barba.
+
+Source
+
+Names and descriptions come from the text in the game files of GTA VI (version 1.0.2.1, Xbox Series), with the Spanish (Spain) text where the game has it. Groups are ours, made from the wording.
+
+Spotted a mistake? Tell us on Discord.
+
+More lists
+
+More challengesStunt jumpsDrug labsMore placesMissing personsHome lifeRacesGarages and vehiclesMore unique carsBuckMe bankMemesPetsWellnessMore tipsCryptoFurriesMagazinesNavy ORCAsPranks and challengesBooksJournals and notesWinesComicsBurg IndustriesAhol Sniffs GlueCamila FuentesKirk and Mr MangroveAbandoned placesBeefslapValentinaKilltelligencePreppersMattia and KatPresident RussoDodos Rising1010 muralsFire tower logsHalifaxGiorgioPeeweesTyroneNavarro familyWymanKordellAbeCalRaulBrian and DonnieBoobieDunkFOILEDReal DimezBillyKentonNo FlushersCellericaPapa AudacityRules and quick tipsGangs and gang operationsGyms and fitnessCar thefts and robbery jobsSide activitiesWAiNK app descriptionsFishing guideControls: every buttonCheatsUnique cars and where to find themWildlife field guideTrading cardsNews articlesTV news broadcastsTreasure: doubloons and meteoritesHow to play, in the game's own wordsRobbery targets and gang hideoutsBars, food and storesArcade perks (zombie survival)ChallengesFood and drinksActivities: races, mini golf, shooting ranges and more
+

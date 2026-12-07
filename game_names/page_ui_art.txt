@@ -1,0 +1,3625 @@
+PAGE: UI art: loading screens, icons & HUD
+Source: https://six.mics.dev/ui-art
+========================================================================
+GTA VI · From the game's texture files
+
+UI art: loading screens, icons & HUD
+
+2,273 pictures from the game's interface: the 37 loading screens, 23 phone app icons, 1,144 map blips, HUD and menu icons, chapter title cards, settings previews, camera overlays and more. Each one is captioned with its exact texture name.
+
+Loading screens 37Phone apps 23Map blips 1,144HUD 74Menu icons 118Title cards 19Settings previews 68Screen overlays 35Menu backgrounds 33Phone pictures 67Logos 5Credits 6Loading screen layers 249Gauge parts 395
+Loading screens (37)
+
+The 37 loading screens. Each one is a Scaleform movie made of several layers (characters, sky, buildings), not a flat picture, so these pictures were assembled by us from the game's layers, first frame only: the parallax motion and scripts are not run, and two clip masks in loading_screen_13 are ignored. Open one to see its layers.
+
+loading_screen_008 layers, 1 more images in the movie
+
+loading_screen_016 layers
+
+loading_screen_026 layers, 1 more images in the movie
+
+loading_screen_038 layers
+
+loading_screen_046 layers, 3 more images in the movie
+
+loading_screen_057 layers, 2 more images in the movie
+
+loading_screen_069 layers, 2 more images in the movie
+
+loading_screen_075 layers, 2 more images in the movie
+
+loading_screen_084 layers, 1 more images in the movie
+
+loading_screen_096 layers, 3 more images in the movie
+
+loading_screen_105 layers
+
+loading_screen_117 layers
+
+loading_screen_123 layers, 2 more images in the movie
+
+loading_screen_135 layers, 2 more images in the movie
+
+loading_screen_146 layers
+
+loading_screen_155 layers, 1 more images in the movie
+
+loading_screen_165 layers
+
+loading_screen_174 layers, 2 more images in the movie
+
+loading_screen_184 layers, 3 more images in the movie
+
+loading_screen_195 layers, 4 more images in the movie
+
+loading_screen_205 layers
+
+loading_screen_215 layers, 1 more images in the movie
+
+loading_screen_226 layers, 1 more images in the movie
+
+loading_screen_2310 layers
+
+loading_screen_246 layers, 3 more images in the movie
+
+loading_screen_255 layers, 1 more images in the movie
+
+loading_screen_264 layers
+
+loading_screen_275 layers, 2 more images in the movie
+
+loading_screen_286 layers
+
+loading_screen_295 layers, 1 more images in the movie
+
+loading_screen_304 layers
+
+loading_screen_313 layers
+
+loading_screen_325 layers, 1 more images in the movie
+
+loading_screen_335 layers
+
+loading_screen_344 layers
+
+loading_screen_356 layers, 2 more images in the movie
+
+loading_screen_367 layers, 3 more images in the movie
+
+Phone apps (23)
+
+The phone's app icons (blip_app_*, 128 px round icons). 8 match an app on the Guides & cheats page (Police & phone tab) by name; 3 more are our matches by meaning and are marked probable. The rest have no app of the same name in that list, so they show only the texture name.
+
+Contactsblip_app_contacts
+
+Task Tracker probableblip_app_planning
+
+Camerablip_app_camera
+
+Settingsblip_app_setting
+
+WhatUp probableblip_app_text_messenger
+
+Newsblip_app_news
+
+Taxiblip_app_taxi
+
+Weatherblip_app_weather
+
+Motormarket probableblip_app_vehicle_management
+
+Paymentsblip_app_payment
+
+Galleryblip_app_gallery
+
+blip_app_ai_assistant
+
+blip_app_crypto
+
+blip_app_dating
+
+blip_app_fitness
+
+blip_app_group_call
+
+blip_app_messenger_draft
+
+blip_app_notifications
+
+blip_app_payment_premium
+
+blip_app_phone
+
+blip_app_phone_end
+
+blip_app_property
+
+blip_app_social_media
+
+Apps on that list with no icon found among the textures: Shopping, Torch, Job List, Video Player, Sahara, Discovery. blip_app_scan is pixel-identical to blip_app_ai_assistant and is shown once.
+
+Map blips (1,144)
+
+Every map blip texture (blip_*, 64 px). The groups come from the start of the texture name and are ours.
+
+Light backdrop (some icons are dark grey)
+
+HUD (74)
+
+HUD pieces: player status icons, prompts, the character-switch portraits, bars, the scope and pieces of the HUD, drone and controller-test movies. Hover a tile for its stored size and format.
+Light backdrop (some icons are dark grey)
+
+bar_empty
+
+bar_full
+
+hud
+
+scope
+
+signal
+
+blip_i5f
+
+blip_i64
+
+blip_i6a
+
+blip_i6b
+
+blip_i6d
+
+blip_i6e
+
+blip_i70
+
+blip_i71
+
+blip_i73
+
+blip_i74
+
+blip_i76
+
+blip_i77
+
+blip_i79
+
+blip_i7a
+
+blip_i7c
+
+blip_i7d
+
+blip_i7f
+
+blip_i80
+
+controller_test_i11
+
+controller_test_i14
+
+controller_test_i19
+
+controller_test_i1b
+
+controller_test_i1e
+
+controller_test_i21
+
+controller_test_i24
+
+controller_test_i27
+
+controller_test_i2a
+
+controller_test_i2d
+
+controller_test_i30
+
+controller_test_i33
+
+controller_test_i36
+
+controller_test_id
+
+drone_overlay_i1
+
+drone_overlay_i2
+
+drone_overlay_i6
+
+drone_overlay_i7
+
+drone_overlay_ic
+
+generic_movie_icf
+
+generic_movie_iff
+
+hud_i153
+
+hud_i2ac
+
+hud_i67d
+
+hud_i680
+
+hud_i689
+
+hud_i68c
+
+hud_i692
+
+hud_i696
+
+hud_i8b3
+
+hud_i8d0
+
+hud_i8d3
+
+hud_i8d6
+
+hud_iae0
+
+loading_screen_spinner_i1
+
+hud_adjust_compass
+
+hud_adjust_minimap
+
+player_status_cash_bag
+
+player_status_danger
+
+player_status_drug_bag
+
+player_status_fuel
+
+player_status_health
+
+player_status_jewelry_bag
+
+player_status_lungs
+
+player_status_overpowered_background_glow
+
+player_status_oxygen
+
+player_status_special_ability
+
+player_status_stamina
+
+player_status_vehicle
+
+switch_jasonJason: Characters
+
+switch_luciaLucia: Characters
+
+Menu icons (118)
+
+Map legend filters (filter_*), pause menu icons (index_*), trophies, locks, check boxes and more.
+Light backdrop (some icons are dark grey)
+
+busy_spinner
+
+alert_halo
+
+checkbox_cross
+
+checkbox_tick
+
+lock
+
+meter_nub_fitness
+
+star
+
+tab_group_overflow
+
+filter_activities
+
+filter_activities_fishing
+
+filter_activities_fitness
+
+filter_activities_hunting
+
+filter_activities_minigolf
+
+filter_activities_mudclub
+
+filter_activities_neutral
+
+filter_activities_nightlife
+
+filter_activities_pool
+
+filter_customization
+
+filter_customization_neutral
+
+filter_exploration
+
+filter_exploration_base_jumps
+
+filter_exploration_basketball
+
+filter_exploration_landmark
+
+filter_exploration_neutral
+
+filter_exploration_photo
+
+filter_exploration_task
+
+filter_mission_main
+
+filter_mission_side
+
+filter_opportunities
+
+filter_opportunities_cash
+
+filter_opportunities_contacts
+
+filter_opportunities_drugs
+
+filter_opportunities_gangs
+
+filter_opportunities_hint
+
+filter_opportunities_jewelry
+
+filter_opportunities_lockup
+
+filter_opportunities_neutral
+
+filter_opportunities_races
+
+filter_personal
+
+filter_personal_neutral
+
+filter_shop
+
+filter_shop_atm
+
+filter_shop_bank
+
+filter_shop_clothing
+
+filter_shop_food
+
+filter_shop_food_neutral
+
+filter_shop_groceries
+
+filter_shop_hair
+
+filter_shop_jewelry
+
+filter_shop_mall
+
+filter_shop_pawn
+
+filter_shop_tattoo
+
+filter_shop_weapons
+
+filter_story
+
+filter_story_neutral
+
+filter_tasks
+
+filter_tasks_neutral
+
+filter_transport
+
+filter_transport_neutral
+
+filter_vehicle_car_wash
+
+filter_vehicle_dealership
+
+filter_vehicle_gas
+
+filter_vehicle_impound
+
+filter_vehicle_mod
+
+filter_vehicle_paynspray
+
+filter_vehicles
+
+filter_vehicles_neutral
+
+filter_weapons
+
+filter_weapons_neutral
+
+index_activities
+
+index_activities_focus
+
+index_brief
+
+index_brief_focus
+
+index_counties
+
+index_counties_focus
+
+index_discoveries
+
+index_discoveries_focus
+
+index_game
+
+index_game_focus
+
+index_gamepad
+
+index_gamepad_focus
+
+index_gangs
+
+index_gangs_focus
+
+index_gtaplus
+
+index_gtaplus_focus
+
+index_help
+
+index_help_focus
+
+index_location
+
+index_location_focus
+
+index_map
+
+index_map_focus
+
+index_offers
+
+index_offers_focus
+
+index_options_main
+
+index_personal
+
+index_personal_focus
+
+index_photomode
+
+index_photomode_focus
+
+index_progress
+
+index_progress_focus
+
+index_public_service
+
+index_public_services_focus
+
+index_quit
+
+index_quit_focus
+
+index_racing
+
+index_racing_focus
+
+index_retail
+
+index_retail_focus
+
+index_settings
+
+index_settings_focus
+
+index_task_log
+
+index_task_log_focus
+
+lock
+
+selection_arrow_left
+
+selection_arrow_right
+
+boot_arrow
+
+boot_devices
+
+trophy
+
+Title cards (19)
+
+The chapter and time-skip title cards (ffx_titles_*), restored to their real width.
+
+ffx_titles_chapter0astored 2048×512 BC7 in textures.rpf, shown at 512×128
+
+ffx_titles_chapter0bstored 4096×512 BC7 in textures.rpf, shown at 512×64
+
+ffx_titles_chapter0cstored 4096×512 BC7 in textures.rpf, shown at 512×64
+
+ffx_titles_chapter1astored 2048×512 BC7 in textures.rpf, shown at 512×128
+
+ffx_titles_chapter1bstored 2048×1024 BC7 in textures.rpf, shown at 512×256
+
+ffx_titles_chapter1cstored 4096×512 BC7 in textures.rpf, shown at 512×64
+
+ffx_titles_chapter2astored 2048×512 BC7 in textures.rpf, shown at 512×128
+
+ffx_titles_chapter2bstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+ffx_titles_chapter3astored 2048×512 BC7 in textures.rpf, shown at 512×128
+
+ffx_titles_chapter3bstored 4096×512 BC7 in textures.rpf, shown at 512×64
+
+ffx_titles_chapter3cstored 4096×512 BC7 in textures.rpf, shown at 512×64
+
+ffx_titles_chapter4astored 2048×512 BC7 in textures.rpf, shown at 512×128
+
+ffx_titles_chapter4bstored 4096×1024 BC7 in textures.rpf, shown at 512×128
+
+ffx_titles_chapter4cstored 4096×512 BC7 in textures.rpf, shown at 512×64
+
+ffx_titles_chapter5astored 2048×512 BC7 in textures.rpf, shown at 512×128
+
+ffx_titles_chapter5bstored 2048×512 BC7 in textures.rpf, shown at 512×128
+
+ffx_titles_chapter5cstored 2048×512 BC7 in textures.rpf, shown at 512×128
+
+ffx_titles_chapter5dstored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+ffx_titles_chapter5estored 4096×512 BC7 in textures.rpf, shown at 512×64
+
+Settings previews (68)
+
+The pictures the settings menu shows next to an option (reticle size, colour-blind modes, minimap blip size and more).
+
+settings_menu_display_allies_color_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_display_awareness_effect_intensity_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_display_colorblind_hunting_trails_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_display_colorblind_hunting_trails_02stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_display_high_contrast_shaders_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_display_hit_effect_intensity_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_display_interactive_color_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_display_player_color_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_display_status_effect_intensity_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_display_threat_color_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_altimeter_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_ammo_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_area_discovery_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_area_street_names_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_bottom_right_prompts_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_central_message_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_compass_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_criminal_profile_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_damage_region_highlights_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_damage_region_highlights_02stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_door_markers_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_door_markers_02stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_door_markers_03stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_gps_route_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_gps_turn_indicator_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_gps_turn_indicator_02stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_gps_turn_indicator_04stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_heat_indicators_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_help_text_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_interaction_markers_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_inworld_blip_size_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_inworld_blip_size_02stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_inworld_markers_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_inworld_markers_02stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_inworld_markers_03stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_inworld_prompts_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_map_blip_size_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_map_blip_size_02stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_mini_map_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_mini_scoreboard_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_minigame_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_minimap_blip_size_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_minimap_blip_size_02stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_minimap_size_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_minimap_size_02stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_mission_update_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_money_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_objective_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_persistent_center_dot_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_phone_notifications_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_player_status_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_progress_notifications_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_projectile_path_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_projectile_path_02stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_prompt_visibility_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_relationship_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_reticle_messages_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_reticle_shape_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_reticle_shape_02stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_reticle_shape_03stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_reticle_shape_04stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_reticle_size_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_reticle_size_02stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_threat_indicator_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_timer_stats_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_vehicle_status_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_wanted_stars_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+settings_menu_ui_weapon_preview_01stored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+Screen overlays (35)
+
+Phone camera, binoculars, sniper scope, CCTV, door peephole, scuba goggles, cheat and photo-mode overlays.
+
+cheatcode_overlays_fisheyestored 2048×1024 BC7 in textures.rpf, shown at 512×256
+
+cheatcode_overlays_squarestored 2048×1024 BC7 in textures.rpf, shown at 512×256
+
+cheatcode_overlays_tv_alphastored 2048×1024 BC7 in textures.rpf, shown at 512×256
+
+cheatcode_overlays_tv_overlaystored 2048×1024 BC7 in textures.rpf, shown at 512×256
+
+cheatcode_overlays_ultrawidestored 2048×1024 BC7 in textures.rpf, shown at 512×256
+
+overlay_borescopecontactstored 1024×1024 BC1 in textures.rpf, shown at 512×512
+
+overlay_camviewfindergoprostored 2048×1024 BC7 in textures.rpf, shown at 512×256
+
+overlay_camviewfinderlivetvstored 2048×1024 BC7 in textures.rpf, shown at 512×256
+
+overlay_camviewfindertmistored 2048×1024 BC7 in textures.rpf, shown at 512×256
+
+overlay_doorpeepholestored 2048×1024 BC7 in textures.rpf, shown at 512×256
+
+overlay_doorpeephole_clb_deal_extstored 2048×1024 BC7 in textures.rpf, shown at 512×256
+
+overlay_fabrichoodstored 1024×512 BC7 in textures.rpf, shown at 512×256
+
+overlay_phonescreenstored 1024×1024 BC7 in textures.rpf, shown at 512×512
+
+overlay_phonescreenrecordstored 1024×1024 BC7 in textures.rpf, shown at 512×512
+
+overlay_scanlinesdronestored 2048×1024 BC1 in textures.rpf, shown at 512×256
+
+overlay_scopebinocularsstored 2048×1024 BC7 in textures.rpf, shown at 512×256
+
+overlay_scopesniperstored 2048×1024 BC7 in textures.rpf, shown at 512×256
+
+overlay_scubagogglesstored 2048×1024 BC7 in textures.rpf, shown at 512×256
+
+photomode_overlays_foundfootage01stored 2048×1024 BC7 in textures.rpf, shown at 512×256
+
+photomode_overlays_foundfootage02stored 2048×1024 BC7 in textures.rpf, shown at 512×256
+
+photomode_overlays_foundfootage03stored 2048×1024 BC7 in textures.rpf, shown at 512×256
+
+photomode_overlays_foundfootage04stored 2048×1024 BC7 in textures.rpf, shown at 512×256
+
+photomode_overlays_nostalgia02_overlaystored 2048×1024 BC7 in textures.rpf, shown at 512×256
+
+photomode_overlays_oceanbeach01_addstored 2048×1024 BC7 in textures.rpf, shown at 512×256
+
+photomode_overlays_oceanbeach02_addstored 2048×1024 BC7 in textures.rpf, shown at 512×256
+
+photomode_overlays_oceanbeach03_addstored 2048×1024 BC7 in textures.rpf, shown at 512×256
+
+photomode_overlays_oceanbeach04_addstored 2048×1024 BC7 in textures.rpf, shown at 512×256
+
+photomode_overlays_vinyl01_pinstored 2048×1024 BC7 in textures.rpf, shown at 512×256
+
+photomode_overlays_vinyl02_addstored 2048×1024 BC7 in textures.rpf, shown at 512×256
+
+photomode_overlays_vinyl03_darkenstored 2048×1024 BC7 in textures.rpf, shown at 512×256
+
+photomode_overlays_vinyl04_addstored 2048×1024 BC7 in textures.rpf, shown at 512×256
+
+photomode_overlays_vinyl05_alphastored 2048×1024 BC7 in textures.rpf, shown at 512×256
+
+photomode_overlays_washedup01_darkenstored 2048×1024 BC7 in textures.rpf, shown at 512×256
+
+photomode_overlays_washedup02_pinstored 2048×1024 BC7 in textures.rpf, shown at 512×256
+
+photomode_overlays_washedup03_addstored 2048×1024 BC7 in textures.rpf, shown at 512×256
+
+Menu backgrounds (33)
+
+Boot, legal and settings backgrounds, and the language buttons.
+
+background_informative_msg_2stored 1024×2048 BC7 in textures.rpf, shown at 256×512
+
+background_languagestored 2048×1024 BC7 in textures.rpf, shown at 512×256
+
+background_legal_noticesstored 2048×1024 BC7 in textures.rpf, shown at 512×256
+
+background_legal_rsgstored 2048×1024 BC7 in textures.rpf, shown at 512×256
+
+background_qr_sign_instored 2048×1024 BC7 in textures.rpf, shown at 512×256
+
+background_settingsstored 2048×1024 BC7 in textures.rpf, shown at 512×256
+
+background_warningstored 2048×1024 BC7 in textures.rpf, shown at 512×256
+
+menu_item_destored 960×128 BC3 in textures.rpf, shown at 512×68
+
+menu_item_de_selectedstored 960×128 BC7 in textures.rpf, shown at 512×68
+
+menu_item_enstored 960×128 BC3 in textures.rpf, shown at 512×68
+
+menu_item_en_selectedstored 960×128 BC7 in textures.rpf, shown at 512×68
+
+menu_item_esstored 960×128 BC3 in textures.rpf, shown at 512×68
+
+menu_item_es_selectedstored 960×128 BC7 in textures.rpf, shown at 512×68
+
+menu_item_frstored 960×128 BC3 in textures.rpf, shown at 512×68
+
+menu_item_fr_selectedstored 960×128 BC7 in textures.rpf, shown at 512×68
+
+menu_item_itstored 960×128 BC3 in textures.rpf, shown at 512×68
+
+menu_item_it_selectedstored 960×128 BC7 in textures.rpf, shown at 512×68
+
+menu_item_jpstored 960×128 BC3 in textures.rpf, shown at 512×68
+
+menu_item_jp_selectedstored 960×128 BC7 in textures.rpf, shown at 512×68
+
+menu_item_kostored 960×128 BC3 in textures.rpf, shown at 512×68
+
+menu_item_ko_selectedstored 960×128 BC7 in textures.rpf, shown at 512×68
+
+menu_item_mxstored 960×128 BC3 in textures.rpf, shown at 512×68
+
+menu_item_mx_selectedstored 960×128 BC7 in textures.rpf, shown at 512×68
+
+menu_item_plstored 960×128 BC3 in textures.rpf, shown at 512×68
+
+menu_item_pl_selectedstored 960×128 BC7 in textures.rpf, shown at 512×68
+
+menu_item_ptstored 960×128 BC3 in textures.rpf, shown at 512×68
+
+menu_item_pt_selectedstored 960×128 BC7 in textures.rpf, shown at 512×68
+
+menu_item_rustored 960×128 BC3 in textures.rpf, shown at 512×68
+
+menu_item_ru_selectedstored 960×128 BC7 in textures.rpf, shown at 512×68
+
+menu_item_zh-hansstored 960×128 BC3 in textures.rpf, shown at 512×68
+
+menu_item_zh-hans_selectedstored 960×128 BC7 in textures.rpf, shown at 512×68
+
+menu_item_zh-hantstored 960×128 BC3 in textures.rpf, shown at 512×68
+
+menu_item_zh-hant_selectedstored 960×128 BC7 in textures.rpf, shown at 512×68
+
+Phone pictures (67)
+
+Pictures shown on the phone and on in-game screens: the clb_heli_* photo-shoot pictures, hacking screens, caller and message images, a house-listing photo and more.
+
+animated_hacking_screenstored 960×540 BC1 in textures.rpf, shown at 512×288
+
+hacking_screen_1stored 960×540 BC1 in textures.rpf, shown at 512×288
+
+hacking_screen_2stored 960×540 BC1 in textures.rpf, shown at 512×288
+
+hacking_screen_3stored 960×540 BC1 in textures.rpf, shown at 512×288
+
+hacking_screen_4stored 960×540 BC1 in textures.rpf, shown at 512×288
+
+clb_heli_earlyevening_throw_money_pose01_125mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_earlyevening_throw_money_pose01_75mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_earlyevening_throw_money_pose02_125mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_earlyevening_throw_money_pose02_75mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_earlyevening_throw_money_pose03_125mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_earlyevening_throw_money_pose03_75mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_earlymorning_throw_money_pose01_125mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_earlymorning_throw_money_pose01_75mmstored 1264×712 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_earlymorning_throw_money_pose02_125mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_earlymorning_throw_money_pose02_75mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_earlymorning_throw_money_pose03_125mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_earlymorning_throw_money_pose03_75mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_night_throw_money_pose01_125mmstored 1264×712 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_night_throw_money_pose01_75mmstored 1264×712 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_night_throw_money_pose02_125mmstored 1264×712 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_night_throw_money_pose02_75mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_night_throw_money_pose03_125mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_night_throw_money_pose03_75mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_earlyevening_twerk_pose01_125mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_earlyevening_twerk_pose01_75mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_earlyevening_twerk_pose02_125mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_earlyevening_twerk_pose02_75mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_earlyevening_twerk_pose03_125mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_earlyevening_twerk_pose03_75mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_earlymorning_twerk_pose01_125mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_earlymorning_twerk_pose01_75mmstored 1264×712 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_earlymorning_twerk_pose02_125mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_earlymorning_twerk_pose02_75mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_earlymorning_twerk_pose03_125mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_earlymorning_twerk_pose03_75mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_night_twerk_pose01_125mmstored 1264×712 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_night_twerk_pose01_75mmstored 1264×712 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_night_twerk_pose02_125mmstored 1264×712 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_night_twerk_pose02_75mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_night_twerk_pose03_125mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_night_twerk_pose03_75mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_earlyevening_aim_guns_pose01_125mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_earlyevening_aim_guns_pose01_75mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_earlyevening_aim_guns_pose02_125mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_earlyevening_aim_guns_pose02_75mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_earlyevening_aim_guns_pose03_125mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_earlyevening_aim_guns_pose03_75mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_earlymorning_aim_guns_pose01_125mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_earlymorning_aim_guns_pose01_75mmstored 1264×712 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_earlymorning_aim_guns_pose02_125mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_earlymorning_aim_guns_pose02_75mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_earlymorning_aim_guns_pose03_125mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_earlymorning_aim_guns_pose03_75mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_night_aim_guns_pose01_125mmstored 1264×712 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_night_aim_guns_pose01_75mmstored 1264×712 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_night_aim_guns_pose02_125mmstored 1264×712 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_night_aim_guns_pose02_75mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_night_aim_guns_pose03_125mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+clb_heli_night_aim_guns_pose03_75mmstored 1920×1080 BC7 in textures.rpf, shown at 512×288
+
+priority_message_imagestored 1024×2048 BC1 in textures.rpf, shown at 256×512
+
+cs _int_chase_ext_rs1_phonescreen_option1stored 256×512 BC1 in textures.rpf, shown at 256×512
+
+cs _int_chase_ext_rs1_phonescreen_option2stored 256×512 BC1 in textures.rpf, shown at 256×512
+
+hacking_screen_3stored 512×256 BC1 in textures.rpf, shown at 512×256
+
+lucia_mom_house_flip_photostored 512×512 BC7 in textures.rpf, shown at 512×512
+
+misc_i_sg3470stored 512×512 BC1 in textures.rpf, shown at 512×512
+
+phone_jason_callfromprison_intro_prison_release_01stored 256×256 BC7 in textures.rpf, shown at 256×256
+
+unknown_caller_tempstored 256×512 BC1 in textures.rpf, shown at 256×512
+
+Logos (5)
+
+Rockstar logos and the two images in the phone movie's own texture set.
+
+qrcode_logostored 512×512 BC3 in textures.rpf, shown at 256×256
+
+initial_interaction_logostored 416×384 BC3 in textures.rpf, shown at 256×236
+
+sc_logo_fullstored 512×512 BC3 in textures.rpf, shown at 256×256
+
+phone_ib09stored 256×256 BC7 in data.rpf, shown at 256×256rydeme wordmark from the phone movie; likely the taxi app brand (our reading)
+
+phone_ib0dstored 256×256 BC7 in data.rpf, shown at 256×256
+
+Credits (6)
+
+The layers of the end-credits movie. Our composite of this movie came out blank, so only its layers are shown.
+
+credits_i11stored 1024×1024 BC7 in data.rpf, real art size 1334×1668 (from the GFx movie), shown at 409×512
+
+credits_i2stored 1024×1024 BC7 in data.rpf, real art size 1624×1692 (from the GFx movie), shown at 491×512
+
+credits_i6stored 2048×1024 BC7 in data.rpf, real art size 2340×1658 (from the GFx movie), shown at 512×363
+
+credits_i9stored 1024×1024 BC7 in data.rpf, real art size 1120×1208 (from the GFx movie), shown at 475×512
+
+credits_ibstored 2048×512 BC7 in data.rpf, real art size 2054×808 (from the GFx movie), shown at 512×201
+
+credits_iestored 2048×1024 BC7 in data.rpf, real art size 2560×1492 (from the GFx movie), shown at 512×298
+
+Loading screen layers (249)
+
+Every layer of the loading-screen movies, restored to its real aspect ratio (the game stores them stretched to power-of-two sizes). Layers are also shown with their screen when you open one.
+
+loading_screen_00_i11stored 2048×512 BC7 in data.rpf, real art size 4155×1463 (from the GFx movie), shown at 512×180
+
+loading_screen_00_i14stored 256×128 BC7 in data.rpf, real art size 265×205 (from the GFx movie), shown at 265×205
+
+loading_screen_00_i17stored 512×256 BC7 in data.rpf, real art size 717×403 (from the GFx movie), shown at 512×288
+
+loading_screen_00_i1astored 2048×512 BC7 in data.rpf, real art size 3647×699 (from the GFx movie), shown at 512×98
+
+loading_screen_00_i1dstored 512×1024 BC7 in data.rpf, real art size 788×1300 (from the GFx movie), shown at 310×512
+
+loading_screen_00_i20stored 512×1024 BC7 in data.rpf, real art size 737×1581 (from the GFx movie), shown at 239×512
+
+loading_screen_00_i4stored 512×512 BC7 in data.rpf, real art size 713×540 (from the GFx movie), shown at 512×388
+
+loading_screen_00_i9stored 2048×1024 BC1 in data.rpf, real art size 3247×1097 (from the GFx movie), shown at 512×173
+
+loading_screen_00_iestored 2048×1024 BC7 in data.rpf, real art size 3020×1317 (from the GFx movie), shown at 512×223
+
+loading_screen_01_i1stored 2048×1024 BC7 in data.rpf, real art size 2560×1059 (from the GFx movie), shown at 512×212
+
+loading_screen_01_i10stored 512×1024 BC7 in data.rpf, real art size 856×1417 (from the GFx movie), shown at 309×512
+
+loading_screen_01_i13stored 512×1024 BC7 in data.rpf, real art size 695×1442 (from the GFx movie), shown at 247×512
+
+loading_screen_01_i5stored 512×256 BC7 in data.rpf, real art size 849×430 (from the GFx movie), shown at 512×259
+
+loading_screen_01_i8stored 512×256 BC7 in data.rpf, real art size 1018×458 (from the GFx movie), shown at 512×230
+
+loading_screen_01_ibstored 2048×1024 BC7 in data.rpf, real art size 2560×1583 (from the GFx movie), shown at 512×317
+
+loading_screen_02_i1stored 2048×512 BC7 in data.rpf, real art size 2560×1013 (from the GFx movie), shown at 512×203
+
+loading_screen_02_i14stored 512×1024 BC7 in data.rpf, real art size 757×1423 (from the GFx movie), shown at 272×512
+
+loading_screen_02_i5stored 2048×1024 BC7 in data.rpf, real art size 2697×1092 (from the GFx movie), shown at 512×207
+
+loading_screen_02_i8stored 2048×1024 BC7 in data.rpf, real art size 2560×1268 (from the GFx movie), shown at 512×254
+
+loading_screen_02_ibstored 1024×1024 BC7 in data.rpf, real art size 1140×1079 (from the GFx movie), shown at 512×485
+
+loading_screen_02_iestored 512×128 BC7 in data.rpf, real art size 561×237 (from the GFx movie), shown at 512×216
+
+loading_screen_02_ifstored 1024×1024 BC7 in data.rpf, real art size 1779×1149 (from the GFx movie), shown at 512×331
+
+loading_screen_03_i1stored 2048×512 BC7 in data.rpf, real art size 2989×961 (from the GFx movie), shown at 512×165
+
+loading_screen_03_i11stored 64×256 BC7 in data.rpf, real art size 73×392 (from the GFx movie), shown at 73×392
+
+loading_screen_03_i14stored 64×128 BC7 in data.rpf, real art size 128×147 (from the GFx movie), shown at 128×147
+
+loading_screen_03_i18stored 2048×1024 BC7 in data.rpf, real art size 2363×1570 (from the GFx movie), shown at 512×340
+
+loading_screen_03_i5stored 2048×1024 BC7 in data.rpf, real art size 2560×1068 (from the GFx movie), shown at 512×214
+
+loading_screen_03_i8stored 1024×128 BC7 in data.rpf, real art size 1211×196 (from the GFx movie), shown at 512×83
+
+loading_screen_03_ibstored 2048×1024 BC7 in data.rpf, real art size 2560×1078 (from the GFx movie), shown at 512×216
+
+loading_screen_03_iestored 2048×1024 BC7 in data.rpf, real art size 2554×1074 (from the GFx movie), shown at 512×215
+
+loading_screen_04_i1stored 1024×512 BC7 in data.rpf, real art size 1125×755 (from the GFx movie), shown at 512×344
+
+loading_screen_04_i10stored 64×256 BC7 in data.rpf, real art size 119×430 (from the GFx movie), shown at 119×430
+
+loading_screen_04_i11stored 16×128 BC7 in data.rpf, real art size 24×179 (from the GFx movie), shown at 24×179
+
+loading_screen_04_i13stored 2048×1024 BC7 in data.rpf, real art size 3111×1747 (from the GFx movie), shown at 512×288
+
+loading_screen_04_i16stored 128×512 BC7 in data.rpf, real art size 189×606 (from the GFx movie), shown at 160×512
+
+loading_screen_04_i17stored 128×512 BC7 in data.rpf, real art size 195×718 (from the GFx movie), shown at 139×512
+
+loading_screen_04_i5stored 512×512 BC7 in data.rpf, real art size 819×543 (from the GFx movie), shown at 512×339
+
+loading_screen_04_i8stored 2048×1024 BC7 in data.rpf, real art size 2661×1764 (from the GFx movie), shown at 512×339
+
+loading_screen_04_ibstored 512×512 BC7 in data.rpf, real art size 952×755 (from the GFx movie), shown at 512×406
+
+loading_screen_05_i1stored 2048×512 BC7 in data.rpf, real art size 2563×936 (from the GFx movie), shown at 512×187
+
+loading_screen_05_i12stored 2048×256 BC7 in data.rpf, real art size 2343×416 (from the GFx movie), shown at 512×91
+
+loading_screen_05_i17stored 32×32 BC3 in data.rpf, real art size 39×34 (from the GFx movie), shown at 39×34
+
+loading_screen_05_i18stored 512×1024 BC7 in data.rpf, real art size 742×1515 (from the GFx movie), shown at 251×512
+
+loading_screen_05_i5stored 2048×128 BC7 in data.rpf, real art size 2110×147 (from the GFx movie), shown at 512×36
+
+loading_screen_05_i8stored 2048×1024 BC7 in data.rpf, real art size 2765×1351 (from the GFx movie), shown at 512×250
+
+loading_screen_05_ibstored 64×64 BC7 in data.rpf, real art size 114×65 (from the GFx movie), shown at 114×65
+
+loading_screen_05_icstored 1024×512 BC7 in data.rpf, real art size 1254×522 (from the GFx movie), shown at 512×213
+
+loading_screen_05_ifstored 256×256 BC7 in data.rpf, real art size 356×400 (from the GFx movie), shown at 356×400
+
+loading_screen_06_i1stored 2048×1024 BC7 in data.rpf, real art size 2560×1059 (from the GFx movie), shown at 512×212
+
+loading_screen_06_i12stored 1024×512 BC7 in data.rpf, real art size 1796×587 (from the GFx movie), shown at 512×167
+
+loading_screen_06_i15stored 512×128 BC7 in data.rpf, real art size 980×245 (from the GFx movie), shown at 512×128
+
+loading_screen_06_i18stored 2048×1024 BC7 in data.rpf, real art size 2299×1505 (from the GFx movie), shown at 512×335
+
+loading_screen_06_i1cstored 64×64 BC7 in data.rpf, real art size 102×76 (from the GFx movie), shown at 102×76
+
+loading_screen_06_i1dstored 512×1024 BC7 in data.rpf, real art size 860×1469 (from the GFx movie), shown at 300×512
+
+loading_screen_06_i5stored 1024×512 BC7 in data.rpf, real art size 1810×587 (from the GFx movie), shown at 512×166
+
+loading_screen_06_i8stored 512×256 BC7 in data.rpf, real art size 804×293 (from the GFx movie), shown at 512×187
+
+loading_screen_06_ibstored 1024×512 BC7 in data.rpf, real art size 1786×654 (from the GFx movie), shown at 512×187
+
+loading_screen_06_iestored 512×128 BC7 in data.rpf, real art size 664×136 (from the GFx movie), shown at 512×105
+
+loading_screen_06_ifstored 256×64 BC7 in data.rpf, real art size 369×106 (from the GFx movie), shown at 369×106
+
+loading_screen_07_i1stored 2048×1024 BC7 in data.rpf, real art size 2776×1039 (from the GFx movie), shown at 512×192
+
+loading_screen_07_i11stored 64×64 BC3 in data.rpf, real art size 106×127 (from the GFx movie), shown at 106×127
+
+loading_screen_07_i12stored 64×256 BC7 in data.rpf, real art size 117×451 (from the GFx movie), shown at 117×451
+
+loading_screen_07_i13stored 512×1024 BC7 in data.rpf, real art size 939×1589 (from the GFx movie), shown at 303×512
+
+loading_screen_07_i5stored 512×256 BC7 in data.rpf, real art size 656×463 (from the GFx movie), shown at 512×361
+
+loading_screen_07_i8stored 1024×512 BC7 in data.rpf, real art size 1968×537 (from the GFx movie), shown at 512×140
+
+loading_screen_07_ibstored 2048×1024 BC7 in data.rpf, real art size 2612×1503 (from the GFx movie), shown at 512×295
+
+loading_screen_08_i1stored 2048×1024 BC7 in data.rpf, real art size 2738×1035 (from the GFx movie), shown at 512×194
+
+loading_screen_08_i5stored 1024×512 BC7 in data.rpf, real art size 1909×746 (from the GFx movie), shown at 512×200
+
+loading_screen_08_i8stored 128×64 BC7 in data.rpf, real art size 174×116 (from the GFx movie), shown at 174×116
+
+loading_screen_08_i9stored 2048×1024 BC7 in data.rpf, real art size 2667×1444 (from the GFx movie), shown at 512×277
+
+loading_screen_08_iestored 512×1024 BC7 in data.rpf, real art size 925×1434 (from the GFx movie), shown at 330×512
+
+loading_screen_09_i1stored 2048×1024 BC1 in data.rpf, real art size 3221×1393 (from the GFx movie), shown at 512×221
+
+loading_screen_09_i14stored 128×32 BC7 in data.rpf, real art size 153×55 (from the GFx movie), shown at 153×55
+
+loading_screen_09_i15stored 64×64 BC7 in data.rpf, real art size 73×102 (from the GFx movie), shown at 73×102
+
+loading_screen_09_i16stored 512×1024 BC7 in data.rpf, real art size 726×1563 (from the GFx movie), shown at 238×512
+
+loading_screen_09_i5stored 1024×512 BC7 in data.rpf, real art size 1288×603 (from the GFx movie), shown at 512×240
+
+loading_screen_09_i8stored 128×1024 BC7 in data.rpf, real art size 181×1117 (from the GFx movie), shown at 83×512
+
+loading_screen_09_ibstored 2048×1024 BC7 in data.rpf, real art size 3363×1612 (from the GFx movie), shown at 512×245
+
+loading_screen_09_iestored 256×128 BC7 in data.rpf, real art size 257×150 (from the GFx movie), shown at 257×150
+
+loading_screen_09_ifstored 2048×1024 BC7 in data.rpf, real art size 3384×1076 (from the GFx movie), shown at 512×163
+
+loading_screen_10_i1stored 2048×512 BC7 in data.rpf, real art size 2560×944 (from the GFx movie), shown at 512×189
+
+loading_screen_10_i10stored 512×1024 BC7 in data.rpf, real art size 712×1494 (from the GFx movie), shown at 244×512
+
+loading_screen_10_i5stored 2048×512 BC7 in data.rpf, real art size 2638×925 (from the GFx movie), shown at 512×180
+
+loading_screen_10_i8stored 512×512 BC7 in data.rpf, real art size 580×875 (from the GFx movie), shown at 339×512
+
+loading_screen_10_ibstored 2048×1024 BC7 in data.rpf, real art size 2560×1440 (from the GFx movie), shown at 512×288
+
+loading_screen_11_i1stored 2048×1024 BC7 in data.rpf, real art size 2939×1354 (from the GFx movie), shown at 512×236
+
+loading_screen_11_i11stored 256×256 BC7 in data.rpf, real art size 502×388 (from the GFx movie), shown at 502×388
+
+loading_screen_11_i16stored 512×1024 BC7 in data.rpf, real art size 897×1625 (from the GFx movie), shown at 283×512
+
+loading_screen_11_i5stored 512×512 BC7 in data.rpf, real art size 651×748 (from the GFx movie), shown at 446×512
+
+loading_screen_11_i8stored 1024×256 BC7 in data.rpf, real art size 1571×496 (from the GFx movie), shown at 512×162
+
+loading_screen_11_ibstored 1024×512 BC7 in data.rpf, real art size 1233×658 (from the GFx movie), shown at 512×273
+
+loading_screen_11_iestored 2048×1024 BC7 in data.rpf, real art size 3200×1510 (from the GFx movie), shown at 512×242
+
+loading_screen_12_i1stored 2048×1024 BC7 in data.rpf, real art size 2687×1476 (from the GFx movie), shown at 512×281
+
+loading_screen_12_i5stored 2048×512 BC7 in data.rpf, real art size 2534×600 (from the GFx movie), shown at 512×121
+
+loading_screen_12_iastored 128×128 BC3 in data.rpf, real art size 146×171 (from the GFx movie), shown at 146×171
+
+loading_screen_12_ibstored 64×128 BC7 in data.rpf, real art size 104×156 (from the GFx movie), shown at 104×156
+
+loading_screen_12_icstored 512×1024 BC7 in data.rpf, real art size 680×1525 (from the GFx movie), shown at 228×512
+
+loading_screen_13_i1stored 1024×512 BC7 in data.rpf, real art size 1395×745 (from the GFx movie), shown at 512×273
+
+loading_screen_13_i14stored 32×16 BC7 in data.rpf, real art size 39×28 (from the GFx movie), shown at 39×28
+
+loading_screen_13_i15stored 32×64 BC7 in data.rpf, real art size 42×99 (from the GFx movie), shown at 42×99
+
+loading_screen_13_i16stored 512×1024 BC7 in data.rpf, real art size 880×1484 (from the GFx movie), shown at 304×512
+
+loading_screen_13_i5stored 1024×512 BC7 in data.rpf, real art size 2035×986 (from the GFx movie), shown at 512×248
+
+loading_screen_13_i8stored 2048×1024 BC7 in data.rpf, real art size 2799×1441 (from the GFx movie), shown at 512×264
+
+loading_screen_13_icstored 512×512 BC7 in data.rpf, real art size 927×669 (from the GFx movie), shown at 512×370
+
+loading_screen_14_i1stored 2048×512 BC1 in data.rpf, real art size 2986×988 (from the GFx movie), shown at 512×169
+
+loading_screen_14_i13stored 512×1024 BC7 in data.rpf, real art size 1000×1507 (from the GFx movie), shown at 340×512
+
+loading_screen_14_i5stored 2048×512 BC7 in data.rpf, real art size 2986×900 (from the GFx movie), shown at 512×154
+
+loading_screen_14_i8stored 2048×1024 BC7 in data.rpf, real art size 2997×1053 (from the GFx movie), shown at 512×180
+
+loading_screen_14_ibstored 2048×1024 BC7 in data.rpf, real art size 2986×1189 (from the GFx movie), shown at 512×204
+
+loading_screen_14_iestored 1024×512 BC7 in data.rpf, real art size 1159×733 (from the GFx movie), shown at 512×324
+
+loading_screen_15_i1stored 2048×512 BC7 in data.rpf, real art size 2580×971 (from the GFx movie), shown at 512×193
+
+loading_screen_15_i10stored 64×64 BC3 in data.rpf, real art size 77×67 (from the GFx movie), shown at 77×67
+
+loading_screen_15_i11stored 512×1024 BC7 in data.rpf, real art size 843×1540 (from the GFx movie), shown at 280×512
+
+loading_screen_15_i5stored 2048×512 BC7 in data.rpf, real art size 2168×972 (from the GFx movie), shown at 512×230
+
+loading_screen_15_i8stored 2048×1024 BC7 in data.rpf, real art size 2564×1440 (from the GFx movie), shown at 512×288
+
+loading_screen_15_ibstored 1024×512 BC7 in data.rpf, real art size 1085×595 (from the GFx movie), shown at 512×281
+
+loading_screen_16_i1stored 1024×512 BC7 in data.rpf, real art size 1443×764 (from the GFx movie), shown at 512×271
+
+loading_screen_16_i10stored 1024×1024 BC7 in data.rpf, real art size 1851×1513 (from the GFx movie), shown at 512×419
+
+loading_screen_16_i5stored 2048×512 BC7 in data.rpf, real art size 2560×643 (from the GFx movie), shown at 512×129
+
+loading_screen_16_i8stored 2048×1024 BC7 in data.rpf, real art size 2560×1476 (from the GFx movie), shown at 512×295
+
+loading_screen_16_ibstored 1024×512 BC7 in data.rpf, real art size 1193×589 (from the GFx movie), shown at 512×253
+
+loading_screen_17_i1stored 2048×1024 BC7 in data.rpf, real art size 2700×1110 (from the GFx movie), shown at 512×210
+
+loading_screen_17_i5stored 2048×1024 BC7 in data.rpf, real art size 2700×1767 (from the GFx movie), shown at 512×335
+
+loading_screen_17_i8stored 256×1024 BC7 in data.rpf, real art size 386×1764 (from the GFx movie), shown at 112×512
+
+loading_screen_17_idstored 128×32 BC3 in data.rpf, real art size 167×57 (from the GFx movie), shown at 167×57
+
+loading_screen_17_iestored 32×32 BC7 in data.rpf, real art size 38×34 (from the GFx movie), shown at 38×34
+
+loading_screen_17_ifstored 512×1024 BC7 in data.rpf, real art size 903×1484 (from the GFx movie), shown at 312×512
+
+loading_screen_18_i1stored 1024×1024 BC7 in data.rpf, real art size 1235×1338 (from the GFx movie), shown at 473×512
+
+loading_screen_18_i11stored 512×1024 BC7 in data.rpf, real art size 950×1528 (from the GFx movie), shown at 318×512
+
+loading_screen_18_i2stored 2048×512 BC7 in data.rpf, real art size 3320×685 (from the GFx movie), shown at 512×106
+
+loading_screen_18_i6stored 256×512 BC7 in data.rpf, real art size 348×527 (from the GFx movie), shown at 338×512
+
+loading_screen_18_i7stored 2048×1024 BC7 in data.rpf, real art size 2945×1632 (from the GFx movie), shown at 512×284
+
+loading_screen_18_iastored 128×128 BC7 in data.rpf, real art size 153×205 (from the GFx movie), shown at 153×205
+
+loading_screen_18_ibstored 2048×512 BC7 in data.rpf, real art size 2117×795 (from the GFx movie), shown at 512×192
+
+loading_screen_19_i1stored 2048×1024 BC7 in data.rpf, real art size 2988×1713 (from the GFx movie), shown at 512×294
+
+loading_screen_19_i10stored 256×512 BC7 in data.rpf, real art size 418×904 (from the GFx movie), shown at 237×512
+
+loading_screen_19_i13stored 128×64 BC7 in data.rpf, real art size 169×68 (from the GFx movie), shown at 169×68
+
+loading_screen_19_i14stored 512×1024 BC7 in data.rpf, real art size 907×1681 (from the GFx movie), shown at 276×512
+
+loading_screen_19_i5stored 1024×512 BC7 in data.rpf, real art size 1253×570 (from the GFx movie), shown at 512×233
+
+loading_screen_19_i6stored 512×512 BC7 in data.rpf, real art size 917×523 (from the GFx movie), shown at 512×292
+
+loading_screen_19_i7stored 2048×512 BC7 in data.rpf, real art size 2744×1002 (from the GFx movie), shown at 512×187
+
+loading_screen_19_iastored 512×1024 BC7 in data.rpf, real art size 581×1809 (from the GFx movie), shown at 164×512
+
+loading_screen_19_ibstored 256×1024 BC7 in data.rpf, real art size 427×1809 (from the GFx movie), shown at 121×512
+
+loading_screen_20_i1stored 2048×512 BC7 in data.rpf, real art size 2561×884 (from the GFx movie), shown at 512×177
+
+loading_screen_20_i11stored 512×1024 BC7 in data.rpf, real art size 806×1425 (from the GFx movie), shown at 290×512
+
+loading_screen_20_i5stored 2048×1024 BC7 in data.rpf, real art size 2563×1464 (from the GFx movie), shown at 512×292
+
+loading_screen_20_i8stored 256×512 BC7 in data.rpf, real art size 511×610 (from the GFx movie), shown at 429×512
+
+loading_screen_20_icstored 1024×512 BC7 in data.rpf, real art size 1607×648 (from the GFx movie), shown at 512×206
+
+loading_screen_21_i1stored 2048×512 BC1 in data.rpf, real art size 2560×944 (from the GFx movie), shown at 512×189
+
+loading_screen_21_i13stored 128×16 BC7 in data.rpf, real art size 136×28 (from the GFx movie), shown at 136×28
+
+loading_screen_21_i14stored 512×1024 BC7 in data.rpf, real art size 852×1497 (from the GFx movie), shown at 291×512
+
+loading_screen_21_i5stored 2048×512 BC7 in data.rpf, real art size 2652×990 (from the GFx movie), shown at 512×191
+
+loading_screen_21_i8stored 512×1024 BC7 in data.rpf, real art size 801×1220 (from the GFx movie), shown at 336×512
+
+loading_screen_21_iestored 2048×1024 BC7 in data.rpf, real art size 2560×1287 (from the GFx movie), shown at 512×257
+
+loading_screen_22_i1stored 2048×1024 BC7 in data.rpf, real art size 2898×1148 (from the GFx movie), shown at 512×203
+
+loading_screen_22_i13stored 64×32 BC7 in data.rpf, real art size 128×56 (from the GFx movie), shown at 128×56
+
+loading_screen_22_i14stored 512×1024 BC7 in data.rpf, real art size 910×1580 (from the GFx movie), shown at 295×512
+
+loading_screen_22_i5stored 2048×1024 BC7 in data.rpf, real art size 3175×1493 (from the GFx movie), shown at 512×241
+
+loading_screen_22_i8stored 2048×512 BC7 in data.rpf, real art size 2936×833 (from the GFx movie), shown at 512×145
+
+loading_screen_22_ibstored 2048×1024 BC7 in data.rpf, real art size 2893×1246 (from the GFx movie), shown at 512×221
+
+loading_screen_22_iestored 2048×512 BC7 in data.rpf, real art size 2936×975 (from the GFx movie), shown at 512×170
+
+loading_screen_23_i1stored 2048×1024 BC7 in data.rpf, real art size 2700×1341 (from the GFx movie), shown at 512×254
+
+loading_screen_23_i10stored 1024×1024 BC7 in data.rpf, real art size 1087×1637 (from the GFx movie), shown at 340×512
+
+loading_screen_23_i12stored 128×512 BC7 in data.rpf, real art size 251×611 (from the GFx movie), shown at 210×512
+
+loading_screen_23_i14stored 256×512 BC7 in data.rpf, real art size 423×578 (from the GFx movie), shown at 375×512
+
+loading_screen_23_i17stored 512×1024 BC7 in data.rpf, real art size 786×1520 (from the GFx movie), shown at 265×512
+
+loading_screen_23_i19stored 256×256 BC7 in data.rpf, real art size 349×491 (from the GFx movie), shown at 349×491
+
+loading_screen_23_i1bstored 128×512 BC7 in data.rpf, real art size 231×585 (from the GFx movie), shown at 202×512
+
+loading_screen_23_i5stored 1024×512 BC7 in data.rpf, real art size 1988×800 (from the GFx movie), shown at 512×206
+
+loading_screen_23_i8stored 2048×1024 BC7 in data.rpf, real art size 2700×1527 (from the GFx movie), shown at 512×290
+
+loading_screen_23_ibstored 2048×256 BC7 in data.rpf, real art size 2700×344 (from the GFx movie), shown at 512×65
+
+loading_screen_24_i14stored 64×64 BC7 in data.rpf, real art size 81×94 (from the GFx movie), shown at 81×94
+
+loading_screen_24_i15stored 32×16 BC7 in data.rpf, real art size 44×28 (from the GFx movie), shown at 44×28
+
+loading_screen_24_i16stored 32×16 BC7 in data.rpf, real art size 34×29 (from the GFx movie), shown at 34×29
+
+loading_screen_24_i17stored 512×1024 BC7 in data.rpf, real art size 719×1540 (from the GFx movie), shown at 239×512
+
+loading_screen_24_i2stored 2048×512 BC7 in data.rpf, real art size 2560×796 (from the GFx movie), shown at 512×159
+
+loading_screen_24_i6stored 2048×512 BC7 in data.rpf, real art size 2560×843 (from the GFx movie), shown at 512×169
+
+loading_screen_24_i9stored 2048×512 BC7 in data.rpf, real art size 2590×771 (from the GFx movie), shown at 512×152
+
+loading_screen_24_icstored 2048×1024 BC7 in data.rpf, real art size 2560×1486 (from the GFx movie), shown at 512×297
+
+loading_screen_24_ifstored 1024×512 BC7 in data.rpf, real art size 1705×830 (from the GFx movie), shown at 512×249
+
+loading_screen_25_i1stored 2048×512 BC7 in data.rpf, real art size 3351×1016 (from the GFx movie), shown at 512×155
+
+loading_screen_25_i10stored 128×32 BC3 in data.rpf, real art size 154×33 (from the GFx movie), shown at 154×33
+
+loading_screen_25_i11stored 512×1024 BC7 in data.rpf, real art size 766×1401 (from the GFx movie), shown at 280×512
+
+loading_screen_25_i5stored 2048×512 BC7 in data.rpf, real art size 2672×943 (from the GFx movie), shown at 512×181
+
+loading_screen_25_i8stored 2048×1024 BC7 in data.rpf, real art size 3324×1775 (from the GFx movie), shown at 512×273
+
+loading_screen_25_ibstored 2048×256 BC7 in data.rpf, real art size 2523×447 (from the GFx movie), shown at 512×91
+
+loading_screen_26_i1stored 128×256 BC7 in data.rpf, real art size 218×426 (from the GFx movie), shown at 218×426
+
+loading_screen_26_i5stored 2048×1024 BC7 in data.rpf, real art size 2861×1661 (from the GFx movie), shown at 512×297
+
+loading_screen_26_i8stored 1024×512 BC7 in data.rpf, real art size 1833×681 (from the GFx movie), shown at 512×190
+
+loading_screen_26_idstored 512×1024 BC7 in data.rpf, real art size 738×1527 (from the GFx movie), shown at 247×512
+
+loading_screen_27_i1stored 2048×1024 BC7 in data.rpf, real art size 3200×1594 (from the GFx movie), shown at 512×255
+
+loading_screen_27_i11stored 64×32 BC3 in data.rpf, real art size 122×37 (from the GFx movie), shown at 122×37
+
+loading_screen_27_i12stored 512×1024 BC7 in data.rpf, real art size 838×1533 (from the GFx movie), shown at 280×512
+
+loading_screen_27_i5stored 2048×512 BC7 in data.rpf, real art size 3200×1008 (from the GFx movie), shown at 512×161
+
+loading_screen_27_i8stored 128×32 BC7 in data.rpf, real art size 185×55 (from the GFx movie), shown at 185×55
+
+loading_screen_27_i9stored 2048×1024 BC7 in data.rpf, real art size 3200×1451 (from the GFx movie), shown at 512×232
+
+loading_screen_27_icstored 1024×512 BC7 in data.rpf, real art size 1334×606 (from the GFx movie), shown at 512×233
+
+loading_screen_28_i1stored 2048×512 BC7 in data.rpf, real art size 2560×917 (from the GFx movie), shown at 512×183
+
+loading_screen_28_i13stored 512×1024 BC7 in data.rpf, real art size 840×1650 (from the GFx movie), shown at 261×512
+
+loading_screen_28_i5stored 1024×256 BC7 in data.rpf, real art size 1450×496 (from the GFx movie), shown at 512×175
+
+loading_screen_28_i8stored 1024×256 BC7 in data.rpf, real art size 1602×407 (from the GFx movie), shown at 512×130
+
+loading_screen_28_ibstored 2048×1024 BC7 in data.rpf, real art size 2753×1052 (from the GFx movie), shown at 512×196
+
+loading_screen_28_iestored 1024×512 BC7 in data.rpf, real art size 1335×785 (from the GFx movie), shown at 512×301
+
+loading_screen_29_i1stored 2048×1024 BC7 in data.rpf, real art size 2976×1640 (from the GFx movie), shown at 512×282
+
+loading_screen_29_i10stored 64×64 BC7 in data.rpf, real art size 93×72 (from the GFx movie), shown at 93×72
+
+loading_screen_29_i11stored 512×1024 BC7 in data.rpf, real art size 753×1620 (from the GFx movie), shown at 238×512
+
+loading_screen_29_i5stored 2048×256 BC7 in data.rpf, real art size 2956×485 (from the GFx movie), shown at 512×84
+
+loading_screen_29_i8stored 2048×1024 BC7 in data.rpf, real art size 2860×1415 (from the GFx movie), shown at 512×253
+
+loading_screen_29_ibstored 1024×512 BC7 in data.rpf, real art size 2016×694 (from the GFx movie), shown at 512×176
+
+loading_screen_30_i1stored 2048×1024 BC7 in data.rpf, real art size 2562×1062 (from the GFx movie), shown at 512×212
+
+loading_screen_30_i5stored 1024×512 BC7 in data.rpf, real art size 1086×737 (from the GFx movie), shown at 512×347
+
+loading_screen_30_i8stored 2048×1024 BC7 in data.rpf, real art size 2622×1557 (from the GFx movie), shown at 512×304
+
+loading_screen_30_idstored 1024×1024 BC7 in data.rpf, real art size 1050×1462 (from the GFx movie), shown at 368×512
+
+loading_screen_31_i1stored 2048×1024 BC7 in data.rpf, real art size 2560×1440 (from the GFx movie), shown at 512×288
+
+loading_screen_31_i5stored 2048×1024 BC7 in data.rpf, real art size 2560×1246 (from the GFx movie), shown at 512×249
+
+loading_screen_31_iastored 1024×1024 BC7 in data.rpf, real art size 1036×1424 (from the GFx movie), shown at 372×512
+
+loading_screen_32_i1stored 2048×1024 BC7 in data.rpf, real art size 3192×1087 (from the GFx movie), shown at 512×174
+
+loading_screen_32_i10stored 128×32 BC7 in data.rpf, real art size 129×41 (from the GFx movie), shown at 129×41
+
+loading_screen_32_i11stored 512×1024 BC7 in data.rpf, real art size 881×1865 (from the GFx movie), shown at 242×512
+
+loading_screen_32_i5stored 512×256 BC7 in data.rpf, real art size 956×282 (from the GFx movie), shown at 512×151
+
+loading_screen_32_i8stored 2048×512 BC7 in data.rpf, real art size 2220×632 (from the GFx movie), shown at 512×146
+
+loading_screen_32_ibstored 2048×1024 BC7 in data.rpf, real art size 2560×1487 (from the GFx movie), shown at 512×297
+
+loading_screen_33_i1stored 2048×1024 BC7 in data.rpf, real art size 2880×1757 (from the GFx movie), shown at 512×312
+
+loading_screen_33_i10stored 512×1024 BC7 in data.rpf, real art size 892×1739 (from the GFx movie), shown at 263×512
+
+loading_screen_33_i5stored 2048×1024 BC7 in data.rpf, real art size 2882×1517 (from the GFx movie), shown at 512×270
+
+loading_screen_33_i8stored 2048×1024 BC7 in data.rpf, real art size 2880×1060 (from the GFx movie), shown at 512×188
+
+loading_screen_33_ibstored 512×256 BC7 in data.rpf, real art size 648×346 (from the GFx movie), shown at 512×273
+
+loading_screen_34_i1stored 2048×1024 BC7 in data.rpf, real art size 2560×1440 (from the GFx movie), shown at 512×288
+
+loading_screen_34_i5stored 1024×1024 BC7 in data.rpf, real art size 1898×1244 (from the GFx movie), shown at 512×336
+
+loading_screen_34_i8stored 256×1024 BC7 in data.rpf, real art size 456×1191 (from the GFx movie), shown at 196×512
+
+loading_screen_34_idstored 1024×1024 BC7 in data.rpf, real art size 1142×1460 (from the GFx movie), shown at 400×512
+
+loading_screen_35_i1stored 1024×512 BC7 in data.rpf, real art size 1835×987 (from the GFx movie), shown at 512×275
+
+loading_screen_35_i13stored 64×64 BC7 in data.rpf, real art size 68×115 (from the GFx movie), shown at 68×115
+
+loading_screen_35_i15stored 128×32 BC7 in data.rpf, real art size 148×43 (from the GFx movie), shown at 148×43
+
+loading_screen_35_i16stored 1024×1024 BC7 in data.rpf, real art size 1048×1672 (from the GFx movie), shown at 321×512
+
+loading_screen_35_i5stored 2048×512 BC7 in data.rpf, real art size 2560×523 (from the GFx movie), shown at 512×105
+
+loading_screen_35_i8stored 1024×128 BC7 in data.rpf, real art size 1670×162 (from the GFx movie), shown at 512×50
+
+loading_screen_35_ibstored 2048×1024 BC7 in data.rpf, real art size 2568×1178 (from the GFx movie), shown at 512×235
+
+loading_screen_35_iestored 2048×512 BC7 in data.rpf, real art size 2560×573 (from the GFx movie), shown at 512×115
+
+loading_screen_36_i1stored 1024×1024 BC1 in data.rpf, real art size 1937×1374 (from the GFx movie), shown at 512×363
+
+loading_screen_36_i10stored 2048×512 BC7 in data.rpf, real art size 2323×662 (from the GFx movie), shown at 512×146
+
+loading_screen_36_i15stored 1024×1024 BC7 in data.rpf, real art size 1198×1457 (from the GFx movie), shown at 421×512
+
+loading_screen_36_i18stored 128×128 BC7 in data.rpf, real art size 222×133 (from the GFx movie), shown at 222×133
+
+loading_screen_36_i19stored 256×64 BC7 in data.rpf, real art size 451×118 (from the GFx movie), shown at 451×118
+
+loading_screen_36_i1astored 512×256 BC7 in data.rpf, real art size 729×495 (from the GFx movie), shown at 512×348
+
+loading_screen_36_i5stored 1024×512 BC7 in data.rpf, real art size 1695×618 (from the GFx movie), shown at 512×187
+
+loading_screen_36_i8stored 128×64 BC7 in data.rpf, real art size 234×106 (from the GFx movie), shown at 234×106
+
+loading_screen_36_ibstored 2048×1024 BC7 in data.rpf, real art size 3073×1820 (from the GFx movie), shown at 512×303
+
+loading_screen_36_iestored 256×512 BC7 in data.rpf, real art size 260×755 (from the GFx movie), shown at 176×512
+
+Gauge parts (395)
+
+Parts of the vehicle instrument movies: digits, needles, warning lights and attitude indicators. The dashboards themselves are mostly vector art with script-driven needles, so only the parts are shown.
+
+Show all 395 gauge parts
+Light backdrop (some icons are dark grey)
+
+analog_instruments_i1
+
+analog_instruments_i1b
+
+analog_instruments_i29
+
+analog_instruments_i2a
+
+analog_instruments_i2b
+
+analog_instruments_i33
+
+analog_instruments_i3c
+
+generic_instruments_i1
+
+generic_instruments_i101
+
+generic_instruments_i104
+
+generic_instruments_i107
+
+generic_instruments_i10a
+
+generic_instruments_i10d
+
+generic_instruments_i110
+
+generic_instruments_i112
+
+generic_instruments_i114
+
+generic_instruments_i116
+
+generic_instruments_i118
+
+generic_instruments_i11a
+
+generic_instruments_i11c
+
+generic_instruments_i11e
+
+generic_instruments_i120
+
+generic_instruments_i122
+
+generic_instruments_i12c
+
+generic_instruments_i137
+
+generic_instruments_i150
+
+generic_instruments_i152
+
+generic_instruments_i154
+
+generic_instruments_i156
+
+generic_instruments_i158
+
+generic_instruments_i15a
+
+generic_instruments_i15c
+
+generic_instruments_i15e
+
+generic_instruments_i160
+
+generic_instruments_i162
+
+generic_instruments_i2
+
+generic_instruments_i3
+
+generic_instruments_i4
+
+generic_instruments_i7f
+
+generic_instruments_i82
+
+generic_instruments_i85
+
+generic_instruments_i88
+
+generic_instruments_i9b
+
+generic_instruments_i9e
+
+generic_instruments_ia1
+
+generic_instruments_ia4
+
+generic_instruments_ia8
+
+generic_instruments_iab
+
+generic_instruments_iae
+
+generic_instruments_iaf
+
+generic_instruments_ib0
+
+generic_instruments_ib3
+
+generic_instruments_ic0
+
+generic_instruments_ic5
+
+generic_instruments_ica
+
+generic_instruments_icd
+
+generic_instruments_id0
+
+generic_instruments_id3
+
+generic_instruments_ida
+
+generic_instruments_idd
+
+generic_instruments_ie0
+
+generic_instruments_ie3
+
+generic_instruments_ie6
+
+generic_instruments_ie9
+
+generic_instruments_iec
+
+generic_instruments_ief
+
+generic_instruments_if2
+
+generic_instruments_if5
+
+generic_instruments_if8
+
+generic_instruments_ifb
+
+generic_instruments_ife
+
+vit_aircraft_set_1_i12
+
+vit_aircraft_set_1_i13
+
+vit_aircraft_set_1_i16
+
+vit_aircraft_set_1_i19
+
+vit_aircraft_set_1_i1c
+
+vit_aircraft_set_1_i2
+
+vit_aircraft_set_1_i23
+
+vit_aircraft_set_1_i2a
+
+vit_aircraft_set_1_i2e
+
+vit_aircraft_set_1_i32
+
+vit_aircraft_set_1_i8
+
+vit_aircraft_set_1_ib
+
+vit_aircraft_set_1_ie
+
+vit_aircraft_set_2_i10
+
+vit_aircraft_set_2_i13
+
+vit_aircraft_set_2_i16
+
+vit_aircraft_set_2_i1a
+
+vit_aircraft_set_2_i1b
+
+vit_aircraft_set_2_i2
+
+vit_aircraft_set_2_i21
+
+vit_aircraft_set_2_i34
+
+vit_aircraft_set_2_i3b
+
+vit_aircraft_set_2_i3e
+
+vit_aircraft_set_2_i44
+
+vit_aircraft_set_2_i47
+
+vit_aircraft_set_3_i13
+
+vit_aircraft_set_3_i1d
+
+vit_aircraft_set_3_i20
+
+vit_aircraft_set_3_i29
+
+vit_aircraft_set_3_i2c
+
+vit_aircraft_set_3_i3b
+
+vit_aircraft_set_4_i12
+
+vit_aircraft_set_4_i16
+
+vit_aircraft_set_4_i17
+
+vit_aircraft_set_4_i1d
+
+vit_aircraft_set_4_i20
+
+vit_aircraft_set_4_i2c
+
+vit_aircraft_set_4_i39
+
+vit_aircraft_set_4_i42
+
+vit_aircraft_set_4_i45
+
+vit_aircraft_set_4_ic
+
+vit_aircraft_set_4_if
+
+vit_boat_generic_instruments_i1
+
+vit_boat_generic_instruments_i10
+
+vit_boat_generic_instruments_i12
+
+vit_boat_generic_instruments_i14
+
+vit_boat_generic_instruments_i16
+
+vit_boat_generic_instruments_i18
+
+vit_boat_generic_instruments_i20
+
+vit_boat_generic_instruments_i2b
+
+vit_boat_generic_instruments_i2e
+
+vit_boat_generic_instruments_i34
+
+vit_boat_generic_instruments_i6
+
+vit_boat_generic_instruments_i8
+
+vit_boat_generic_instruments_ia
+
+vit_boat_generic_instruments_ic
+
+vit_boat_generic_instruments_ie
+
+vit_buzzard_i1
+
+vit_buzzard_i10
+
+vit_buzzard_i13
+
+vit_buzzard_i16
+
+vit_buzzard_i19
+
+vit_buzzard_i1c
+
+vit_buzzard_i1f
+
+vit_buzzard_i22
+
+vit_buzzard_i25
+
+vit_buzzard_i2a
+
+vit_buzzard_i2e
+
+vit_buzzard_i32
+
+vit_buzzard_i36
+
+vit_buzzard_i3a
+
+vit_buzzard_i4
+
+vit_buzzard_i7
+
+vit_buzzard_ia
+
+vit_buzzard_id
+
+vit_decades_30s_i2
+
+vit_decades_30s_i6
+
+vit_decades_30s_ia
+
+vit_decades_30s_ie
+
+vit_decades_50s_i10
+
+vit_decades_50s_i14
+
+vit_decades_50s_i19
+
+vit_decades_50s_i2
+
+vit_decades_50s_i6
+
+vit_decades_50s_ic
+
+vit_decades_60s_i11
+
+vit_decades_60s_i1b
+
+vit_decades_70s_i8
+
+vit_decades_90s_10s_set_1_i1b
+
+vit_decades_90s_10s_set_1_i24
+
+vit_decades_90s_10s_set_1_i3
+
+vit_decades_90s_10s_set_1_ia
+
+vit_high_end_cars_set_1_i23
+
+vit_high_end_cars_set_1_i25
+
+vit_high_end_cars_set_1_i27
+
+vit_high_end_cars_set_1_i29
+
+vit_high_end_cars_set_1_i2b
+
+vit_high_end_cars_set_1_i2d
+
+vit_high_end_cars_set_1_i2f
+
+vit_high_end_cars_set_1_i31
+
+vit_high_end_cars_set_1_i33
+
+vit_high_end_cars_set_1_i35
+
+vit_high_end_cars_set_1_i37
+
+vit_high_end_cars_set_1_i39
+
+vit_high_end_cars_set_1_i3b
+
+vit_high_end_cars_set_1_i3e
+
+vit_high_end_cars_set_1_i40
+
+vit_high_end_cars_set_1_i42
+
+vit_high_end_cars_set_1_i44
+
+vit_high_end_cars_set_1_i46
+
+vit_high_end_cars_set_1_i48
+
+vit_high_end_cars_set_1_i4a
+
+vit_high_end_cars_set_1_i4c
+
+vit_high_end_cars_set_1_i4e
+
+vit_high_end_cars_set_1_i50
+
+vit_high_end_cars_set_1_i54
+
+vit_high_end_cars_set_1_i56
+
+vit_high_end_cars_set_1_i61
+
+vit_high_end_cars_set_1_i6f
+
+vit_high_end_cars_set_2_i23
+
+vit_high_end_cars_set_2_i26
+
+vit_high_end_cars_set_2_i28
+
+vit_high_end_cars_set_2_i2a
+
+vit_high_end_cars_set_2_i2c
+
+vit_high_end_cars_set_2_i2e
+
+vit_high_end_cars_set_2_i30
+
+vit_high_end_cars_set_2_i32
+
+vit_high_end_cars_set_2_i34
+
+vit_high_end_cars_set_2_i36
+
+vit_high_end_cars_set_2_i38
+
+vit_high_end_cars_set_2_i3a
+
+vit_high_end_cars_set_2_i3c
+
+vit_high_end_cars_set_2_i40
+
+vit_high_end_cars_set_2_i4e
+
+vit_high_end_cars_set_3_i1a
+
+vit_high_end_cars_set_3_i1e
+
+vit_high_end_cars_set_3_i21
+
+vit_high_end_cars_set_3_i24
+
+vit_high_end_cars_set_3_i27
+
+vit_high_end_cars_set_3_i2a
+
+vit_high_end_cars_set_3_i2d
+
+vit_high_end_cars_set_3_i30
+
+vit_high_end_cars_set_3_i33
+
+vit_high_end_cars_set_3_i36
+
+vit_high_end_cars_set_3_i39
+
+vit_high_end_cars_set_3_i3c
+
+vit_high_end_cars_set_3_i3f
+
+vit_high_end_cars_set_3_i43
+
+vit_high_end_cars_set_3_i45
+
+vit_high_end_cars_set_3_i47
+
+vit_high_end_cars_set_3_i49
+
+vit_high_end_cars_set_3_i4b
+
+vit_high_end_cars_set_3_i4d
+
+vit_high_end_cars_set_3_i4f
+
+vit_high_end_cars_set_3_i51
+
+vit_high_end_cars_set_3_i53
+
+vit_high_end_cars_set_3_i55
+
+vit_high_end_cars_set_3_i59
+
+vit_high_end_cars_set_4_i35
+
+vit_high_end_cars_set_4_i37
+
+vit_high_end_cars_set_4_i39
+
+vit_high_end_cars_set_4_i3b
+
+vit_high_end_cars_set_4_i3d
+
+vit_high_end_cars_set_4_i3f
+
+vit_high_end_cars_set_4_i41
+
+vit_high_end_cars_set_4_i43
+
+vit_high_end_cars_set_4_i45
+
+vit_high_end_cars_set_4_i47
+
+vit_high_end_cars_set_4_i49
+
+vit_high_end_cars_set_4_i4b
+
+vit_high_end_cars_set_4_i4f
+
+vit_high_end_cars_set_4_i57
+
+vit_high_end_cars_set_4_i5a
+
+vit_high_end_cars_set_5_i25
+
+vit_high_end_cars_set_5_i27
+
+vit_high_end_cars_set_5_i29
+
+vit_high_end_cars_set_5_i2b
+
+vit_high_end_cars_set_5_i2d
+
+vit_high_end_cars_set_5_i2f
+
+vit_high_end_cars_set_5_i31
+
+vit_high_end_cars_set_5_i34
+
+vit_high_end_cars_set_5_i36
+
+vit_high_end_cars_set_5_i38
+
+vit_high_end_cars_set_5_i3a
+
+vit_high_end_cars_set_5_i3c
+
+vit_high_end_cars_set_5_i3e
+
+vit_high_end_cars_set_5_i42
+
+vit_high_end_cars_set_6_i21
+
+vit_high_end_cars_set_6_i23
+
+vit_high_end_cars_set_6_i25
+
+vit_high_end_cars_set_6_i27
+
+vit_high_end_cars_set_6_i29
+
+vit_high_end_cars_set_6_i2b
+
+vit_high_end_cars_set_6_i2d
+
+vit_high_end_cars_set_6_i2f
+
+vit_high_end_cars_set_6_i31
+
+vit_high_end_cars_set_6_i33
+
+vit_high_end_cars_set_6_i35
+
+vit_high_end_cars_set_6_i37
+
+vit_high_end_cars_set_6_i39
+
+vit_high_end_cars_set_6_i3c
+
+vit_high_end_cars_set_6_i66
+
+vit_high_end_cars_set_6_i6f
+
+vit_montagne_i12
+
+vit_montagne_i15
+
+vit_montagne_i19
+
+vit_montagne_i1e
+
+vit_montagne_i20
+
+vit_montagne_i23
+
+vit_montagne_i26
+
+vit_montagne_i29
+
+vit_montagne_i2c
+
+vit_montagne_i38
+
+vit_montagne_i3d
+
+vit_montagne_i3f
+
+vit_montagne_i5
+
+vit_montagne_ia
+
+vit_montagne_ic
+
+vit_montagne_if
+
+vit_motorcycle_digital_analog_i1
+
+vit_motorcycle_digital_analog_i14
+
+vit_motorcycle_digital_analog_i16
+
+vit_motorcycle_digital_analog_i18
+
+vit_motorcycle_digital_analog_i1a
+
+vit_motorcycle_digital_analog_i1c
+
+vit_motorcycle_digital_analog_i1e
+
+vit_motorcycle_digital_analog_i20
+
+vit_motorcycle_digital_analog_i22
+
+vit_motorcycle_digital_analog_i24
+
+vit_motorcycle_digital_analog_i26
+
+vit_motorcycle_digital_analog_i28
+
+vit_motorcycle_digital_analog_i6
+
+vit_motorcycle_digital_analog_ic
+
+vit_motorcycle_lcd_horizontal_i33
+
+vit_motorcycle_lcd_i11
+
+vit_motorcycle_lcd_i13
+
+vit_motorcycle_lcd_i15
+
+vit_motorcycle_lcd_i17
+
+vit_motorcycle_lcd_i19
+
+vit_motorcycle_lcd_i1b
+
+vit_motorcycle_lcd_i1d
+
+vit_motorcycle_lcd_i1f
+
+vit_motorcycle_lcd_i2
+
+vit_motorcycle_lcd_i21
+
+vit_motorcycle_lcd_i26
+
+vit_motorcycle_lcd_i3d
+
+vit_motorcycle_lcd_i3f
+
+vit_motorcycle_lcd_i41
+
+vit_motorcycle_lcd_i43
+
+vit_motorcycle_lcd_i45
+
+vit_motorcycle_lcd_i47
+
+vit_motorcycle_lcd_i49
+
+vit_motorcycle_lcd_i4b
+
+vit_motorcycle_lcd_i4d
+
+vit_motorcycle_lcd_i4f
+
+vit_motorcycle_lcd_i51
+
+vit_motorcycle_lcd_i56
+
+vit_motorcycle_lcd_i63
+
+vit_motorcycle_lcd_ic
+
+vit_motorcycle_lcd_if
+
+vit_motorcycle_tft_i19
+
+vit_motorcycle_tft_i1b
+
+vit_motorcycle_tft_i1d
+
+vit_motorcycle_tft_i1f
+
+vit_motorcycle_tft_i21
+
+vit_motorcycle_tft_i23
+
+vit_motorcycle_tft_i25
+
+vit_motorcycle_tft_i27
+
+vit_motorcycle_tft_i29
+
+vit_motorcycle_tft_i2b
+
+vit_motorcycle_tft_i2d
+
+vit_motorcycle_tft_i32
+
+vit_motorcycle_tft_i3c
+
+vit_motorcycle_tft_i46
+
+vit_motorcycle_tft_i48
+
+vit_motorcycle_tft_i4a
+
+vit_motorcycle_tft_i4c
+
+vit_motorcycle_tft_i4e
+
+vit_motorcycle_tft_i50
+
+vit_motorcycle_tft_i52
+
+vit_motorcycle_tft_i54
+
+vit_motorcycle_tft_i56
+
+vit_motorcycle_tft_i58
+
+vit_motorcycle_tft_i5d
+
+vit_motorcycle_tft_i7f
+
+vit_motorcycle_tft_i80
+
+vit_motorcycle_tft_i83
+
+vit_motorcycle_tft_i86
+
+vit_motorcycle_tft_i88
+
+vit_motorcycle_tft_i8a
+
+vit_motorcycle_tft_i8c
+
+vit_motorcycle_tft_i8e
+
+vit_motorcycle_tft_i90
+
+vit_motorcycle_tft_i93
+
+vit_motorcycle_tft_i96
+
+vit_motorcycle_tft_i9a
+
+vit_motorcycle_tft_ia4
+
+vit_schutzen_i1e
+
+vit_schutzen_i20
+
+vit_schutzen_i22
+
+vit_schutzen_i24
+
+vit_schutzen_i27
+
+vit_schutzen_i3e
+
+vit_schutzen_i40
+
+vit_schutzen_i42
+
+vit_schutzen_i44
+
+vit_schutzen_i46
+
+vit_schutzen_i48
+
+vit_schutzen_i4a
+
+vit_schutzen_i4c
+
+vit_schutzen_i4e
+
+vit_schutzen_i50
+
+vit_trucks_set_1_i13
+
+vit_trucks_set_1_i18
+
+vit_trucks_set_1_i1c
+
+vit_trucks_set_1_i20
+
+vit_trucks_set_1_i24
+
+vit_trucks_set_1_i28
+
+vit_trucks_set_1_i5
+
+vit_trucks_set_1_ia
+
+vit_tulip_i10
+
+vit_tulip_i6
+
+vit_tulip_ia
+
+vit_tulip_id
+
+Source
+
+Texture names, stored sizes, formats and pixels come from the texture dictionaries in data.rpf and textures.rpf in the game files of GTA VI (version 1.0.2.1, Xbox Series). The pictures are scaled down (loading screens to 1280 px wide, icons to at most 256 px, the rest to at most 512 px). Where the game stores a picture stretched to a power-of-two size, we restored the real size recorded in its Scaleform movie.
+
+Ours: the loading screens (assembled from the game's layers, first frame only), the section names, the blip groups (from the texture names), the three phone-app matches marked "probable", the reading of the "rydeme" logo, and the layout. Left out: 274 technical or duplicate textures (water, clouds, colour tables, noise, flat masks) and 48 textures we cannot decode yet, 3 of them gauge masks.
+
+Spotted a mistake? Tell us on Discord.
+
+The full picture is assembled by us from the game's layers, first frame only. Click a layer to view it.
+
+
+------------------------------------------------------------------------
+LISTED ON THIS PAGE (ua-data)
+------------------------------------------------------------------------
+
+## ls
+loading_screen_00 | loading_screen_00_i11 | stored 2048×512 BC7 in data.rpf, real art size 4155×1463 (from the GFx movie), shown at 512×180 | loading_screen_00_i14 | stored 256×128 BC7 in data.rpf, real art size 265×205 (from the GFx movie), shown at 265×205 | loading_screen_00_i17 | stored 512×256 BC7 in data.rpf, real art size 717×403 (from the GFx movie), shown at 512×288 | loading_screen_00_i1a | stored 2048×512 BC7 in data.rpf, real art size 3647×699 (from the GFx movie), shown at 512×98 | loading_screen_00_i1d | stored 512×1024 BC7 in data.rpf, real art size 788×1300 (from the GFx movie), shown at 310×512 | loading_screen_00_i20 | stored 512×1024 BC7 in data.rpf, real art size 737×1581 (from the GFx movie), shown at 239×512 | loading_screen_00_i9 | stored 2048×1024 BC1 in data.rpf, real art size 3247×1097 (from the GFx movie), shown at 512×173 | loading_screen_00_ie | stored 2048×1024 BC7 in data.rpf, real art size 3020×1317 (from the GFx movie), shown at 512×223 | loading_screen_00_i4 | stored 512×512 BC7 in data.rpf, real art size 713×540 (from the GFx movie), shown at 512×388
+loading_screen_01 | loading_screen_01_i1 | stored 2048×1024 BC7 in data.rpf, real art size 2560×1059 (from the GFx movie), shown at 512×212 | loading_screen_01_i10 | stored 512×1024 BC7 in data.rpf, real art size 856×1417 (from the GFx movie), shown at 309×512 | loading_screen_01_i13 | stored 512×1024 BC7 in data.rpf, real art size 695×1442 (from the GFx movie), shown at 247×512 | loading_screen_01_i5 | stored 512×256 BC7 in data.rpf, real art size 849×430 (from the GFx movie), shown at 512×259 | loading_screen_01_i8 | stored 512×256 BC7 in data.rpf, real art size 1018×458 (from the GFx movie), shown at 512×230 | loading_screen_01_ib | stored 2048×1024 BC7 in data.rpf, real art size 2560×1583 (from the GFx movie), shown at 512×317
+loading_screen_02 | loading_screen_02_i1 | stored 2048×512 BC7 in data.rpf, real art size 2560×1013 (from the GFx movie), shown at 512×203 | loading_screen_02_i14 | stored 512×1024 BC7 in data.rpf, real art size 757×1423 (from the GFx movie), shown at 272×512 | loading_screen_02_i5 | stored 2048×1024 BC7 in data.rpf, real art size 2697×1092 (from the GFx movie), shown at 512×207 | loading_screen_02_i8 | stored 2048×1024 BC7 in data.rpf, real art size 2560×1268 (from the GFx movie), shown at 512×254 | loading_screen_02_ib | stored 1024×1024 BC7 in data.rpf, real art size 1140×1079 (from the GFx movie), shown at 512×485 | loading_screen_02_if | stored 1024×1024 BC7 in data.rpf, real art size 1779×1149 (from the GFx movie), shown at 512×331 | loading_screen_02_ie | stored 512×128 BC7 in data.rpf, real art size 561×237 (from the GFx movie), shown at 512×216
+loading_screen_03 | loading_screen_03_i1 | stored 2048×512 BC7 in data.rpf, real art size 2989×961 (from the GFx movie), shown at 512×165 | loading_screen_03_i11 | stored 64×256 BC7 in data.rpf, real art size 73×392 (from the GFx movie), shown at 73×392 | loading_screen_03_i14 | stored 64×128 BC7 in data.rpf, real art size 128×147 (from the GFx movie), shown at 128×147 | loading_screen_03_i18 | stored 2048×1024 BC7 in data.rpf, real art size 2363×1570 (from the GFx movie), shown at 512×340 | loading_screen_03_i5 | stored 2048×1024 BC7 in data.rpf, real art size 2560×1068 (from the GFx movie), shown at 512×214 | loading_screen_03_i8 | stored 1024×128 BC7 in data.rpf, real art size 1211×196 (from the GFx movie), shown at 512×83 | loading_screen_03_ib | stored 2048×1024 BC7 in data.rpf, real art size 2560×1078 (from the GFx movie), shown at 512×216 | loading_screen_03_ie | stored 2048×1024 BC7 in data.rpf, real art size 2554×1074 (from the GFx movie), shown at 512×215
+loading_screen_04 | loading_screen_04_i1 | stored 1024×512 BC7 in data.rpf, real art size 1125×755 (from the GFx movie), shown at 512×344 | loading_screen_04_i13 | stored 2048×1024 BC7 in data.rpf, real art size 3111×1747 (from the GFx movie), shown at 512×288 | loading_screen_04_i17 | stored 128×512 BC7 in data.rpf, real art size 195×718 (from the GFx movie), shown at 139×512 | loading_screen_04_i5 | stored 512×512 BC7 in data.rpf, real art size 819×543 (from the GFx movie), shown at 512×339 | loading_screen_04_i8 | stored 2048×1024 BC7 in data.rpf, real art size 2661×1764 (from the GFx movie), shown at 512×339 | loading_screen_04_ib | stored 512×512 BC7 in data.rpf, real art size 952×755 (from the GFx movie), shown at 512×406 | loading_screen_04_i10 | stored 64×256 BC7 in data.rpf, real art size 119×430 (from the GFx movie), shown at 119×430 | loading_screen_04_i11 | stored 16×128 BC7 in data.rpf, real art size 24×179 (from the GFx movie), shown at 24×179 | loading_screen_04_i16 | stored 128×512 BC7 in data.rpf, real art size 189×606 (from the GFx movie), shown at 160×512
+loading_screen_05 | loading_screen_05_i1 | stored 2048×512 BC7 in data.rpf, real art size 2563×936 (from the GFx movie), shown at 512×187 | loading_screen_05_i12 | stored 2048×256 BC7 in data.rpf, real art size 2343×416 (from the GFx movie), shown at 512×91 | loading_screen_05_i18 | stored 512×1024 BC7 in data.rpf, real art size 742×1515 (from the GFx movie), shown at 251×512 | loading_screen_05_i5 | stored 2048×128 BC7 in data.rpf, real art size 2110×147 (from the GFx movie), shown at 512×36 | loading_screen_05_i8 | stored 2048×1024 BC7 in data.rpf, real art size 2765×1351 (from the GFx movie), shown at 512×250 | loading_screen_05_ic | stored 1024×512 BC7 in data.rpf, real art size 1254×522 (from the GFx movie), shown at 512×213 | loading_screen_05_if | stored 256×256 BC7 in data.rpf, real art size 356×400 (from the GFx movie), shown at 356×400 | loading_screen_05_i17 | stored 32×32 BC3 in data.rpf, real art size 39×34 (from the GFx movie), shown at 39×34 | loading_screen_05_ib | stored 64×64 BC7 in data.rpf, real art size 114×65 (from the GFx movie), shown at 114×65
+loading_screen_06 | loading_screen_06_i1 | stored 2048×1024 BC7 in data.rpf, real art size 2560×1059 (from the GFx movie), shown at 512×212 | loading_screen_06_i12 | stored 1024×512 BC7 in data.rpf, real art size 1796×587 (from the GFx movie), shown at 512×167 | loading_screen_06_i15 | stored 512×128 BC7 in data.rpf, real art size 980×245 (from the GFx movie), shown at 512×128 | loading_screen_06_i18 | stored 2048×1024 BC7 in data.rpf, real art size 2299×1505 (from the GFx movie), shown at 512×335 | loading_screen_06_i1d | stored 512×1024 BC7 in data.rpf, real art size 860×1469 (from the GFx movie), shown at 300×512 | loading_screen_06_i5 | stored 1024×512 BC7 in data.rpf, real art size 1810×587 (from the GFx movie), shown at 512×166 | loading_screen_06_i8 | stored 512×256 BC7 in data.rpf, real art size 804×293 (from the GFx movie), shown at 512×187 | loading_screen_06_ib | stored 1024×512 BC7 in data.rpf, real art size 1786×654 (from the GFx movie), shown at 512×187 | loading_screen_06_if | stored 256×64 BC7 in data.rpf, real art size 369×106 (from the GFx movie), shown at 369×106 | loading_screen_06_i1c | stored 64×64 BC7 in data.rpf, real art size 102×76 (from the GFx movie), shown at 102×76 | loading_screen_06_ie | stored 512×128 BC7 in data.rpf, real art size 664×136 (from the GFx movie), shown at 512×105
+loading_screen_07 | loading_screen_07_i1 | stored 2048×1024 BC7 in data.rpf, real art size 2776×1039 (from the GFx movie), shown at 512×192 | loading_screen_07_i13 | stored 512×1024 BC7 in data.rpf, real art size 939×1589 (from the GFx movie), shown at 303×512 | loading_screen_07_i5 | stored 512×256 BC7 in data.rpf, real art size 656×463 (from the GFx movie), shown at 512×361 | loading_screen_07_i8 | stored 1024×512 BC7 in data.rpf, real art size 1968×537 (from the GFx movie), shown at 512×140 | loading_screen_07_ib | stored 2048×1024 BC7 in data.rpf, real art size 2612×1503 (from the GFx movie), shown at 512×295 | loading_screen_07_i11 | stored 64×64 BC3 in data.rpf, real art size 106×127 (from the GFx movie), shown at 106×127 | loading_screen_07_i12 | stored 64×256 BC7 in data.rpf, real art size 117×451 (from the GFx movie), shown at 117×451
+loading_screen_08 | loading_screen_08_i1 | stored 2048×1024 BC7 in data.rpf, real art size 2738×1035 (from the GFx movie), shown at 512×194 | loading_screen_08_i5 | stored 1024×512 BC7 in data.rpf, real art size 1909×746 (from the GFx movie), shown at 512×200 | loading_screen_08_i9 | stored 2048×1024 BC7 in data.rpf, real art size 2667×1444 (from the GFx movie), shown at 512×277 | loading_screen_08_ie | stored 512×1024 BC7 in data.rpf, real art size 925×1434 (from the GFx movie), shown at 330×512 | loading_screen_08_i8 | stored 128×64 BC7 in data.rpf, real art size 174×116 (from the GFx movie), shown at 174×116
+loading_screen_09 | loading_screen_09_i1 | stored 2048×1024 BC1 in data.rpf, real art size 3221×1393 (from the GFx movie), shown at 512×221 | loading_screen_09_i16 | stored 512×1024 BC7 in data.rpf, real art size 726×1563 (from the GFx movie), shown at 238×512 | loading_screen_09_i5 | stored 1024×512 BC7 in data.rpf, real art size 1288×603 (from the GFx movie), shown at 512×240 | loading_screen_09_i8 | stored 128×1024 BC7 in data.rpf, real art size 181×1117 (from the GFx movie), shown at 83×512 | loading_screen_09_ib | stored 2048×1024 BC7 in data.rpf, real art size 3363×1612 (from the GFx movie), shown at 512×245 | loading_screen_09_if | stored 2048×1024 BC7 in data.rpf, real art size 3384×1076 (from the GFx movie), shown at 512×163 | loading_screen_09_i14 | stored 128×32 BC7 in data.rpf, real art size 153×55 (from the GFx movie), shown at 153×55 | loading_screen_09_i15 | stored 64×64 BC7 in data.rpf, real art size 73×102 (from the GFx movie), shown at 73×102 | loading_screen_09_ie | stored 256×128 BC7 in data.rpf, real art size 257×150 (from the GFx movie), shown at 257×150
+loading_screen_10 | loading_screen_10_i1 | stored 2048×512 BC7 in data.rpf, real art size 2560×944 (from the GFx movie), shown at 512×189 | loading_screen_10_i10 | stored 512×1024 BC7 in data.rpf, real art size 712×1494 (from the GFx movie), shown at 244×512 | loading_screen_10_i5 | stored 2048×512 BC7 in data.rpf, real art size 2638×925 (from the GFx movie), shown at 512×180 | loading_screen_10_i8 | stored 512×512 BC7 in data.rpf, real art size 580×875 (from the GFx movie), shown at 339×512 | loading_screen_10_ib | stored 2048×1024 BC7 in data.rpf, real art size 2560×1440 (from the GFx movie), shown at 512×288
+loading_screen_11 | loading_screen_11_i1 | stored 2048×1024 BC7 in data.rpf, real art size 2939×1354 (from the GFx movie), shown at 512×236 | loading_screen_11_i11 | stored 256×256 BC7 in data.rpf, real art size 502×388 (from the GFx movie), shown at 502×388 | loading_screen_11_i16 | stored 512×1024 BC7 in data.rpf, real art size 897×1625 (from the GFx movie), shown at 283×512 | loading_screen_11_i5 | stored 512×512 BC7 in data.rpf, real art size 651×748 (from the GFx movie), shown at 446×512 | loading_screen_11_i8 | stored 1024×256 BC7 in data.rpf, real art size 1571×496 (from the GFx movie), shown at 512×162 | loading_screen_11_ib | stored 1024×512 BC7 in data.rpf, real art size 1233×658 (from the GFx movie), shown at 512×273 | loading_screen_11_ie | stored 2048×1024 BC7 in data.rpf, real art size 3200×1510 (from the GFx movie), shown at 512×242
+loading_screen_12 | loading_screen_12_i1 | stored 2048×1024 BC7 in data.rpf, real art size 2687×1476 (from the GFx movie), shown at 512×281 | loading_screen_12_i5 | stored 2048×512 BC7 in data.rpf, real art size 2534×600 (from the GFx movie), shown at 512×121 | loading_screen_12_ic | stored 512×1024 BC7 in data.rpf, real art size 680×1525 (from the GFx movie), shown at 228×512 | loading_screen_12_ia | stored 128×128 BC3 in data.rpf, real art size 146×171 (from the GFx movie), shown at 146×171 | loading_screen_12_ib | stored 64×128 BC7 in data.rpf, real art size 104×156 (from the GFx movie), shown at 104×156
+loading_screen_13 | loading_screen_13_i1 | stored 1024×512 BC7 in data.rpf, real art size 1395×745 (from the GFx movie), shown at 512×273 | loading_screen_13_i16 | stored 512×1024 BC7 in data.rpf, real art size 880×1484 (from the GFx movie), shown at 304×512 | loading_screen_13_i5 | stored 1024×512 BC7 in data.rpf, real art size 2035×986 (from the GFx movie), shown at 512×248 | loading_screen_13_i8 | stored 2048×1024 BC7 in data.rpf, real art size 2799×1441 (from the GFx movie), shown at 512×264 | loading_screen_13_ic | stored 512×512 BC7 in data.rpf, real art size 927×669 (from the GFx movie), shown at 512×370 | loading_screen_13_i14 | stored 32×16 BC7 in data.rpf, real art size 39×28 (from the GFx movie), shown at 39×28 | loading_screen_13_i15 | stored 32×64 BC7 in data.rpf, real art size 42×99 (from the GFx movie), shown at 42×99
+loading_screen_14 | loading_screen_14_i1 | stored 2048×512 BC1 in data.rpf, real art size 2986×988 (from the GFx movie), shown at 512×169 | loading_screen_14_i13 | stored 512×1024 BC7 in data.rpf, real art size 1000×1507 (from the GFx movie), shown at 340×512 | loading_screen_14_i5 | stored 2048×512 BC7 in data.rpf, real art size 2986×900 (from the GFx movie), shown at 512×154 | loading_screen_14_i8 | stored 2048×1024 BC7 in data.rpf, real art size 2997×1053 (from the GFx movie), shown at 512×180 | loading_screen_14_ib | stored 2048×1024 BC7 in data.rpf, real art size 2986×1189 (from the GFx movie), shown at 512×204 | loading_screen_14_ie | stored 1024×512 BC7 in data.rpf, real art size 1159×733 (from the GFx movie), shown at 512×324
+loading_screen_15 | loading_screen_15_i1 | stored 2048×512 BC7 in data.rpf, real art size 2580×971 (from the GFx movie), shown at 512×193 | loading_screen_15_i11 | stored 512×1024 BC7 in data.rpf, real art size 843×1540 (from the GFx movie), shown at 280×512 | loading_screen_15_i5 | stored 2048×512 BC7 in data.rpf, real art size 2168×972 (from the GFx movie), shown at 512×230 | loading_screen_15_i8 | stored 2048×1024 BC7 in data.rpf, real art size 2564×1440 (from the GFx movie), shown at 512×288 | loading_screen_15_ib | stored 1024×512 BC7 in data.rpf, real art size 1085×595 (from the GFx movie), shown at 512×281 | loading_screen_15_i10 | stored 64×64 BC3 in data.rpf, real art size 77×67 (from the GFx movie), shown at 77×67
+loading_screen_16 | loading_screen_16_i1 | stored 1024×512 BC7 in data.rpf, real art size 1443×764 (from the GFx movie), shown at 512×271 | loading_screen_16_i10 | stored 1024×1024 BC7 in data.rpf, real art size 1851×1513 (from the GFx movie), shown at 512×419 | loading_screen_16_i5 | stored 2048×512 BC7 in data.rpf, real art size 2560×643 (from the GFx movie), shown at 512×129 | loading_screen_16_i8 | stored 2048×1024 BC7 in data.rpf, real art size 2560×1476 (from the GFx movie), shown at 512×295 | loading_screen_16_ib | stored 1024×512 BC7 in data.rpf, real art size 1193×589 (from the GFx movie), shown at 512×253
+loading_screen_17 | loading_screen_17_i1 | stored 2048×1024 BC7 in data.rpf, real art size 2700×1110 (from the GFx movie), shown at 512×210 | loading_screen_17_i5 | stored 2048×1024 BC7 in data.rpf, real art size 2700×1767 (from the GFx movie), shown at 512×335 | loading_screen_17_i8 | stored 256×1024 BC7 in data.rpf, real art size 386×1764 (from the GFx movie), shown at 112×512 | loading_screen_17_if | stored 512×1024 BC7 in data.rpf, real art size 903×1484 (from the GFx movie), shown at 312×512 | loading_screen_17_id | stored 128×32 BC3 in data.rpf, real art size 167×57 (from the GFx movie), shown at 167×57 | loading_screen_17_ie | stored 32×32 BC7 in data.rpf, real art size 38×34 (from the GFx movie), shown at 38×34
+loading_screen_18 | loading_screen_18_i11 | stored 512×1024 BC7 in data.rpf, real art size 950×1528 (from the GFx movie), shown at 318×512 | loading_screen_18_i2 | stored 2048×512 BC7 in data.rpf, real art size 3320×685 (from the GFx movie), shown at 512×106 | loading_screen_18_i7 | stored 2048×1024 BC7 in data.rpf, real art size 2945×1632 (from the GFx movie), shown at 512×284 | loading_screen_18_ib | stored 2048×512 BC7 in data.rpf, real art size 2117×795 (from the GFx movie), shown at 512×192 | loading_screen_18_i1 | stored 1024×1024 BC7 in data.rpf, real art size 1235×1338 (from the GFx movie), shown at 473×512 | loading_screen_18_i6 | stored 256×512 BC7 in data.rpf, real art size 348×527 (from the GFx movie), shown at 338×512 | loading_screen_18_ia | stored 128×128 BC7 in data.rpf, real art size 153×205 (from the GFx movie), shown at 153×205
+loading_screen_19 | loading_screen_19_i1 | stored 2048×1024 BC7 in data.rpf, real art size 2988×1713 (from the GFx movie), shown at 512×294 | loading_screen_19_i10 | stored 256×512 BC7 in data.rpf, real art size 418×904 (from the GFx movie), shown at 237×512 | loading_screen_19_i14 | stored 512×1024 BC7 in data.rpf, real art size 907×1681 (from the GFx movie), shown at 276×512 | loading_screen_19_i7 | stored 2048×512 BC7 in data.rpf, real art size 2744×1002 (from the GFx movie), shown at 512×187 | loading_screen_19_ib | stored 256×1024 BC7 in data.rpf, real art size 427×1809 (from the GFx movie), shown at 121×512 | loading_screen_19_i13 | stored 128×64 BC7 in data.rpf, real art size 169×68 (from the GFx movie), shown at 169×68 | loading_screen_19_i5 | stored 1024×512 BC7 in data.rpf, real art size 1253×570 (from the GFx movie), shown at 512×233 | loading_screen_19_i6 | stored 512×512 BC7 in data.rpf, real art size 917×523 (from the GFx movie), shown at 512×292 | loading_screen_19_ia | stored 512×1024 BC7 in data.rpf, real art size 581×1809 (from the GFx movie), shown at 164×512
+loading_screen_20 | loading_screen_20_i1 | stored 2048×512 BC7 in data.rpf, real art size 2561×884 (from the GFx movie), shown at 512×177 | loading_screen_20_i11 | stored 512×1024 BC7 in data.rpf, real art size 806×1425 (from the GFx movie), shown at 290×512 | loading_screen_20_i5 | stored 2048×1024 BC7 in data.rpf, real art size 2563×1464 (from the GFx movie), shown at 512×292 | loading_screen_20_i8 | stored 256×512 BC7 in data.rpf, real art size 511×610 (from the GFx movie), shown at 429×512 | loading_screen_20_ic | stored 1024×512 BC7 in data.rpf, real art size 1607×648 (from the GFx movie), shown at 512×206
+loading_screen_21 | loading_screen_21_i1 | stored 2048×512 BC1 in data.rpf, real art size 2560×944 (from the GFx movie), shown at 512×189 | loading_screen_21_i14 | stored 512×1024 BC7 in data.rpf, real art size 852×1497 (from the GFx movie), shown at 291×512 | loading_screen_21_i5 | stored 2048×512 BC7 in data.rpf, real art size 2652×990 (from the GFx movie), shown at 512×191 | loading_screen_21_i8 | stored 512×1024 BC7 in data.rpf, real art size 801×1220 (from the GFx movie), shown at 336×512 | loading_screen_21_ie | stored 2048×1024 BC7 in data.rpf, real art size 2560×1287 (from the GFx movie), shown at 512×257 | loading_screen_21_i13 | stored 128×16 BC7 in data.rpf, real art size 136×28 (from the GFx movie), shown at 136×28
+loading_screen_22 | loading_screen_22_i1 | stored 2048×1024 BC7 in data.rpf, real art size 2898×1148 (from the GFx movie), shown at 512×203 | loading_screen_22_i14 | stored 512×1024 BC7 in data.rpf, real art size 910×1580 (from the GFx movie), shown at 295×512 | loading_screen_22_i5 | stored 2048×1024 BC7 in data.rpf, real art size 3175×1493 (from the GFx movie), shown at 512×241 | loading_screen_22_i8 | stored 2048×512 BC7 in data.rpf, real art size 2936×833 (from the GFx movie), shown at 512×145 | loading_screen_22_ib | stored 2048×1024 BC7 in data.rpf, real art size 2893×1246 (from the GFx movie), shown at 512×221 | loading_screen_22_ie | stored 2048×512 BC7 in data.rpf, real art size 2936×975 (from the GFx movie), shown at 512×170 | loading_screen_22_i13 | stored 64×32 BC7 in data.rpf, real art size 128×56 (from the GFx movie), shown at 128×56
+loading_screen_23 | loading_screen_23_i1 | stored 2048×1024 BC7 in data.rpf, real art size 2700×1341 (from the GFx movie), shown at 512×254 | loading_screen_23_i10 | stored 1024×1024 BC7 in data.rpf, real art size 1087×1637 (from the GFx movie), shown at 340×512 | loading_screen_23_i12 | stored 128×512 BC7 in data.rpf, real art size 251×611 (from the GFx movie), shown at 210×512 | loading_screen_23_i14 | stored 256×512 BC7 in data.rpf, real art size 423×578 (from the GFx movie), shown at 375×512 | loading_screen_23_i17 | stored 512×1024 BC7 in data.rpf, real art size 786×1520 (from the GFx movie), shown at 265×512 | loading_screen_23_i19 | stored 256×256 BC7 in data.rpf, real art size 349×491 (from the GFx movie), shown at 349×491 | loading_screen_23_i1b | stored 128×512 BC7 in data.rpf, real art size 231×585 (from the GFx movie), shown at 202×512 | loading_screen_23_i5 | stored 1024×512 BC7 in data.rpf, real art size 1988×800 (from the GFx movie), shown at 512×206 | loading_screen_23_i8 | stored 2048×1024 BC7 in data.rpf, real art size 2700×1527 (from the GFx movie), shown at 512×290 | loading_screen_23_ib | stored 2048×256 BC7 in data.rpf, real art size 2700×344 (from the GFx movie), shown at 512×65
+loading_screen_24 | loading_screen_24_i17 | stored 512×1024 BC7 in data.rpf, real art size 719×1540 (from the GFx movie), shown at 239×512 | loading_screen_24_i2 | stored 2048×512 BC7 in data.rpf, real art size 2560×796 (from the GFx movie), shown at 512×159 | loading_screen_24_i6 | stored 2048×512 BC7 in data.rpf, real art size 2560×843 (from the GFx movie), shown at 512×169 | loading_screen_24_i9 | stored 2048×512 BC7 in data.rpf, real art size 2590×771 (from the GFx movie), shown at 512×152 | loading_screen_24_ic | stored 2048×1024 BC7 in data.rpf, real art size 2560×1486 (from the GFx movie), shown at 512×297 | loading_screen_24_if | stored 1024×512 BC7 in data.rpf, real art size 1705×830 (from the GFx movie), shown at 512×249 | loading_screen_24_i14 | stored 64×64 BC7 in data.rpf, real art size 81×94 (from the GFx movie), shown at 81×94 | loading_screen_24_i15 | stored 32×16 BC7 in data.rpf, real art size 44×28 (from the GFx movie), shown at 44×28 | loading_screen_24_i16 | stored 32×16 BC7 in data.rpf, real art size 34×29 (from the GFx movie), shown at 34×29
+loading_screen_25 | loading_screen_25_i1 | stored 2048×512 BC7 in data.rpf, real art size 3351×1016 (from the GFx movie), shown at 512×155 | loading_screen_25_i11 | stored 512×1024 BC7 in data.rpf, real art size 766×1401 (from the GFx movie), shown at 280×512 | loading_screen_25_i5 | stored 2048×512 BC7 in data.rpf, real art size 2672×943 (from the GFx movie), shown at 512×181 | loading_screen_25_i8 | stored 2048×1024 BC7 in data.rpf, real art size 3324×1775 (from the GFx movie), shown at 512×273 | loading_screen_25_ib | stored 2048×256 BC7 in data.rpf, real art size 2523×447 (from the GFx movie), shown at 512×91 | loading_screen_25_i10 | stored 128×32 BC3 in data.rpf, real art size 154×33 (from the GFx movie), shown at 154×33
+loading_screen_26 | loading_screen_26_i1 | stored 128×256 BC7 in data.rpf, real art size 218×426 (from the GFx movie), shown at 218×426 | loading_screen_26_i5 | stored 2048×1024 BC7 in data.rpf, real art size 2861×1661 (from the GFx movie), shown at 512×297 | loading_screen_26_i8 | stored 1024×512 BC7 in data.rpf, real art size 1833×681 (from the GFx movie), shown at 512×190 | loading_screen_26_id | stored 512×1024 BC7 in data.rpf, real art size 738×1527 (from the GFx movie), shown at 247×512
+loading_screen_27 | loading_screen_27_i1 | stored 2048×1024 BC7 in data.rpf, real art size 3200×1594 (from the GFx movie), shown at 512×255 | loading_screen_27_i12 | stored 512×1024 BC7 in data.rpf, real art size 838×1533 (from the GFx movie), shown at 280×512 | loading_screen_27_i5 | stored 2048×512 BC7 in data.rpf, real art size 3200×1008 (from the GFx movie), shown at 512×161 | loading_screen_27_i9 | stored 2048×1024 BC7 in data.rpf, real art size 3200×1451 (from the GFx movie), shown at 512×232 | loading_screen_27_ic | stored 1024×512 BC7 in data.rpf, real art size 1334×606 (from the GFx movie), shown at 512×233 | loading_screen_27_i11 | stored 64×32 BC3 in data.rpf, real art size 122×37 (from the GFx movie), shown at 122×37 | loading_screen_27_i8 | stored 128×32 BC7 in data.rpf, real art size 185×55 (from the GFx movie), shown at 185×55
+loading_screen_28 | loading_screen_28_i1 | stored 2048×512 BC7 in data.rpf, real art size 2560×917 (from the GFx movie), shown at 512×183 | loading_screen_28_i13 | stored 512×1024 BC7 in data.rpf, real art size 840×1650 (from the GFx movie), shown at 261×512 | loading_screen_28_i5 | stored 1024×256 BC7 in data.rpf, real art size 1450×496 (from the GFx movie), shown at 512×175 | loading_screen_28_i8 | stored 1024×256 BC7 in data.rpf, real art size 1602×407 (from the GFx movie), shown at 512×130 | loading_screen_28_ib | stored 2048×1024 BC7 in data.rpf, real art size 2753×1052 (from the GFx movie), shown at 512×196 | loading_screen_28_ie | stored 1024×512 BC7 in data.rpf, real art size 1335×785 (from the GFx movie), shown at 512×301
+loading_screen_29 | loading_screen_29_i1 | stored 2048×1024 BC7 in data.rpf, real art size 2976×1640 (from the GFx movie), shown at 512×282 | loading_screen_29_i11 | stored 512×1024 BC7 in data.rpf, real art size 753×1620 (from the GFx movie), shown at 238×512 | loading_screen_29_i5 | stored 2048×256 BC7 in data.rpf, real art size 2956×485 (from the GFx movie), shown at 512×84 | loading_screen_29_i8 | stored 2048×1024 BC7 in data.rpf, real art size 2860×1415 (from the GFx movie), shown at 512×253 | loading_screen_29_ib | stored 1024×512 BC7 in data.rpf, real art size 2016×694 (from the GFx movie), shown at 512×176 | loading_screen_29_i10 | stored 64×64 BC7 in data.rpf, real art size 93×72 (from the GFx movie), shown at 93×72
+loading_screen_30 | loading_screen_30_i1 | stored 2048×1024 BC7 in data.rpf, real art size 2562×1062 (from the GFx movie), shown at 512×212 | loading_screen_30_i5 | stored 1024×512 BC7 in data.rpf, real art size 1086×737 (from the GFx movie), shown at 512×347 | loading_screen_30_i8 | stored 2048×1024 BC7 in data.rpf, real art size 2622×1557 (from the GFx movie), shown at 512×304 | loading_screen_30_id | stored 1024×1024 BC7 in data.rpf, real art size 1050×1462 (from the GFx movie), shown at 368×512
+loading_screen_31 | loading_screen_31_i1 | stored 2048×1024 BC7 in data.rpf, real art size 2560×1440 (from the GFx movie), shown at 512×288 | loading_screen_31_i5 | stored 2048×1024 BC7 in data.rpf, real art size 2560×1246 (from the GFx movie), shown at 512×249 | loading_screen_31_ia | stored 1024×1024 BC7 in data.rpf, real art size 1036×1424 (from the GFx movie), shown at 372×512
+loading_screen_32 | loading_screen_32_i1 | stored 2048×1024 BC7 in data.rpf, real art size 3192×1087 (from the GFx movie), shown at 512×174 | loading_screen_32_i11 | stored 512×1024 BC7 in data.rpf, real art size 881×1865 (from the GFx movie), shown at 242×512 | loading_screen_32_i5 | stored 512×256 BC7 in data.rpf, real art size 956×282 (from the GFx movie), shown at 512×151 | loading_screen_32_i8 | stored 2048×512 BC7 in data.rpf, real art size 2220×632 (from the GFx movie), shown at 512×146 | loading_screen_32_ib | stored 2048×1024 BC7 in data.rpf, real art size 2560×1487 (from the GFx movie), shown at 512×297 | loading_screen_32_i10 | stored 128×32 BC7 in data.rpf, real art size 129×41 (from the GFx movie), shown at 129×41
+loading_screen_33 | loading_screen_33_i1 | stored 2048×1024 BC7 in data.rpf, real art size 2880×1757 (from the GFx movie), shown at 512×312 | loading_screen_33_i10 | stored 512×1024 BC7 in data.rpf, real art size 892×1739 (from the GFx movie), shown at 263×512 | loading_screen_33_i5 | stored 2048×1024 BC7 in data.rpf, real art size 2882×1517 (from the GFx movie), shown at 512×270 | loading_screen_33_i8 | stored 2048×1024 BC7 in data.rpf, real art size 2880×1060 (from the GFx movie), shown at 512×188 | loading_screen_33_ib | stored 512×256 BC7 in data.rpf, real art size 648×346 (from the GFx movie), shown at 512×273
+loading_screen_34 | loading_screen_34_i1 | stored 2048×1024 BC7 in data.rpf, real art size 2560×1440 (from the GFx movie), shown at 512×288 | loading_screen_34_i5 | stored 1024×1024 BC7 in data.rpf, real art size 1898×1244 (from the GFx movie), shown at 512×336 | loading_screen_34_i8 | stored 256×1024 BC7 in data.rpf, real art size 456×1191 (from the GFx movie), shown at 196×512 | loading_screen_34_id | stored 1024×1024 BC7 in data.rpf, real art size 1142×1460 (from the GFx movie), shown at 400×512
+loading_screen_35 | loading_screen_35_i1 | stored 1024×512 BC7 in data.rpf, real art size 1835×987 (from the GFx movie), shown at 512×275 | loading_screen_35_i16 | stored 1024×1024 BC7 in data.rpf, real art size 1048×1672 (from the GFx movie), shown at 321×512 | loading_screen_35_i5 | stored 2048×512 BC7 in data.rpf, real art size 2560×523 (from the GFx movie), shown at 512×105 | loading_screen_35_i8 | stored 1024×128 BC7 in data.rpf, real art size 1670×162 (from the GFx movie), shown at 512×50 | loading_screen_35_ib | stored 2048×1024 BC7 in data.rpf, real art size 2568×1178 (from the GFx movie), shown at 512×235 | loading_screen_35_ie | stored 2048×512 BC7 in data.rpf, real art size 2560×573 (from the GFx movie), shown at 512×115 | loading_screen_35_i13 | stored 64×64 BC7 in data.rpf, real art size 68×115 (from the GFx movie), shown at 68×115 | loading_screen_35_i15 | stored 128×32 BC7 in data.rpf, real art size 148×43 (from the GFx movie), shown at 148×43
+loading_screen_36 | loading_screen_36_i1 | stored 1024×1024 BC1 in data.rpf, real art size 1937×1374 (from the GFx movie), shown at 512×363 | loading_screen_36_i10 | stored 2048×512 BC7 in data.rpf, real art size 2323×662 (from the GFx movie), shown at 512×146 | loading_screen_36_i15 | stored 1024×1024 BC7 in data.rpf, real art size 1198×1457 (from the GFx movie), shown at 421×512 | loading_screen_36_i1a | stored 512×256 BC7 in data.rpf, real art size 729×495 (from the GFx movie), shown at 512×348 | loading_screen_36_i5 | stored 1024×512 BC7 in data.rpf, real art size 1695×618 (from the GFx movie), shown at 512×187 | loading_screen_36_i8 | stored 128×64 BC7 in data.rpf, real art size 234×106 (from the GFx movie), shown at 234×106 | loading_screen_36_ib | stored 2048×1024 BC7 in data.rpf, real art size 3073×1820 (from the GFx movie), shown at 512×303 | loading_screen_36_i18 | stored 128×128 BC7 in data.rpf, real art size 222×133 (from the GFx movie), shown at 222×133 | loading_screen_36_i19 | stored 256×64 BC7 in data.rpf, real art size 451×118 (from the GFx movie), shown at 451×118 | loading_screen_36_ie | stored 256×512 BC7 in data.rpf, real art size 260×755 (from the GFx movie), shown at 176×512
+
+## b
+
+## g
+ambient
+emoji
+mission
+vehicle
+activity
+store
+overlay
+location
+other
+arcade
+weapon
+psi
+fence
+gang
+heat
+tips
+counter
+index
+payment
+cash
+collectible
+robbery
+marker
+npc
+code
+compass
+bag
+capacity
+checkbox
+hunting
+item
+picker
+player
+status
+wanted
+caption
+car
+enemy
+heist
+interaction
+stat
+ammo
+boat
+cell
+direction
+drone
+drugs
+expires
+favorite
+found
+garage
+goods
+interactable
+multiple
+new
+objective
+overhead
+phone
+radar
+room
+scopable
+speech
+statue
+task
+taxi
+tip
+vantage
+warning
+
+## big
+ambient
+emoji
+mission
+vehicle
+activity
+store
+overlay
+location
+other
+arcade
+weapon
+psi
+fence
+gang
+heat
+tips
+counter
+index
+payment
+
+## r
+blip_activity_airboat_tour
+blip_activity_american_football
+blip_activity_base_jump
+blip_activity_basketball
+blip_activity_boat_tour
+blip_activity_bridge_flight
+blip_activity_dirt_racing
+blip_activity_fishing
+blip_activity_golf
+blip_activity_gym
+blip_activity_hunting
+blip_activity_hunting_big
+blip_activity_hunting_small
+blip_activity_kayak
+blip_activity_knife_flight
+blip_activity_medal
+blip_activity_medal_blank
+blip_activity_meditation
+blip_activity_mountain_bike
+blip_activity_mudclub
+blip_activity_mudclub_billy
+blip_activity_mudclub_challenge
+blip_activity_mudclub_dragrace
+blip_activity_mudclub_hillclimb
+blip_activity_mudclub_motorcross
+blip_activity_mudclub_offroad
+blip_activity_mudclub_score
+blip_activity_mudclub_swamprun
+blip_activity_pool
+blip_activity_pool_black
+blip_activity_pool_solid
+blip_activity_pool_stripe
+blip_activity_racing
+blip_activity_racing_bike
+blip_activity_racing_challenge
+blip_activity_racing_class_offroad
+blip_activity_racing_class_street
+blip_activity_racing_demolition
+blip_activity_racing_drone
+blip_activity_racing_gr
+blip_activity_racing_kc
+blip_activity_racing_lc
+blip_activity_racing_mc
+blip_activity_racing_muscle
+blip_activity_racing_offroad
+blip_activity_racing_rcd
+blip_activity_racing_score
+blip_activity_racing_sport
+blip_activity_racing_street
+blip_activity_racing_track
+blip_activity_racing_vb
+blip_activity_racing_vc
+blip_activity_shooting_range
+blip_activity_shooting_range_alien
+blip_activity_shooting_range_circular
+blip_activity_shooting_range_competition
+blip_activity_shooting_range_compound
+blip_activity_shooting_range_cops_robbers
+blip_activity_shooting_range_cyber_saloon
+blip_activity_shooting_range_directional
+blip_activity_shooting_range_distance
+blip_activity_shooting_range_facade
+blip_activity_shooting_range_free
+blip_activity_shooting_range_free_fire
+blip_activity_shooting_range_highrise
+blip_activity_shooting_range_hook
+blip_activity_shooting_range_hunting
+blip_activity_shooting_range_killhouse
+blip_activity_shooting_range_loop
+blip_activity_shooting_range_market
+blip_activity_shooting_range_maze
+blip_activity_shooting_range_mixed
+blip_activity_shooting_range_multi_stall
+blip_activity_shooting_range_quickshot
+blip_activity_shooting_range_rapid
+blip_activity_shooting_range_right_hook
+blip_activity_shooting_range_three_point
+blip_activity_shooting_range_undead
+blip_activity_shooting_range_villa
+blip_activity_stunt_jump
+blip_activity_swimming_pool
+blip_ambient_1010
+blip_ambient_activity_basketball
+blip_ambient_activity_dirt_racing
+blip_ambient_activity_fishing
+blip_ambient_activity_golf
+blip_ambient_activity_gym
+blip_ambient_activity_kayak
+blip_ambient_activity_mudclub
+blip_ambient_activity_mudclub_billy
+blip_ambient_activity_mudclub_challenge
+blip_ambient_activity_mudclub_dragrace
+blip_ambient_activity_mudclub_hillclimb
+blip_ambient_activity_mudclub_motorcross
+blip_ambient_activity_mudclub_offroad
+blip_ambient_activity_mudclub_score
+blip_ambient_activity_mudclub_swamprun
+blip_ambient_activity_pool
+blip_ambient_activity_racing_bike
+blip_ambient_activity_racing_challenge
+blip_ambient_activity_racing_demolition
+blip_ambient_activity_racing_drone
+blip_ambient_activity_racing_muscle
+blip_ambient_activity_racing_offroad
+blip_ambient_activity_racing_score
+blip_ambient_activity_racing_sport
+blip_ambient_activity_racing_street
+blip_ambient_activity_racing_track
+blip_ambient_activity_shooting_range
+blip_ambient_activity_shooting_range_alien
+blip_ambient_activity_shooting_range_circular
+blip_ambient_activity_shooting_range_competition
+blip_ambient_activity_shooting_range_compound
+blip_ambient_activity_shooting_range_cops_robbers
+blip_ambient_activity_shooting_range_cyber_saloon
+blip_ambient_activity_shooting_range_directional
+blip_ambient_activity_shooting_range_distance
+blip_ambient_activity_shooting_range_facade
+blip_ambient_activity_shooting_range_free
+blip_ambient_activity_shooting_range_free_fire
+blip_ambient_activity_shooting_range_highrise
+blip_ambient_activity_shooting_range_hook
+blip_ambient_activity_shooting_range_hunting
+blip_ambient_activity_shooting_range_killhouse
+blip_ambient_activity_shooting_range_loop
+blip_ambient_activity_shooting_range_market
+blip_ambient_activity_shooting_range_maze
+blip_ambient_activity_shooting_range_mixed
+blip_ambient_activity_shooting_range_multi_stall
+blip_ambient_activity_shooting_range_quickshot
+blip_ambient_activity_shooting_range_rapid
+blip_ambient_activity_shooting_range_right_hook
+blip_ambient_activity_shooting_range_three_point
+blip_ambient_activity_shooting_range_undead
+blip_ambient_activity_shooting_range_villa
+blip_ambient_activity_swimming_pool
+blip_ambient_ahol
+blip_ambient_ai_assistant
+blip_ambient_airboat_tour
+blip_ambient_american_football
+blip_ambient_arcade
+blip_ambient_atm
+blip_ambient_bag_drug
+blip_ambient_bag_weapon
+blip_ambient_bar
+blip_ambient_bar_tankard
+blip_ambient_base_jump
+blip_ambient_basketball_hoops
+blip_ambient_bath
+blip_ambient_bed
+blip_ambient_belongings
+blip_ambient_big_house_storage
+blip_ambient_boat_tour
+blip_ambient_bridge_flight
+blip_ambient_bus_stop
+blip_ambient_cabana
+blip_ambient_car_rental
+blip_ambient_car_sports
+blip_ambient_cash
+blip_ambient_cash_drawer
+blip_ambient_charge_station
+blip_ambient_coffee_machine
+blip_ambient_collectible
+blip_ambient_collectible_bottle_message
+blip_ambient_collectible_card
+blip_ambient_collectible_doubloons
+blip_ambient_collectible_kentons_treasure
+blip_ambient_collectible_magazine
+blip_ambient_collectible_meteorite
+blip_ambient_collectible_photo_op
+blip_ambient_collectible_playlist
+blip_ambient_collectible_underwater
+blip_ambient_collectible_vinyl
+blip_ambient_computer
+blip_ambient_concierge
+blip_ambient_dock
+blip_ambient_donnie_trailer
+blip_ambient_drone
+blip_ambient_drugs_package
+blip_ambient_electric_scooter
+blip_ambient_ferry
+blip_ambient_fishing_rod
+blip_ambient_flower
+blip_ambient_fridge
+blip_ambient_garage
+blip_ambient_golf_ball
+blip_ambient_golf_hole
+blip_ambient_golf_teeoff
+blip_ambient_grocery_bag
+blip_ambient_gym_benchpress
+blip_ambient_gym_bike
+blip_ambient_gym_cable
+blip_ambient_gym_deadlift
+blip_ambient_gym_dips
+blip_ambient_gym_dumbbells
+blip_ambient_gym_fly_machine
+blip_ambient_gym_leg_extension
+blip_ambient_gym_legpress
+blip_ambient_gym_pulldown
+blip_ambient_gym_pullup
+blip_ambient_gym_squat
+blip_ambient_gym_treadmill
+blip_ambient_hanger
+blip_ambient_higher
+blip_ambient_hot_drink
+blip_ambient_house
+blip_ambient_hunting_area
+blip_ambient_hunting_big
+blip_ambient_hunting_quality
+blip_ambient_hunting_small
+blip_ambient_info
+blip_ambient_intercom
+blip_ambient_j_or_l
+blip_ambient_jason
+blip_ambient_kentons_boat
+blip_ambient_knife_flight
+blip_ambient_landmark
+blip_ambient_location_bank
+blip_ambient_location_bank_high_value
+blip_ambient_location_gym_ajax
+blip_ambient_location_nightclub
+blip_ambient_location_nightclub_n1n
+blip_ambient_location_nightclub_thevault
+blip_ambient_location_no_flush
+blip_ambient_location_strip_club
+blip_ambient_location_tourist
+blip_ambient_locker
+blip_ambient_lower
+blip_ambient_lucia
+blip_ambient_mailbox
+blip_ambient_makeup
+blip_ambient_marker_circle
+blip_ambient_marker_diamond
+blip_ambient_marker_heart
+blip_ambient_marker_square
+blip_ambient_marker_star
+blip_ambient_marker_triangle
+blip_ambient_meditation
+blip_ambient_mod_specialist
+blip_ambient_mountain_bike
+blip_ambient_music_player
+blip_ambient_nail
+blip_ambient_parachute
+blip_ambient_partner
+blip_ambient_phone
+blip_ambient_photo
+blip_ambient_pickup_ammo
+blip_ambient_qr_scan
+blip_ambient_refilled_ammo
+blip_ambient_rental_bicycle
+blip_ambient_rental_jetski
+blip_ambient_rental_personal_watercraft
+blip_ambient_room_planning
+blip_ambient_safe
+blip_ambient_safehouse_repair
+blip_ambient_safehouse_stash
+blip_ambient_snack
+blip_ambient_stairs
+blip_ambient_statue_antique
+blip_ambient_store_bar_juice
+blip_ambient_store_barber
+blip_ambient_store_bargain
+blip_ambient_store_car_showroom
+blip_ambient_store_car_wash
+blip_ambient_store_clothes
+blip_ambient_store_clothes_formal
+blip_ambient_store_clothes_souvenir
+blip_ambient_store_clothes_sports
+blip_ambient_store_clothes_thrift
+blip_ambient_store_convenience
+blip_ambient_store_custom_autos
+blip_ambient_store_deli
+blip_ambient_store_electronics
+blip_ambient_store_flea
+blip_ambient_store_food
+blip_ambient_store_food_burgershot
+blip_ambient_store_food_burgershot_drivethru
+blip_ambient_store_food_chaceys
+blip_ambient_store_food_chaceys_drivethru
+blip_ambient_store_food_drivethru
+blip_ambient_store_food_marbles
+blip_ambient_store_food_marbles_drivethru
+blip_ambient_store_food_peewees
+blip_ambient_store_food_peewees_drivethru
+blip_ambient_store_food_pollodiablo
+blip_ambient_store_food_pollodiablo_drivethru
+blip_ambient_store_food_tacobomb
+blip_ambient_store_food_tacobomb_drivethru
+blip_ambient_store_food_takeaway
+blip_ambient_store_gas_station
+blip_ambient_store_gun
+blip_ambient_store_gun_range
+blip_ambient_store_ice_cream
+blip_ambient_store_jewelry
+blip_ambient_store_jewelry_high_value
+blip_ambient_store_kiosk
+blip_ambient_store_liquor
+blip_ambient_store_loans
+blip_ambient_store_mall
+blip_ambient_store_mod_bike
+blip_ambient_store_mod_bike_american
+blip_ambient_store_mod_bike_offroad
+blip_ambient_store_mod_bike_racing
+blip_ambient_store_mod_boat
+blip_ambient_store_mod_car_donk
+blip_ambient_store_mod_car_highend
+blip_ambient_store_mod_car_hotrod
+blip_ambient_store_mod_car_lowrider
+blip_ambient_store_mod_car_muscle
+blip_ambient_store_mod_car_offroad
+blip_ambient_store_mod_car_race
+blip_ambient_store_mod_car_sports
+blip_ambient_store_mod_car_standard
+blip_ambient_store_mod_car_street
+blip_ambient_store_mod_car_vintage
+blip_ambient_store_mod_vehicle
+blip_ambient_store_offer
+blip_ambient_store_pawn
+blip_ambient_store_paynspray
+blip_ambient_store_scrapyard
+blip_ambient_store_shoe
+blip_ambient_store_souvenir
+blip_ambient_store_tattoo
+blip_ambient_stunt_jumps
+blip_ambient_together
+blip_ambient_toolbox
+blip_ambient_tote
+blip_ambient_train_station
+blip_ambient_trash_bin
+blip_ambient_trunk
+blip_ambient_tv
+blip_ambient_umbrella
+blip_ambient_unknown
+blip_ambient_vault
+blip_ambient_vehicle_security_van
+blip_ambient_vehicle_truck
+blip_ambient_wallet
+blip_ambient_wardrobe
+blip_ambient_watch
+blip_ambient_water_fresh
+blip_ambient_water_salt
+blip_ambient_weapon
+blip_ambient_weapon_locker
+blip_ammo_nonlethal
+blip_arcade_indie_puzzle_alpha
+blip_arcade_indie_puzzle_beta
+blip_arcade_indie_puzzle_delta
+blip_arcade_indie_puzzle_epsilon
+blip_arcade_indie_puzzle_eta
+blip_arcade_indie_puzzle_gamma
+blip_arcade_indie_puzzle_stigma
+blip_arcade_indie_puzzle_theta
+blip_arcade_indie_puzzle_zeta
+blip_arcade_survivor_pickup
+blip_arcade_survivor_pickup_assault
+blip_arcade_survivor_pickup_gear
+blip_arcade_survivor_pickup_health
+blip_arcade_survivor_pickup_medkit
+blip_arcade_survivor_pickup_pistol
+blip_arcade_survivor_pickup_shotgun
+blip_arcade_survivor_pickup_stamina
+blip_arcade_survivor_pickup_xp
+blip_arcade_survivor_player_arrow
+blip_arcade_topdown_pickup
+blip_arcade_topdown_pickup_assault
+blip_arcade_topdown_pickup_chronos
+blip_arcade_topdown_pickup_health
+blip_arcade_topdown_pickup_line
+blip_arcade_topdown_pickup_pistol
+blip_arcade_topdown_pickup_power
+blip_arcade_topdown_pickup_shotgun
+blip_attention
+blip_bag
+blip_bag_cash
+blip_bag_drug
+blip_bag_jewelry
+blip_boat
+blip_boat_hire
+blip_briefcase
+blip_cabana
+blip_capacity_clothing
+blip_capacity_trunk
+blip_capacity_weapon
+blip_caption_danger
+blip_caption_music
+blip_car
+blip_car_elevator
+blip_car_sports
+blip_cash
+blip_cash_bag
+blip_cash_nightclub
+blip_cash_payment_app
+blip_cash_pocket
+blip_cash_robbery
+blip_cash_social_media
+blip_cash_stash
+blip_cash_token
+blip_cell_tower
+blip_checkbox_bg
+blip_checkbox_cross
+blip_checkbox_tick
+blip_clock
+blip_code_waypoint_overlay
+blip_code_waypoint_overlay_down
+blip_code_waypoint_overlay_left
+blip_code_waypoint_overlay_right
+blip_code_waypoint_overlay_top
+blip_collectible_bottle_message
+blip_collectible_card
+blip_collectible_kentons_treasure
+blip_collectible_magazine
+blip_collectible_photo_op
+blip_collectible_playlist
+blip_collectible_watch
+blip_collectible_wyman
+blip_compass_direction_e
+blip_compass_direction_n
+blip_compass_direction_s
+blip_compass_direction_w
+blip_complete
+blip_counter_01
+blip_counter_02
+blip_counter_03
+blip_counter_04
+blip_counter_05
+blip_counter_06
+blip_counter_07
+blip_counter_08
+blip_counter_09
+blip_counter_bg
+blip_direction_pointer
+blip_door
+blip_drone_scan_target_overlay
+blip_drugs_pack
+blip_emoji_100
+blip_emoji_alien
+blip_emoji_annoyed_low
+blip_emoji_annoyed_med
+blip_emoji_beer
+blip_emoji_black_heart
+blip_emoji_black_heart_broken
+blip_emoji_blushing
+blip_emoji_bomb
+blip_emoji_burger
+blip_emoji_camera
+blip_emoji_cap
+blip_emoji_cash_bag
+blip_emoji_cash_stash
+blip_emoji_cheers
+blip_emoji_clown
+blip_emoji_cry
+blip_emoji_devil_purple
+blip_emoji_devil_red
+blip_emoji_diamond
+blip_emoji_drool
+blip_emoji_eggplant
+blip_emoji_excited
+blip_emoji_expressionless
+blip_emoji_eyes
+blip_emoji_face_hearts
+blip_emoji_face_kiss
+blip_emoji_face_tongue
+blip_emoji_fire
+blip_emoji_fist
+blip_emoji_flex
+blip_emoji_green_heart
+blip_emoji_grimacing
+blip_emoji_grinning
+blip_emoji_gun
+blip_emoji_halo
+blip_emoji_halo_angel
+blip_emoji_halo_high
+blip_emoji_happy
+blip_emoji_heart
+blip_emoji_heart_broken
+blip_emoji_heart_destroyed
+blip_emoji_heart_plus
+blip_emoji_high_five
+blip_emoji_hot_dog
+blip_emoji_intimacy_action_01
+blip_emoji_intimacy_action_02
+blip_emoji_intimacy_action_03
+blip_emoji_intimacy_golden
+blip_emoji_intimacy_hug_kiss
+blip_emoji_joy
+blip_emoji_kiss
+blip_emoji_knife
+blip_emoji_lips
+blip_emoji_middle_finger
+blip_emoji_mind_blown
+blip_emoji_mischievous
+blip_emoji_money
+blip_emoji_nails
+blip_emoji_ocean
+blip_emoji_ok_hand
+blip_emoji_party
+blip_emoji_paw_prints
+blip_emoji_peach
+blip_emoji_pie
+blip_emoji_point_down
+blip_emoji_point_left
+blip_emoji_point_right
+blip_emoji_point_up
+blip_emoji_police_officer
+blip_emoji_poop
+blip_emoji_popping_champagne
+blip_emoji_praying
+blip_emoji_raise_hands
+blip_emoji_relationship_01
+blip_emoji_relationship_02
+blip_emoji_relationship_03
+blip_emoji_relationship_04
+blip_emoji_relationship_broken_01
+blip_emoji_relationship_broken_02
+blip_emoji_relationship_inc_negative
+blip_emoji_relationship_inc_positive
+blip_emoji_relationship_inc_very_negative
+blip_emoji_relationship_inc_very_positive
+blip_emoji_rock_hand
+blip_emoji_rose
+blip_emoji_sad
+blip_emoji_shocked
+blip_emoji_shush
+blip_emoji_silly
+blip_emoji_silver_moon
+blip_emoji_skull
+blip_emoji_sleep
+blip_emoji_smile
+blip_emoji_smile_wide
+blip_emoji_smiling_moon
+blip_emoji_snowflake
+blip_emoji_star
+blip_emoji_sunglasses
+blip_emoji_swearing
+blip_emoji_sweat
+blip_emoji_temperament_01
+blip_emoji_temperament_02
+blip_emoji_temperament_03
+blip_emoji_temperament_04
+blip_emoji_temperament_05
+blip_emoji_temperament_crack_01
+blip_emoji_temperament_crack_02
+blip_emoji_temperament_inc_irredeemable
+blip_emoji_temperament_irredeemable
+blip_emoji_temperament_negative
+blip_emoji_temperament_positive
+blip_emoji_temperament_small_positive
+blip_emoji_temperament_very_negative
+blip_emoji_temperament_very_positive
+blip_emoji_thumbs_down
+blip_emoji_thumbs_up
+blip_emoji_tongue
+blip_emoji_vehicle
+blip_emoji_water_pistol
+blip_emoji_wave
+blip_emoji_wink
+blip_emoji_worry
+blip_emoji_yellow_moon
+blip_enemy_incapacitated
+blip_enemy_overhead
+blip_expires_soon
+blip_favorite_item
+blip_fence_item_cash_cassette
+blip_fence_item_cheap_jewelry
+blip_fence_item_cocaine
+blip_fence_item_cocaine_8ball
+blip_fence_item_ecstasy
+blip_fence_item_fancy_jewelry
+blip_fence_item_lean_syrup
+blip_fence_item_meth
+blip_fence_item_mushrooms
+blip_fence_item_pills
+blip_fence_item_steroids
+blip_fence_item_vape
+blip_fence_item_weed
+blip_found_triangle
+blip_gang_bg
+blip_gang_bg_tail
+blip_gang_final_chapter
+blip_gang_guardiabrothers
+blip_gang_guardiabrothers_2
+blip_gang_guardiabrothers_3
+blip_gang_kingfishers
+blip_gang_kolts
+blip_gang_m7
+blip_gang_pollilanegra
+blip_gang_ptty
+blip_gang_san4san
+blip_garage
+blip_garage_purchased
+blip_goods_stolen
+blip_health
+blip_heat_appearance
+blip_heat_bg
+blip_heat_cctv_active
+blip_heat_cctv_cloud
+blip_heat_cctv_inactive
+blip_heat_dyepack
+blip_heat_outfit
+blip_heat_partner
+blip_heat_trunk
+blip_heat_vehicle
+blip_heat_weapon
+blip_heist_prep
+blip_heist_scoping
+blip_heli
+blip_house
+blip_hunting_quality
+blip_hunting_quality_1
+blip_hunting_quality_3
+blip_impounded
+blip_index_activities
+blip_index_customization
+blip_index_exploration
+blip_index_food
+blip_index_opportunities
+blip_index_personal
+blip_index_pip
+blip_index_story
+blip_index_vehicles
+blip_index_weapons
+blip_interactable_item
+blip_interaction_circle
+blip_interaction_circle_unavailable
+blip_investigation
+blip_item_equipped
+blip_item_purchased
+blip_item_unlocked
+blip_law
+blip_location_ai_assistant
+blip_location_bank
+blip_location_bank_high_value
+blip_location_bar_rusty_anchor
+blip_location_bg
+blip_location_bg_tail
+blip_location_big_house_storage
+blip_location_bus_stop
+blip_location_car_rental
+blip_location_charge_station
+blip_location_concierge
+blip_location_dock
+blip_location_donnie_trailer
+blip_location_drugs
+blip_location_enterprise
+blip_location_ferry
+blip_location_gang_hideout
+blip_location_gym_ajax
+blip_location_hanger
+blip_location_helipad
+blip_location_hotel
+blip_location_kentons_boat
+blip_location_lock_up
+blip_location_malibu_club
+blip_location_malibu_club_01
+blip_location_malibu_club_02
+blip_location_monument
+blip_location_nightclub
+blip_location_nightclub_dii
+blip_location_nightclub_jackhearts
+blip_location_nightclub_n1n
+blip_location_nightclub_thevault
+blip_location_nightclub_vyb
+blip_location_no_flush
+blip_location_police_station
+blip_location_prison
+blip_location_resort
+blip_location_stairs
+blip_location_storage
+blip_location_strip_club
+blip_location_strip_club_delights
+blip_location_synthetic_lab
+blip_location_synthetic_lab_destroyed
+blip_location_train_station
+blip_location_weapon_locker
+blip_lock
+blip_map
+blip_marker_circle
+blip_marker_diamond
+blip_marker_heart
+blip_marker_square
+blip_marker_star
+blip_marker_triangle
+blip_mission_abe
+blip_mission_acid
+blip_mission_ambulance
+blip_mission_andrea
+blip_mission_andres
+blip_mission_andy
+blip_mission_annabelle
+blip_mission_bae_lux
+blip_mission_bailey
+blip_mission_bg
+blip_mission_bg_tail
+blip_mission_billy
+blip_mission_blair
+blip_mission_boobie
+blip_mission_brian
+blip_mission_cal
+blip_mission_car_muscle
+blip_mission_cash_generic
+blip_mission_catering_truck
+blip_mission_cellerica
+blip_mission_charles
+blip_mission_chester
+blip_mission_chloe
+blip_mission_connie
+blip_mission_courtney
+blip_mission_danny
+blip_mission_dimez
+blip_mission_donnie
+blip_mission_dook
+blip_mission_dr_merle
+blip_mission_drequan
+blip_mission_driveby
+blip_mission_drugs_recover
+blip_mission_dw
+blip_mission_dwnply
+blip_mission_eco_group
+blip_mission_eddie
+blip_mission_felipe
+blip_mission_francisco
+blip_mission_frank
+blip_mission_freddie
+blip_mission_getaway_driver
+blip_mission_gift
+blip_mission_giorgio
+blip_mission_halifax
+blip_mission_heist_bomb
+blip_mission_heist_finale
+blip_mission_heist_setup
+blip_mission_hotel_doigt_dor
+blip_mission_hunter
+blip_mission_iris
+blip_mission_jalen
+blip_mission_jason
+blip_mission_jetski
+blip_mission_joey_cabing
+blip_mission_karim
+blip_mission_kat
+blip_mission_kenton
+blip_mission_kevin
+blip_mission_kiki
+blip_mission_kirk
+blip_mission_kordell
+blip_mission_kyle
+blip_mission_l
+blip_mission_landlord_job
+blip_mission_levi
+blip_mission_linda
+blip_mission_lori
+blip_mission_lucia
+blip_mission_mam
+blip_mission_maria
+blip_mission_mattia
+blip_mission_mauricio
+blip_mission_mia
+blip_mission_mm
+blip_mission_moses
+blip_mission_nate
+blip_mission_nicole
+blip_mission_papa_audacity
+blip_mission_partner
+blip_mission_paul
+blip_mission_pilot_pete
+blip_mission_r
+blip_mission_raina
+blip_mission_randy
+blip_mission_raul
+blip_mission_rbshaw
+blip_mission_roxy
+blip_mission_safehouse_repair
+blip_mission_santino
+blip_mission_santino_letter
+blip_mission_scarlet_sun
+blip_mission_shadow
+blip_mission_shanese
+blip_mission_shayna
+blip_mission_shirley
+blip_mission_sparky
+blip_mission_stunt_promoter
+blip_mission_tracker
+blip_mission_troy
+blip_mission_tyrone
+blip_mission_unknown
+blip_mission_valentina
+blip_mission_vice_city
+blip_mission_vicki
+blip_mission_vinny
+blip_mission_watch_dealer
+blip_mission_wealthy_guy
+blip_mission_wyman
+blip_mission_yago
+blip_mission_yasmani
+blip_mission_yolanda
+blip_mission_zach
+blip_motorcycle
+blip_multiple_items
+blip_new_item_star
+blip_npc
+blip_npc_higher
+blip_npc_large
+blip_npc_lower
+blip_npc_search
+blip_npc_spotting
+blip_npc_target
+blip_objective
+blip_objective_minor
+blip_overhead_chevron
+blip_overlay_attention
+blip_overlay_bag
+blip_overlay_cash
+blip_overlay_clock
+blip_overlay_complete
+blip_overlay_counter_1
+blip_overlay_counter_10
+blip_overlay_counter_11
+blip_overlay_counter_12
+blip_overlay_counter_13
+blip_overlay_counter_14
+blip_overlay_counter_15
+blip_overlay_counter_16
+blip_overlay_counter_17
+blip_overlay_counter_18
+blip_overlay_counter_19
+blip_overlay_counter_2
+blip_overlay_counter_20
+blip_overlay_counter_3
+blip_overlay_counter_4
+blip_overlay_counter_5
+blip_overlay_counter_6
+blip_overlay_counter_7
+blip_overlay_counter_8
+blip_overlay_counter_9
+blip_overlay_debug
+blip_overlay_fence_drugs
+blip_overlay_fence_jewerly
+blip_overlay_gang
+blip_overlay_grocery_bag
+blip_overlay_hunting
+blip_overlay_intimacy_action
+blip_overlay_intimacy_opportunity
+blip_overlay_investigation
+blip_overlay_liquor
+blip_overlay_locked
+blip_overlay_medal
+blip_overlay_medal_blank
+blip_overlay_mission_d
+blip_overlay_mission_j
+blip_overlay_mission_j_or_l
+blip_overlay_mission_k
+blip_overlay_mission_l
+blip_overlay_mission_lg
+blip_overlay_mission_partner
+blip_overlay_mission_r
+blip_overlay_mission_rs
+blip_overlay_mission_t
+blip_overlay_mod_specialist
+blip_overlay_new_item
+blip_overlay_parking
+blip_overlay_partner_hangout
+blip_overlay_partner_peril
+blip_overlay_pawn_gun
+blip_overlay_prep
+blip_overlay_robbery
+blip_overlay_safehouse
+blip_overlay_safehouse_repair
+blip_overlay_secret
+blip_overlay_special
+blip_overlay_store_offer
+blip_overlay_task_tracker
+blip_overlay_time_out
+blip_overlay_tip
+blip_overlay_tote
+blip_overlay_vehicle
+blip_overlay_vehicle_broken
+blip_overlay_vehicle_destroyed
+blip_overlay_vehicle_impounded
+blip_overlay_wanted
+blip_parking
+blip_payment_app_default_tier_1
+blip_payment_app_default_tier_2
+blip_payment_app_default_tier_3
+blip_payment_app_default_tier_4
+blip_payment_app_default_tier_5
+blip_payment_app_offshore_tier_1
+blip_payment_app_offshore_tier_2
+blip_payment_app_offshore_tier_3
+blip_payment_app_offshore_tier_4
+blip_payment_app_offshore_tier_5
+blip_penthouse
+blip_phone_os_lock
+blip_picker_jason
+blip_picker_lucia
+blip_picker_multi
+blip_plane
+blip_player_bg
+blip_player_dead
+blip_player_downed
+blip_psi_adrenaline
+blip_psi_all_bg
+blip_psi_buffed_bg
+blip_psi_default_bg
+blip_psi_double_bg
+blip_psi_health
+blip_psi_health_adrenaline
+blip_psi_health_buffed
+blip_psi_health_exhaustion
+blip_psi_oxygen
+blip_psi_special_ability
+blip_psi_special_ability_adrenaline
+blip_psi_special_ability_buffed
+blip_psi_special_ability_exhaustion
+blip_psi_special_ability_overlay
+blip_psi_stamina
+blip_psi_stamina_adrenaline
+blip_psi_stamina_buffed
+blip_psi_stamina_exhaustion
+blip_psi_stamina_overlay
+blip_radar_center
+blip_robbery_alarm
+blip_robbery_atm
+blip_robbery_burglary
+blip_robbery_cash_till
+blip_robbery_cctv
+blip_robbery_exit
+blip_robbery_security_panel
+blip_robbery_tape
+blip_room_planning
+blip_scopable_items
+blip_secret
+blip_speech_bubble
+blip_stat_arrow_down
+blip_stat_arrow_up
+blip_statue_antique
+blip_status_focus
+blip_status_health
+blip_status_stamina
+blip_store_bar
+blip_store_bar_juice
+blip_store_bar_tankard
+blip_store_barber
+blip_store_bargain
+blip_store_car_showroom
+blip_store_car_wash
+blip_store_clothes
+blip_store_clothes_formal
+blip_store_clothes_souvenir
+blip_store_clothes_sports
+blip_store_clothes_thrift
+blip_store_convenience
+blip_store_custom_autos
+blip_store_deli
+blip_store_electronics
+blip_store_flea
+blip_store_flower
+blip_store_food
+blip_store_food_burgershot
+blip_store_food_burgershot_drivethru
+blip_store_food_chaceys
+blip_store_food_chaceys_drivethru
+blip_store_food_drivethru
+blip_store_food_marbles
+blip_store_food_marbles_drivethru
+blip_store_food_peewees
+blip_store_food_peewees_drivethru
+blip_store_food_pollodiablo
+blip_store_food_pollodiablo_drivethru
+blip_store_food_tacobomb
+blip_store_food_tacobomb_drivethru
+blip_store_food_takeaway
+blip_store_food_wafflesfrank_drivethru
+blip_store_gas_station
+blip_store_gun
+blip_store_gun_range
+blip_store_ice_cream
+blip_store_jewelry
+blip_store_jewelry_high_value
+blip_store_kenton
+blip_store_kiosk
+blip_store_liquor
+blip_store_loans
+blip_store_mall
+blip_store_mod_bike
+blip_store_mod_bike_american
+blip_store_mod_bike_offroad
+blip_store_mod_bike_racing
+blip_store_mod_boat
+blip_store_mod_car_donk
+blip_store_mod_car_highend
+blip_store_mod_car_hotrod
+blip_store_mod_car_lowrider
+blip_store_mod_car_muscle
+blip_store_mod_car_offroad
+blip_store_mod_car_race
+blip_store_mod_car_standard
+blip_store_mod_car_street
+blip_store_mod_car_vintage
+blip_store_mod_car_vinyl
+blip_store_mod_vehicle
+blip_store_paint
+blip_store_pawn
+blip_store_pawn_gun
+blip_store_paynspray
+blip_store_pip
+blip_store_scrapyard
+blip_store_shoe
+blip_store_snack
+blip_store_tattoo
+blip_store_wyman
+blip_task_tracker
+blip_taxi
+blip_taxi_premium
+blip_tip_robbery
+blip_tips_atm
+blip_tips_boat
+blip_tips_boat_list
+blip_tips_car
+blip_tips_car_list
+blip_tips_car_premium
+blip_tips_cash
+blip_tips_helicopter
+blip_tips_plane
+blip_tips_security_van
+blip_tips_target
+blip_tote
+blip_tracker
+blip_trophy
+blip_van
+blip_vantage_point
+blip_vehicle_alarm
+blip_vehicle_battery
+blip_vehicle_battery_empty
+blip_vehicle_boost
+blip_vehicle_brand_airgator
+blip_vehicle_brand_albany
+blip_vehicle_brand_annis_alt
+blip_vehicle_brand_ascot
+blip_vehicle_brand_benefactor
+blip_vehicle_brand_bf
+blip_vehicle_brand_blade
+blip_vehicle_brand_bollokan
+blip_vehicle_brand_bombora
+blip_vehicle_brand_bravado
+blip_vehicle_brand_brute
+blip_vehicle_brand_buckingham
+blip_vehicle_brand_calder
+blip_vehicle_brand_canis
+blip_vehicle_brand_cheval
+blip_vehicle_brand_clarion
+blip_vehicle_brand_classique
+blip_vehicle_brand_coil
+blip_vehicle_brand_crest
+blip_vehicle_brand_declasse
+blip_vehicle_brand_del_perro
+blip_vehicle_brand_dingus
+blip_vehicle_brand_dinka
+blip_vehicle_brand_dundreary
+blip_vehicle_brand_emperor
+blip_vehicle_brand_endurex
+blip_vehicle_brand_fathom
+blip_vehicle_brand_galivanter
+blip_vehicle_brand_granforma
+blip_vehicle_brand_grotti
+blip_vehicle_brand_hulls
+blip_vehicle_brand_hvy
+blip_vehicle_brand_imponte
+blip_vehicle_brand_invetero
+blip_vehicle_brand_jack_sheepe
+blip_vehicle_brand_jobuilt
+blip_vehicle_brand_karin
+blip_vehicle_brand_kraken
+blip_vehicle_brand_lampadati
+blip_vehicle_brand_liberty_city_cycles
+blip_vehicle_brand_lurepredator
+blip_vehicle_brand_maibatsu
+blip_vehicle_brand_mammoth
+blip_vehicle_brand_mer_can
+blip_vehicle_brand_mtl
+blip_vehicle_brand_nagasaki
+blip_vehicle_brand_obey
+blip_vehicle_brand_ocelot
+blip_vehicle_brand_osprey
+blip_vehicle_brand_overflod
+blip_vehicle_brand_pegassi
+blip_vehicle_brand_pfister
+blip_vehicle_brand_piccia
+blip_vehicle_brand_principe
+blip_vehicle_brand_progen
+blip_vehicle_brand_reynolds
+blip_vehicle_brand_rugger
+blip_vehicle_brand_schyster
+blip_vehicle_brand_seashark
+blip_vehicle_brand_shitsu
+blip_vehicle_brand_sirius
+blip_vehicle_brand_speeder
+blip_vehicle_brand_stanley
+blip_vehicle_brand_taci
+blip_vehicle_brand_truffade
+blip_vehicle_brand_ubermacht
+blip_vehicle_brand_vapid
+blip_vehicle_brand_western
+blip_vehicle_brand_willard
+blip_vehicle_broken
+blip_vehicle_cargo
+blip_vehicle_destroyed
+blip_vehicle_drive_assist
+blip_vehicle_engine
+blip_vehicle_engine_beaten
+blip_vehicle_engine_broken
+blip_vehicle_fuel
+blip_vehicle_fuel_empty
+blip_vehicle_key
+blip_vehicle_keyless
+blip_vehicle_repair
+blip_vehicle_stolen
+blip_vehicle_tracker
+blip_wanted_star
+blip_wanted_star_fill
+blip_wanted_star_stroke
+blip_warning_triangle
+blip_waypoint
+blip_weapon_mod_accessory_off
+blip_weapon_mod_accessory_on
+blip_weapon_mod_grip_off
+blip_weapon_mod_grip_on
+blip_weapon_mod_mag_off
+blip_weapon_mod_mag_on
+blip_weapon_mod_muzzle_off
+blip_weapon_mod_muzzle_on
+blip_weapon_mod_off
+blip_weapon_mod_on
+blip_weapon_mod_sight_off
+blip_weapon_mod_sight_on
+blip_weapon_mod_stock_off
+blip_weapon_mod_stock_on
+blip_weapon_pistol
+blip_weapon_swap
+blip_weapon_warning_bg
+blip_weapon_warning_explosion
+blip_weapon_warning_flash
+blip_weapon_warning_flash_bg
+blip_weapon_warning_grenade
+blip_weapon_warning_stun
+blip_weapon_warning_triangle_bg

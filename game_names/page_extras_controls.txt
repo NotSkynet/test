@@ -1,0 +1,1359 @@
+PAGE: Controls
+Source: https://six.mics.dev/extras/controls
+========================================================================
+GTA VI · From the game's own settings data
+
+Controls
+
+Every button in GTA VI's controller settings: 72 actions across 8 situations, for press and hold, in the game's three layouts. The action names are the game's own (with the Spanish text under each one).
+
+Quick answers (Standard layout)
+
+Run
+
+A / Cross (Run)
+
+Jump or climb
+
+X / Square (Jump / Climb)
+
+Crouch
+
+Left stick click / L3 (Crouch)
+
+Take cover
+
+RB / R1 (Cover)
+
+Aim
+
+Hold LT / L2 (Aim / Interact)
+
+Shoot
+
+RT / R2 (Shoot)
+
+Open the weapon loadout
+
+Hold LB / L1 (Loadout)
+
+Fight (melee)
+
+B / Circle (Melee)
+
+Interact
+
+Y / Triangle (Interact)
+
+Use the phone
+
+D-pad up (Cellphone)
+
+Open the WAiNK app
+
+Hold D-pad up (WAiNK App)
+
+Open the partner menu
+
+Hold D-pad right (Partner Menu)
+
+Rest
+
+Hold Left stick click / L3 (Rest)
+
+Use the handbrake
+
+A / Cross (Handbrake)
+
+Use the horn or nitrous
+
+Left stick click / L3 (Horn / Nitrous)
+
+Headlights
+
+X / Square (Headlights)
+
+Open the vehicle menu
+
+Hold D-pad left (Vehicle Menu)
+
+Get out of a vehicle
+
+Y / Triangle (Exit Vehicle)
+
+Every button, by layout
+
+StandardExperimentalExperimental left-handed
+
+Standard layout
+
+On footOn foot, aimingCars, boats and motorcyclesBicyclesAircraftMeleeSwimmingParachuting
+
+On foot
+
+Button Xbox · PlayStation | Press | Hold
+
+Left stickLeft stick | MoveMoverse | –
+
+Left stick clickL3 | CrouchAgacharse | RestDescansar
+
+Right stickRight stick | LookMirar | –
+
+Right stick clickR3 | – | Look BehindMirar atrás
+
+ACross | RunCorrer | –
+
+BCircle | MeleeCuerpo a cuerpo | –
+
+XSquare | Jump / ClimbSaltar/Trepar | –
+
+YTriangle | InteractInteractuar | –
+
+LBL1 | HolsterEnfundar/Desenfundar | LoadoutArsenal
+
+RBR1 | CoverPonerse a cubierto | –
+
+LTL2 | – | Aim / InteractApuntar/Interactuar
+
+RTR2 | ShootDisparar | –
+
+D-pad upD-pad up | CellphoneMóvil | WAiNK AppAplicación WAiNK
+
+D-pad rightD-pad right | Detonate ExplosivesDetonar explosivos | Partner MenuMenú de pareja
+
+D-pad downD-pad down | Objective / MinimapObjetivo/Minimapa | Quick NavigationNavegación rápida
+
+D-pad leftD-pad left | Radio ControlsControles de la radio | Radio MenuMenú de la radio
+
+ViewTouchpad | Map or Camera DistanceMapa o Distancia de la cámara | –
+
+MenuOptions | PausePausa | –
+
+On foot, aiming
+
+Button Xbox · PlayStation | Press | Hold
+
+Left stickLeft stick | MoveMoverse | –
+
+Left stick clickL3 | CrouchAgacharse | –
+
+Right stickRight stick | LookMirar | –
+
+Right stick clickR3 | Zoom / Throw PathZoom/Trayectoria del lanzamiento | –
+
+ACross | RunCorrer | –
+
+BCircle | MeleeCuerpo a cuerpo | –
+
+XSquare | Jump / ClimbSaltar/Trepar | –
+
+YTriangle | Quick Swap WeaponCambiar arma rápidamente | –
+
+LBL1 | HolsterEnfundar/Desenfundar | LoadoutArsenal
+
+RBR1 | CoverPonerse a cubierto | Quick ThrowLanzamiento rápido
+
+LTL2 | – | Aim / InteractApuntar/Interactuar
+
+RTR2 | ShootDisparar | –
+
+D-pad upD-pad up | Zoom Scope InAcercar la mira | –
+
+D-pad rightD-pad right | Detonate ExplosivesDetonar explosivos | –
+
+D-pad downD-pad down | Zoom Scope OutAlejar la mira | –
+
+D-pad leftD-pad left | Switch ShoulderCambiar de hombro | –
+
+ViewTouchpad | Map or Camera DistanceMapa o Distancia de la cámara | –
+
+MenuOptions | PausePausa | –
+
+Cars, boats and motorcycles
+
+Button Xbox · PlayStation | Press | Hold
+
+Left stickLeft stick | TurnGirar | –
+
+Left stick clickL3 | Horn / NitrousClaxon/Nitro | –
+
+Right stickRight stick | LookMirar | –
+
+Right stick clickR3 | – | Look BehindMirar atrás
+
+ACross | HandbrakeFreno de mano | –
+
+BCircle | MeleeCuerpo a cuerpo | –
+
+XSquare | HeadlightsFaros | DuckAgacharse
+
+YTriangle | Exit VehicleSalir del vehículo | –
+
+LBL1 | HolsterEnfundar/Desenfundar | LoadoutArsenal
+
+RBR1 | ShootDisparar | –
+
+LTL2 | Brake / ReverseFrenar/Marcha atrás | –
+
+RTR2 | AccelerateAcelerar | –
+
+D-pad upD-pad up | CellphoneMóvil | InteractInteractuar
+
+D-pad rightD-pad right | Indicate RightSeñalizar a la derecha | Partner MenuMenú de pareja
+
+D-pad downD-pad down | Objective / MinimapObjetivo/Minimapa | Quick NavigationNavegación rápida
+
+D-pad leftD-pad left | Indicate LeftSeñalizar a la izquierda | Vehicle MenuMenú de vehículo
+
+ViewTouchpad | Map or Camera DistanceMapa o Distancia de la cámara | –
+
+MenuOptions | PausePausa | –
+
+Bicycles
+
+Button Xbox · PlayStation | Press | Hold
+
+Left stickLeft stick | Turn / LeanGirar/Inclinarse | –
+
+Left stick clickL3 | BellTimbre | –
+
+Right stickRight stick | LookMirar | –
+
+Right stick clickR3 | – | Look BehindMirar atrás
+
+ACross | Pedal / SprintPedalear/Esprintar | –
+
+BCircle | MeleeCuerpo a cuerpo | –
+
+XSquare | BunnyhopSaltar | –
+
+YTriangle | DismountDesmontar | –
+
+LBL1 | HolsterEnfundar/Desenfundar | LoadoutArsenal
+
+RBR1 | ShootDisparar | –
+
+LTL2 | Rear Brake / ReverseFreno trasero/Marcha atrás | –
+
+RTR2 | Front BrakeFreno delantero | –
+
+D-pad upD-pad up | – | InteractInteractuar
+
+D-pad rightD-pad right | – | Partner MenuMenú de pareja
+
+D-pad downD-pad down | Objective / MinimapObjetivo/Minimapa | Quick NavigationNavegación rápida
+
+ViewTouchpad | Map or Camera DistanceMapa o Distancia de la cámara | –
+
+MenuOptions | PausePausa | –
+
+Aircraft
+
+Button Xbox · PlayStation | Press | Hold
+
+Left stickLeft stick | Pitch / RollCabeceo/Alabeo | –
+
+Left stick clickL3 | UndercarriageTren de aterrizaje | –
+
+Right stickRight stick | LookMirar | –
+
+Right stick clickR3 | – | Look BehindMirar atrás
+
+BCircle | Yaw RightVirar a la derecha | –
+
+XSquare | Yaw LeftVirar a la izquierda | –
+
+YTriangle | Exit VehicleSalir del vehículo | –
+
+LBL1 | – | LoadoutArsenal
+
+RBR1 | ShootDisparar | –
+
+LTL2 | Throttle DownDescender | –
+
+RTR2 | Throttle UpAscender | –
+
+D-pad upD-pad up | CellphoneMóvil | –
+
+D-pad rightD-pad right | Partner MenuMenú de pareja | Partner MenuMenú de pareja
+
+D-pad downD-pad down | Objective / MinimapObjetivo/Minimapa | Quick NavigationNavegación rápida
+
+D-pad leftD-pad left | Radio ControlsControles de la radio | Vehicle MenuMenú de vehículo
+
+ViewTouchpad | Map or Camera DistanceMapa o Distancia de la cámara | –
+
+MenuOptions | PausePausa | –
+
+Melee
+
+Button Xbox · PlayStation | Press | Hold
+
+Left stickLeft stick | MoveMoverse | –
+
+Right stickRight stick | LookMirar | –
+
+BCircle | Punch / KickPuñetazo/Patada | –
+
+XSquare | Block / DodgeBloquear/Esquivar | –
+
+LTL2 | – | Lock-On / StrafeFijar el blanco/Desplazamiento lateral
+
+RTR2 | GrappleHacer una llave | –
+
+ViewTouchpad | Map or Camera DistanceMapa o Distancia de la cámara | –
+
+MenuOptions | PausePausa | –
+
+Swimming
+
+Button Xbox · PlayStation | Press | Hold
+
+Left stickLeft stick | MoveMoverse | –
+
+Right stickRight stick | LookMirar | –
+
+Right stick clickR3 | – | Look BehindMirar atrás
+
+ACross | Swim FasterNadar más rápido | –
+
+BCircle | MeleeCuerpo a cuerpo | –
+
+XSquare | SurfaceAscender | –
+
+LBL1 | HolsterEnfundar/Desenfundar | LoadoutArsenal
+
+RBR1 | DiveSumergirse | –
+
+LTL2 | – | Aim / StrafeApuntar/Desplazamiento lateral
+
+RTR2 | ShootDisparar | –
+
+D-pad rightD-pad right | – | Partner MenuMenú de pareja
+
+D-pad downD-pad down | Objective / MinimapObjetivo/Minimapa | Quick NavigationNavegación rápida
+
+D-pad leftD-pad left | Radio ControlsControles de la radio | Radio MenuMenú de la radio
+
+ViewTouchpad | Map or Camera DistanceMapa o Distancia de la cámara | –
+
+MenuOptions | PausePausa | –
+
+Parachuting
+
+Button Xbox · PlayStation | Press | Hold
+
+Left stickLeft stick | TurnGirar | –
+
+Right stickRight stick | LookMirar | –
+
+Right stick clickR3 | – | Look BehindMirar atrás
+
+ACross | Open ParachuteAbrir el paracaídas | –
+
+YTriangle | Detach ParachuteSoltar el paracaídas | –
+
+LBL1 | HolsterEnfundar/Desenfundar | LoadoutArsenal
+
+RBR1 | ShootDisparar | –
+
+LTL2 | Brake LeftFreno izquierdo | –
+
+RTR2 | Brake RightFreno derecho | –
+
+D-pad upD-pad up | CellphoneMóvil | WAiNK AppAplicación WAiNK
+
+D-pad rightD-pad right | – | Partner MenuMenú de pareja
+
+D-pad downD-pad down | Objective / MinimapObjetivo/Minimapa | Quick NavigationNavegación rápida
+
+D-pad leftD-pad left | Radio ControlsControles de la radio | Radio MenuMenú de la radio
+
+ViewTouchpad | Map or Camera DistanceMapa o Distancia de la cámara | –
+
+MenuOptions | PausePausa | –
+
+Experimental layout
+
+Highlighted cells differ from the Standard layout.
+
+On footOn foot, aimingCars, boats and motorcyclesBicyclesAircraftMeleeSwimmingParachuting
+
+On foot
+
+Button Xbox · PlayStation | Press | Hold
+
+Left stickLeft stick | MoveMoverse | –
+
+Left stick clickL3 | RunCorrer | –
+
+Right stickRight stick | LookMirar | –
+
+Right stick clickR3 | – | Look BehindMirar atrás
+
+ACross | Jump / ClimbSaltar/Trepar | –
+
+BCircle | CrouchAgacharse | RestDescansar
+
+XSquare | MeleeCuerpo a cuerpo | –
+
+YTriangle | InteractInteractuar | –
+
+LBL1 | HolsterEnfundar/Desenfundar | LoadoutArsenal
+
+RBR1 | CoverPonerse a cubierto | –
+
+LTL2 | – | Aim / InteractApuntar/Interactuar
+
+RTR2 | ShootDisparar | –
+
+D-pad upD-pad up | CellphoneMóvil | WAiNK AppAplicación WAiNK
+
+D-pad rightD-pad right | Detonate ExplosivesDetonar explosivos | Partner MenuMenú de pareja
+
+D-pad downD-pad down | Objective / MinimapObjetivo/Minimapa | Quick NavigationNavegación rápida
+
+D-pad leftD-pad left | Radio ControlsControles de la radio | Radio MenuMenú de la radio
+
+ViewTouchpad | Map or Camera DistanceMapa o Distancia de la cámara | –
+
+MenuOptions | PausePausa | –
+
+On foot, aiming
+
+Button Xbox · PlayStation | Press | Hold
+
+Left stickLeft stick | MoveMoverse | –
+
+Left stick clickL3 | RunCorrer | –
+
+Right stickRight stick | LookMirar | –
+
+Right stick clickR3 | Zoom / Throw PathZoom/Trayectoria del lanzamiento | –
+
+BCircle | CrouchAgacharse | –
+
+XSquare | MeleeCuerpo a cuerpo | –
+
+YTriangle | Quick Swap WeaponCambiar arma rápidamente | –
+
+LBL1 | HolsterEnfundar/Desenfundar | LoadoutArsenal
+
+RBR1 | CoverPonerse a cubierto | Quick ThrowLanzamiento rápido
+
+LTL2 | – | Aim / InteractApuntar/Interactuar
+
+RTR2 | ShootDisparar | –
+
+D-pad upD-pad up | Zoom Scope InAcercar la mira | –
+
+D-pad rightD-pad right | Detonate ExplosivesDetonar explosivos | –
+
+D-pad downD-pad down | Zoom Scope OutAlejar la mira | –
+
+D-pad leftD-pad left | Switch ShoulderCambiar de hombro | –
+
+ViewTouchpad | Map or Camera DistanceMapa o Distancia de la cámara | –
+
+MenuOptions | PausePausa | –
+
+Cars, boats and motorcycles
+
+Button Xbox · PlayStation | Press | Hold
+
+Left stickLeft stick | TurnGirar | –
+
+Left stick clickL3 | Horn / NitrousClaxon/Nitro | –
+
+Right stickRight stick | LookMirar | –
+
+Right stick clickR3 | – | Look BehindMirar atrás
+
+ACross | HandbrakeFreno de mano | –
+
+BCircle | HeadlightsFaros | DuckAgacharse
+
+XSquare | MeleeCuerpo a cuerpo | –
+
+YTriangle | Exit VehicleSalir del vehículo | –
+
+LBL1 | HolsterEnfundar/Desenfundar | LoadoutArsenal
+
+RBR1 | ShootDisparar | –
+
+LTL2 | Brake / ReverseFrenar/Marcha atrás | –
+
+RTR2 | AccelerateAcelerar | –
+
+D-pad upD-pad up | CellphoneMóvil | InteractInteractuar
+
+D-pad rightD-pad right | Indicate RightSeñalizar a la derecha | Partner MenuMenú de pareja
+
+D-pad downD-pad down | Objective / MinimapObjetivo/Minimapa | Quick NavigationNavegación rápida
+
+D-pad leftD-pad left | Indicate LeftSeñalizar a la izquierda | Vehicle MenuMenú de vehículo
+
+ViewTouchpad | Map or Camera DistanceMapa o Distancia de la cámara | –
+
+MenuOptions | PausePausa | –
+
+Bicycles
+
+Button Xbox · PlayStation | Press | Hold
+
+Left stickLeft stick | Turn / LeanGirar/Inclinarse | –
+
+Left stick clickL3 | BellTimbre | –
+
+Right stickRight stick | LookMirar | –
+
+Right stick clickR3 | – | Look BehindMirar atrás
+
+ACross | SprintEsprintar | –
+
+BCircle | BunnyhopSaltar | –
+
+XSquare | MeleeCuerpo a cuerpo | –
+
+YTriangle | DismountDesmontar | –
+
+LBL1 | HolsterEnfundar/Desenfundar | LoadoutArsenal
+
+RBR1 | ShootDisparar | –
+
+LTL2 | Brake / ReverseFrenar/Marcha atrás | –
+
+RTR2 | Pedal / Move ForwardPedalear/Avanzar | –
+
+D-pad upD-pad up | CellphoneMóvil | InteractInteractuar
+
+D-pad rightD-pad right | – | Partner MenuMenú de pareja
+
+D-pad downD-pad down | Objective / MinimapObjetivo/Minimapa | Quick NavigationNavegación rápida
+
+ViewTouchpad | Map or Camera DistanceMapa o Distancia de la cámara | –
+
+MenuOptions | PausePausa | –
+
+Aircraft
+
+Button Xbox · PlayStation | Press | Hold
+
+Left stickLeft stick | Pitch / RollCabeceo/Alabeo | –
+
+Left stick clickL3 | UndercarriageTren de aterrizaje | –
+
+Right stickRight stick | LookMirar | –
+
+Right stick clickR3 | – | Look BehindMirar atrás
+
+BCircle | Yaw RightVirar a la derecha | –
+
+XSquare | Yaw LeftVirar a la izquierda | –
+
+YTriangle | Exit VehicleSalir del vehículo | –
+
+LBL1 | HolsterEnfundar/Desenfundar | LoadoutArsenal
+
+RBR1 | ShootDisparar | –
+
+LTL2 | Throttle DownDescender | –
+
+RTR2 | Throttle UpAscender | –
+
+D-pad upD-pad up | CellphoneMóvil | –
+
+D-pad rightD-pad right | – | Partner MenuMenú de pareja
+
+D-pad downD-pad down | Objective / MinimapObjetivo/Minimapa | Quick NavigationNavegación rápida
+
+D-pad leftD-pad left | Radio ControlsControles de la radio | Vehicle MenuMenú de vehículo
+
+ViewTouchpad | Map or Camera DistanceMapa o Distancia de la cámara | –
+
+MenuOptions | PausePausa | –
+
+Melee
+
+Button Xbox · PlayStation | Press | Hold
+
+Left stickLeft stick | MoveMoverse | –
+
+Right stickRight stick | LookMirar | –
+
+ACross | Block / DodgeBloquear/Esquivar | –
+
+XSquare | Punch / KickPuñetazo/Patada | –
+
+LTL2 | – | Lock-On / StrafeFijar el blanco/Desplazamiento lateral
+
+RTR2 | GrappleHacer una llave | –
+
+ViewTouchpad | Map or Camera DistanceMapa o Distancia de la cámara | –
+
+MenuOptions | PausePausa | –
+
+Swimming
+
+Button Xbox · PlayStation | Press | Hold
+
+Left stickLeft stick | MoveMoverse | –
+
+Left stick clickL3 | Swim FasterNadar más rápido | –
+
+Right stickRight stick | LookMirar | –
+
+Right stick clickR3 | – | Look BehindMirar atrás
+
+ACross | SurfaceAscender | –
+
+XSquare | MeleeCuerpo a cuerpo | –
+
+LBL1 | HolsterEnfundar/Desenfundar | LoadoutArsenal
+
+RBR1 | DiveSumergirse | –
+
+LTL2 | – | Aim / StrafeApuntar/Desplazamiento lateral
+
+RTR2 | ShootDisparar | –
+
+D-pad rightD-pad right | – | Partner MenuMenú de pareja
+
+D-pad downD-pad down | Objective / MinimapObjetivo/Minimapa | Quick NavigationNavegación rápida
+
+D-pad leftD-pad left | Radio ControlsControles de la radio | Radio MenuMenú de la radio
+
+ViewTouchpad | Map or Camera DistanceMapa o Distancia de la cámara | –
+
+MenuOptions | PausePausa | –
+
+Parachuting
+
+Button Xbox · PlayStation | Press | Hold
+
+Left stickLeft stick | TurnGirar | –
+
+Right stickRight stick | LookMirar | –
+
+Right stick clickR3 | – | Look BehindMirar atrás
+
+ACross | Open ParachuteAbrir el paracaídas | –
+
+YTriangle | Detach ParachuteSoltar el paracaídas | –
+
+LBL1 | HolsterEnfundar/Desenfundar | LoadoutArsenal
+
+RBR1 | ShootDisparar | –
+
+LTL2 | Brake LeftFreno izquierdo | –
+
+RTR2 | Brake RightFreno derecho | –
+
+D-pad upD-pad up | CellphoneMóvil | WAiNK AppAplicación WAiNK
+
+D-pad rightD-pad right | – | Partner MenuMenú de pareja
+
+D-pad downD-pad down | Objective / MinimapObjetivo/Minimapa | Quick NavigationNavegación rápida
+
+D-pad leftD-pad left | Radio ControlsControles de la radio | Radio MenuMenú de la radio
+
+ViewTouchpad | Map or Camera DistanceMapa o Distancia de la cámara | –
+
+MenuOptions | PausePausa | –
+
+Experimental left-handed layout
+
+Highlighted cells differ from the Standard layout.
+
+On footOn foot, aimingCars, boats and motorcyclesBicyclesAircraftMeleeSwimmingParachuting
+
+On foot
+
+Button Xbox · PlayStation | Press | Hold
+
+Left stickLeft stick | LookMirar | –
+
+Left stick clickL3 | – | Look BehindMirar atrás
+
+Right stickRight stick | MoveMoverse | –
+
+Right stick clickR3 | RunCorrer | –
+
+ACross | Jump / ClimbSaltar/Trepar | –
+
+BCircle | CrouchAgacharse | RestDescansar
+
+XSquare | MeleeCuerpo a cuerpo | –
+
+YTriangle | InteractInteractuar | –
+
+LBL1 | CoverPonerse a cubierto | –
+
+RBR1 | HolsterEnfundar/Desenfundar | LoadoutArsenal
+
+LTL2 | ShootDisparar | –
+
+RTR2 | – | Aim / InteractApuntar/Interactuar
+
+D-pad upD-pad up | CellphoneMóvil | WAiNK AppAplicación WAiNK
+
+D-pad rightD-pad right | Detonate ExplosivesDetonar explosivos | Partner MenuMenú de pareja
+
+D-pad downD-pad down | Objective / MinimapObjetivo/Minimapa | Objective / MinimapObjetivo/Minimapa
+
+D-pad leftD-pad left | Radio ControlsControles de la radio | Radio MenuMenú de la radio
+
+ViewTouchpad | Map or Camera DistanceMapa o Distancia de la cámara | –
+
+MenuOptions | PausePausa | –
+
+On foot, aiming
+
+Button Xbox · PlayStation | Press | Hold
+
+Left stickLeft stick | LookMirar | –
+
+Left stick clickL3 | Zoom / Throw PathZoom/Trayectoria del lanzamiento | –
+
+Right stickRight stick | MoveMoverse | –
+
+Right stick clickR3 | RunCorrer | –
+
+BCircle | CrouchAgacharse | –
+
+XSquare | MeleeCuerpo a cuerpo | –
+
+YTriangle | Quick Swap WeaponCambiar arma rápidamente | –
+
+LBL1 | CoverPonerse a cubierto | Quick ThrowLanzamiento rápido
+
+RBR1 | HolsterEnfundar/Desenfundar | LoadoutArsenal
+
+LTL2 | ShootDisparar | –
+
+RTR2 | Aim / InteractApuntar/Interactuar | Aim / InteractApuntar/Interactuar
+
+D-pad upD-pad up | Zoom Scope InAcercar la mira | –
+
+D-pad rightD-pad right | Detonate ExplosivesDetonar explosivos | –
+
+D-pad downD-pad down | Zoom Scope OutAlejar la mira | –
+
+D-pad leftD-pad left | Switch ShoulderCambiar de hombro | –
+
+ViewTouchpad | Map or Camera DistanceMapa o Distancia de la cámara | –
+
+MenuOptions | PausePausa | –
+
+Cars, boats and motorcycles
+
+Button Xbox · PlayStation | Press | Hold
+
+Left stickLeft stick | LookMirar | –
+
+Left stick clickL3 | – | Look BehindMirar atrás
+
+Right stickRight stick | TurnGirar | –
+
+Right stick clickR3 | Horn / NitrousClaxon/Nitro | –
+
+ACross | HandbrakeFreno de mano | –
+
+BCircle | HeadlightsFaros | DuckAgacharse
+
+XSquare | MeleeCuerpo a cuerpo | –
+
+YTriangle | Exit VehicleSalir del vehículo | –
+
+LBL1 | ShootDisparar | –
+
+RBR1 | HolsterEnfundar/Desenfundar | LoadoutArsenal
+
+LTL2 | AccelerateAcelerar | –
+
+RTR2 | Brake / ReverseFrenar/Marcha atrás | –
+
+D-pad upD-pad up | CellphoneMóvil | InteractInteractuar
+
+D-pad rightD-pad right | Indicate RightSeñalizar a la derecha | Partner MenuMenú de pareja
+
+D-pad downD-pad down | Objective / MinimapObjetivo/Minimapa | Quick NavigationNavegación rápida
+
+D-pad leftD-pad left | Indicate LeftSeñalizar a la izquierda | Vehicle MenuMenú de vehículo
+
+ViewTouchpad | Map or Camera DistanceMapa o Distancia de la cámara | –
+
+MenuOptions | PausePausa | –
+
+Bicycles
+
+Button Xbox · PlayStation | Press | Hold
+
+Left stickLeft stick | LookMirar | –
+
+Left stick clickL3 | – | Look BehindMirar atrás
+
+Right stickRight stick | Turn / LeanGirar/Inclinarse | –
+
+Right stick clickR3 | SprintEsprintar | –
+
+ACross | BellTimbre | –
+
+BCircle | BunnyhopSaltar | –
+
+XSquare | MeleeCuerpo a cuerpo | –
+
+YTriangle | DismountDesmontar | –
+
+LBL1 | ShootDisparar | –
+
+RBR1 | HolsterEnfundar/Desenfundar | LoadoutArsenal
+
+LTL2 | Pedal / Move ForwardPedalear/Avanzar | –
+
+RTR2 | Brake / ReverseFrenar/Marcha atrás | –
+
+D-pad upD-pad up | – | InteractInteractuar
+
+D-pad rightD-pad right | – | Partner MenuMenú de pareja
+
+D-pad downD-pad down | Objective / MinimapObjetivo/Minimapa | Quick NavigationNavegación rápida
+
+ViewTouchpad | Map or Camera DistanceMapa o Distancia de la cámara | –
+
+MenuOptions | PausePausa | –
+
+Aircraft
+
+Button Xbox · PlayStation | Press | Hold
+
+Left stickLeft stick | LookMirar | –
+
+Left stick clickL3 | – | Look BehindMirar atrás
+
+Right stickRight stick | Pitch / RollCabeceo/Alabeo | –
+
+Right stick clickR3 | UndercarriageTren de aterrizaje | –
+
+BCircle | Yaw RightVirar a la derecha | –
+
+XSquare | Yaw LeftVirar a la izquierda | –
+
+YTriangle | Exit VehicleSalir del vehículo | –
+
+LBL1 | ShootDisparar | –
+
+RBR1 | HolsterEnfundar/Desenfundar | LoadoutArsenal
+
+LTL2 | Throttle UpAscender | –
+
+RTR2 | Throttle DownDescender | –
+
+D-pad upD-pad up | CellphoneMóvil | –
+
+D-pad rightD-pad right | – | Partner MenuMenú de pareja
+
+D-pad downD-pad down | Objective / MinimapObjetivo/Minimapa | Quick NavigationNavegación rápida
+
+D-pad leftD-pad left | Radio ControlsControles de la radio | Vehicle MenuMenú de vehículo
+
+ViewTouchpad | Map or Camera DistanceMapa o Distancia de la cámara | –
+
+MenuOptions | PausePausa | –
+
+Melee
+
+Button Xbox · PlayStation | Press | Hold
+
+Left stickLeft stick | LookMirar | –
+
+Right stickRight stick | MoveMoverse | –
+
+ACross | Block / DodgeBloquear/Esquivar | –
+
+XSquare | Punch / KickPuñetazo/Patada | –
+
+LTL2 | GrappleHacer una llave | –
+
+RTR2 | – | Lock-On / StrafeFijar el blanco/Desplazamiento lateral
+
+ViewTouchpad | Map or Camera DistanceMapa o Distancia de la cámara | –
+
+MenuOptions | PausePausa | –
+
+Swimming
+
+Button Xbox · PlayStation | Press | Hold
+
+Left stickLeft stick | LookMirar | –
+
+Left stick clickL3 | Look BehindMirar atrás | Look BehindMirar atrás
+
+Right stickRight stick | MoveMoverse | –
+
+Right stick clickR3 | Swim FasterNadar más rápido | –
+
+ACross | SurfaceAscender | –
+
+XSquare | MeleeCuerpo a cuerpo | –
+
+LBL1 | DiveSumergirse | –
+
+RBR1 | HolsterEnfundar/Desenfundar | LoadoutArsenal
+
+LTL2 | ShootDisparar | –
+
+RTR2 | Aim / StrafeApuntar/Desplazamiento lateral | Aim / StrafeApuntar/Desplazamiento lateral
+
+D-pad rightD-pad right | – | Partner MenuMenú de pareja
+
+D-pad downD-pad down | Objective / MinimapObjetivo/Minimapa | Quick NavigationNavegación rápida
+
+D-pad leftD-pad left | – | Radio MenuMenú de la radio
+
+ViewTouchpad | Map or Camera DistanceMapa o Distancia de la cámara | –
+
+MenuOptions | PausePausa | –
+
+Parachuting
+
+Button Xbox · PlayStation | Press | Hold
+
+Left stickLeft stick | LookMirar | –
+
+Left stick clickL3 | – | Look BehindMirar atrás
+
+Right stickRight stick | TurnGirar | –
+
+ACross | Open ParachuteAbrir el paracaídas | –
+
+YTriangle | Detach ParachuteSoltar el paracaídas | –
+
+LBL1 | ShootDisparar | –
+
+RBR1 | HolsterEnfundar/Desenfundar | LoadoutArsenal
+
+LTL2 | Brake RightFreno derecho | –
+
+RTR2 | Brake LeftFreno izquierdo | –
+
+D-pad upD-pad up | CellphoneMóvil | WAiNK AppAplicación WAiNK
+
+D-pad rightD-pad right | – | Partner MenuMenú de pareja
+
+D-pad downD-pad down | Objective / MinimapObjetivo/Minimapa | Quick NavigationNavegación rápida
+
+D-pad leftD-pad left | Radio ControlsControles de la radio | Radio MenuMenú de la radio
+
+ViewTouchpad | Map or Camera DistanceMapa o Distancia de la cámara | –
+
+MenuOptions | PausePausa | –
+
+Camera looks (9)
+
+Not buttons, and not counted above: short descriptions from GTA VI's text that read like the looks of photo filters. The text doesn't give the name of the filter each one describes; that they belong to the phone camera is our guess. In alphabetical order.
+
+A gradient taking tones from a famous palette.
+
+A vintage camera with retro film.
+
+An elevated warmth and color richness.
+
+Black and white boldness with extra depth.
+
+Hazy light streaks and extra saturation.Rayos de luz difuminados y mayor saturación.
+
+Levels crunched to 11, and limited color.
+
+Light leaks and a warm sunset haze.Fugas de luz y un atardecer cálido difuminado.
+
+The feeling of old family vacation photos.
+
+Warm selenium-toning, perfect for rural areas.Tono cálido de selenio, perfecto para zonas rurales.
+
+Camera settings (16)
+
+Descriptions that read like the sliders and switches of a camera screen: focus, blur, light, glow and color. The text doesn't name the setting each line goes with. In alphabetical order.
+
+Adds blur to anything out of the focus range.
+
+Adds grid lines for easier composition.Añade las líneas de la cuadrícula para facilitar la composición.
+
+Attaches the light to the camera.
+
+Show what is in and out of focus using aperture and focus distance.Muestra lo que está dentro y fuera del enfoque usando la apertura y la distancia de enfoque.
+
+The amount of blur and focus of the image.
+
+The brightness of the brightest parts.
+
+The brightness of the darkest parts.
+
+The color distortion around the edges.
+
+The contrast between light and dark.
+
+The distance covered by the light.
+
+The distance the camera focuses on.
+
+The intensity of color isolation.
+
+The intensity of light streaks.
+
+The intensity of the area glow.La intensidad del brillo del área.
+
+The level of warm or cold tones.
+
+The movement speed of the camera.
+
+Photo and gallery messages (5)
+
+Messages about taking and saving photos with the phone. In alphabetical order.
+
+Failed to load Snapmatic photo from console storage.
+
+Maximum photo storage capacity reached. Delete unwanted photos in the Gallery App to free up storage.
+
+Move to shallower water to open your phone and take a photo.
+
+Save a new photo to overwrite any damaged files.Guarda una nueva foto para sobrescribir cualquier archivo dañado.
+
+Your gallery is empty. Use your phone's camera to take photos.La galería está vacía. Saca fotos con la cámara del móvil.
+
+Screen setup texts (10)
+
+Instructions for setting up brightness, contrast, the safe zone and the size of text and icons. The text doesn't say which screen each one appears on. In alphabetical order.
+
+Adjust the brightness to a comfortable, natural level.
+
+Adjust the brightness until the logo is barely visible.Ajusta el brillo hasta que el logo apenas sea visible.
+
+Adjust the safe zone to fit your screen.
+
+Adjust the value until the symbol is barely visible.Ajusta el valor hasta que el símbolo apenas sea visible.
+
+Adjust until blacks look deep and naturalAjusta los niveles hasta que los negros se vean intensos y naturales.
+
+Adjust until bright areas look vivid without losing the detailsAjusta el brillo hasta que las zonas brillantes se vean con nitidez sin perder detalles.
+
+Adjust until the logo is barely visibleAjusta el brillo hasta que el logotipo apenas sea visible.
+
+Adjust until the pattern is barely visibleAjusta los niveles hasta que el patrón apenas sea visible.
+
+Text and icons are balanced in size.
+
+The colors across the UI and HUD.
+
+Saving and loading (9)
+
+Not buttons, and not counted above: the game's messages about saving and loading. Some have an empty "" or () where the game puts in a name. In alphabetical order.
+
+"" () will be permanently overwritten with your new save.
+
+Any games you save will be shown here.Todas las partidas que guardes se mostrarán aquí.
+
+Can't save during active contentNo se puede guardar durante contenido activo
+
+Loading this save will cause any unsaved progress from your current session and "" to be lost.Al cargar esta partida, perderás el progreso que no hayas guardado de tu sesión actual y de «».
+
+Not saved as console storage is fullNo se ha guardado porque el almacenamiento de la consola está lleno.
+
+Once the task is completed, you'll be returned to your most recent save. You'll only keep times, medals, and challenges from the replay.Una vez completada la tarea, volverás a la partida guardada más reciente. Solo conservarás los tiempos, las medallas y los desafíos de la repetición.
+
+Save your progress in a new slot.
+
+Unable to save as your console is busy.
+
+Your game hasn't saved properly. Save it again as soon as possible to fix the issue.
+
+Settings messages (8)
+
+Settings messages: resetting, restarting, the minimap, the controller and changing language. In alphabetical order.
+
+Are you sure you want to reset your Display Settings to default?
+
+Changing language will reset the game to your last save. If you decide not to save your changes, they will be restored to their previous values.
+
+Changing these settings may have a significant impact on your experience. If you decide not to save your changes, they will be restored to their previous values.Cambiar estos ajustes puede cambiar considerablemente la experiencia de juego. Si decides no aplicar los cambios, se restablecerán los valores anteriores.
+
+Compass and minimap display dynamically or on demand.La brújula y el minimapa se mostrarán de manera dinámica o bajo demanda.
+
+Connect a controller to play the game.
+
+If you decide not to save your changes, they will be restored to their previous values.
+
+Settings in this group will be restored to their original values.
+
+Your game needs to restart to apply your changes. Any unsaved in-game progress will be lost. If settings are not saved, they will revert in seconds...Tienes que reiniciar el juego para aplicar los cambios. Cualquier progreso en el juego que no hayas guardado se perderá. Si no guardas los ajustes, estos se revertirán en segundos...
+
+Online services and updates (9)
+
+Notices about signing in, Rockstar Games Online Services and updates. In alphabetical order.
+
+Banned from Rockstar Games Online Services
+
+Online services are restricted on your account.
+
+Rockstar Games Online Services UnavailableServicios en línea de Rockstar Games no disponibles
+
+Rockstar Games Online Services are currently unavailable. Try again later.
+
+Sign in to save your progress and unlock achievements.
+
+Suspended from Rockstar Games Online ServicesSuspensión de los servicios en línea de Rockstar Games
+
+You need the latest console update to access these features.
+
+You need to update the game to access these features.
+
+You're signed out of the XBOX network. You'll need to sign in to access network features.Se ha cerrado la sesión en la Red XBOX. Tendrás que iniciar sesión para acceder a las funciones de red.
+
+Health warning (5)
+
+Not buttons, and not counted above: the photosensitivity health warning text, in the game's own words. In alphabetical order.
+
+A very small percentage of individuals may experience epileptic seizures when exposed to certain light patterns or flashing lights, including some of the visual effects that appear in certain video games. Symptoms may even be experienced by individuals with no history of epilepsy or photosensitivity.
+
+IMPORTANT HEALTH WARNING: READ BEFORE PLAYING
+
+If you experience any of the following symptoms while playing any of our video games, immediately discontinue use and consult your physician before resuming play: dizziness, altered vision, eye or muscle twitches, loss of awareness, disorientation, any involuntary movement, or convulsions.
+
+If you or anyone in your family have an epileptic or photosensitivity condition, please consult your physician before playing any of our video games.
+
+Photosensitivity Health Warning
+
+More system messages (5)
+
+Two minimap options, a graphics memory warning and two Store and GTA+ notices. In alphabetical order.
+
+Minimap always displays during gameplay.
+
+Minimap displays dynamically or on demand.
+
+The content has been updated. Return to the Store menu and try again.Se ha actualizado el contenido. Vuelve al menú de la tienda e inténtalo de nuevo.
+
+Video Memory Exceeded. The selected settings require more video memory than is available on your current graphics card. Please lower your settings.
+
+You're banned from using Rockstar Games Online Services. If you're a GTA+ Member, you'll need to manually cancel your Membership by visiting the Microsoft Store.Se ha bloqueado tu cuenta y ya no puedes usar los servicios en línea de Rockstar Games. Si eres miembro de GTA+, tendrás que cancelar manualmente la suscripción en la Microsoft Store.
+
+More help texts with buttons (15)
+
+Not counted above: help texts that tell you to press, hold or release a button. The game puts the button in where there's a gap, so some read oddly here, and two start with a blank where it puts in a name. In alphabetical order.
+
+If you break into a locked vehicle you'll need to hotwire it to start the engine. To hotwire a vehicle, use to fill the semi-circle and start the engine. Tip: Keyless vehicles can't be physically hotwired and you'll need the right tools to steal one.
+
+Jason and Lucia may have different tasks. Use to switch characters.
+
+Press or hold to swim faster. Hold to strafe in the water or swim backwards.Pulsa o mantén pulsado para nadar más rápido. Mantén pulsado para nadar de lado o de espaldas.
+
+Release to equip your binoculars
+
+Release to equip your metal detector
+
+Select a drink and press to buyElige una bebida y pulsa para comprarla.
+
+The slim jim allows you to steal vehicles without tripping any alarms Press to check the door handle of a parked vehicle. If it's locked, choose the slim jim and use to find the right spot to pop the lock. Tip: The slim jim takes longer than smashing the window, but doesn't damage the vehicle and will attract less attention.
+
+Use to control the left and right steering lines.Usa para controlar los conductores izquierdo y derecho.
+
+When both characters are available, hold and press to switch between them. Jason and Lucia will sometimes have their own tasks, which require you to switch characters. Tip: Missions that have or on the map indicate that they are available for Jason or Lucia only, and require you to start them solo.
+
+While in a vehicle, press to hit someone with your door. Tip: If you're riding a bike or a scooter, press to kick anything next to you.
+
+You have received a message from Brian. Messages can be viewed on the phone by pressing
+
+Your actions will affect your criminal profile and may have a lasting impact. Hold and release to check your current status.
+
+Your actions will affect your criminal profile and may have a lasting impact. Hold to check your current status.Tus actos repercutirán en tu perfil criminal y podrían tener consecuencias permanentes. Mantén pulsado para comprobar tu perfil actual.
+
+is in danger. Hold and release then press to switch.
+
+is in danger. Hold then press to switch.está en peligro. Mantén pulsado y pulsa para cambiar de personaje.
+
+Terms and privacy (5)
+
+Not buttons, and not counted above: checkboxes and notices about the Terms of Service and the Privacy Policy. In alphabetical order.
+
+I acknowledge that I have read and understand the Privacy Policy
+
+I have read and agree to the Terms of Service
+
+Rockstar Games Legal Terms & PoliciesCondiciones y políticas legales de Rockstar Games
+
+You Signed The Terms & ConditionsHas firmado los términos y condiciones
+
+You're not eligible to access these features. Visit rockstargames.com/privacy to see our Privacy Policy.No cumples los requisitos para acceder a estas funciones. Visita rockstargames.com/es/privacy para ver nuestra Política de privacidad.
+
+Disclaimer (1)
+
+Not buttons, and not counted above: the game's notice that it is fictional.
+
+This game is fictional; any similarities to real-world places, people, or entities is coincidental and does not imply any third-party sponsorship or endorsement of game content. Rockstar Games does not in any way endorse or condone engaging in any conduct depicted in this game.Este juego es ficticio; cualquier similitud con lugares del mundo real, personas o entidades es pura coincidencia y no implica que terceros patrocinen o respalden el contenido del juego. Rockstar no apoya ni fomenta ninguna conducta mostrada en este juego.
+
+Even more system messages (21)
+
+Not buttons, and not counted above: more messages about saving, the Store, text size, maintenance and game data. One has an empty "" or () where the game puts in a name. In alphabetical order.
+
+"" () will be permanently deleted.
+
+Any unsaved progress will be lost.Todo el progreso no guardado se perderá.
+
+Confirm setup and start the game.
+
+Down for maintenance. Please try again later.
+
+Game data cache was invalidated. Affected files will be reinstalled now.Los archivos de almacenamiento temporal del juego han quedado invalidados. Se van a instalar de nuevo los archivos afectados.
+
+Incorrect password. Please try again.
+
+No recent entries to display hereNo hay entradas recientes que mostrar.
+
+Please select storage device for install data
+
+Retry or continue to the game.Vuelve a intentarlo o pasa al juego.
+
+Rockstar sign-up bonus not redeemed.
+
+Screenshot not saved. Try again later.No se ha guardado la captura de pantalla. Inténtalo más tarde.
+
+Select one of the following options
+
+Services currently unavailableServicios no disponibles actualmente.
+
+Sign in to XBOX network to access the Store.
+
+Some text is much larger in size.
+
+Text and icons are medium in size.
+
+The data file is either missing or corrupt.
+
+There is nothing available right now. Check back later.No hay nada disponible en este momento. Vuelve más adelante.
+
+This isn't saved and won't be retrievable once removed.No has guardado la prenda «» y si te la quitas la perderás para siempre.
+
+This replaces an unsaved message that was requested using the old API.
+
+Ultimate Edition items available later
+
+Sound captions (4)
+
+Four descriptions of sounds in square brackets, the way captions write them. The text doesn't say which scenes they belong to. In alphabetical order.
+
+[emergency alert rings on phones][Alarmas de emergencia en los móviles]
+
+[glass shatters, tires squeal]
+
+[ice crunches, bottle rattles]
+
+[manatee groans, water sprays]
+
+Copyright notice (1)
+
+Not buttons, and not counted above: the game's copyright and trademark line.
+
+© 1997 – 2026. Rockstar Games, Grand Theft Auto, Grand Theft Auto VI, ●, ∑, Vice City, and related logos are trademarks and copyrights of Take-Two Interactive Software, Inc. All other marks and trademarks are the property of their respective owners. All rights reserved.
+
+Confirm and storage texts (7)
+
+Questions asking you to confirm deleting items, a file or a photo, or starting over, and notices about photo storage being full, being signed out of the console and the Store needing online services. In alphabetical order.
+
+Are you sure you want to delete items?
+
+Are you sure you want to delete this file?¿Seguro que quieres borrar este archivo?
+
+Are you sure you want to delete this photo?
+
+Are you sure you want to start ? All unsaved progress will be lost.
+
+Maximum photo storage capacity reached. The next photo taken will overwrite your last photo. Delete unwanted photos in the Gallery App to free up storage.Has alcanzado el límite máximo de almacenamiento de fotos. La próxima foto sobrescribirá la última que hayas tomado. Borra las fotos que no quieras en la aplicación Galería para liberar espacio.
+
+You need Rockstar Games Online Services to access the Store. Try again later.Necesitas tener conexión a los servicios en línea de Rockstar Games para acceder a la tienda. Vuelve a intentarlo más tarde.
+
+You're signed out of your XBOX Series X|S console. You'll need to sign in to access network features.
+
+Vehicle system messages (2)
+
+Two system messages: no spawn point was found for a vehicle, and a vehicle belongs to another player. In alphabetical order.
+
+No spawn point found for vehicle.
+
+This vehicle belongs to another player.Este vehículo pertenece a otro jugador.
+
+Account, sign-in and save messages (12)
+
+Messages about signing in to a Rockstar Games account (including by QR code), managing the account, limited store access, a payment that can't be refunded, console storage, captures and save slots. In alphabetical order.
+
+Check your console storage and try again.
+
+Saved to Captures on your console
+
+Scan the QR Code with your phone, or visitEscanea el código QR con tu móvil o visita
+
+Scan the QR code with your phone and this page will automatically update once you're logged in.Escanea el código QR con tu teléfono y esta página se actualizará automáticamente una vez hayas iniciado sesión.
+
+Scan the QR code with your phone, or visit rockstargames.com/VI/creditsEscanea el código QR con tu teléfono o visita rockstargames.com/VI/credits.
+
+Sign in to your Rockstar Games accountInicia sesión con tu cuenta de Rockstar Games
+
+Sign in to your Rockstar Games account. Not a member? Join now to enhance your experience, be eligible for special benefits, and much more.
+
+Store access is limited on your account.
+
+To manage your account, visit https://www.rockstargames.com/account
+
+Your QR Code timed out. Refresh the PIN and try again.
+
+Your game will be saved in your chosen slot.
+
+Your payment can't be refunded after purchase.Tu pago de no se puede devolver tras la compra.
+
+Three more control hints (3)
+
+A hint to double tap to see the vehicle controls, one on pulling down to glide and pushing up to dive, and a line of button labels for flying and the cinematic camera. In alphabetical order.
+
+Control vehicle in air Change camera speed Exit cinematic cameraControla un vehículo en el aire. Cambia la velocidad de la cámara. Sal de la cámara cinematográfica.
+
+Double tap at any time to check your vehicle controls.
+
+Pull down to glide and push it up to dive.Mueve hacia abajo para planear y hacia arriba para descender en picado.
+
+Three more system messages (3)
+
+A network error, a content-switch error and a GTA+ notice, like the system messages above. In alphabetical order.
+
+We couldn't connect to the XBOX network. Try again later. (Error: )No ha sido posible conectarse a la Red XBOX. Vuelve a intentarlo más tarde. (Error: ).
+
+You can't switch to this content at this time. Try again later.No puedes cambiar a este contenido en este momento. Vuelve a intentarlo más tarde.
+
+You've lost access to some GTA+ benefits due to your subscription expiring.
+
+Suspension notice (1)
+
+One more account message, next to the ban notice above.
+
+You're suspended due to a violation of our Community Guidelines. Visit rockstargames.com/community-resources/guidelines for more information.Tu cuenta ha sido suspendida debido a una infracción de las directrices de la comunidad. Visita rockstargames.com/es/community-resources/guidelines para obtener más información.
+
+Convertible roof (1)
+
+A help line about the convertible roof. The text doesn't give the button.
+
+Slow down to adjust the convertible roof.Ve más despacio para ajustar el techo descapotable.
+
+Content error (1)
+
+An error message about permissions or content that isn't installed. It sits next to the network notices above; the text doesn't say when it shows.
+
+Check you have the correct permissions and that this content is installed or try again.
+
+Source
+
+The buttons, layouts and action names come from the controller settings data in the game files of GTA VI (version 1.0.2.1, Xbox Series), with the Spanish (Spain) text from the same settings. The data names its layouts and situations only with internal keys (STANDARD_LAYOUT, EXPERIMENTAL_LAYOUT, EXPERIMENTAL_LEFT_HANDED_LAYOUT; ON_FOOT, CAR_BOAT_MOTORCYCLE…), so the headings here are our wording of those keys, not the menu's. The data also names buttons generically (PAD_RDOWN, PAD_L1…): the Xbox and PlayStation names are the usual equivalents, added by us. "Map or Camera Distance" on View/Touchpad depends on a setting the data checks.
+
+Spotted a mistake? Tell us on Discord.
+
+More lists
+
+More challengesStunt jumpsDrug labsMore placesMissing personsHome lifeRacesGarages and vehiclesMore unique carsBuckMe bankMemesPetsWellnessMore tipsCryptoFurriesMagazinesNavy ORCAsPranks and challengesBooksJournals and notesWinesComicsBurg IndustriesAhol Sniffs GlueCamila FuentesKirk and Mr MangroveAbandoned placesBeefslapValentinaKilltelligencePreppersMattia and KatPresident RussoDodos Rising1010 muralsFire tower logsHalifaxGiorgioPeeweesTyroneNavarro familyWymanKordellAbeCalRaulBrian and DonnieBoobieDunkFOILEDReal DimezBillyKentonNo FlushersCellericaPapa AudacityRules and quick tipsGangs and gang operationsGyms and fitnessCar thefts and robbery jobsSide activitiesWAiNK app descriptionsFishing guideHow to play, in the game's own wordsCheatsChallengesActivitiesUnique carsAll guides & cheats
+

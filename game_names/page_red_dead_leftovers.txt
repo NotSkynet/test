@@ -1,0 +1,1050 @@
+PAGE: Red Dead names inside GTA VI's files: horses, wagons, lassos and more
+Source: https://six.mics.dev/red-dead-leftovers
+========================================================================
+GTA VI · Names found in the game files
+
+Red Dead names inside GTA VI's files: horses, wagons, lassos and more
+
+158 records in 20 of GTA VI's data files have names that point at Red Dead Redemption 2-style content: stagecoach and prison wagon locks, horse bonding levels, lasso and hogtie rules, bolas, a Dead Eye setting, moonshine barrels, a "Valentine" scenic view and a "Big Valley" video. Each one is shown with its file, its exact name and its values.
+
+What this page says and does not say. These names are in the files of the Xbox Series 1.0.2.1 release of GTA VI. That they look like code shared with Red Dead Redemption 2 is our reading of the names. We do not claim that any of them is used in GTA VI, and nothing here says that anything is planned.
+
+None of the 165 names in these files that carry one of these words has an entry in the game's text, and none of the model names they mention is among the models we extracted. Horses, a lasso car and moonshine that belong to GTA VI itself are listed separately under GTA VI's own.
+
+23Horses20Wagons & coaches83Lasso3Places29Other
+
+Horses (23)
+
+Profiles and values named after horses: bonding levels, climbing, fleeing, following, shooting from horseback and more.
+
+Horse bonding levels: PLAYER_HORSE_BONDING_LEVEL_0 to _3
+
+File: CPedMotivationInfoManager (plain XML in the common archive; our export zlib_060_0x44000__CPedMotivationInfoManager.xml)
+
+Five event-reaction profiles: DEFAULT_HORSE and four bonding levels. Each lists, per event size, how much FEAR_STATE and AGITATION_STATE change at each distance band. The file's other profiles are DEFAULT, AGGRO, with fear only. Below, the first number is the change at the near end of the band and the second at the far end; reading the bands as metres is our guess. As stored, agitation drops at each level from 0 to 3:
+
+DEFAULT_HORSE1
+
+LEVEL_00.8
+
+LEVEL_10.5
+
+LEVEL_20.25
+
+LEVEL_30.1
+
+Event | Motivation | Distance | DEFAULT_HORSE | LEVEL_0 | LEVEL_1 | LEVEL_2 | LEVEL_3
+
+HighImpact | AGITATION_STATE | 0–20 | 1 → 0.33 | 0.8 → 0.4 | 0.5 → 0.25 | 0.25 → 0.1 | 0.1 → 0.025
+
+HighImpact | AGITATION_STATE | 20–60 | 0.33 → 0.1 | 0.4 → 0.2 | 0.25 → 0.1 | 0.1 → 0.05 | 0.025 → 0.0125
+
+HighImpact | AGITATION_STATE | 60–100 | 0.1 → 0 | 0.2 → 0 | 0.1 → 0 | 0.05 → 0 | 0.0125 → 0
+
+HighImpact | FEAR_STATE | 0–100 | 0.15 → 0.15 | 0.15 → 0.15 | 0.15 → 0.15 | 0.15 → 0.15 | 0.15 → 0.15
+
+MediumHighImpact | AGITATION_STATE | 0–20 | 0.5 → 0.25 | 0.4 → 0.2 | 0.25 → 0.075 | 0.125 → 0.025 | 0.05 → 0.0125
+
+MediumHighImpact | AGITATION_STATE | 20–60 | 0.25 → 0.1 | 0.2 → 0.025 | 0.075 → 0.025 | 0.025 → 0.0125 | 0.0125 → 0.00625
+
+MediumHighImpact | AGITATION_STATE | 60–100 | 0.1 → 0 | 0.025 → 0 | 0.025 → 0 | 0.0125 → 0 | 0.00625 → 0
+
+MediumHighImpact | FEAR_STATE | 0–100 | 0.15 → 0.15 | 0.15 → 0.15 | 0.15 → 0.15 | 0.15 → 0.15 | 0.15 → 0.15
+
+MediumImpact | AGITATION_STATE | 0–20 | 0.5 → 0.25 | 0.25 → 0.1 | 0.15 → 0.075 | 0.075 → 0.025 | 0.025 → 0.0125
+
+MediumImpact | AGITATION_STATE | 20–60 | 0.25 → 0.1 | 0.1 → 0.025 | 0.075 → 0.025 | 0.025 → 0.0125 | 0.0125 → 0.00625
+
+MediumImpact | AGITATION_STATE | 60–100 | 0.1 → 0 | 0.025 → 0 | 0.025 → 0 | 0.0125 → 0 | 0.00625 → 0
+
+MediumImpact | FEAR_STATE | 0–100 | 0.15 → 0.15 | 0.15 → 0.15 | 0.15 → 0.15 | 0.15 → 0.15 | 0.15 → 0.15
+
+MediumLowImpact | AGITATION_STATE | 0–20 | 0.5 → 0.25 | 0.2 → 0.1 | 0.1 → 0.075 | 0.05 → 0.025 | 0.02 → 0.0125
+
+MediumLowImpact | AGITATION_STATE | 20–60 | 0.25 → 0.1 | 0.1 → 0.025 | 0.075 → 0.025 | 0.025 → 0.0125 | 0.0125 → 0.00625
+
+MediumLowImpact | AGITATION_STATE | 60–100 | 0.1 → 0 | 0.025 → 0 | 0.025 → 0 | 0.0125 → 0 | 0.00625 → 0
+
+MediumLowImpact | FEAR_STATE | 0–100 | 0.15 → 0.15 | 0.15 → 0.15 | 0.15 → 0.15 | 0.15 → 0.15 | 0.15 → 0.15
+
+LowImpact | AGITATION_STATE | 0–10 | 0.013 → 0.013 | — | — | — | —
+
+Climb and vault profile HORSE
+
+File: CClimbTuneMgr (plain XML in the common archive; our export zlib_019_0x1d000__CClimbTuneMgr.xml)
+
+The climb settings have three profiles: STANDARD_PED, HORSE and PierTraversal (the default is STANDARD_PED). HORSE has the same 210 fields as the standard profile; 85 of them hold other values. A few of them, with our reading (speeds in metres per second and heights in metres are our assumption):
+
+Field | Meaning (ours) | STANDARD_PED | HORSE
+
+Walk | Walk speed | 1.2 | 1.8
+
+Run | Run speed | 3.5 | 5.7
+
+Sprint | Sprint speed | 6 | 7.2
+
+fMaxClimbHeight | Highest climb | 3.5 | 2
+
+fMinClimbHeight | Lowest climb | 0.25 | 0.325
+
+fMaxAutoVaultHeight | Highest automatic vault | 0.55 | 0.75
+
+fMaxAutoVaultDropHeight | Highest drop after a vault | 2.25 | 3
+
+fMassCanPush | Mass it can push | 50 | 800
+
+fDefaultTestDistance | Look-ahead test distance | 6 | 15
+
+All 85 values that differ from STANDARD_PED
+
+Field | STANDARD_PED | HORSE
+
+ComputeMatrix/fManualHeadingDiffMin | 1 | 0
+
+ComputeMatrix/fManualHeadingDiffMax | 5 | 0
+
+ComputeMatrix/fManualHeadingCoverDiffMin | 1 | 0
+
+ComputeMatrix/fManualHeadingCoverDiffMax | 90 | 0
+
+DynamicHeadingDataV2/MaxAngleNear | 75 | 45
+
+DynamicHeadingDataV2/MaxAngleFar | 35 | 0
+
+DynamicHeadingDataV3/GaitSpeeds/Walk | 1.2 | 1.8
+
+DynamicHeadingDataV3/GaitSpeeds/Run | 3.5 | 5.7
+
+DynamicHeadingDataV3/GaitSpeeds/Sprint | 6 | 7.2
+
+DynamicHeadingDataV3/Idle/NearDetection/MaxDistance | 1 | 5
+
+DynamicHeadingDataV3/Idle/NearDetection/MaxAngle | 80 | 0
+
+DynamicHeadingDataV3/Idle/FarDetection/MaxDistance | 1 | 5
+
+DynamicHeadingDataV3/Walk/NearDetection/MaxDistance | 0.5 | 5
+
+DynamicHeadingDataV3/Walk/NearDetection/MaxAngle | 70 | 0
+
+DynamicHeadingDataV3/Walk/FarDetection/MaxDistance | 2.5 | 5
+
+DynamicHeadingDataV3/Walk/FarDetection/MaxAngle | 2 | 0
+
+DynamicHeadingDataV3/Run/NearDetection/MaxDistance | 3 | 5
+
+DynamicHeadingDataV3/Run/NearDetection/MaxAngle | 20 | 0
+
+DynamicHeadingDataV3/Run/FarDetection/MaxDistance | 4.5 | 5
+
+DynamicHeadingDataV3/Sprint/NearDetection/MaxDistance | 3.5 | 5
+
+DynamicHeadingDataV3/Sprint/NearDetection/MaxAngle | 5 | 0
+
+DynamicHeadingDataV3/Sprint/FarDetection/MaxDistance | 6 | 5
+
+HorizontalTest/fDefaultTestDistance | 6 | 15
+
+HorizontalTest/fTestGroundOffset | 0 | 0.25
+
+EdgeDetection/fHeightFactor | 1 | 0
+
+EdgeDetection/fStepUpHeightFactor | 1 | 0
+
+EdgeDetection/fSmallSegmentLength | 0.1 | 0.15
+
+EdgeDetection/fInvalidHorizontalIntersectionDot | 1 | 0.85
+
+ComputeHandholdTest/fTestRadius | 0.08 | 0.25
+
+ComputeHandholdTest/fHeightTolerance | 0.2 | 0.65
+
+ComputeHandholdTest/fVehicleHeightTolerance | 0.2 | 0.1
+
+ComputeHandholdTest/fStartDistance | 0.65 | 1.15
+
+ComputeHandholdTest/fEndDistance | 0.86 | 1.36
+
+ValidateHandhold/fClearTestRadius | 0.175 | 0.4
+
+ValidateHandhold/fClearTestBaseHeight | 0.8 | 0.99
+
+ValidateHandhold/fClearBackFromHandhold | 0.3 | 0.25
+
+ValidateHandhold/fClearForward | 3.2 | 6.5
+
+ValidateHandhold/fVaultClearanceMinDepth | 0.18 | 1.8
+
+ValidateHandhold/fMaxAutoVaultDropHeight | 2.25 | 3
+
+ValidateHandhold/fMaxAutoVaultDropHeightWater | 0.5 | 4
+
+ValidateHandhold/fMaxAutoStepUpDropHeight | 2.25 | 3
+
+ValidateHandhold/fMaxAutoStepUpDropHeightVehicle | 2.5 | 3
+
+ValidateHandhold/fMaxAutoStepUpDropHeightWater | 0.75 | 4
+
+ValidateHandhold/fAutoStepUpLadderTopDistance | 2 | 0
+
+ValidateHandhold/fHeightClearanceTestRadius | 0.18 | 0.2
+
+ValidateHandhold/fPhysicalClearOffset | 0 | 0.5
+
+ValidateHandhold/fLedgeGrabObstructionTestAdditionalDistance | 0.35 | 0
+
+ValidateHandhold/fMinLedgeGrabDepth | 0 | 0.05
+
+ValidIntersection/fAngularVelThreshold | 1 | 1.5
+
+ValidIntersection/fUnderwaterVaultThreshold | -0.5 | -0.2
+
+ValidIntersection/fMassCanPush | 50 | 800
+
+ValidIntersection/fFragMassCanPush | 25 | 30
+
+ValidIntersection/fMaxBoundsXZSize | 0.5 | 1
+
+ValidIntersection/uAutoVaultVehicleDelay | 50 | 500
+
+SlopeDetection/fVaultSlopeCheckHeight | 1.25 | 1
+
+BlockJump/fTestHeightMin | 0.3 | 0.5
+
+BlockJump/fTestHeightMax | 3.5 | 2
+
+BlockJump/fTestDistOffsetWalking | 2 | 1
+
+BlockJump/fTestDistOffsetRunning | 3 | 1.2
+
+JumpVault/fJumpVaultDepthThresholdMax | 1000 | 1.75
+
+JumpVault/MaxJumpOffDistanceRun | 2 | 1.3
+
+DetermineVolume/fMinHeightForObstacle | 0.15 | 0.35
+
+DetermineVolume/fMinAngleForObstacle | 45 | 60
+
+DetermineVolume/fDropValidationDistance | 0.6 | 0.3
+
+DetermineVolume/fDropValidationDistanceBoat | 0.2 | 0.3
+
+DetermineVolume/RunGapUnsafeClimb | 1.6 | 1
+
+DetermineVolume/DefaultGapUnsafeClimb | 1.6 | 0.5
+
+ClimbAngle/fMinEdgeLengthForMaxClimbAngle | 0.15 | 0.1
+
+ClimbAngle/fHighClimbHeightThreshold | 1.25 | 1.5
+
+SideClearance/fRadius | 0.25 | 0.1
+
+fParallelDot | 0.25 | 0.4
+
+fForwardDot | 0.3 | 0.75
+
+fStickDot | 0.3 | 0.75
+
+fAutoParallelDot | 0.6 | 0.4
+
+fAutoForwardDot | 0.7 | 0.65
+
+fAutoStickDot | 0.55 | 0.1
+
+fMaxClimbHeight | 3.5 | 2
+
+fMinClimbHeight | 0.25 | 0.325
+
+fMaxHeightDropAllowance | 0.05 | 0
+
+fMaxAutoVaultHeight | 0.55 | 0.75
+
+fMaxAutoVaultHeightForPierTraversal | 0.8 | 0.55
+
+fMinAutoVaultClimbAngle | 20 | 15
+
+fUseTestOrientationHeight | 0.75 | 2
+
+fMaxHandholdGroundAngle | 65 | 50
+
+MinHedgeRatio | 0.35 | 0.65
+
+Flee profile HORSE
+
+File: CFleeDecisionMakerData (plain XML in the common archive; our export zlib_113_0x7b000__CFleeDecisionMakerData.xml)
+
+One of 8 flee profiles (Bird, BirdWithGroundFlee, BurstFlyer, default, HORSE, Human, SmallWildAnimal, WildAnimal). The weights below are as stored; reading them as how likely each way of fleeing is picked is ours. Mount is one of the choices (0 here).
+
+Choice | Weight
+
+Cower | 0
+
+RunAway | 1
+
+Mount | 0
+
+TakeVehicle | 0
+
+InTraffic | 1
+
+Scenario | 10
+
+InteriorCover | 0
+
+Hide | 0
+
+Trapped | 1
+
+Town | 0
+
+CrimeReport | 0
+
+BurstFly | 0
+
+Penned | 3
+
+InteriorEscape | 0
+
+FishFlee | 0
+
+Flock | 1
+
+Fly | 0
+
+Setting | Value
+
+ConstrainedMaxClimbHeight | 0
+
+ConstrainedMaxDropHeight | 0
+
+ConstrainedCheck | true
+
+ConstrainedIgnoreThreat | true
+
+ConstrainedAllowStairs | false
+
+ConstrainedAllowLadders | false
+
+ConstrainedAllowShallowWater | true
+
+ConstrainedAllowDeepWater | true
+
+ConstrainedAllowDoors | false
+
+In the file, the Fly entry stores its number under Weights instead of Weight; we show it as stored.
+
+Group-following profile HORSE
+
+File: CPedFormationInfoManager (plain XML in the common archive; our export zlib_115_0x7d000__CPedFormationInfoManager.xml)
+
+One of 16 profiles for following a group leader. Shown next to STANDARD_QUADRUPED from the same file.
+
+Field | STANDARD_QUADRUPED | HORSE
+
+DefaultMoveFollowLeaderRunDistance | 6 | 10
+
+DefaultMoveFollowLeaderSprintDistance | 15 | 20
+
+DesiredMbrLowerBoundInMoveFollowLeader | 0.75 | 1
+
+FollowLeaderSeekEntityWalkSpeedRange | 8 | 8
+
+FollowLeaderSeekEntityRunSpeedRange | 15 | 15
+
+StillLeaderSpacingEpsilon | 0 | 0
+
+MoveFollowLeaderHeadingTolerance | 0 | 0
+
+FollowLeaderLookaheadTime | 0 | 3
+
+FollowLeaderMinimumLookaheadDistance | 0 | 0
+
+FollowLeaderMaximumLookaheadDistance | 0 | 20
+
+NonGroupMinDistToAdjustSpeed | 3 | 3
+
+NonGroupMaxDistToAdjustSpeed | 16 | 16
+
+CanSprintInFollowLeaderSeekEntity | false | true
+
+UseAdaptiveMbrInMoveFollowLeader | true | false
+
+AlwaysKeepMovingWhilstFollowingLeaderPath | true | false
+
+IgnoreMovingTowardsLeaderTargetRadiusExpansion | false | false
+
+UseSimpleFollowMBRCalculation | true | false
+
+PreventFollowingIntoInteriors | false | false
+
+Aim distraction on horseback
+
+File: sPedDistractionModifiers (plain XML in the common archive; our export zlib_063_0x47000__sPedDistractionModifiers.xml)
+
+Values from the aim-distraction settings whose names say Horseback or Horse, with the matching on-foot value from the same file where there is one.
+
+Field | Value | On-foot field | Value
+
+fHorsebackVelocityCoeff | 0.02 | fVelocityCoeff | 0.5
+
+fHorsebackAngularVelocityCoeff | 0.7 | fAngularVelocityCoeff | 1
+
+fHorsebackAccelerationCoeff | 0.15 | fAccelerationCoeff | 1.3
+
+fHorsebackAngularAccelerationCoeff | 0.1 | fAngularAccelerationCoeff | 0
+
+fHorsebackSmallAngleSuppressionCutOff | 0.3 | fSmallAngleSuppressionCutOff | 0.1
+
+fMinHorseTwistAngle | 3.14 | — | —
+
+Shooting accuracy from and at horses
+
+File: CPedAccuracyManager (plain XML in the common archive; our export zlib_061_0x45000__CPedAccuracyManager.xml)
+
+The fields with HORSE in their name, in both accuracy sets (COMPANION, Default).
+
+Field | COMPANION | Default
+
+MIN_HORSE_SPEED_FOR_PENALTY | 3.5 | 3.5
+
+MAX_HORSE_SPEED_FOR_PENALTY | 9 | 9
+
+PLAYER_EXTRA_HORSE_SPEED | 11.5 | 11.5
+
+AI_SHOOTER_ON_HORSE_MODIFIER | 1 | 0.75
+
+AI_TARGET_RUNNING_HORSE_MODIFIER | 0.4 | 0.4
+
+AI_TARGET_MAX_SPEED_HORSE_MODIFIER | 0.15 | 0.15
+
+PlayerHorseWeight in police searches
+
+File: CSearchPointOfInterestRuleSet (plain XML in the common archive; our export zlib_078_0x57000__CSearchPointOfInterestRuleSet.xml)
+
+Search situations that store a PlayerHorseWeight (the f after the number is in the file).
+
+Situation | PlayerHorseWeight | SearchRadius
+
+CSIInitialSearch | 1.25f | 80f
+
+CSIExtendedSearch | 1.25f | 80f
+
+PursuitSearch | 1.25f | 75f
+
+PursuitSearch_Thorough | 1.25f | 75f
+
+CSITownInitialSearch | 1.25f | 60f
+
+CSITownInitialSearchHighSeverity | 1.25f | 60f
+
+CSITownExtendedSearch | 1.25f | 80f
+
+CSIRussianHouseAttackInitialSearch | 1.25f | 100f
+
+CSIRussianHouseAttackExpandedSearch | 1.25f | 100f
+
+Snow and mud tracks Horse
+
+File: CSnowTrackData (plain XML in the common archive; our export zlib_111_0x79000__CSnowTrackData.xml)
+
+One of 9 track types (Human, Horse, BEAR, Wolf, Bird, Snake, Gator, Vehicle, Cycle). It uses the trail texture horsetraildisplacement; the BEAR and Cycle types use wagontraildisplacement.
+
+Field | Value
+
+Type | kSnowTracksBiped
+
+SphereScale | 0.85
+
+BermBoneExpansion | 0.25
+
+BermPathExpansion | 0.25
+
+BermHeightScale | 2
+
+DepthOffset | 0
+
+DepthBiasScale | 0.5
+
+TrailWidthScale | 0.12
+
+TrailVScaleMax | 0.5
+
+TrailVScaleMin | 0.8
+
+TrailDepthScaleMin | 3
+
+TrailDepthScaleMax | 2.5
+
+TrailVelocityMin | 1
+
+TrailVelocityMax | 7
+
+GrassFlattenWidthScale | 0.3
+
+GrassFlattenMaxFlatten | 0.3
+
+GrassFlattenInWaterWidthScale | 0.25
+
+GrassFlattenInWaterMaxFlatten | 0.15
+
+TrailTextureName | horsetraildisplacement
+
+PrintTextureName | displacementcircle
+
+MudDisplacmentTextureName | displacementcirclemud
+
+Other single horse names
+
+File | Name | Value | Note
+
+CPedInventoryLoadOutManager | LOADOUT_HORSE | Weapon spec WEAPONSPEC_HORSE_DEFAULT | A loadout next to LOADOUT_BEAR and LOADOUT_COUGAR.
+
+CPedScheduleInfoManager | HorseDefaultSpeed | 6 | In the schedule tuning, next to VehicleDefaultSpeed = 12.
+
+CDamageDataManager | HorseKickDamage | Health ratio 0.5 | A damage modifier (CDamageModifierAddAbstract with a health ratio).
+
+Speech events
+
+File: naSpeechEventTypeBatchRequestParams (plain XML in the common archive; our export zlib_092_0x67000__naSpeechEventTypeBatchRequestParams.xml)
+
+Speech event types in the voice request list (81 types in all) with this word in the name.
+
+Event type | Priority | IsEnabled
+
+naSET_Veh_Collision_Horse | naSETRP_Default | true
+
+naSET_Veh_Operate_Badly_Horse | naSETRP_Default | true
+
+naSET_Companion_Horse_Spur | naSETRP_Default | true
+
+naSET_Companion_Horse_Slow | naSETRP_Default | true
+
+naSET_Ambient_Horse_Spur | naSETRP_Default | true
+
+naSET_Ambient_Horse_Slow | naSETRP_Default | true
+
+naSET_Player_Mount_Horse | naSETRP_Default | true
+
+naSET_Player_Horse_Comment | naSETRP_Default | true
+
+Wagons & coaches (20)
+
+Locks on stagecoaches and a prison wagon, and dirt classes for a stagecoach and a chuckwagon.
+
+Breakable locks on stagecoaches and a prison wagon
+
+File: CBreakableVehicleDoorLockManagerData (plain XML in the common archive; our export zlib_018_0x1b000__CBreakableVehicleDoorLockManagerData.xml)
+
+The whole file is about locks that can be shot or picked off a vehicle door or boot. It has 5 lock records, 5 combined records and 5 vehicle condition sets, all named after coaches and a prison wagon. Offsets are as stored (metres is our guess). None of the vehicle names below is among the vehicle models we extracted.
+
+Lock record | Lock model | Attach offset (x, y, z) | Door bone | Shoot-from offset | Needs wheels | Flags | Timeout
+
+COACH2_BOOT_LOCK_DATA | s_coachLock02x ×1 | 0, -2.015, 0.406 on VEH_EXTRA_2 | VEH_BOOT | 0, -4.1, -0.3 | VEH_WHEEL_LR if intact: VEH_WHEEL_RR, VEH_WHEEL_RF; VEH_WHEEL_RR if intact: VEH_WHEEL_LF | DisableLockOnSwingShut | 1000
+
+STAGECOACH002X_BOOT_LOCK_DATA | s_coachLock02x ×1 | 0, -2.23, 0.19 on VEH_BODYSHELL | VEH_BOOT | 0, -4.1, -0.3 | VEH_WHEEL_LR if intact: VEH_WHEEL_RR, VEH_WHEEL_RF; VEH_WHEEL_RR if intact: VEH_WHEEL_LF | DisableLockOnSwingShut | 1000
+
+STAGECOACH003X_BOOT_LOCK_DATA | s_coachLock02x ×1 | 0, -2.195, 0.375 on VEH_BODYSHELL | VEH_BOOT | 0, -4.1, -0.3 | VEH_WHEEL_LR if intact: VEH_WHEEL_RR, VEH_WHEEL_RF; VEH_WHEEL_RR if intact: VEH_WHEEL_LF | DisableLockOnSwingShut | 1000
+
+PRISONWAGON_REAR_LOCK_DATA | s_coachLock02x ×1 | -0.641, -0.011, 0.158 on VEH_DOOR_PSIDE_R | VEH_DOOR_PSIDE_R + VEH_DOOR_DSIDE_R | 0, -4.15, 0 | — | — | —
+
+STAGECOACH4_LOCK_DATA | s_coachrobbery01x ×4 | -0.6, 1.675, 0.45 on VEH_BOOT
+0.65, 1.675, 0.45 on VEH_BOOT
+-0.6, 1.675, 0 on VEH_BOOT
+0.65, 1.675, 0 on VEH_BOOT | VEH_BOOT | 0, -4.25, 0 | — | — | —
+
+Which vehicle uses which lock
+
+Condition set | Combined record | Lock | Animation | Extra on | Extra off
+
+STAGECOACH002X_BREAKABLE_VEHICLE_LOCK_CONDITIONS | STAGECOACH002X_BOOT_BREAKABLE_LOCK_DATA | STAGECOACH002X_BOOT_LOCK_DATA | — | — | —
+
+STAGECOACH003X_BREAKABLE_VEHICLE_LOCK_CONDITIONS | STAGECOACH003X_BOOT_BREAKABLE_LOCK_DATA | STAGECOACH003X_BOOT_LOCK_DATA | — | — | —
+
+COACH2_BREAKABLE_VEHICLE_LOCK_CONDITIONS | COACH2_BOOT_BREAKABLE_LOCK_DATA | COACH2_BOOT_LOCK_DATA | COACH2_BOOT_ANIM_DATA | VEH_EXTRA_2 | VEH_EXTRA_4
+
+PRISONWAGON_BREAKABLE_VEHICLE_LOCK_CONDITIONS | PRISONWAGON_REAR_BREAKABLE_LOCK_DATA | PRISONWAGON_REAR_LOCK_DATA | — | — | —
+
+STAGECOACH4_BREAKABLE_VEHICLE_LOCK_CONDITIONS | STAGECOACH4_BREAKABLE_LOCK_DATA | STAGECOACH4_LOCK_DATA | — | VEH_EXTRA_1 | —
+
+Animation for COACH2_BOOT_ANIM_DATA
+
+Field | Value
+
+ForcedEntryExitPoint | 0
+
+OpenDoorClipOverride | ready_to_boot_open_force
+
+DoorAlreadyOpenClipOverride | ready_to_boot_open
+
+BreakDoorOpenClipOverride | ready_to_boot_open_picklock
+
+BreakDoorProp | p_cs_pick01x
+
+RequiredSatchelItem | CONSUMABLE_LOCK_BREAKER
+
+BreakDoorPropAttachBone | PH_R_HAND
+
+Constant | Value
+
+TempLifeTimeLockAfterBreaking | 15000
+
+TempLifeTimePickups | 60000
+
+Model names in this file: p_cs_pick01x (not in our models), s_coachLock02x (not in our models), s_coachrobbery01x (not in our models). The lock-picking animation needs the satchel item CONSUMABLE_LOCK_BREAKER.
+
+Dirt classes VC_STAGECOACH and VC_CHUCKWAGON
+
+File: CGraphicsDefinitionsData (plain XML in the common archive; our export zlib_121_0xab000__CGraphicsDefinitionsData.rejoined.xml)
+
+The graphics settings list dirt and mud levels for 30 vehicle classes, from VC_ARMORED_VEHICLE to VC_WEAPONIZED_VEHICLE (in <VehSpawnIntensities>). Two of them are named after a stagecoach and a chuckwagon. Each has 7 intensity sets, numbered here from 0 (the numbering is ours).
+
+Set | VC_STAGECOACH dirt | VC_CHUCKWAGON dirt
+
+0 | -0.27 – 0.107632 | -0.27 – 0.107632
+
+1 | 0.007828 – 0.209393 | 0.007828 – 0.209393
+
+2 | 0.174168 – 0.367906 | 0.174168 – 0.367906
+
+3 | 0.391389 – 0.626223 | 0.391389 – 0.626223
+
+4 | 0.485323 – 0.737769 | 0.485323 – 0.737769
+
+5 | 0.659491 – 0.898239 | 0.659491 – 0.898239
+
+6 | 0.804305 – 1.24 · mud 0.8 – 1 | 0.804305 – 1.24 · mud 0.8 – 1
+
+Rain (chance, min, max) | 0.5, 0.818644, 1 | 0, 0, 1
+
+VC_STAGECOACH stores exactly the same values as VC_COMPACT, VC_CYCLE, VC_EMERGENCY, VC_MOTORCYCLE, VC_PICKUP, VC_SEDAN, VC_SUV.
+
+VC_CHUCKWAGON stores exactly the same values as VC_BUGGY, VC_CART.
+
+The list also has VC_CART and VC_BUGGY; those words also fit modern vehicles (GTA VI has the '67 Dominator Buggy), so we do not count them here. This file is stitched from two storage chunks; the join is earlier in the file and these records read cleanly.
+
+Speech events
+
+File: naSpeechEventTypeBatchRequestParams (plain XML in the common archive; our export zlib_092_0x67000__naSpeechEventTypeBatchRequestParams.xml)
+
+Speech event types in the voice request list (81 types in all) with this word in the name.
+
+Event type | Priority | IsEnabled
+
+naSET_Veh_Collision_Wagon | naSETRP_Default | true
+
+naSET_Veh_Operate_Badly_Wagon | naSETRP_Default | true
+
+Lasso (83)
+
+The lasso and hogtie rules, the animals they name, the rope points, and bolas.
+
+Lasso and hogtie rules
+
+File: CLassoDataManager (plain XML in the common archive; our export zlib_050_0x3b000__CLassoDataManager.rejoined.xml)
+
+8 named flag sets saying who or what can be lassoed or hogtied, and how it reacts. The defaults for the player, other people and horses are named in the file. The flag names are the game's; the dots are ours.
+
+Flag set | CanBeLassoed | CanBeLassoedWhenDead | CanBeLassoedByFriendlyAI | CanBeLassoedByFriendlyPlayers | CanRunPrimaryLassoReactTask | ShouldAttackOnAttach | CanPullOverPlayer | ShouldFleeOnAttach | CanBeLassoedWhenDeadInWater
+
+ATTACKING_ANIMAL | ● | ● | ● | ● | ● | ● | ● | · | ·
+
+DEFAULT_HORSEdefault for horse | ● | ● | ● | ● | ● | · | ● | · | ·
+
+DEFAULT_HUMAN_NON_PLAYERdefault for human | ● | ● | ● | · | ● | · | · | · | ·
+
+DEFAULT_PLAYERdefault for player | ● | ● | · | · | ● | · | · | · | ·
+
+FLEEING_ANIMAL | ● | ● | ● | ● | ● | · | ● | ● | ·
+
+FLEEING_EXTRALARGE_ANIMAL | ● | · | ● | ● | ● | · | ● | ● | ●
+
+LASSOABLE_WHEN_DEAD | · | ● | ● | ● | · | · | · | · | ·
+
+FLEEING_ANIMAL_SMALL | ● | ● | ● | ● | ● | · | · | ● | ·
+
+Animal model names in the lasso file (26 A_C_ names)
+
+File: CLassoDataManager (plain XML in the common archive; our export zlib_050_0x3b000__CLassoDataManager.rejoined.xml)
+
+Two lists in the lasso file name animal models: 24 have a hogtie flag set and 26 have lasso attach info. None of these 26 names is among the 2,875 character and animal models we extracted; GTA VI's own 258 complete animals are named like crm_horse_generic_m_00. That A_C_ is how Red Dead Redemption 2 names its animals is our reading.
+
+Model name | Hogtie flag set | Attach info | Default rope point | Struggle time | In our models
+
+A_C_Alligator_01 | LASSOABLE_WHEN_DEAD | ALLIGATOR_DEFAULT | SHEEP_NECK | 5 | no
+
+A_C_Alligator_02 | not listed | ALLIGATOR_DEFAULT2 | SHEEP_NECK | 5 | no
+
+A_C_Alligator_03 | LASSOABLE_WHEN_DEAD | ALLIGATOR_DEFAULT3 | SHEEP_NECK | 5 | no
+
+A_C_BearBlack_01 | LASSOABLE_WHEN_DEAD | BEAR_DEFAULT | BEAR_NECK | 4.5 | no
+
+A_C_BigHornRam_01 | ATTACKING_ANIMAL | DEER_DEFAULT | DEER_NECK | 5 | no
+
+A_C_BIGHORNRAM_01_f | FLEEING_ANIMAL | DEER_DEFAULT | DEER_NECK | 5 | no
+
+A_C_Boar_01 | FLEEING_ANIMAL | BOAR_DEFAULT | BOAR_NECK | 5 | no
+
+A_C_Buck_01 | FLEEING_ANIMAL | DEER_DEFAULT | DEER_NECK | 5 | no
+
+A_C_Buffalo_01 | FLEEING_EXTRALARGE_ANIMAL | BUFFALO_DEFAULT | BUFFALO_NECK | 4.5 | no
+
+A_C_Buffalo_Tatanka_01 | FLEEING_EXTRALARGE_ANIMAL | BUFFALO_DEFAULT | BUFFALO_NECK | 4.5 | no
+
+A_C_Bull_01 | ATTACKING_ANIMAL | BULL_DEFAULT | BULL_NECK | -1 | no
+
+A_C_Cow | FLEEING_ANIMAL | COW_DEFAULT | COW_NECK | 10 | no
+
+A_C_DEER_01 | FLEEING_ANIMAL | DEER_DEFAULT | DEER_NECK | 5 | no
+
+A_C_DEERMANGY_01 | FLEEING_ANIMAL | DEER_DEFAULT | DEER_NECK | 5 | no
+
+A_C_Donkey_01 | not listed | DONKEY_DEFAULT | DONKEY_NECK | 5 | no
+
+A_C_ELK_01 | FLEEING_ANIMAL | ELK_DEFAULT | DEER_NECK | 8 | no
+
+A_C_ELK_01_F | FLEEING_ANIMAL | ELK_DEFAULT | DEER_NECK | 8 | no
+
+A_C_Goat_01 | FLEEING_ANIMAL | GOAT_DEFAULT | DEER_NECK | 5 | no
+
+A_C_Javelina_01 | FLEEING_ANIMAL | JAVELINA_DEFAULT | BOAR_NECK | 5 | no
+
+A_C_MOOSE_01 | FLEEING_ANIMAL | MOOSE_DEFAULT | MOOSE_NECK | 4.5 | no
+
+A_C_MOOSE_01_F | FLEEING_ANIMAL | MOOSE_DEFAULT | MOOSE_NECK | 4.5 | no
+
+A_C_Ox_01 | ATTACKING_ANIMAL | OX_DEFAULT | OX_NECK | 4.5 | no
+
+A_C_Pig_01 | FLEEING_ANIMAL | BOAR_DEFAULT | BOAR_NECK | 5 | no
+
+A_C_ProngHorn_01 | FLEEING_ANIMAL | DEER_DEFAULT | DEER_NECK | 5 | no
+
+A_C_Sheep_01 | FLEEING_ANIMAL_SMALL | SHEEP_DEFAULT | SHEEP_NECK | 5 | no
+
+A_C_SheepBlack_01 | FLEEING_ANIMAL_SMALL | SHEEP_DEFAULT | SHEEP_NECK | 5 | no
+
+Rope settings per body (18)
+
+File: CLassoDataManager (plain XML in the common archive; our export zlib_050_0x3b000__CLassoDataManager.rejoined.xml)
+
+How the rope attaches and pulls for each kind of body. Distances in metres and times in seconds are our assumption.
+
+Attach info | Rope points | Default point | Melee range | Min distance | Tension | Struggle time | Pause while reeling | Pull clip set
+
+ALLIGATOR_DEFAULT | ALLIGATOR_NECK | SHEEP_NECK | 3 | 2 | 0 – 0.5 | 5 | true | CLIPSET@CREATURES_MAMMAL@SHEEP@AGITATED@WALK@ONE_STEP@FORWARD
+
+ALLIGATOR_DEFAULT2 | ALLIGATOR_NECK2 | SHEEP_NECK | 3 | 2 | 0 – 0.5 | 5 | true | CLIPSET@CREATURES_MAMMAL@SHEEP@AGITATED@WALK@ONE_STEP@FORWARD
+
+ALLIGATOR_DEFAULT3 | ALLIGATOR_NECK3 | SHEEP_NECK | 3 | 2 | 0 – 0.5 | 5 | true | CLIPSET@CREATURES_MAMMAL@SHEEP@AGITATED@WALK@ONE_STEP@FORWARD
+
+BEAR_DEFAULT | BEAR_NECK | BEAR_NECK | 3 | 2.5 | 0 – 1 | 4.5 | false | —
+
+BOAR_DEFAULT | BOAR_NECK | BOAR_NECK | 2.25 | 2 | 0 – 0.5 | 5 | true | CLIPSET@CREATURES_MAMMAL@BOAR@AGITATED@WALK@ONE_STEP@TIRED@FORWARD
+
+BUFFALO_DEFAULT | BUFFALO_NECK | BUFFALO_NECK | 4 | 3.5 | 0.5 – 1 | 4.5 | false | —
+
+BULL_DEFAULT | BULL_NECK | BULL_NECK | 4 | 3.5 | 0.5 – 1 | -1 | false | —
+
+COW_DEFAULT | COW_NECK | COW_NECK | 4 | 0 | 0 – 1 | 10 | false | —
+
+DEER_DEFAULT | DEER_NECK | DEER_NECK | 3 | 2 | 0 – 1 | 5 | true | —
+
+DONKEY_DEFAULT | DONKEY_NECK | DONKEY_NECK | 3 | 2 | 0 – 1 | 5 | true | —
+
+ELK_DEFAULT | ELK_NECK | DEER_NECK | 3 | 2.5 | 0 – 1 | 8 | false | —
+
+GOAT_DEFAULT | GOAT_NECK | DEER_NECK | 2.25 | 2 | 0 – 0.5 | 5 | true | CLIPSET@CREATURES_MAMMAL@GOAT@AGITATED@WALK@ONE_STEP@TIRED@FORWARD
+
+HORSE_DEFAULT | HORSE_NECK | HORSE_NECK | 4 | 0 | 0 – 1 | -1 | false | —
+
+Human_Default | HUMAN_NECK, HUMAN_ANKLES, HUMAN_TORSO | HUMAN_TORSO | 4 | 0 | 0 – 1 | -1 | false | —
+
+JAVELINA_DEFAULT | JAVELINA_NECK | BOAR_NECK | 3 | 2 | 0 – 0.5 | 5 | true | CLIPSET@CREATURES_MAMMAL@BOAR@AGITATED@WALK@ONE_STEP@TIRED@FORWARD
+
+MOOSE_DEFAULT | MOOSE_NECK | MOOSE_NECK | 3 | 2.5 | 0 – 1 | 4.5 | false | —
+
+OX_DEFAULT | OX_NECK | OX_NECK | 4 | 3.5 | 0.5 – 1 | 4.5 | false | —
+
+SHEEP_DEFAULT | SHEEP_NECK | SHEEP_NECK | 2.25 | 2 | 0 – 0.5 | 5 | true | CLIPSET@CREATURES_MAMMAL@SHEEP@AGITATED@WALK@ONE_STEP@FORWARD
+
+Rope points (23) and the lasso model
+
+File: CLassoDataManager (plain XML in the common archive; our export zlib_050_0x3b000__CLassoDataManager.rejoined.xml)
+
+Named points where the rope loop goes: necks for animals, and the neck, ankles or torso for people. Three torso points end in _BOLAS.
+
+Rope point | Flags | Target bones | Points | Knot point | Z offset min / max
+
+ALLIGATOR_NECK | SphericalInterpolation | SKEL_NECK2 | 8 | 0 | 0 / -1
+
+ALLIGATOR_NECK2 | SphericalInterpolation | SKEL_NECK2 | 8 | 0 | 0 / -1
+
+ALLIGATOR_NECK3 | SphericalInterpolation | SKEL_NECK2 | 8 | 0 | 0 / -1
+
+BEAR_NECK | SphericalInterpolation | SKEL_NECK2 | 8 | 4 | 0 / -1
+
+BOAR_NECK | SphericalInterpolation | SKEL_NECK2 | 8 | 0 | 0 / -1
+
+BUFFALO_NECK | SphericalInterpolation | SKEL_NECK2 | 8 | 0 | 0 / -1
+
+BULL_NECK | SphericalInterpolation | SKEL_NECK2 | 8 | 0 | 0 / -1
+
+COW_NECK | SphericalInterpolation | SKEL_NECK2 | 8 | 0 | 0 / -1
+
+ELK_NECK | SphericalInterpolation | SKEL_NECK2 | 8 | 4 | 0 / -1
+
+DEER_NECK | SphericalInterpolation | SKEL_NECK2 | 8 | 4 | 0 / -1
+
+DONKEY_NECK | SphericalInterpolation | SKEL_NECK2 | 8 | 0 | 0 / -1
+
+GOAT_NECK | SphericalInterpolation | SKEL_NECK2 | 8 | 4 | 0 / -1
+
+HORSE_NECK | SphericalInterpolation | SKEL_NECK2 | 8 | 0 | 0 / -1
+
+HUMAN_ANKLES | DisableOnMount DisableInVehicle DisableWhenSitting BindAnkles | SKEL_L_FOOT, SKEL_L_THIGH, SKEL_R_THIGH | 8 | -1 | 0 / 0.4
+
+HUMAN_NECK | — | SKEL_NECK0 | 8 | -1 | 0 / 0.4
+
+HUMAN_TORSO | DisableInVehicle BindElbows | SKEL_SPINE1 | 8 | -1 | -0.25 / 0.4
+
+HUMAN_TORSO_BOLAS | DisableInVehicle BindElbows | SKEL_SPINE1 | 18 | -1 | -0.25 / 0.4
+
+HUMAN_TORSO_WITH_COAT_BOLAS | DisableInVehicle BindElbows | SKEL_SPINE1 | 18 | -1 | -0.25 / 0.4
+
+HUMAN_TORSO_WITH_SHIRT_BOLAS | DisableInVehicle BindElbows | SKEL_SPINE1 | 18 | -1 | -0.25 / 0.4
+
+JAVELINA_NECK | SphericalInterpolation | SKEL_NECK2 | 8 | 0 | 0 / -1
+
+MOOSE_NECK | SphericalInterpolation | SKEL_NECK2 | 8 | 4 | 0 / -1
+
+OX_NECK | SphericalInterpolation | SKEL_NECK2 | 8 | 0 | 0 / -1
+
+SHEEP_NECK | SphericalInterpolation | SKEL_NECK2 | 8 | 0 | 0 / -1
+
+Rope collision on HORSE_DEFAULT
+
+Capsule | Bone | Radius | Length | Flags
+
+HorseNeckCapsule | SKEL_NECK1 | 0.2 | 0.7 | OwnsLasso ConstrantAndLoopRope Idle
+
+HorseSaddleCapsule | SKEL_SADDLE | 0.25 | 0.5 | OwnsLasso Mounted
+
+HorseSaddleHornCapsule | SKEL_SADDLE | 0.05 | 0.2 | OwnsLasso Mounted
+
+HorseSatchelCapsule | SKEL_R_SATCHELROOT | 0.15 | 0 | OwnsLasso Mounted
+
+The lasso weapon's loop bones, in file order: w_melee_lasso03x_Bone_16, w_melee_lasso03x_Bone_15, w_melee_lasso03x_Bone_14, w_melee_lasso03x_Bone_13, w_melee_lasso03x_Bone_12, w_melee_lasso03x_Bone_11, w_melee_lasso03x_Bone_10, w_melee_lasso03x_Bone_09, w_melee_lasso03x_Bone_08, w_melee_lasso03x_Bone_07, w_melee_lasso03x_Bone_06, w_melee_lasso03x_Bone_05, w_melee_lasso03x_Bone_04, FACIAL_R_LipCorner, w_melee_lasso03x_Bone_02. The second to last one, FACIAL_R_LipCorner, is a face bone name in the middle of the lasso bones; that is how the file has it. w_melee_lasso03x is not among the models we extracted.
+
+This file is stitched from two storage chunks. The join falls on a line break inside the rope points list and reads cleanly.
+
+A hogtied person as something police look for
+
+File: CSearchPointOfInterestRuleSet (plain XML in the common archive; our export zlib_078_0x57000__CSearchPointOfInterestRuleSet.xml)
+
+The search rules define CSearchPointOfInterestHogtiedPed (flags: NeedsLOS RegisterAsEvidence; on finding it the searcher uses the speech context HELP_PED_OUT). It is allowed in 10 search situations:
+
+Situation | Weight | Flags
+
+CSIInitialSearch | 2f | BlockPeripheralChecks
+
+CSIExtendedSearch | 2f | BlockPeripheralChecks
+
+PursuitSearch | 1.25f | MarkVisitedWhenVisible BlockPeripheralChecks
+
+PursuitSearch_Thorough | 1.25f | MarkVisitedWhenVisibleAndFarFromSuspect BlockPeripheralChecks
+
+CSITownInitialSearch | 2f | BlockPeripheralChecks
+
+CSITownInitialSearchHighSeverity | 2f | BlockPeripheralChecks
+
+CSITownExtendedSearch | 2f | BlockPeripheralChecks
+
+BountyHuntersCSI | 2f | BlockPeripheralChecks
+
+CSIRussianHouseAttackInitialSearch | 2f | BlockPeripheralChecks
+
+CSIRussianHouseAttackExpandedSearch | 2f | BlockPeripheralChecks
+
+The accuracy file (CPedAccuracyManager) stores AI_TARGET_HOGTIE_ACCURACY_BOOST in both sets: COMPANION = 3, Default = 3.
+
+Bolas
+
+File: CDamageDataManager (plain XML in the common archive; our export zlib_103_0x70000__CDamageDataManager.rejoined.xml)
+
+The damage rules name the ammo type AMMO_BOLAS 6 times and have 3 modifiers named after bolas: LargeAnimals_BolasRagdollModifier, MediumLargeAnimals_BolasModifiers, BluntArrowAndBolas_NoCriticalAndFatalShots. They sit with the hunting-arrow rules (AMMO_ARROW_SMALL_GAME, AMMO_ARROW_TRACKING). The rope file's HUMAN_TORSO_BOLAS points are listed above.
+
+Speech events
+
+File: naSpeechEventTypeBatchRequestParams (plain XML in the common archive; our export zlib_092_0x67000__naSpeechEventTypeBatchRequestParams.xml)
+
+Speech event types in the voice request list (81 types in all) with this word in the name.
+
+Event type | Priority | IsEnabled
+
+naSET_Player_Lasso_Comment | naSETRP_Default | true
+
+Places (3)
+
+A scenic view called CumberlandRidge_ValentineView and a landing-page video for bigvalley. Neither Cumberland nor Big Valley is in GTA VI's English text.
+
+Scenic view CumberlandRidge_ValentineView
+
+File: CScenicViewManager (plain XML in the common archive; our export zlib_077_0x56000__CScenicViewManager.xml)
+
+One of 5 scenic views in the file: FirstScenicView (disabled), WildlifeScenicView (disabled), MD1Initial (disabled), CumberlandRidge_ValentineView (not disabled), Sniper (not disabled). This one stores Disabled = false. Its player area is CumberlandRidge_ValentineView_Player and its spawn area CumberlandRidge_ValentineView_Spawn. Positions are the file's numbers; we have not placed them on our map, and we make no claim about where they are.
+
+Player area (boxes)
+
+Shape | Position (x, y, z) | Size (x, y, z) | Orientation z
+
+Box | -12.685628, 825.928345, 200 | 55, 55, 40 | -20.999998
+
+Box | -61.72665, 865.995178, 200 | 55, 129, 40 | 27.000008
+
+Box | -78.23246, 922.308899, 200 | 55, 55, 40 | -28.000002
+
+Spawn area (boxes)
+
+Shape | Position (x, y, z) | Size (x, y, z) | Orientation z
+
+Box | -269.265839, 896.128784, 130 | 100, 175, 50 | -16.00001
+
+Box | -364.43634, 687.319031, 130 | 175, 50, 50 | 31.999981
+
+Box | -246.043228, 660.748474, 130 | 185, 100, 50 | -35
+
+Box | -301.570923, 773.853027, 130 | 185, 115, 50 | 7.999989
+
+Landing-page video for the district bigvalley
+
+File: LandingPageVideos (plain XML in the common archive; our export zlib_143_0x122500__LandingPageVideos.xml)
+
+The whole file: two entries (default and bigvalley), each with one video and one sound.
+
+District | Video file | Sound
+
+default | common:/movies/landingPage/bigValley01_crop | BigValley01_Mountain
+
+bigvalley | common:/movies/landingPage/bigValley01_crop | BigValley01_Mountain
+
+The file only names the video and sound; we have not checked whether such a video is in the archives.
+
+In the English game text there is no line with "Cumberland" and no line with "Big Valley". "Valentine" appears in GTA VI's own street name STREET_VALENTINE_NAME = "Valentine Dr" (location table) and in chat lines about Valentine's Day; we do not count those.
+
+Other (29)
+
+A Dead Eye setting, moonshine barrels and animal animations.
+
+Dead Eye: fDeadeyeDistractionDecayCoeff
+
+File: sPedDistractionModifiers (plain XML in the common archive; our export zlib_063_0x47000__sPedDistractionModifiers.xml)
+
+One value in the aim-distraction settings: fDeadeyeDistractionDecayCoeff = 0.16. No other record in these files has "deadeye" in its name. "DEAD EYE" is also the name of a perk card in GTA VI's own zombie arcade game (Arcade perks); that is the game's own text, not this setting.
+
+Moonshine barrels, an oil wagon and other containers
+
+File: CFluidVesselManager (plain XML in the common archive; our export zlib_114_0x7c000__CFluidVesselManager.xml)
+
+The liquid-container list has 51 entries. 3 hold MOONSHINE: p_barrel01ax, p_barrel04b, p_barrel010x. Below are the 15 entries whose names start with p_ or are a cart or wagon; that naming matches Red Dead Redemption 2 (our reading). The other entries use GTA-style names such as Prop_AM_Keg_01a and trailerfuel. p_barrelmoonshine is set to WATER in the file.
+
+Model name | Liquid | Other values | In our models
+
+p_barrel01ax | MOONSHINE | shapeType 0 | no
+
+p_barrel02x | WATER | shapeType 0 | no
+
+p_barrel03x | WATER | shapeType 0 | no
+
+p_barrel04b | MOONSHINE | shapeType 0 | no
+
+p_barrel010x | MOONSHINE | shapeType 0 | no
+
+p_watertower_med_02b | WATER | minImpulse 20, shapeType 0 | no
+
+p_watertower_lrg_05b | WATER | minImpulse 20, shapeType 0 | no
+
+p_barrelmoonshine | WATER | shapeType 0 | no
+
+p_barrelwater01x | WATER | shapeType 0 | no
+
+p_feedbags01x | GRAIN | shapeType 0 | no
+
+cart05 | WATER | shapeType 0 | no
+
+oilwagon01x | OIL | minMass 700, shapeType 0 | no
+
+oilwagon02x | OIL | minMass 700, shapeType 0 | no
+
+p_barrel_cor01x | KEROSENE | shapeType 0 | no
+
+p_waterTrough01x | (none) | — | no
+
+GTA VI has its own moonshine props, such as prop_am_still_moonshine_01a and prop_am_moonshine_jar_01a; they are not in this list.
+
+Animal fight animations with A_C_ names
+
+File: CAnimalAnimationContexts (plain XML in the common archive; our export zlib_016_0x19000__CAnimalAnimationContexts.xml)
+
+13 animal animation contexts pair animals by the same A_C_ model names (such as cougar, wolf, deer, cow and alligator). As above, none of these names is among our extracted models.
+
+Animals | Clip set
+
+A_C_Cougar_01 + A_C_Buck_01 | creatures_mammal@cougar@melee@paired@buck
+
+A_C_Cougar_01 + A_C_Deer_01 | creatures_mammal@cougar@melee@paired@buck
+
+A_C_Cougar_01 + A_C_Rabbit_01 | creatures_mammal@cougar@melee@paired@rabbit
+
+A_C_WOLF + a person | CREATURES_MAMMAL@TEST@WOLF@MELEE@ATTACKS@BASIC
+
+A_C_WOLF_Medium + a person | CREATURES_MAMMAL@TEST@WOLF_MEDIUM@MELEE@ATTACKS@BASIC
+
+A_C_WOLF_Small + a person | CREATURES_MAMMAL@TEST@WOLF_SMALL@MELEE@ATTACKS@BASIC
+
+A_C_WOLF (list: A_C_BUCK_01, A_C_DEER_01, A_C_ELK_01, A_C_Pronghorn_01) | CREATURES_MAMMAL@WOLF_VS_DEER@MELEE@STREAMED_CORE
+
+A_C_WOLF_Medium (list: A_C_BUCK_01, A_C_DEER_01, A_C_ELK_01, A_C_Pronghorn_01) | CREATURES_MAMMAL@WOLF_MEDIUM_VS_DEER@MELEE@STREAMED_CORE
+
+A_C_WOLF_Small (list: A_C_BUCK_01, A_C_DEER_01, A_C_ELK_01, A_C_Pronghorn_01) | CREATURES_MAMMAL@WOLF_SMALL_VS_DEER@MELEE@STREAMED_CORE
+
+A_C_WOLF + A_C_COW | CREATURES_MAMMAL@WOLF_VS_COW@MELEE@STREAMED_CORE
+
+A_C_WOLF_Medium + A_C_COW | CREATURES_MAMMAL@WOLF_MEDIUM_VS_COW@MELEE@STREAMED_CORE
+
+A_C_WOLF_Small + A_C_COW | CREATURES_MAMMAL@WOLF_SMALL_VS_COW@MELEE@STREAMED_CORE
+
++ a person (list: A_C_Alligator_01, A_C_Alligator_02, A_C_Alligator_03) | CLIPSET@GAMEPLAY@MELEE@UNARMED@HIT_REACTS@KNOCKBACK
+
+GTA VI's own horses, lassos and coaches
+
+Not every horse or lasso in the files is a leftover. These belong to GTA VI itself (Leonida places, GTA-style model names, or the game's own text), so we do not count them above.
+
+Name | Where | Note
+
+crm_horse_generic_m_00 | Character model (complete animal) | GTA VI's own horse, with a saddle and blanket among its parts.
+
+Penned horses, e.g. AmbrosiaFarms/Perschars/Animals/Lo_Afm_Horse_1 | CPedScheduleInfoManager | 6 schedule names at Ambrosia Farms, the swamp safari and the abattoir. Leonida places.
+
+Horse props such as prop_am_horse_obstacle_01a, prop_am_farm_horsefeeder_01a | Props | GTA VI-style prop names.
+
+'90 Lasso and "Lasso fries" at Chacey's | Vehicle; game text | A car and a fast-food line in GTA VI's own text.
+
+coach | Vehicle | The model coach is the Dashound bus.
+
+"stagecoach" and "Blackwater" in Rust McCreary, a western | Game text (book) | GTA VI's own western novel pages.
+
+"DEAD EYE" | Game text | A perk card in the zombie arcade game (Arcade perks).
+
+"hogtie" | Game text | 3 lines of dialogue use the word.
+
+How we looked
+
+We searched all plain XML files we exported from the common archive for the words horse, wagon, stagecoach, coach, lasso, hogtie, moonshine, deadeye, bolas, saddle, satchel, Cumberland, Valentine, Big Valley and the A_C_ prefix, then kept the records whose names point at Red Dead Redemption 2-style content and set aside the ones that are clearly GTA VI's own. Which names to keep is our choice.
+
+We then checked each model name against the 27,693 props, 2,875 characters and animals and 326 vehicles we extracted for this site, and every name against the game's text (by its hash). Two of the files (the lasso file and the graphics file) were split across storage chunks and stitched back together by us; both joins were checked by hand.
+
+Source
+
+All record names and values come from the game files of GTA VI (version 1.0.2.1, Xbox Series), from plain XML stored in the common archive: CAnimalAnimationContexts, CBreakableVehicleDoorLockManagerData, CClimbTuneMgr, CDamageDataManager, CFleeDecisionMakerData, CFluidVesselManager, CGraphicsDefinitionsData, CLassoDataManager, CPedAccuracyManager, CPedFormationInfoManager, CPedInventoryLoadOutManager, CPedMotivationInfoManager, CPedScheduleInfoManager, CScenicViewManager, CSearchPointOfInterestRuleSet, CSnowTrackData, LandingPageVideos, naSpeechEventTypeBatchRequestParams, sPedDistractionModifiers. Calling them Red Dead Redemption 2-style, the grouping into themes, the plain-English notes, the units, the bar chart, the set numbers, the model and text checks and the layout are ours. Shortened numbers drop trailing zeros only (0.150000 is shown as 0.15).
+
+Spotted a mistake? Tell us on Discord.
+

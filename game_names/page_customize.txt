@@ -1,0 +1,55 @@
+PAGE: Outfit customizer: Jason and Lucia
+Source: https://six.mics.dev/customize
+========================================================================
+GTA VI · Built from the game files
+
+Outfit customizer: Jason and Lucia
+
+Dress Jason or Lucia piece by piece, or start from one of the game's own outfits: 636 pieces in their wardrobes and 500 outfits the game lists for them, on a 3D model that changes as you pick. You can also pick nails and paint them in the game's own nail colours, and try hair, beards and eyebrows built from the game's hair strands. All the clothes and nails are the game's models; the clothes colours, hair colours, slot names and the rules for what goes together are ours, see the notes below.
+
+Sign in to see the 3D model
+
+The 3D view is for signed-in members. Sign in with Discord (free) to turn the model around and see every change. You can still pick pieces below.
+
+Outfit 1
+
+Wearing now
+
+Game outfits
+
+Nails
+
+Hair
+
+Pieces by slot
+
+What is exact and what is ours
+
+From the game files, exact: the pieces in each wardrobe, the outfits the game lists for Jason and Lucia and their order, which pieces each outfit uses, the 3D models, Jason's and Lucia's own heads and face textures, and Lucia's body textures.
+
+Who is who: the game files call the two players player_story000_01 and player_story000_00. That the first is Jason and the second Lucia is our reading (male and female body, and their head models).
+
+Colours are our approximation. Each piece is painted one colour, taken from the first colour of the colour set the game stores for it. Prints, logos and patterns are not shown, and a piece in two colourways is listed twice.
+
+Slots, piece names and outfit numbers are ours. The game has no player-facing names for these pieces; we name them from their internal model names (for example "Cargo shorts 001"). Outfits are numbered in the game's order. 5 outfits have an internal name we recovered by hash search; one marked "name is a guess" may be a chance match.
+
+What goes together is our rule. Picking a dress or one-piece takes off the top, shirt, bra and trousers, and body armour or belt gear takes off a jacket, and tights take off trousers, because no game outfit of that character combines them. Other mixes are allowed even if they clip.
+
+Underwear: when nothing covers the hips (and for Lucia, the chest), the page adds a default underwear piece. That is our choice.
+
+Hair: the hair, beard, eyebrow and eyelash pieces in the outfits are one-triangle placeholders; the game draws hair from separate strand data ("grooms"). The Hair box shows those grooms: the guide strands are the game's, and we fill in the strands between them (a random mix of three guides each) and draw them as thin ribbons, so the real hair looks fuller and softer. Which groom Jason or Lucia actually wears is not in the data we can read. Hairstyle #4761 to #4811 ("possibly Lucia's") and #4812 to #4836 ("possibly Jason's") are our guess from the order of the files and from how they fit each head; they are listed first, but they are not confirmed. The head grooms are made for one of two head shapes and fit Jason's or Lucia's head model without moving them; one made for the other head is resized by us. The hair colour names are from the game's barber text; the colour each name stands for is our pick (the game's hair colour values are not known). All grooms are on Hair, beards and fur.
+
+Missing: watches: they are stored on the wrist bone and we have no skeleton to place them. Teeth and fine body details are left out.
+
+Nails: the nail models are the game's and sit where the game puts them. For Lucia's short, medium and toe nails the colours are the game's own lists for each model (39, 46 and 6 colours), with the exact colour values. The game gives every fingernail its own colour slot, so some colours paint one or two nails differently; we show that as the game stores it. Names for the colours are not in the files; the word shown is the game's colour tag. The long nails are not in Lucia's wardrobe, and Jason has no nails in his wardrobe at all, so for those we offer Lucia's 60 fingernail colours (our pick). Most of Lucia's game outfits that wear nails keep the colour in an older palette we cannot read: we then show the first colour with the same tag, or a plain colour, and say so. "Your own colour" is not from the game. Nails are shown as a plain glossy colour. Toenails are not drawn under socks or closed shoes; only flip-flops and sandals show them (our rule).
+
+The model stands in the A-pose it is built in, without animation. Skin can show through tight clothes because the game's runtime trimming of hidden body parts is not applied.
+
+For the full outfit lists of every character, with colours, see Character outfits. Single pieces are in Clothes.
+
+Source
+
+Wardrobes, outfit lists, piece models, colour sets and textures come from the character data in the game files of GTA VI (version 1.0.2.1, Xbox Series), read with our own tools and the RageForge library. Model names are matched by their hash and are exact. Hair strands come from the game's groom data, read with our own tools. Which player is which, the colours, slot names, piece names, the rules for what goes together, the extra hair strands, the hair owner guesses and the layout are ours.
+
+Spotted a mistake? Tell us on Discord.
+

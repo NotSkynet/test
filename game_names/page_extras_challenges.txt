@@ -1,0 +1,617 @@
+PAGE: Challenges
+Source: https://six.mics.dev/extras/challenges
+========================================================================
+GTA VI · From the game's own text
+
+Challenges
+
+178 challenge names and unlock conditions from GTA VI's text, grouped by kind.
+
+Open the searchable list See the challenge badges (80)
+
+Named challenges 34
+
+Griffin - 3-Point Range - Beginner Challenge Galería de tres puntos Griffin: desafío de principiante
+
+Griffin - 3-Point Range - Intermediate Challenge Galería de tres puntos Griffin: desafío intermedio
+
+Griffin - Compound Range - Intermediate Challenge Galería del complejo Griffin: desafío intermedio
+
+Griffin - Compound Range - Advanced Challenge Galería del complejo Griffin: desafío avanzado
+
+Griffin - Compound Range - Master Challenge Galería del complejo Griffin: desafío de as
+
+Griffin - Hook Range - Intermediate Challenge Galería en curva Griffin: desafío intermedio
+
+Griffin - Hook Range - Advanced Challenge Galería en curva Griffin: desafío avanzado
+
+Griffin - Loop Range - Intermediate Challenge Galería en bucle Griffin: desafío intermedio
+
+Griffin - Loop Range - Advanced Challenge Galería en bucle Griffin: desafío avanzado
+
+Griffin - Maze Range - Beginner Challenge Galería laberíntica Griffin: desafío de principiante
+
+Griffin - Maze Range - Advanced Challenge Galería laberíntica Griffin: desafío avanzado
+
+Griffin - Villa Range - Advanced Challenge Galería de la villa Griffin: desafío avanzado
+
+Griffin - Villa Range - Master Challenge Galería de la villa Griffin: desafío de as
+
+Rodgers Ranch - Alien Range - Beginner Challenge Galería de alienígenas del rancho Rodgers: desafío de principiante
+
+Rodgers Ranch - Alien Range - Master Challenge Galería de alienígenas del rancho Rodgers: desafío de as
+
+Rodgers Ranch - Cops & Robbers Range - Beginner Challenge Galería de ladrones y policías del rancho Rodgers: desafío de principiante
+
+Rodgers Ranch - Cops & Robbers Range - Intermediate Challenge Galería de ladrones y policías del rancho Rodgers: desafío intermedio
+
+Rodgers Ranch - Cops & Robbers Range - Advanced Challenge Galería de ladrones y policías del rancho Rodgers: desafío avanzado
+
+Rodgers Ranch - Hunting Range - Beginner Challenge
+
+Rodgers Ranch - Hunting Range - Intermediate Challenge Galería de caza del rancho Rodgers: desafío intermedio
+
+Rodgers Ranch - Hunting Range - Advanced Challenge Galería de caza del rancho Rodgers: desafío avanzado
+
+Rodgers Ranch - Market Range - Beginner Challenge Galería del mercado del rancho Rodgers: desafío de principiante
+
+Rodgers Ranch - Market Range - Intermediate Challenge Galería del mercado del rancho Rodgers: desafío intermedio
+
+Rodgers Ranch - Market Range - Advanced Challenge
+
+Rodgers Ranch - Zombie Range - Intermediate Challenge Galería de zombis del rancho Rodgers: desafío intermedio
+
+Rodgers Ranch - Zombie Range - Master Challenge Galería de zombis del rancho Rodgers: desafío de as
+
+Mud Club: Air Time Challenge Club del barro: desafío de Tiempo en el aire
+
+Mud Club: Hill Climb Challenge Club del barro: desafío de Subida a la colina
+
+Racing Challenge - Hill Climb Desafío de carreras: Subida a la colina
+
+Racing Challenge - Swamp Run Desafío de carreras: Carrera pantanosa
+
+Dino Golf Challenge
+
+Mount Hailes Golf Challenge Desafío de Mount Hailes
+
+Chicken Challenge Desafío Pollo
+
+Papa Audacity's Challenge Desafío de Papa Audacity
+
+Basketball 4
+
+Score a basketball shot at 3 different hoops in a day. Encesta en 3 canastas de baloncesto diferentes en un día.
+
+Score a basketball shot at all 100 hoops in Leonida. Encesta en las 100 canastas de baloncesto de Leónida.
+
+Score at 10 different basketball hoops Encesta en 10 canastas de baloncesto diferentes.
+
+Score at 100 different basketball hoops Encesta en 100 canastas de baloncesto diferentes.
+
+Combat 5
+
+Drive-by kill 5 enemies in under 1 minute without exiting your vehicle. Mata a 5 enemigos disparando desde un vehículo en menos de 1 minuto sin bajarte.
+
+Kill 3 enemies in under 10 seconds with a scoped sniper rifle from 91.5 meters. Mata a 3 enemigos en menos de 10 segundos con un fusil de francotirador con mira telescópica a 91,5 metros.
+
+Kill 4 enemies with headshots in a single use of combat focus. Mata a 4 enemigos de tiros a la cabeza con un solo uso de la concentración en combate.
+
+Kill or injure 5 enemies with fire damage in under 15 seconds. Mata o haz daño a 5 enemigos con fuego en menos de 15 segundos.
+
+Kill or injure 8 enemies with explosives in under 20 seconds without taking damage. Mata o haz daño a 8 enemigos con explosivos en menos de 20 segundos sin sufrir daño.
+
+Criminal 2
+
+Steal a weapon from the trunk of 5 different law enforcement vehicles without dying or being arrested. Roba un arma del maletero de 5 vehículos policiales diferentes sin que te maten ni te detengan.
+
+Tow an occupied law enforcement vehicle for 1.6 kilometers without stopping. Remolca un vehículo policial ocupado durante 1,6 kilómetros sin pararte.
+
+Exploration 1
+
+Scan any 4 landmarks, curiosities, or sculptures with WAiNK. Escanea 4 puntos de interés, curiosidades o esculturas cualesquiera con WAiNK.
+
+Fishing 6
+
+Cal challenged you to catch a channel catfish larger than 6 lbs 2 oz. Cal te ha retado a capturar un bagre americano que pese más de 6 lb y 2 oz.
+
+Cal challenged you to catch a cobia larger than 21 lbs 1 oz. Cal te ha retado a capturar una cobia que pese más de 21 lb y 1 oz.
+
+Cal challenged you to catch a cobia larger than 9.6 kg. Cal te ha retado a capturar una cobia que pese más de 9,6 kg.
+
+Cal challenged you to catch a stoplight parrotfish larger than 0.9 kg. Cal te ha retado a capturar un pez loro que pese más de 0,9 kg.
+
+Cal challenged you to catch a stoplight parrotfish larger than 2 lbs. Cal te ha retado a capturar un pez loro que pese más de 2 lb.
+
+Catch a fish weighing 20 pounds or more. Pesca un pez de 20 libras de peso o más.
+
+Fitness 4
+
+Cycle 15 miles in a day. Recorre 15 millas en bicicleta en un día.
+
+Swim 3 miles in a day.
+
+Swim 4.9 kilometers in a day. Recorre 4,9 kilómetros a nado en un día.
+
+Swim from Tequesta Retreat to Starfish Island in under 15 minutes. Ve nadando del Retiro de Tequesta a la Isla Starfish en menos de 15 minutos.
+
+Flying 2
+
+Jump out of an aircraft from a height of 0.8 kilometers or more, and parachute into the Vice City Oceanarium orca tank or dolphin tank without dying. Salta de una aeronave desde una altura de 0,8 kilómetros o más, y llega en paracaídas al tanque de las orcas o de los delfines del oceanario de Vice City sin morir.
+
+Perform a 100 foot or lower flyover of all 41 Vice City and Vice Beach helipads in under 10 minutes. Sobrevuela a 100 pies o menos los 41 helipuertos de Vice City y Vice Beach en menos de 10 minutos.
+
+Golf 1
+
+Play 18 holes at both King Gator and Frontier Adventure Golf in a day, finishing with a par score or less. Juega 18 hoyos en King Gator y Frontier Adventure Golf en un día terminando con una puntuación par o inferior.
+
+Hunting 2
+
+Complete all Hunting challenges Completa todos los desafíos de Caza.
+
+Kill all 8 unique animals. Mata los 8 animales únicos.
+
+Other 3
+
+Complete In Under 20 Minutes Completar en menos de 20 minutos
+
+Complete all Compound challenges Completa todos los desafíos de Complejo.
+
+Complete all Wild West Lane challenges Completa todos los desafíos del Salvaje Oeste.
+
+Racing 2
+
+Get 1st place in any 3 races using a muscle car, a sports car, and a supercar.
+
+Get 3 consecutive 1st place race wins in a single day at Thrillbilly Mud Club, Gellhorn International Raceway, and Boone Speedway without quitting or restarting.
+
+Shooting ranges 1
+
+Earn a medal at both shooting ranges in a day. Gana una medalla en las dos galerías de tiro en un día.
+
+Shopping 5
+
+Buy cosmetic upgrades for 5 sidearms and 5 longarms at Ammu-Nation. Compra mejoras estéticas para 5 armas cortas y 5 armas largas en Ammu-Nation.
+
+Make 5 modifications to your vehicle using a mod shop.
+
+Spend over $250 at convenience stores or liquor stores in a day. Gasta 250 $ en minisúpers o licorerías en un día.
+
+Spend over $5,000 on clothing.
+
+Spend over $50,000 at Ammu-Nations. Gasta más de 50 000 $ en Ammu-Nation.
+
+Stunt jumps 48
+
+Jump a vehicle more than 100 feet over a drawbridge 3 times without exiting the vehicle. Salta con un vehículo más de 100 pies sobre un puente levadizo 3 veces sin bajarte de él.
+
+Land a backflip Completa un mortal hacia atrás.
+
+Land a backflip over Interstate 404
+
+Land a backflip over Thundergolf Completa un mortal hacia atrás sobre Thundergolf.
+
+Land a backflip over the Center Of Praise & Purpose Completa un mortal hacia atrás sobre el Centro de culto y propósito.
+
+Land a backflip over the train tracks Completa un mortal hacia atrás sobre las vías del tren.
+
+Land a backflip with your partner Completa un mortal hacia atrás con tu pareja.
+
+Land the jump going over 100mph Completa el salto yendo a más de 100 mph.
+
+Land the jump going over 120kph using a vehicle from the Pickups category
+
+Land the jump going over 160kph Completa el salto yendo a más de 160 km/h.
+
+Land the jump going over 50mph with a 3-star wanted level Completa el salto yendo a más de 50 mph y con un nivel de búsqueda de 3 estrellas.
+
+Land the jump going over 64kph using a yellow taxi Completa el salto yendo a más de 64 km/h con un taxi amarillo.
+
+Land the jump going over 65mph using a personal vehicle Completa el salto yendo a más de 65 mph con un vehículo personal.
+
+Land the jump going over 75mph using a vehicle from the Pickups category Completa el salto yendo a más de 75 mph con un vehículo de la categoría Camionetas.
+
+Land the jump going over 80kph with a 3-star wanted level Completa el salto yendo a más de 80 km/h y con un nivel de búsqueda de 3 estrellas.
+
+Land the jump going over 80mph using a personal vehicle Completa el salto yendo a más de 80 mph con un vehículo personal.
+
+Land the jump in the LPL parking lot
+
+Land the jump inside the LPL parking lot Completa un salto dentro del aparcamiento de SEL.
+
+Land the jump on Interstate 27 Completa un salto en la interestatal 27.
+
+Land the jump on Interstate 97 Completa un salto en la interestatal 97.
+
+Land the jump on the Goliath Global roof Completa un salto en el tejado de Goliath Global.
+
+Land the jump on the Mariner's Highway Completa un salto y aterriza bien en Mariner's Highway.
+
+Land the jump on the opposite train tracks Completa un salto y aterriza en las vías de tren del otro lado.
+
+Land the jump over a train Completa un salto sobre un tren.
+
+Land the jump over the abandoned barn Completa un salto sobre el granero abandonado.
+
+Land the jump over the bridge
+
+Land the jump using a Grotti Cheetah while listening to Vice City FM Completa el salto con un Grotti Cheetah mientras escuchas Vice City FM.
+
+Land the jump using a Mer-Can Outlaw
+
+Land the jump using a law enforcement vehicle with the siren on Completa el salto con un vehículo policial con la sirena encendida.
+
+Land the jump using a personal vehicle Completa el salto con un vehículo personal.
+
+Land the jump using a quad bike
+
+Land the jump using a stolen Bravado Bison Completa un salto con un Bravado Bison robado.
+
+Land the jump using a stolen Vapid Dominator GT Haz el salto con un Vapid Dominator GT robado.
+
+Land the jump using a stolen vehicle Completa el salto con un vehículo robado.
+
+Land the jump using a vehicle from the Pickups category Completa el salto con un vehículo de la categoría Camionetas.
+
+Land the jump using a yellow taxi
+
+Land the jump with a 3-star wanted level using a stolen vehicle Completa el salto con un nivel de búsqueda de 3 estrellas usando un vehículo robado.
+
+Land the jump with a 4-star wanted level Completa el salto con un nivel de búsqueda de 4 estrellas.
+
+Land the jump with a distance over 250ft
+
+Land the jump with a distance over 46m Completa un salto de más de 46 m.
+
+Land the jump with a distance over 76m Completa un salto de más de 76 m.
+
+Land the jump with a distance over 80ft Completa un salto de más de 80 pies.
+
+Land the jump with your partner Completa el salto con tu pareja.
+
+Land the jump with your partner using a personal vehicle
+
+Land the jump with your partner using a stolen vehicle Completa el salto con tu pareja usando un vehículo robado.
+
+Land the jump with your partner while listening to Back Country Radio Completa el salto con tu pareja mientras escucháis Back Country Radio.
+
+Land your jump on Interstate 45
+
+Land your jump over a boat Completa un salto sobre un barco.
+
+Vehicles 4
+
+Drive to every city and town in Leonida in a day without exiting your vehicle except to refuel.
+
+Hit a speed of 282kph in a car, truck, or on a motorcycle.
+
+Perform a wheelie for 0.4 kilometers. Recorre 0,4 kilómetros haciendo un caballito.
+
+Take a 1 mile train ride in each of the 5 counties in a day without skipping.
+
+Shop unlock conditions 27
+
+Win both races at Ambrosia Raceway Gana en ambas carreras en la pista de carreras de Ambrosía.
+
+Complete all races at Animal Crackers - Big Pine Completa todas las carreras en Animalotes: Big Pine.
+
+Complete all races at Animal Crackers - Grayson Completa todas las carreras en Animalotes: Grayson.
+
+Complete all races at Animal Crackers - Ranchers Completa todas las carreras en Animalotes: Ranchers.
+
+Complete all races at Animal Crackers - Redshaw's Completa todas las carreras en Animalotes: Redshaw's.
+
+Finish in the top three in every Animal Crackers race Queda en el top tres en todas las carreras de Animalotes.
+
+Win every Animal Crackers race Gana todas las carreras de los Animalotes.
+
+Win both races at Boone Speedway Gana en ambas carreras en la pista rápida de Boone.
+
+Complete all races at Gellhorn Raceway Completa todas las carreras en la pista de carreras de Gellhorn.
+
+Finish in the top three in every superbike race at Gellhorn Raceway Queda en el top tres en todas las carreras de supermotos en la pista de carreras de Gellhorn.
+
+Finish in the top three in every supercar race at Gellhorn Raceway Queda en el top tres en todas las carreras de supercoches en la pista de carreras de Gellhorn.
+
+Win every Gellhorn Raceway race Gana todas las carreras de la pista de carreras de Gellhorn.
+
+Complete all races at Hit 'n' Run VC - Gloriana Key Completa todas las carreras en Hit 'n' Run VC: Cayo Gloriana.
+
+Complete all races at Hit 'n' Run VC - La Perle Completa todas las carreras en Hit 'n' Run VC: La Perle.
+
+Complete all races at Hit 'n' Run VC - Ocean Beach Completa todas las carreras en Hit 'n' Run VC: Ocean Beach.
+
+Complete all races at Hit 'n' Run VC - Salton Completa todas las carreras en Hit 'n' Run VC: Salton.
+
+Finish in the top three in every Hit 'n' Run VC race Queda en el top tres en todas las carreras de Hit 'n' Run VC.
+
+Win every Hit 'n' Run VC race Gana todas las carreras de los Hit 'n' Run VC.
+
+Finish in the top three in every Keep it PG race Queda en el top tres en todas las carreras de Objetivo PG.
+
+Earn a medal in every racing challenge except those at the Mud Club Gana una medalla en todos los desafíos de carreras excepto en los del club del barro.
+
+Earn gold in every racing challenge except those at the Mud Club Consigue el oro en todos los desafíos de carreras excepto en los del club del barro.
+
+Complete all 130 stunt jumps Completa los 130 saltos acrobáticos.
+
+Complete all races at the Mud Club Completa todas las carreras en el club del barro.
+
+Earn a medal in every Mud Club racing challenge Gana una medalla en todos los desafíos de carreras del club del barro.
+
+Earn gold in every Mud Club racing challenge Consigue el oro en todos los desafíos de carreras del club del barro.
+
+Finish in the top three in every Mud Club race Queda en el top tres en todas las carreras del club del barro.
+
+Win every Mud Club race Gana todas las carreras del club del barro.
+
+Codes and safes 27
+
+Safe code: 1282 Código de la caja fuerte: 1282
+
+Im writin this down because your too fucked up to remember When the moneys all counted take it to the crib across the alley. Upstairs, third door from the right Safe Code 4124 Te escribo esto porque estás demasiado jodido para recordarlo Cuando hayas contado el dinero, llévalo a la casa que hay al otro lado del callejón. Arriba, tercera puerta desde la derecha Código de la caja fuerte 4124
+
+Facility 1 wydd need someone to deliver down here... u got a guy?? plsplspslpslpsl sweattttyyyy af come join in HYPE FACILITY NUMBER 1 if u wanna get naked we sucking on space rocks drinking gasolineeeee bbyyyyyyy CC'ing HR@BurgIndustries yo HR can u squirt?? I can squirt. New safe code 80085 Instalación 1 q aces necesito que alguien haga una entrega aquí abajo... tienes a alguien? porfiporfiporfiporfi ostia q sudada si kieres desnudart únete a la INSTALACIÓN 1 LA MÁS GUAY estamos chupando rocas espaciales bebiendo gasolinaaaa cariiii Pongo en copia a HR@BurgIndustries ey gente de rrhh, podéis correros? Yo sí. Nuevo código 80085
+
+Safe code: 6815 Código de la caja fuerte: 6815
+
+Safe code from Yasmani: 0161 Código de la caja fuerte de parte de Yasmani: 0161
+
+THE SAFE CODE IS NOW --1578-- --8120-- --7654-- STOP writing this stuff down right by the safe! Call Javon if you forgot. Or go see Kade at the docks, he got the list EL NUEVO CÓDIGO DE LA CAJA FUERTE ES --1578-- --8120-- --7654-- ¡Deja de apuntarlo al lado de la caja! Llama a Javon si se te olvida. O vete a ver a Kade en los muelles, que él tiene la lista.
+
+Safe code from Yasmani: 3101 Código de la caja fuerte de Yasmani: 3101
+
+Safe code: 1632 Código de la caja fuerte: 1632
+
+Storage unit code: 61484 Código del trastero: 61484
+
+Code: 0420 Código: 0420
+
+Use the No Flusher code: 00-00-02. Usa el código Anticisterna: 00-00-02.
+
+Storage unit code: 92665 Código del trastero: 92665
+
+Safe code from Yasmani: 9283 Código de la caja fuerte de parte de Yasmani: 9283
+
+Safe code: 7256 Código de la caja fuerte: 7256
+
+Safe code: 2407 Código de la caja fuerte: 2407
+
+Facility 5 wydd need someone to deliver down here... u got a guy?? plsplspslpslpsl sweattttyyyy af come join in HYPE FACILITY NUMBER 1 if u wanna get naked we sucking on space rocks drinking gasolineeeee bbyyyyyyy CC'ing HR@BurgIndustries yo HR can u squirt?? I can squirt. New safe code 80085 Instalación 5 q haces necesito que alguien haga una entrega aquí abajo... tienes a alguien? porfiporfiporfiporfi ostia q sudada si kieres desnudart únete a la INSTALACIÓN 1 LA MÁS GUAY estamos chupando rocas espaciales bebiendo gasolinaaaa cariiii Pongo en copia a HR@BurgIndustries ey gente de rrhh, podéis correros? Yo sí. Nuevo código 80085
+
+Yeah, Brian has a lockup in Hamlet. Passcode: 7700. Sí, Brian tiene un escondite en Hamlet. Combinación: 7700.
+
+Safe code: 5853 Código de la caja fuerte: 5853
+
+No Flusher code: 00-00-02
+
+Safe code from Yasmani: 7468
+
+A scrawled note with a safe code said something was delivered to this old bowling alley. Una nota garabateada con el código de una caja fuerte decía que habían enviado algo a esta antigua bolera.
+
+Found a safe code on a map in an office. Código de una caja fuerte encontrado en un mapa de una oficina.
+
+Safe code: XYZ Código de la caja fuerte: XYZ
+
+A safe code is sometimes kept at the location or known by staff. Focus to see which staff members may know it. En ocasiones, los códigos estarán en el propio sitio y en otras habrá un miembro del personal que los conozca. Concéntrate para descubrir qué miembros del personal podrían conocerlos.
+
+Safe Code? ¿Código de la caja?
+
+Found a safe code on a map in a security office. Código de una caja fuerte encontrado en un mapa de una oficina de seguridad.
+
+Grocery List - Concha granulated feed - Frozen Shrimp - Dehydroepiandrosterone - bottle of Gros Poulet (to celebrate success!!!!) - Zombix - Abyzmol - Toilet roll SAFE CODE = DOUBLE SUCCESS Lista de la compra - Pienso granulado Concha - Gambas congeladas - Dehidroepiandrosterona - Botella de Gros Poulet (para celebrar el triunfo!!!!) - Zombix - Abyzmol - Papel higiénico CÓDIGO DE SEGURIDAD = EL DOBLE DE ÉXITO
+
+More shooting range challenges 29
+
+Range challenge names and medal goals for Griffin and Rodgers Ranch that the list above didn't have. In alphabetical order.
+
+Get All Gold Medals at Griffin Shooting RangeConsigue todas las medallas de oro en la galería de tiro Griffin.
+
+Get All Gold Medals at Rodgers Ranch
+
+Get gold in all Griffin rangesConsigue el oro en todas las galerías de tiro Griffin.
+
+Get gold in all Rodgers Ranch ranges
+
+Griffin - 3-Point Range - Advanced Challenge
+
+Griffin - Compound Range - Beginner Challenge
+
+Griffin - Hook Range - Beginner Challenge
+
+Griffin - Loop Range - Beginner Challenge
+
+Griffin - Maze Range - Intermediate Challenge
+
+Griffin - Maze Range - Master Challenge
+
+Griffin - Villa Range - Beginner Challenge
+
+Griffin - Villa Range - Freeroam Variant
+
+Griffin - Villa Range - IntermediateGalería de la villa Griffin: intermedio
+
+Griffin - Villa Range - Intermediate Challenge
+
+Rodgers Ranch - Alien Range - Advanced Challenge
+
+Rodgers Ranch - Alien Range - Intermediate Challenge
+
+Rodgers Ranch - Cops & Robbers Range - Master Challenge
+
+Rodgers Ranch - Hunting Range - Master Challenge
+
+Rodgers Ranch - Market Range - Master Challenge
+
+Rodgers Ranch - Saloon Range - Advanced Challenge
+
+Rodgers Ranch - Saloon Range - Beginner Challenge
+
+Rodgers Ranch - Saloon Range - Intermediate Challenge
+
+Rodgers Ranch - Saloon Range - Master Challenge
+
+Rodgers Ranch - Zombie Range - Advanced Challenge
+
+Rodgers Ranch - Zombie Range - Beginner Challenge
+
+Shoot on over to Rodgers Ranch Shooting Range
+
+Shooting Range - Cops & Robbers
+
+Shooting Range - Free Fire Range
+
+Visit the Griffin Shooting Range
+
+Shooting range signs 3
+
+Sign and ad text for the shooting ranges: Griffin and Rodgers Ranch, and custom targets. In alphabetical order.
+
+CUSTOM TARGETS AVAILABLE NOW! WHO'S YOUR FANTASY KILL? FAKE KILL YOUR: HUSBAND | BEST FRIEND | NAGGING MOM WIFE | BOSS | DEAD BEAT DAD NEIGHBOR | COWORKER | NEIGHBOR'S DOG LANDLORD | THAT BITCH ANN | AIRPLANE CLAPPERS¡DIANAS PERSONALIZADAS YA DISPONIBLES! ¿A QUIÉN MATAS EN TUS SUEÑOS HÚMEDOS? SIMULAMOS LA MUERTE DE TU: MARIDO | MEJOR AMIGO/A | MADRE PETARDA ESPOSA | JEFE | PADRE AUSENTE VECINO | COMPI DE TRABAJO | PERRO DEL VECINO CASERO | LA ARPÍA DE ANN | ESA GENTE QUE APLAUDE EN LOS AVIONES
+
+LADIES NIGHT! SHOOTING SCHOOL! FUN FOR ALL AGES! BLAST UR STRESS RIGHT IN THE FACE! GRIFFIN SHOOTING RANGE BOOK NOW! (786) 555-0190 FIRST TIMERS ACCOMPANIED BY REGISTERED MEMBERS SHOOT FREE!
+
+RODGERS RANCH SHOOTING RANGE (999) KIL-SHOTRANCHO Y GALERÍA DE TIRO RODGERS (999) DIS-PARA
+
+Shooting range courses and goals 17
+
+What the text says about the themed range courses, and the goals for medals and stages. Some course lines come twice, once with the scoring rule added. In alphabetical order.
+
+A range depicting a zombie apocalypse.
+
+A range depicting a zombie apocalypse. Finish with the highest score possible.
+
+A range depicting an encounter with visitors from another world.
+
+A range depicting an encounter with visitors from another world. Finish with the highest score possible.
+
+A range resembling a farmers' market full of fresh produce.
+
+A range resembling a farmers' market full of fresh produce. Finish with the lowest time possible.Una galería que representa un mercadillo orgánico lleno de productos frescos. Termina con la máxima puntuación posible.
+
+A woodland range where you can try your hand at hunting.
+
+A woodland range where you can try your hand at hunting. Finish with the highest score possible.
+
+An open range where you can shoot targets for as long as you want, using the weapon of your choice.
+
+B Grade On All Stages - Rifle OnlyCalificación B en todas las fases (solo fusil)
+
+Complete A Stage And Kill All Does
+
+Complete The Past - Pistol Only
+
+Complete more shooting ranges to unlock this one.
+
+Get all bronze medals at all ranges
+
+Get all gold medals at all rangesConsigue todas las medallas de oro en todas las galería de tiro.
+
+Get all silver medals at all rangesConsigue la medalla de plata en todas las galerías de tiro.
+
+Play the Market or Cops & Robbers Ranges
+
+More range course descriptions 18
+
+More descriptions of shooting range courses, like the ones above. Several come in two or three versions, with a scoring rule added or different weapon pickups. The text doesn't name the courses. In alphabetical order.
+
+Maneuver through the building, shooting targets through a linear route. Participant weapons must be picked up during the challenge as indicated. Hit every target, or risk incurring penalties.
+
+Maneuver through the building, shooting targets through a linear route. Pick up weapons in the middle of the course as indicated. Hit every target, or risk incurring penalties.
+
+Maneuver through the building, shooting targets throughout. Pick up weapons during the challenge as indicated. Hit every target, or risk incurring penalties.
+
+Move across the tables, shooting targets in each section. Each table has a new weapon to use for the current section. Hit every target, or risk incurring penalties.Muévete entre las mesas disparando a los objetivos en cada sección. Cada mesa ofrece una nueva arma para la sección actual. Acierta a todos los objetivos o te arriesgarás a sufrir penalizaciones.
+
+Move around a long circuit and shoot the targets at four firing stations.
+
+Move around a long circuit and shoot the targets at four firing stations. Finish with the lowest time possible.
+
+Move in a short loop, taking out targets at seven firing stations.Muévete en un bucle corto y elimina a los objetivos en siete puestos de tiro.
+
+Move in a short loop, taking out targets at seven firing stations. Finish with the lowest time possible.Muévete en un bucle corto y elimina a los objetivos en siete puestos de tiro. Termina en el menor tiempo posible.
+
+Move through a series of residential villas, taking out targets as you go.Recorre una serie de villas residenciales y elimina a los objetivos que te encuentres.
+
+Move through a series of residential villas, taking out targets as you go. Finish with the highest possible time remaining.
+
+Move through the street scene and take out the targets. Pick up weapons in the middle of the course as indicated. Hit every target, or risk incurring penalties.
+
+Negotiate a fortified compound and eliminate the targets inside.
+
+Negotiate a fortified compound and eliminate the targets inside. Finish with the lowest time possible.Recorre un complejo fortificado y elimina a los objetivos que encontrarás dentro. Termina en el menor tiempo posible.
+
+Take out the targets at four stations, curving around to the right as you progress.Elimina los objetivos en cuatro posiciones que van curvándose hacia la derecha al avanzar.
+
+Take out the targets at four stations, curving around to the right as you progress. Finish with the lowest time possible.
+
+Travel through the course and shoot the targets in each section. Participant weapons must be picked up during the challenge as indicated. Hit every target, or risk incurring penalties.Desplázate por el recorrido y dispara a los objetivos de cada sección. Tendrás que ir recogiendo las armas del desafío según se indique. Acierta a todos los objetivos o te arriesgarás a sufrir penalizaciones.
+
+Travel through the course and shoot the targets in each section. Pick up weapons during the course. Hit every target, or risk incurring penalties.Desplázate por el recorrido y dispara a los objetivos de cada sección. Recoge armas a lo largo del recorrido. Acierta a todos los objetivos o te arriesgarás a sufrir penalizaciones.
+
+Travel through the course and shoot the targets in each section. Swap and pick up weapons in the middle of the course as indicated. Hit every target, or risk incurring penalties.
+
+Unlock messages 9
+
+Messages telling you something new is unlocked: aircraft, hairstyles, a vehicle effect, shirts and a weapon variant. The text doesn't say what earns each one. In alphabetical order.
+
+You've unlocked a Black Dragon Mallard at the Sundown Private Airfield in Waning Sands.Has desbloqueado un Mallard Black Dragon en el aeródromo privado de Sundown de Waning Sands.
+
+You've unlocked a Black Dragon Maverick at the Sundown Private Airfield in Waning Sands.
+
+You've unlocked a new beard style for Jason available at any salon.Has desbloqueado un nuevo estilo de barba para Jason. Estará disponible en cualquier peluquería.
+
+You've unlocked a new hairstyle for Jason available at any salon.Has desbloqueado un nuevo peinado para Jason. Estará disponible en cualquier peluquería.
+
+You've unlocked a new hairstyle for Lucia available at any salon.
+
+You've unlocked a unique weapon variant If lost, all owned weapons can be recovered at a locker
+
+You've unlocked the Coal Roll emission effect for selected vehicles at One-Eyed Willie's Auto ShopHas desbloqueado el efecto de emisión Rollo de carbón para vehículos seleccionados en el taller de One-Eyed Willie.
+
+You've unlocked the Coal Roll emission effect for selected vehicles at Wasteland Off-RoadHas desbloqueado el efecto de emisión Rollo de carbón para vehículos seleccionados en Wasteland Off-Road.
+
+You've unlocked two new shirts at Dr. Froogal. Visit the store to collect them.
+
+A Rodgers Ranch ad 1
+
+One more ad for the Rodgers Ranch shooting range.
+
+If you had to commit multiple homicide today, would you know what to do?! If your answer is no then what are you waiting for? Get on down to Rodgers Ranch today! Out of towners mostly welcome! No pronouns To facilitate your shooting experience a full waiver of all your legal rights must be signed for a nominal fee.
+
+Buying a waiver 2
+
+Not counted above: two versions of an objective to buy a waiver from the shop before using the facilities; one ends in "at." where the game puts in a place. That they're for Rodgers Ranch, whose ad asks you to sign a waiver, is our guess. In alphabetical order.
+
+Buy a waiver from the shop to use the facilities at.: adquiere un permiso en la tienda para usar las instalaciones.
+
+Buy a waiver from the shop to use the facilities.
+
+Range goals 4
+
+Four goals to complete all the challenges of a range, matching the Rodgers Ranch ranges above (3-Point, Market, Cops & Robbers, Zombie); the text says "Robbers" and "Zombie Lane". Not counted in the 178 in the title. In alphabetical order.
+
+Complete all 3 Point challenges
+
+Complete all Market challenges
+
+Complete all Robbers challenges
+
+Complete all Zombie Lane challenges
+
+Shadow creature sightings 1
+
+A goal: "Witness all Shadow Creature Sightings". The text doesn't say what the creatures are or where. Not counted in the 178 in the title.
+
+Witness all Shadow Creature Sightings
+
+Source
+
+Names and descriptions come from the text in the game files of GTA VI (version 1.0.2.1, Xbox Series), with the Spanish (Spain) text where the game has it. Groups are ours, made from the wording.
+
+Spotted a mistake? Tell us on Discord.
+
+More lists
+
+More challengesStunt jumpsDrug labsMore placesMissing personsHome lifeRacesGarages and vehiclesMore unique carsBuckMe bankMemesPetsWellnessMore tipsCryptoFurriesMagazinesNavy ORCAsPranks and challengesBooksJournals and notesWinesComicsBurg IndustriesAhol Sniffs GlueCamila FuentesKirk and Mr MangroveAbandoned placesBeefslapValentinaKilltelligencePreppersMattia and KatPresident RussoDodos Rising1010 muralsFire tower logsHalifaxGiorgioPeeweesTyroneNavarro familyWymanKordellAbeCalRaulBrian and DonnieBoobieDunkFOILEDReal DimezBillyKentonNo FlushersCellericaPapa AudacityRules and quick tipsGangs and gang operationsGyms and fitnessCar thefts and robbery jobsSide activitiesWAiNK app descriptionsFishing guideControls: every buttonCheatsUnique cars and where to find themWildlife field guideTrading cardsNews articlesTV news broadcastsTreasure: doubloons and meteoritesHow to play, in the game's own wordsRobbery targets and gang hideoutsBars, food and storesArcade perks (zombie survival)Food and drinksActivities: races, mini golf, shooting ranges and moreShops and what they sell
+

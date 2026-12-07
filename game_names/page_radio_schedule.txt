@@ -1,0 +1,5125 @@
+PAGE: Radio: playlists, DJs & ads
+Source: https://six.mics.dev/radio/schedule
+========================================================================
+GTA VI · From the game's radio config
+
+Radio: playlists, DJs & ads
+
+What each of the 23 stations on the radio wheel has to play, as stored in the game's audio config: the in-game playlists (695 song entries across the stations, 74 of them in unlockable lists), day and night lists, 3,292 recorded DJ lines by kind, the ads and station idents, and each station's rule table for what can follow what (ad breaks, idents, news, DJ talk). Also the hidden radios at venues, the 5 podcasts with their 20 episode titles, and the game's timing settings. Text only: nothing here plays.
+
+Find a song or artist on this page
+
+How the radio decides what plays
+
+The play order is not stored in the files. The game picks the next song, DJ line, ad or ident while you play. What the files hold is the material each station can draw from, a few probabilities, and weight curves that keep ads and idents from coming too often. So the playlists below are sets, listed A–Z by us, not a running order. What is stored is each station's rule table: see How each station runs.
+
+DJ talk
+
+Setting | Chance | Game name
+
+The DJ talks over a song's start or end | 85% | Radio.DjSpeech.PlayProbability
+
+When there is a line made for that song, it is used | 70% | Radio.DjSpeech.TrackSpecificIntroOutroPlayProbability
+
+A time-of-day line is used in its window | 80% | Radio.DjSpeech.TimeOfDayPlayProbability
+
+A weather line is used | 80% | Radio.DjSpeech.WeatherPlayProbability
+
+Time-of-day lines are tied to these windows (game hours):
+
+Morning | 05:00–09:00
+
+Afternoon | 12:00–14:00
+
+Evening | 19:00–21:00
+
+Night | 21:00–03:00
+
+Ads and idents
+
+On almost every music station an ad cannot follow another ad for 8 minutes; after that it gets more likely until it reaches full weight at about 13 minutes (Kaleidoscope FM: 4.4 and 8.3 minutes). Idents (station jingles) wait at least 5 minutes, and the talk segments on Back Country Radio and V-Rock 30 minutes. These minutes are our reading of the weight curves (points read as seconds and weight).
+
+Most stations also have a number tied to their song list that looks like a repeat window, for example 64 for Flash FM's 73 songs: probably “don't replay one of the last 64” (our guess).
+
+News
+
+15 stations have news breaks in their rotation. The news pools hold 46 and 84 clips (52 and 124 minutes); the clips have no titles in the data.
+
+Other settings
+
+Setting | Value | Game name
+
+Mission news stories unlocked at once (max) | 2 | Radio.MaxNumUnlockedMissionNewsStories
+
+News history size (unchecked items) | 3 | Radio.MaxUncheckedNewsHistorySize
+
+Max time, in seconds, a station is caught up after you were away | 600 | Radio.Station.MaxTimeSincePhysicalToProcessSkipsSec
+
+Radio fade-out for a phone call, seconds | 2 | Radio.MobileCall.FadeOutTimeSec
+
+How each station runs
+
+What the files do store is a rule table per station. When an item ends, the table lists what may come next and gives each candidate a weight from its conditions: a fixed number, how many of the same kind just played in a row, how long since that kind last played, and (on 4 stations) the hour of the day. The game then picks one at random by weight; that last step happens in the game's code, which we can't read. The numbers below are the game's; the plain-English wording and the minutes read off the curves are ours (*). How the weights combine (multiplied, then drawn) is the reading of the GTA VI Radio Simulator project, whose format notes led us here.
+
+Ad breaks
+
+A break is a fixed run of ads, set by “ads in a row” step tables: 16 stations play 2 ads and then an ident; Flash FM plays 3, then its own “ident after the ads” and a short sting before the music; Symphony FM plays a single ad. Vice City FM opens each break with an “ident into the ads”. For example Flash FM: another ad ×4 after 1 or 2 ads, ×0 after 3. Break lengths in minutes are our arithmetic* (ads per break × the station's median ad length), shown in each station's details.
+
+By the clock
+
+Some rows only get weight at certain hours. They are curves over 0–24, which we read as the game hour*:
+
+Circoloco Records Radio: song only 06:00–21:00; night song only 21:00–06:00; ad only 06:00–21:00; DJ banter only 06:00–20:00; ident only 06:00–21:00; ident (second set) only 21:00–06:00
+
+Emotion 98.3: talk segment only 06:00–21:00; night talk segment only 21:01–06:00
+
+Honey FM: song only 06:00–20:00; night song only 20:00–06:00; ad only 06:00–20:00; DJ banter only 06:00–20:00; ident only 06:00–20:00; night show intro only 19:31–06:00; unnamed list 0x35224942 only 06:00–20:00; night talk segment only 20:00–06:00
+
+Vice City Rap Radio: unnamed list 0x20e2bcb0 only 07:00–11:00
+
+DJ talk
+
+At each song's start and end the DJ may talk. Each station has an intro list and an outro list of line types, each with its own conditions: no talk right after a talk segment or banter, no generic outro right before the ads or news (the “link into the next item” type has no such block), and the generic intro is switched off when the song has its own line*. Time-of-day lines get no weight for 8:20 after the last one and reach full weight at 20:00; weather lines wait 11:40. Each station also has a talk setting: 0.5 on most; Back Country Radio, Emotion 98.3, Gloriana Blues Radio, Leonida Jazz Radio, Vice City FM have two equal-weight settings, 1 and 2; Kaleidoscope FM, Symphony FM have none (the simulator reads the value as the chance the DJ speaks at all*). The DJ lines themselves have no subtitles in the game's text tables, so we can count them but not quote them.
+
+Station | Ad break | Ads wait* | Idents wait* | DJ talk | Time-of-day lines (M/A/E) | Weather lines (good/bad)
+
+Afrobank FM * | 2 ads, then ident | 8:00 → 13:20 | 5:00 | 0.5 | 8 / 5 / 7 | 10 / 8
+
+Back Country Radio | 2 ads, then ident | 8:00 → 13:20 | 5:00 | 1/2 | 5 / 4 / 3 | 5 / 3
+
+The Chamber 106.6 | 2 ads, then ident | 8:00 → 13:20 | 5:00 | 0.5 | 7 / 6 / 8 | 9 / 6
+
+Circoloco Records Radio | 2 ads, then ident or ident (second set) | 8:00 → 13:20 | 5:00 | 0.5 | 12 / 10 / 5 | 12 / 9
+
+Cocoteo FM | 2 ads, then ident | 8:00 → 13:20 | 5:00 | 0.5 | 7 / 7 / 7 | 7 / 7
+
+Dirty South Classics | 2 ads, then ident | 8:00 → 13:20 | 5:00 | 0.5 | 6 / 3 / 6 | 11 / 6
+
+Emotion 98.3 | 2 ads, then ident | 8:00 → 13:20 | 5:00 | 1/2 | 7 / 7 / 7 | 8 / 6
+
+Flash FM | 3 ads, then ident after the ads + unnamed list 0x56f6ab6f | 8:00 → 13:20 | 5:00 | 0.5 | 10 / 7 / 9 | 10 / 10
+
+Gloriana Blues Radio | 2 ads, then ident | 8:00 → 13:20 | 5:00 | 1/2 | 0 / 0 / 0 | 0 / 0
+
+Honey FM | 2 ads, then ident | 8:00 → 13:20 | 5:00 | 0.5 | 10 / 7 / 7 | 14 / 10
+
+Kaleidoscope FM | 2 ads, then ident | 4:27 → 8:20 | 5:00 | — | 6 / 6 / 5 | 3 / 4
+
+Leonida Jazz Radio | 2 ads, then ident | 8:00 → 13:20 | 5:00 | 1/2 | 5 / 5 / 5 | 10 / 5
+
+Radio La Ola | 2 ads, then ident | 8:00 → 13:20 | 5:00 | 0.5 | 5 / 7 / 8 | 6 / 6
+
+Radio On-U | — | — | — | — | — | —
+
+Stockyard FM | 2 ads, then ident | 8:00 → 13:20 | 5:00 | 0.5 | 5 / 4 / 6 | 5 / 5
+
+Symphony FM | 1 ad, then song or DJ banter or DJ story banter | 8:00 → 13:20 | 5:00 | — | 5 / 5 / 5 | 10 / 5
+
+The Vault Radio | — | — | — | — | — | —
+
+The Wipe Talk Radio | — | — | — | — | — | —
+
+Vice City Rap Radio | 2 ads, then ident | 8:00 → 13:20 | 5:00 | 0.5 | 5 / 5 / 5 | 10 / 5
+
+Vice City FM | ident into the ads, then 2 ads, then ident | 8:00 → 13:20 | 5:00 | 1/2 | 5 / 5 / 5 | 10 / 6
+
+V-Rock | 2 ads, then ident | 8:00 → 13:20 | 5:00 | 0.5 | 6 / 6 / 5 | 10 / 7
+
+WKTT Talk Radio | — | — | — | — | — | —
+
+Worldwide FM | — | — | — | — | — | —
+
+Wait times: no weight for the first time shown, full weight at the second (read off the curves*). DJ talk: the station's talk setting (two values = two settings of equal weight). Line counts are recorded takes from the speech table. — = not set on that station. On narrow screens only the first three columns show; every number is also in the station's details below.
+
+1Afrobank FM * 19 rule rows · 2-ad breaks
+
+Station object radio_african · host tag in the data BURNABOY · talk setting 0.5 · repeat number 28 on songs · 39 ads of 0:20–0:58 (median 0:37) · ad break: 2 ads, then ident ≈ 1:14 of ads* · station page
+
+What can follow what
+
+After | Next | Weight
+
+any other item | song | by songs in a row (0: ×0, 1: ×0, 2: ×1, 3+: ×2)
+
+ad | 0 for 8:00 after the last ad, rising to ×3 at 13:20
+
+news | a condition we can't read yet (class 0x26); [group: 0 for 5:00 after the last news, then ×1 / 0 for 60:00 after the last news, then ×1]; [group: ×1 for the first 5:00 after the last news, then 0]
+
+DJ banter | 0 for 8:25 after the last DJ banter, rising to ×2 at 11:42; ×1.5
+
+DJ story banter | ×1.5; 0 for 20:09 after the last DJ story banter, rising to ×4 at 30:00
+
+ident | ×1; 0 for 5:00 after the last ident, then ×1
+
+song | song | by songs in a row (0: ×0, 1: ×0, 2: ×1, 3+: ×2)
+
+ad | 0 for 8:00 after the last ad, rising to ×3 at 13:20
+
+news | a condition we can't read yet (class 0x26); [group: 0 for 5:00 after the last news, then ×1 / 0 for 60:00 after the last news, then ×1]; [group: ×1 for the first 5:00 after the last news, then 0]
+
+DJ banter | 0 for 8:25 after the last DJ banter, rising to ×2 at 11:42; ×1.5
+
+DJ story banter | ×1.5; 0 for 20:09 after the last DJ story banter, rising to ×4 at 30:00
+
+ident | ×1; 0 for 5:00 after the last ident, then ×1
+
+ad | ident | by ads in a row (0: ×0, 1: ×0, 2+: ×1)
+
+ad | by ads in a row (0: ×1, 1: ×1, 2+: ×0)
+
+ident | song | ×1
+
+news | ident | ×1
+
+DJ banter | song | ×1
+
+ident | ×0.1; 0 for 5:00 after the last ident, then ×1
+
+DJ story banter | song | ×1
+
+DJ at the start of a song
+
+Generic intro: ×0.5; ×0 if the song has its own line*, else ×1; never right after talk segment, night talk segment, DJ banter, DJ story banter
+
+The song's own intro: ×1; never right after night talk segment, talk segment, DJ banter, DJ story banter
+
+Time-of-day line: 0 for 8:20 after the last time-of-day line, rising to ×1.05 at 20:00; ×0 if the song has its own line*, else ×1; never right after talk segment, night talk segment, DJ banter, DJ story banter
+
+Weather line: 0 for 11:40 after the last weather line, then ×1.05; ×0 if the song has its own line*, else ×1; never right after weather report, talk segment, night talk segment, DJ banter, DJ story banter
+
+DJ at the end of a song
+
+Generic outro: ×0.5; ×0 if the song has its own line*, else ×1; never right after DJ banter, DJ story banter, unnamed list 0xf81459c1; never right before DJ banter, ad, news, weather report, night show intro, show intro, show outro, night show outro, talk segment, night talk segment, DJ story banter
+
+Link into the next item (ads, news, night): ×1; never right before DJ story banter
+
+Time-of-day line: 0 for 8:20 after the last time-of-day line, rising to ×1.05 at 20:00; never right before weather report, news, DJ banter, ad, night show intro, show intro, show outro, night show outro, talk segment, DJ story banter
+
+The song's own outro: ×1; never right before DJ banter, ad, news, weather report, night show intro, show intro, show outro, night show outro, night talk segment, talk segment, DJ story banter
+
+Weather line: 0 for 11:40 after the last weather line, then ×1.05; ×0 if a recent item was weather report, else ×1; never right before ad, DJ banter, news, weather report, show intro, night show intro, show outro, night show outro, night talk segment, talk segment, DJ story banter
+
+Recorded lines of voice RADIO_DJ_AFRICAN: 8 morning, 5 afternoon, 7 evening, 10 good-weather and 8 bad-weather lines; 10 into the ads, 10 into the news.
+
+2Back Country Radio 21 rule rows · 2-ad breaks
+
+Station object radio_back_country · talk setting 1 / 2 · repeat number 18 on songs · 47 ads of 0:26–1:10 (median 0:38) · ad break: 2 ads, then ident ≈ 1:17 of ads* · station page
+
+What can follow what
+
+After | Next | Weight
+
+any other item | song | by songs in a row (0: ×0, 1: ×0, 2: ×1, 3+: ×2); ×2
+
+ad | ×1; 0 for 8:00 after the last ad, rising to ×3 at 13:20
+
+news | a condition we can't read yet (class 0x26); [group: 0 for 5:00 after the last news, then ×1 / 0 for 60:00 after the last news, then ×1]; [group: ×1 for the first 5:00 after the last news, then 0]
+
+DJ banter | ×1.5; 0 for 8:25 after the last DJ banter, rising to ×2 at 11:42
+
+DJ story banter | ×1.5; 0 for 20:09 after the last DJ story banter, rising to ×4 at 30:00
+
+ident | ×1; 0 for 5:00 after the last ident, then ×1
+
+talk segment | 0 for 30:00 after the last talk segment, then ×1
+
+song | song | by songs in a row (0: ×0, 1: ×0, 2: ×1, 3+: ×2); ×2
+
+ad | ×1; 0 for 8:00 after the last ad, rising to ×3 at 13:20
+
+news | a condition we can't read yet (class 0x26); [group: 0 for 5:00 after the last news, then ×1 / 0 for 60:00 after the last news, then ×1]; [group: ×1 for the first 5:00 after the last news, then 0]
+
+DJ banter | ×1.5; 0 for 8:25 after the last DJ banter, rising to ×2 at 11:42
+
+DJ story banter | ×1.5; 0 for 20:09 after the last DJ story banter, rising to ×4 at 30:00
+
+ident | ×1; 0 for 5:00 after the last ident, then ×1
+
+talk segment | 0 for 30:00 after the last talk segment, then ×1
+
+ad | ident | by ads in a row (0: ×0, 1: ×0, 2+: ×1)
+
+ad | by ads in a row (0: ×1, 1: ×1, 2+: ×0)
+
+ident | song | ×1
+
+news | ident | ×1
+
+DJ banter | song | ×1
+
+ident | ×0.1; 0 for 5:00 after the last ident, then ×1
+
+talk segment | song | ×2
+
+DJ at the start of a song
+
+Generic intro: ×0.5; ×0 if the song has its own line*, else ×1; a condition we can't read yet (class 0xc5); never right after DJ banter, DJ story banter, talk segment, night talk segment
+
+The song's own intro: ×1; a condition we can't read yet (class 0xc5); never right after DJ banter, night talk segment, talk segment, DJ story banter
+
+Time-of-day line: 0 for 8:20 after the last time-of-day line, rising to ×1.05 at 20:00; ×0 if the song has its own line*, else ×1; a condition we can't read yet (class 0xc5); never right after DJ banter, talk segment, night talk segment, DJ story banter
+
+Weather line: 0 for 11:40 after the last weather line, then ×1.05; ×0 if the song has its own line*, else ×1; a condition we can't read yet (class 0xc5); never right after weather report, DJ banter, talk segment, night talk segment, DJ story banter
+
+DJ at the end of a song
+
+Generic outro: ×0.5; ×0 if the song has its own line*, else ×1; never right after DJ banter, DJ story banter, unnamed list 0xf81459c1; never right before DJ banter, ad, news, weather report, night show intro, show intro, show outro, night show outro, talk segment, night talk segment, DJ story banter
+
+Link into the next item (ads, news, night): ×1; never right before DJ story banter
+
+Time-of-day line: 0 for 8:20 after the last time-of-day line, rising to ×1.05 at 20:00; never right before weather report, news, DJ banter, ad, night show intro, show intro, show outro, night show outro, talk segment, DJ story banter
+
+The song's own outro: ×1; never right before DJ banter, ad, news, weather report, night show intro, show intro, show outro, night show outro, night talk segment, talk segment, DJ story banter
+
+Weather line: 0 for 11:40 after the last weather line, then ×1.05; ×0 if a recent item was weather report, else ×1; never right before ad, DJ banter, news, weather report, show intro, night show intro, show outro, night show outro, night talk segment, talk segment, DJ story banter
+
+Recorded lines of voice RADIO_DJ_BACK_COUNTRY_RADIO: 5 morning, 4 afternoon, 3 evening, 5 good-weather and 3 bad-weather lines; 7 into the ads, 7 into the news.
+
+3The Chamber 106.6 19 rule rows · 2-ad breaks
+
+Station object radio_the_chamber · host tag in the data SLAYER · talk setting 0.5 · repeat number 18 on songs · 29 ads of 0:26–1:06 (median 0:38) · ad break: 2 ads, then ident ≈ 1:15 of ads* · station page
+
+What can follow what
+
+After | Next | Weight
+
+any other item | song | by songs in a row (0: ×0, 1: ×0, 2: ×1, 3+: ×2)
+
+ad | 0 for 8:00 after the last ad, rising to ×3 at 13:20
+
+news | a condition we can't read yet (class 0x26); [group: 0 for 5:00 after the last news, then ×1 / 0 for 60:00 after the last news, then ×1]; [group: ×1 for the first 5:00 after the last news, then 0]
+
+DJ banter | 0 for 8:25 after the last DJ banter, rising to ×2 at 11:42; ×1.5
+
+DJ story banter | ×1.5; 0 for 20:09 after the last DJ story banter, rising to ×4 at 30:00
+
+ident | ×1; 0 for 5:00 after the last ident, then ×1
+
+song | song | by songs in a row (0: ×0, 1: ×0, 2: ×1, 3+: ×2)
+
+ad | 0 for 8:00 after the last ad, rising to ×3 at 13:20
+
+news | a condition we can't read yet (class 0x26); [group: 0 for 5:00 after the last news, then ×1 / 0 for 60:00 after the last news, then ×1]; [group: ×1 for the first 5:00 after the last news, then 0]
+
+DJ banter | 0 for 8:25 after the last DJ banter, rising to ×2 at 11:42; ×1.5
+
+DJ story banter | ×1.5; 0 for 20:09 after the last DJ story banter, rising to ×4 at 30:00
+
+ident | ×1; 0 for 5:00 after the last ident, then ×1
+
+ad | ident | by ads in a row (0: ×0, 1: ×0, 2+: ×1)
+
+ad | by ads in a row (0: ×1, 1: ×1, 2+: ×0)
+
+ident | song | ×1
+
+news | ident | ×1
+
+DJ banter | song | ×1
+
+ident | ×0.1; 0 for 5:00 after the last ident, then ×1
+
+DJ story banter | song | ×1
+
+DJ at the start of a song
+
+Generic intro: ×0.5; ×0 if the song has its own line*, else ×1; never right after talk segment, night talk segment, DJ banter, DJ story banter
+
+The song's own intro: ×1; never right after night talk segment, talk segment, DJ banter, DJ story banter
+
+Time-of-day line: 0 for 8:20 after the last time-of-day line, rising to ×1.05 at 20:00; ×0 if the song has its own line*, else ×1; never right after talk segment, night talk segment, DJ banter, DJ story banter
+
+Weather line: 0 for 11:40 after the last weather line, then ×1.05; ×0 if the song has its own line*, else ×1; never right after weather report, talk segment, night talk segment, DJ banter, DJ story banter
+
+DJ at the end of a song
+
+Generic outro: ×0.5; ×0 if the song has its own line*, else ×1; never right after DJ banter, DJ story banter, unnamed list 0xf81459c1; never right before DJ banter, ad, news, weather report, night show intro, show intro, show outro, night show outro, talk segment, night talk segment, DJ story banter
+
+Link into the next item (ads, news, night): ×1; never right before DJ story banter
+
+Time-of-day line: 0 for 8:20 after the last time-of-day line, rising to ×1.05 at 20:00; never right before weather report, news, DJ banter, ad, night show intro, show intro, show outro, night show outro, talk segment, DJ story banter
+
+The song's own outro: ×1; never right before DJ banter, ad, news, weather report, night show intro, show intro, show outro, night show outro, night talk segment, talk segment, DJ story banter
+
+Weather line: 0 for 11:40 after the last weather line, then ×1.05; ×0 if a recent item was weather report, else ×1; never right before ad, DJ banter, news, weather report, show intro, night show intro, show outro, night show outro, night talk segment, talk segment, DJ story banter
+
+Recorded lines of voice RADIO_DJ_THE_CHAMBER: 7 morning, 6 afternoon, 8 evening, 9 good-weather and 6 bad-weather lines; 6 into the ads, 10 into the news.
+
+4Circoloco Records Radio 22 rule rows · 2-ad breaks
+
+Station object radio_circoloco · host tag in the data SETHTROXLER · talk setting 0.5 · repeat number 11 on songs · repeat number 11 on night songs · 46 ads of 0:08–0:58 (median 0:36) · ad break: 2 ads, then ident or ident (second set) ≈ 1:12 of ads* · station page
+
+What can follow what
+
+After | Next | Weight
+
+any other item | song | only 06:00–21:00 (game hour*)
+
+night song | only 21:00–06:00 (game hour*)
+
+song | song | by songs in a row (0: ×0, 1: ×0, 2: ×1, 3+: ×2); ×2; only 06:00–20:00 (game hour*)
+
+ad | ×1; 0 for 8:00 after the last ad, rising to ×3 at 13:20; only 06:00–21:00 (game hour*)
+
+news | a condition we can't read yet (class 0x26); [group: 0 for 5:00 after the last news, then ×1 / 0 for 60:00 after the last news, then ×1]; [group: ×1 for the first 5:00 after the last news, then 0]
+
+DJ banter | ×1.5; 0 for 8:25 after the last DJ banter, rising to ×2 at 11:42; only 06:00–20:00 (game hour*)
+
+ident | ×1; 0 for 5:00 after the last ident, then ×1; only 06:00–21:00 (game hour*)
+
+ident (second set) | only 21:00–06:00 (game hour*)
+
+ad | ident | by ads in a row (0: ×0, 1: ×0, 2+: ×1); only 06:00–21:00 (game hour*)
+
+ad | by ads in a row (0: ×1, 1: ×1, 2+: ×0)
+
+ident (second set) | by ads in a row (0: ×0, 1: ×0, 2+: ×1); only 21:00–06:00 (game hour*)
+
+ident | song | ×1
+
+news | ident | ×1; only 06:00–21:00 (game hour*)
+
+ident (second set) | only 21:00–06:00 (game hour*); ×1
+
+DJ banter | song | ×1
+
+ident | ×0.1; 0 for 5:00 after the last ident, then ×1
+
+DJ story banter | song | ×1
+
+night song | night song | only 21:00–06:00 (game hour*); ×1
+
+song | only 06:00–21:00 (game hour*)
+
+ident (second set) | by night songs in a row (0: ×0, 1: ×0, 2: ×0, 3+: ×2)
+
+ident (second set) | night DJ banter | ×1
+
+night DJ banter | night song | ×1.5
+
+DJ at the start of a song
+
+Generic intro: ×0.5; ×0 if the song has its own line*, else ×1; only 06:00–21:00 (game hour*)
+
+The song's own intro: ×1; only 06:00–21:00 (game hour*); never right after night talk segment, talk segment
+
+Time-of-day line: 0 for 8:20 after the last time-of-day line, rising to ×1.05 at 20:00; ×0 if the song has its own line*, else ×1; only 06:00–21:00 (game hour*); never right after talk segment, night talk segment
+
+Weather line: 0 for 11:40 after the last weather line, then ×1.05; ×0 if the song has its own line*, else ×1; only 06:00–21:00 (game hour*); never right after weather report, talk segment, night talk segment
+
+DJ at the end of a song
+
+Generic outro: ×0.5; ×0 if the song has its own line*, else ×1; only 06:00–21:00 (game hour*); never right after DJ banter, DJ story banter, unnamed list 0xf81459c1; never right before DJ banter, ad, news, weather report, night show intro, show intro, show outro, night show outro, talk segment, night talk segment, DJ story banter
+
+Link into the next item (ads, news, night): ×1; never right before DJ story banter
+
+Time-of-day line: 0 for 8:20 after the last time-of-day line, rising to ×1.05 at 20:00; only 06:00–21:00 (game hour*); never right before weather report, news, DJ banter, ad, night show intro, show intro, show outro, night show outro, talk segment, DJ story banter
+
+The song's own outro: ×1; only 06:00–21:00 (game hour*); never right before DJ banter, ad, news, weather report, night show intro, show intro, show outro, night show outro, night talk segment, talk segment, DJ story banter
+
+Weather line: 0 for 11:40 after the last weather line, then ×1.05; ×0 if a recent item was weather report, else ×1; only 06:00–21:00 (game hour*); never right before ad, DJ banter, news, weather report, show intro, night show intro, show outro, night show outro, night talk segment, talk segment, DJ story banter
+
+Recorded lines of voice RADIO_DJ_CIRCOLOCO: 12 morning, 10 afternoon, 5 evening, 12 good-weather and 9 bad-weather lines; 10 into the ads, 9 into the news.
+
+5Cocoteo FM 19 rule rows · 2-ad breaks
+
+Station object radio_cocoteo_fm · talk setting 0.5 · repeat number 23 on songs · 73 ads of 0:20–1:09 (median 0:38) · ad break: 2 ads, then ident ≈ 1:17 of ads* · station page
+
+What can follow what
+
+After | Next | Weight
+
+any other item | song | by songs in a row (0: ×0, 1: ×0, 2: ×1, 3+: ×2)
+
+ad | 0 for 8:00 after the last ad, rising to ×3 at 13:20
+
+news | a condition we can't read yet (class 0x26); [group: 0 for 5:00 after the last news, then ×1 / 0 for 60:00 after the last news, then ×1]; [group: ×1 for the first 5:00 after the last news, then 0]
+
+DJ banter | 0 for 8:25 after the last DJ banter, rising to ×2 at 11:42; ×1.5
+
+DJ story banter | ×1.5; 0 for 20:09 after the last DJ story banter, rising to ×4 at 30:00
+
+ident | ×1; 0 for 5:00 after the last ident, then ×1
+
+song | song | by songs in a row (0: ×0, 1: ×0, 2: ×1, 3+: ×2)
+
+ad | 0 for 8:00 after the last ad, rising to ×3 at 13:20
+
+news | a condition we can't read yet (class 0x26); [group: 0 for 5:00 after the last news, then ×1 / 0 for 60:00 after the last news, then ×1]; [group: ×1 for the first 5:00 after the last news, then 0]
+
+DJ banter | 0 for 8:25 after the last DJ banter, rising to ×2 at 11:42; ×1.5
+
+DJ story banter | ×1.5; 0 for 20:09 after the last DJ story banter, rising to ×4 at 30:00
+
+ident | ×1; 0 for 5:00 after the last ident, then ×1
+
+ad | ident | by ads in a row (0: ×0, 1: ×0, 2+: ×1)
+
+ad | by ads in a row (0: ×1, 1: ×1, 2+: ×0)
+
+ident | song | ×1
+
+news | ident | ×1
+
+DJ banter | song | ×1
+
+ident | ×0.1; 0 for 5:00 after the last ident, then ×1
+
+DJ story banter | song | ×1
+
+DJ at the start of a song
+
+Generic intro: ×0.5; ×0 if the song has its own line*, else ×1; never right after talk segment, night talk segment, DJ banter, DJ story banter
+
+The song's own intro: ×1; never right after night talk segment, talk segment, DJ banter, DJ story banter
+
+Time-of-day line: 0 for 8:20 after the last time-of-day line, rising to ×1.05 at 20:00; ×0 if the song has its own line*, else ×1; never right after talk segment, night talk segment, DJ banter, DJ story banter
+
+Weather line: 0 for 11:40 after the last weather line, then ×1.05; ×0 if the song has its own line*, else ×1; never right after weather report, talk segment, night talk segment, DJ banter, DJ story banter
+
+DJ at the end of a song
+
+Generic outro: ×0.5; ×0 if the song has its own line*, else ×1; never right after DJ banter, DJ story banter, unnamed list 0xf81459c1; never right before DJ banter, ad, news, weather report, night show intro, show intro, show outro, night show outro, talk segment, night talk segment, DJ story banter
+
+Link into the next item (ads, news, night): ×1; never right before DJ story banter
+
+Time-of-day line: 0 for 8:20 after the last time-of-day line, rising to ×1.05 at 20:00; never right before weather report, news, DJ banter, ad, night show intro, show intro, show outro, night show outro, talk segment, DJ story banter
+
+The song's own outro: ×1; never right before DJ banter, ad, news, weather report, night show intro, show intro, show outro, night show outro, night talk segment, talk segment, DJ story banter
+
+Weather line: 0 for 11:40 after the last weather line, then ×1.05; ×0 if a recent item was weather report, else ×1; never right before ad, DJ banter, news, weather report, show intro, night show intro, show outro, night show outro, night talk segment, talk segment, DJ story banter
+
+Recorded lines of voice RADIO_DJ_COCOTEO_FM: 7 morning, 7 afternoon, 7 evening, 7 good-weather and 7 bad-weather lines; 7 into the ads, 8 into the news.
+
+6Dirty South Classics 22 rule rows · 2-ad breaks
+
+Station object radio_dirty_south_classics · host tag in the data TRINA · talk setting 0.5 · repeat number 25 on songs · 67 ads of 0:20–1:05 (median 0:38) · ad break: 2 ads, then ident ≈ 1:17 of ads* · station page
+
+What can follow what
+
+After | Next | Weight
+
+any other item | song | by songs in a row (0: ×0, 1: ×0, 2: ×1, 3+: ×2)
+
+ad | ×1; 0 for 8:00 after the last ad, rising to ×3 at 13:20
+
+news | a condition we can't read yet (class 0x26); [group: 0 for 5:00 after the last news, then ×1 / 0 for 60:00 after the last news, then ×1]; [group: ×1 for the first 5:00 after the last news, then 0]
+
+DJ banter | ×1.5; 0 for 8:25 after the last DJ banter, rising to ×2 at 11:42
+
+DJ story banter | ×1.5; 0 for 20:09 after the last DJ story banter, rising to ×4 at 30:00
+
+ident | ×0.8; 0 for 5:00 after the last ident, then ×1
+
+unnamed list 0xf8bf94e8 | 0 for 45:00 after the last 0xf8bf94e8, then ×1
+
+song | song | by songs in a row (0: ×0, 1: ×0, 2: ×1, 3+: ×2)
+
+ad | ×1; 0 for 8:00 after the last ad, rising to ×3 at 13:20
+
+news | a condition we can't read yet (class 0x26); [group: 0 for 5:00 after the last news, then ×1 / 0 for 60:00 after the last news, then ×1]; [group: ×1 for the first 5:00 after the last news, then 0]
+
+DJ banter | ×1.5; 0 for 8:25 after the last DJ banter, rising to ×2 at 11:42
+
+DJ story banter | ×1.5; 0 for 20:09 after the last DJ story banter, rising to ×4 at 30:00
+
+ident | ×0.8; 0 for 5:00 after the last ident, then ×1
+
+unnamed list 0xf8bf94e8 | 0 for 45:00 after the last 0xf8bf94e8, then ×1
+
+ad | ident | by ads in a row (0: ×0, 1: ×0, 2+: ×1)
+
+ad | by ads in a row (0: ×1, 1: ×1, 2+: ×0)
+
+ident | song | ×1
+
+news | ident | ×1
+
+DJ banter | song | ×1
+
+ident | ×0.1; 0 for 5:00 after the last ident, then ×1
+
+unnamed list 0xf8bf94e8 | song | ×2
+
+DJ story banter | song | ×1
+
+DJ at the start of a song
+
+Generic intro: ×0.5; ×0 if the song has its own line*, else ×1; never right after talk segment, night talk segment, DJ banter, DJ story banter
+
+The song's own intro: ×1; never right after night talk segment, talk segment, DJ banter, DJ story banter
+
+Time-of-day line: 0 for 8:20 after the last time-of-day line, rising to ×1.05 at 20:00; ×0 if the song has its own line*, else ×1; never right after talk segment, night talk segment, DJ banter, DJ story banter
+
+Weather line: 0 for 11:40 after the last weather line, then ×1.05; ×0 if the song has its own line*, else ×1; never right after weather report, talk segment, night talk segment, DJ banter, DJ story banter
+
+DJ at the end of a song
+
+Generic outro: ×0.5; ×0 if the song has its own line*, else ×1; never right after DJ banter, DJ story banter, unnamed list 0xf81459c1; never right before DJ banter, ad, news, weather report, night show intro, show intro, show outro, night show outro, DJ story banter
+
+Link into the next item (ads, news, night): ×1; never right before unnamed list 0xf8bf94e8, DJ story banter
+
+Time-of-day line: 0 for 8:20 after the last time-of-day line, rising to ×1.05 at 20:00; never right before weather report, news, DJ banter, ad, night show intro, show intro, show outro, night show outro, DJ story banter
+
+The song's own outro: ×1; never right before DJ banter, ad, news, weather report, night show intro, show intro, show outro, night show outro, night talk segment, DJ story banter
+
+Weather line: 0 for 11:40 after the last weather line, then ×1.05; ×0 if a recent item was weather report, else ×1; never right before ad, DJ banter, news, weather report, show intro, night show intro, show outro, night show outro, night talk segment, DJ story banter
+
+Recorded lines of voice RADIO_DJ_DIRTY_SOUTH_CLASSICS: 6 morning, 3 afternoon, 6 evening, 11 good-weather and 6 bad-weather lines; 8 into the ads, 7 into the news.
+
+7Emotion 98.3 19 rule rows · 2-ad breaks
+
+Station object radio_emotion · talk setting 1 / 2 · repeat number 25 on songs · 42 ads of 0:21–1:09 (median 0:40) · ad break: 2 ads, then ident ≈ 1:20 of ads* · station page
+
+What can follow what
+
+After | Next | Weight
+
+any other item | talk segment | only 06:00–21:00 (game hour*)
+
+night talk segment | only 21:01–06:00 (game hour*)
+
+song | song | by songs in a row (0: ×0, 1: ×0, 2: ×1, 3+: ×2); ×2
+
+ad | ×1; 0 for 8:00 after the last ad, rising to ×3 at 13:20
+
+news | a condition we can't read yet (class 0x26); [group: 0 for 5:00 after the last news, then ×1 / 0 for 60:00 after the last news, then ×1]; [group: ×1 for the first 5:00 after the last news, then 0]
+
+DJ banter | ×1.5; 0 for 8:25 after the last DJ banter, rising to ×2 at 11:42
+
+DJ story banter | ×1.5; 0 for 20:09 after the last DJ story banter, rising to ×4 at 30:00
+
+ident | ×1; 0 for 5:00 after the last ident, then ×1
+
+talk segment | only 06:00–21:00 (game hour*); 0 for 19:03 after the last talk segment, then ×1
+
+night talk segment | only 21:01–06:00 (game hour*); 0 for 19:03 after the last night talk segment, then ×1
+
+ad | ident | by ads in a row (0: ×0, 1: ×0, 2+: ×1)
+
+ad | by ads in a row (0: ×1, 1: ×1, 2+: ×0)
+
+ident | song | ×1
+
+news | ident | ×1
+
+DJ banter | song | ×1
+
+ident | ×0.1; 0 for 5:00 after the last ident, then ×1
+
+talk segment | song | ×1
+
+night talk segment | song | ×1
+
+DJ story banter | song | ×1
+
+DJ at the start of a song
+
+Generic intro: ×0.5; ×0 if the song has its own line*, else ×1; a condition we can't read yet (class 0xc5); never right after DJ banter, DJ story banter, talk segment, night talk segment
+
+The song's own intro: ×1; a condition we can't read yet (class 0xc5); never right after DJ banter, night talk segment, talk segment, DJ story banter
+
+Time-of-day line: 0 for 8:20 after the last time-of-day line, rising to ×1.05 at 20:00; ×0 if the song has its own line*, else ×1; a condition we can't read yet (class 0xc5); never right after DJ banter, talk segment, night talk segment, DJ story banter
+
+Weather line: 0 for 11:40 after the last weather line, then ×1.05; ×0 if the song has its own line*, else ×1; a condition we can't read yet (class 0xc5); never right after weather report, DJ banter, talk segment, night talk segment, DJ story banter
+
+DJ at the end of a song
+
+Generic outro: ×0.5; ×0 if the song has its own line*, else ×1; never right after DJ banter, DJ story banter, unnamed list 0xf81459c1; never right before DJ banter, ad, news, weather report, night show intro, show intro, show outro, night show outro, talk segment, night talk segment, DJ story banter
+
+Link into the next item (ads, news, night): ×1; never right before DJ story banter
+
+Time-of-day line: 0 for 8:20 after the last time-of-day line, rising to ×1.05 at 20:00; never right before weather report, news, DJ banter, ad, night show intro, show intro, show outro, night show outro, talk segment, DJ story banter
+
+The song's own outro: ×1; never right before DJ banter, ad, news, weather report, night show intro, show intro, show outro, night show outro, night talk segment, talk segment, DJ story banter
+
+Weather line: 0 for 11:40 after the last weather line, then ×1.05; ×0 if a recent item was weather report, else ×1; never right before ad, DJ banter, news, weather report, show intro, night show intro, show outro, night show outro, night talk segment, talk segment, DJ story banter
+
+Recorded lines of voice RADIO_DJ_EMOTION: 7 morning, 7 afternoon, 7 evening, 8 good-weather and 6 bad-weather lines; 9 into the ads, 10 into the news.
+
+8Flash FM 23 rule rows · 3-ad breaks
+
+Station object radio_flash_fm · host tag in the data ROBYN · talk setting 0.5 · repeat number 64 on songs · 70 ads of 0:07–1:10 (median 0:37) · ad break: 3 ads, then ident after the ads + unnamed list 0x56f6ab6f ≈ 1:50 of ads* · station page
+
+What can follow what
+
+After | Next | Weight
+
+any other item | song | by songs in a row (0: ×0, 1: ×0, 2: ×1, 3+: ×2)
+
+ad | 0 for 8:00 after the last ad, rising to ×3 at 13:20
+
+news | a condition we can't read yet (class 0x26); [group: 0 for 5:00 after the last news, then ×1 / 0 for 60:00 after the last news, then ×1]; [group: ×1 for the first 5:00 after the last news, then 0]
+
+DJ banter | 0 for 8:25 after the last DJ banter, rising to ×2 at 11:42; ×1.5
+
+DJ story banter | ×1.5; 0 for 20:09 after the last DJ story banter, rising to ×4 at 30:00
+
+ident | ×1; 0 for 5:00 after the last ident, then ×1
+
+song | song | by songs in a row (0: ×0, 1: ×0, 2: ×0, 3+: ×3)
+
+ad | 0 for 8:00 after the last ad, rising to ×3 at 13:20
+
+news | a condition we can't read yet (class 0x26); [group: 0 for 5:00 after the last news, then ×1 / 0 for 60:00 after the last news, then ×1]; [group: ×1 for the first 5:00 after the last news, then 0]
+
+DJ banter | 0 for 8:25 after the last DJ banter, rising to ×2 at 11:42; ×1.5
+
+DJ story banter | ×1.5; 0 for 20:09 after the last DJ story banter, rising to ×4 at 30:00
+
+ident | ×1; 0 for 5:00 after the last ident, then ×1
+
+ad | ident after the ads | by ads in a row (0: ×0, 1: ×0, 2: ×0, 3+: ×4)
+
+ad | by ads in a row (0: ×4, 1: ×4, 2: ×4, 3+: ×0)
+
+ident | song | ×1
+
+news | ident after the news | ×1
+
+DJ banter | song | ×1
+
+ident | ×0.1; 0 for 5:00 after the last ident, then ×1
+
+DJ story banter | song | ×1
+
+unnamed list 0x56f6ab6f | song | ×1
+
+unnamed list 0x6b540834 | song | ×1
+
+ident after the ads | unnamed list 0x56f6ab6f | ×1
+
+ident after the news | unnamed list 0x6b540834 | ×1
+
+DJ at the start of a song
+
+Generic intro: ×0.5; ×0 if the song has its own line*, else ×1; never right after talk segment, night talk segment, DJ banter, DJ story banter
+
+The song's own intro: ×1; never right after night talk segment, talk segment, DJ banter, DJ story banter
+
+Time-of-day line: 0 for 8:20 after the last time-of-day line, rising to ×1.05 at 20:00; ×0 if the song has its own line*, else ×1; never right after talk segment, night talk segment, DJ banter, DJ story banter
+
+Weather line: 0 for 11:40 after the last weather line, then ×1.05; ×0 if the song has its own line*, else ×1; never right after weather report, talk segment, night talk segment, DJ banter, DJ story banter
+
+DJ at the end of a song
+
+Generic outro: ×0.5; ×0 if the song has its own line*, else ×1; never right after DJ banter, DJ story banter, unnamed list 0xf81459c1; never right before DJ banter, ad, news, weather report, night show intro, show intro, show outro, night show outro, talk segment, night talk segment, DJ story banter
+
+Link into the next item (ads, news, night): ×1; never right before DJ story banter
+
+Time-of-day line: 0 for 8:20 after the last time-of-day line, rising to ×1.05 at 20:00; never right before weather report, news, DJ banter, ad, night show intro, show intro, show outro, night show outro, talk segment, DJ story banter
+
+The song's own outro: ×1; never right before DJ banter, ad, news, weather report, night show intro, show intro, show outro, night show outro, night talk segment, talk segment, DJ story banter
+
+Weather line: 0 for 11:40 after the last weather line, then ×1.05; ×0 if a recent item was weather report, else ×1; never right before ad, DJ banter, news, weather report, show intro, night show intro, show outro, night show outro, night talk segment, talk segment, DJ story banter
+
+Recorded lines of voice RADIO_DJ_FLASH_FM: 10 morning, 7 afternoon, 9 evening, 10 good-weather and 10 bad-weather lines; 8 into the ads, 14 into the news.
+
+9Gloriana Blues Radio 19 rule rows · 2-ad breaks
+
+Station object radio_gloriana_blues · host tag in the data BUDDYGUY · talk setting 1 / 2 · repeat number 19 on songs · 23 ads of 0:27–1:10 (median 0:39) · ad break: 2 ads, then ident ≈ 1:19 of ads* · station page
+
+What can follow what
+
+After | Next | Weight
+
+any other item | song | by songs in a row (0: ×0, 1: ×0, 2: ×1, 3+: ×2)
+
+ad | 0 for 8:00 after the last ad, rising to ×3 at 13:20
+
+news | a condition we can't read yet (class 0x26); [group: 0 for 5:00 after the last news, then ×1 / 0 for 60:00 after the last news, then ×1]; [group: ×1 for the first 5:00 after the last news, then 0]
+
+DJ banter | 0 for 8:25 after the last DJ banter, rising to ×2 at 11:42; ×1.5
+
+DJ story banter | ×1.5; 0 for 20:09 after the last DJ story banter, rising to ×4 at 30:00
+
+ident | ×1; 0 for 5:00 after the last ident, then ×1
+
+song | song | by songs in a row (0: ×0, 1: ×0, 2: ×1, 3+: ×2)
+
+ad | 0 for 8:00 after the last ad, rising to ×3 at 13:20
+
+news | a condition we can't read yet (class 0x26); [group: 0 for 5:00 after the last news, then ×1 / 0 for 60:00 after the last news, then ×1]; [group: ×1 for the first 5:00 after the last news, then 0]
+
+DJ banter | 0 for 8:25 after the last DJ banter, rising to ×2 at 11:42; ×1.5
+
+DJ story banter | ×1.5; 0 for 20:09 after the last DJ story banter, rising to ×4 at 30:00
+
+ident | ×1; 0 for 5:00 after the last ident, then ×1
+
+ad | ident | by ads in a row (0: ×0, 1: ×0, 2+: ×1)
+
+ad | by ads in a row (0: ×1, 1: ×1, 2+: ×0)
+
+ident | song | ×1
+
+news | ident | ×1
+
+DJ banter | song | ×1
+
+ident | ×0.1; 0 for 5:00 after the last ident, then ×1
+
+DJ story banter | song | ×1
+
+DJ at the start of a song
+
+Generic intro: ×0.5; ×0 if the song has its own line*, else ×1; a condition we can't read yet (class 0xc5); never right after DJ banter, DJ story banter, talk segment, night talk segment
+
+The song's own intro: ×1; a condition we can't read yet (class 0xc5); never right after DJ banter, night talk segment, talk segment, DJ story banter
+
+Time-of-day line: 0 for 8:20 after the last time-of-day line, rising to ×1.05 at 20:00; ×0 if the song has its own line*, else ×1; a condition we can't read yet (class 0xc5); never right after DJ banter, talk segment, night talk segment, DJ story banter
+
+Weather line: 0 for 11:40 after the last weather line, then ×1.05; ×0 if the song has its own line*, else ×1; a condition we can't read yet (class 0xc5); never right after weather report, DJ banter, talk segment, night talk segment, DJ story banter
+
+DJ at the end of a song
+
+Generic outro: ×0.5; ×0 if the song has its own line*, else ×1; never right after DJ banter, DJ story banter, unnamed list 0xf81459c1; never right before DJ banter, ad, news, weather report, night show intro, show intro, show outro, night show outro, talk segment, night talk segment, DJ story banter
+
+Link into the next item (ads, news, night): ×1; never right before DJ story banter
+
+Time-of-day line: 0 for 8:20 after the last time-of-day line, rising to ×1.05 at 20:00; never right before weather report, news, DJ banter, ad, night show intro, show intro, show outro, night show outro, talk segment, DJ story banter
+
+The song's own outro: ×1; never right before DJ banter, ad, news, weather report, night show intro, show intro, show outro, night show outro, night talk segment, talk segment, DJ story banter
+
+Weather line: 0 for 11:40 after the last weather line, then ×1.05; ×0 if a recent item was weather report, else ×1; never right before ad, DJ banter, news, weather report, show intro, night show intro, show outro, night show outro, night talk segment, talk segment, DJ story banter
+
+Recorded lines of voice RADIO_DJ_GLORIANA_BLUES_RADIO: 0 morning, 0 afternoon, 0 evening, 0 good-weather and 0 bad-weather lines; 4 into the ads, 6 into the news.
+
+10Honey FM 23 rule rows · 2-ad breaks
+
+Station object radio_honey_fm · talk setting 0.5 · repeat number 30 on songs · repeat number 13 on night songs · 70 ads of 0:20–1:09 (median 0:36) · ad break: 2 ads, then ident ≈ 1:12 of ads* · station page
+
+What can follow what
+
+After | Next | Weight
+
+any other item | song | only 06:00–20:00 (game hour*)
+
+night song | only 20:00–06:00 (game hour*)
+
+song | song | by songs in a row (0: ×0, 1: ×0, 2: ×1, 3+: ×2); only 06:00–20:00 (game hour*)
+
+ad | 0 for 8:00 after the last ad, rising to ×3 at 13:20; only 06:00–20:00 (game hour*)
+
+news | a condition we can't read yet (class 0x26); [group: 0 for 5:00 after the last news, then ×1 / 0 for 60:00 after the last news, then ×1]; [group: ×1 for the first 5:00 after the last news, then 0]
+
+DJ banter | ×1.5; 0 for 8:25 after the last DJ banter, rising to ×2 at 11:42; only 06:00–20:00 (game hour*)
+
+ident | ×1; 0 for 5:00 after the last ident, then ×1; only 06:00–20:00 (game hour*)
+
+night show intro | only 19:31–06:00 (game hour*)
+
+ad | ident | by ads in a row (0: ×0, 1: ×0, 2+: ×1)
+
+ad | by ads in a row (0: ×1, 1: ×1, 2+: ×0)
+
+ident | song | ×1
+
+DJ banter | song | ×1
+
+ident | ×0.1; 0 for 5:00 after the last ident, then ×1
+
+night talk segment | night song | ×1
+
+night ident | night talk segment | ×1
+
+night song | unnamed list 0x35224942 | only 06:00–20:00 (game hour*)
+
+night talk segment | only 20:00–06:00 (game hour*)
+
+night song | by night songs in a row (0: ×0.5, 1+: ×0)
+
+night show intro | night song | ×1
+
+show intro | song | ×1
+
+night show outro | show intro | ×1
+
+news | unnamed list 0x513db73b | ×1
+
+unnamed list 0x35224942 | night show outro | ×1
+
+DJ at the start of a song
+
+Generic intro: ×0.5; ×0 if the song has its own line*, else ×1; a condition we can't read yet (class 0xc5); never right after DJ banter, show intro, unnamed list 0x35224942, night talk segment
+
+The song's own intro: ×1; a condition we can't read yet (class 0xc5); never right after DJ banter, show intro, unnamed list 0x35224942, night talk segment
+
+Time-of-day line: 0 for 8:20 after the last time-of-day line, rising to ×1.05 at 20:00; ×0 if the song has its own line*, else ×1; ×2 if the item before was show intro, else ×0; a condition we can't read yet (class 0xc5); never right after DJ banter, unnamed list 0x35224942, night talk segment
+
+Weather line: 0 for 11:40 after the last weather line, then ×1.05; ×0 if the song has its own line*, else ×1; a condition we can't read yet (class 0xc5); never right after weather report, DJ banter, show intro, unnamed list 0x35224942, night talk segment
+
+DJ at the end of a song
+
+Generic outro: ×0.5; ×0 if the song has its own line*, else ×1; never right after DJ banter; never right before DJ banter, ad, news, weather report, night show intro, show intro, show outro, night show outro, talk segment, night talk segment, unnamed list 0x35224942, DJ story banter
+
+Link into the next item (ads, news, night): ×1; ×5 if the next item is unnamed list 0x35224942, else ×1; never right before night show outro, DJ story banter
+
+Time-of-day line: 0 for 8:20 after the last time-of-day line, rising to ×1.05 at 20:00; never right before weather report, news, DJ banter, ad, night show intro, show intro, show outro, night show outro, talk segment, unnamed list 0x35224942, DJ story banter
+
+The song's own outro: ×1; never right before DJ banter, ad, news, weather report, night show intro, show intro, show outro, night show outro, night talk segment, talk segment, DJ story banter
+
+Weather line: 0 for 11:40 after the last weather line, then ×1.05; ×0 if a recent item was weather report, else ×1; never right before ad, DJ banter, news, weather report, show intro, night show intro, show outro, night show outro, night talk segment, talk segment, unnamed list 0x35224942, DJ story banter
+
+Recorded lines of voice RADIO_DJ_HONEY_FM: 10 morning, 7 afternoon, 7 evening, 14 good-weather and 10 bad-weather lines; 8 into the ads, 10 into the news.
+
+11Kaleidoscope FM 26 rule rows · 2-ad breaks
+
+Station object radio_kaleidoscope_fm · repeat number 14 on songs · 22 ads of 0:19–1:04 (median 0:43) · ad break: 2 ads, then ident ≈ 1:25 of ads* · station page
+
+What can follow what
+
+After | Next | Weight
+
+any other item | song | by songs in a row (0: ×0, 1: ×0, 2+: ×1)
+
+ad | 0 for 4:27 after the last ad, rising to ×3 at 8:20
+
+news | a condition we can't read yet (class 0x26); [group: 0 for 5:00 after the last news, then ×1 / 0 for 60:00 after the last news, then ×1]; [group: ×1 for the first 5:00 after the last news, then 0]
+
+DJ banter | 0 for 8:25 after the last DJ banter, rising to ×2 at 11:42; ×1.5
+
+DJ story banter | ×1.5; 0 for 20:09 after the last DJ story banter, rising to ×4 at 30:00
+
+ident | ×1; 0 for 5:00 after the last ident, then ×1
+
+DJ welcome banter | 0 for 8:25 after the last DJ welcome banter, rising to ×3 at 13:20; ×1.5
+
+song | song | by songs in a row (0: ×0, 1: ×0, 2+: ×1)
+
+ad | 0 for 4:27 after the last ad, rising to ×3 at 8:20
+
+news | a condition we can't read yet (class 0x26); [group: 0 for 5:00 after the last news, then ×1 / 0 for 60:00 after the last news, then ×1]; [group: ×1 for the first 5:00 after the last news, then 0]
+
+DJ banter | 0 for 8:25 after the last DJ banter, rising to ×2 at 11:42; ×1.5
+
+DJ story banter | ×1.5; 0 for 20:09 after the last DJ story banter, rising to ×4 at 30:00
+
+ident | ×1; 0 for 5:00 after the last ident, then ×1
+
+DJ welcome banter | 0 for 8:25 after the last DJ welcome banter, rising to ×3 at 13:20; ×1.5
+
+ad | ident | by ads in a row (0: ×0, 1: ×0, 2+: ×1)
+
+ad | by ads in a row (0: ×1, 1: ×1, 2+: ×0)
+
+ident | song | ×1
+
+news | ident | ×1
+
+DJ banter | song | ×1
+
+ident | ×0.1; 0 for 5:00 after the last ident, then ×1
+
+unnamed list 0x6e88b363 | a condition we can't read yet (class 0x26); [group: 0 for 5:00 after the last news, then ×1 / 0 for 60:00 after the last news, then ×1]; [group: ×1 for the first 5:00 after the last news, then 0]
+
+DJ story banter | song | ×1
+
+unnamed list 0x6e88b363 | news | ×0
+
+DJ welcome banter | DJ banter | ×1.5
+
+DJ story banter | ×1.5; 0 for 20:09 after the last DJ story banter, rising to ×4 at 30:00
+
+song | ×0.5
+
+DJ at the start of a song
+
+Generic intro: ×0.5; ×0 if the song has its own line*, else ×1; ×0 if the DJ's last line was a generic outro, else ×1; never right after DJ banter
+
+The song's own intro: ×1; ×0 if the DJ's last line was a generic outro, else ×1; never right after night talk segment, talk segment, DJ banter
+
+Time-of-day line: 0 for 8:20 after the last time-of-day line, rising to ×1.05 at 20:00; ×0 if the song has its own line*, else ×1; ×0 if the DJ's last line was a generic outro, else ×1; never right after talk segment, night talk segment, DJ banter
+
+Weather line: 0 for 11:40 after the last weather line, then ×1.05; ×0 if the song has its own line*, else ×1; ×0 if the DJ's last line was a generic outro, else ×1; never right after weather report, talk segment, night talk segment, DJ banter
+
+DJ at the end of a song
+
+Generic outro: ×0.5; ×0 if the song has its own line*, else ×1; never right after DJ banter, DJ story banter, unnamed list 0xf81459c1; never right before DJ banter, ad, news, weather report, night show intro, show intro, show outro, night show outro, talk segment, night talk segment, DJ story banter, DJ welcome banter
+
+Link into the next item (ads, news, night): ×1; never right before DJ story banter, DJ welcome banter, DJ banter
+
+Time-of-day line: 0 for 8:20 after the last time-of-day line, rising to ×1.05 at 20:00; never right before weather report, news, DJ banter, ad, night show intro, show intro, show outro, night show outro, talk segment, DJ story banter, DJ welcome banter
+
+The song's own outro: ×1; never right before DJ banter, ad, news, weather report, night show intro, show intro, show outro, night show outro, night talk segment, talk segment, DJ story banter, DJ welcome banter
+
+Weather line: 0 for 11:40 after the last weather line, then ×1.05; ×0 if a recent item was weather report, else ×1; never right before ad, DJ banter, news, weather report, show intro, night show intro, show outro, night show outro, night talk segment, talk segment, DJ story banter, DJ welcome banter
+
+Recorded lines of voice RADIO_DJ_KALEIDOSCOPE_FM: 6 morning, 6 afternoon, 5 evening, 3 good-weather and 4 bad-weather lines; 6 into the ads, 10 into the news.
+
+12Leonida Jazz Radio 24 rule rows · 2-ad breaks
+
+Station object radio_leonida_jazz_radio · talk setting 1 / 2 · repeat number 19 on songs · repeat number 8 on unnamed list 0x59afa5b6s · 22 ads of 0:27–0:57 (median 0:38) · ad break: 2 ads, then ident ≈ 1:15 of ads* · station page
+
+What can follow what
+
+After | Next | Weight
+
+any other item | song | by songs in a row (0: ×0, 1: ×0, 2: ×1, 3+: ×2)
+
+ad | 0 for 8:00 after the last ad, rising to ×3 at 13:20
+
+news | a condition we can't read yet (class 0x26); [group: 0 for 5:00 after the last news, then ×1 / 0 for 60:00 after the last news, then ×1]; [group: ×1 for the first 5:00 after the last news, then 0]
+
+DJ banter | 0 for 8:25 after the last DJ banter, rising to ×2 at 11:42; ×1.5
+
+DJ story banter | ×1.5; 0 for 20:09 after the last DJ story banter, rising to ×4 at 30:00
+
+ident | ×1; 0 for 5:00 after the last ident, then ×1
+
+song | song | by songs in a row (0: ×0, 1: ×0, 2: ×1, 3+: ×2); ×2
+
+ad | ×1; 0 for 8:00 after the last ad, rising to ×3 at 13:20
+
+news | a condition we can't read yet (class 0x26); [group: 0 for 5:00 after the last news, then ×1 / 0 for 60:00 after the last news, then ×1]; [group: ×1 for the first 5:00 after the last news, then 0]
+
+DJ banter | ×1.5; 0 for 8:25 after the last DJ banter, rising to ×2 at 11:42
+
+DJ story banter | ×1.5; 0 for 20:09 after the last DJ story banter, rising to ×4 at 30:00
+
+ident | ×1; 0 for 5:00 after the last ident, then ×1
+
+unnamed list 0x395008d9 | 0 for 45:00 after the last 0x395008d9, then ×1
+
+ad | ident | by ads in a row (0: ×0, 1: ×0, 2+: ×1)
+
+ad | by ads in a row (0: ×1, 1: ×1, 2+: ×0)
+
+ident | song | ×1
+
+news | ident | ×1
+
+DJ banter | song | ×1
+
+ident | ×0.1; 0 for 5:00 after the last ident, then ×1
+
+unnamed list 0x395008d9 | ident (second set) | ×2
+
+unnamed list 0x6eeb7fe4 | ident | ×1
+
+unnamed list 0x59afa5b6 | unnamed list 0x59afa5b6 | ×2
+
+unnamed list 0x6eeb7fe4 | by unnamed list 0x59afa5b6s in a row (0: ×0, 1: ×0, 2+: ×3)
+
+ident (second set) | unnamed list 0x59afa5b6 | ×1
+
+DJ at the start of a song
+
+Generic intro: ×0.5; ×0 if the song has its own line*, else ×1; a condition we can't read yet (class 0xc5); never right after DJ banter, DJ story banter, talk segment, night talk segment
+
+The song's own intro: ×1; a condition we can't read yet (class 0xc5); never right after DJ banter, night talk segment, talk segment, DJ story banter
+
+Time-of-day line: 0 for 8:20 after the last time-of-day line, rising to ×1.05 at 20:00; ×0 if the song has its own line*, else ×1; a condition we can't read yet (class 0xc5); never right after DJ banter, talk segment, night talk segment, DJ story banter
+
+Weather line: 0 for 11:40 after the last weather line, then ×1.05; ×0 if the song has its own line*, else ×1; a condition we can't read yet (class 0xc5); never right after weather report, DJ banter, talk segment, night talk segment, DJ story banter
+
+DJ at the end of a song
+
+Generic outro: ×0.5; ×0 if the song has its own line*, else ×1; never right after DJ banter; never right before DJ banter, ad, news, weather report, unnamed list 0x6eeb7fe4, show intro, show outro, night show outro, talk segment, night talk segment, unnamed list 0x395008d9, DJ story banter
+
+Link into the next item (ads, news, night): ×1; never right before DJ story banter, unnamed list 0x395008d9
+
+Time-of-day line: 0 for 8:20 after the last time-of-day line, rising to ×1.05 at 20:00; never right before weather report, news, DJ banter, ad, night show intro, show intro, show outro, night show outro, talk segment, unnamed list 0x6eeb7fe4, unnamed list 0x395008d9, DJ story banter
+
+The song's own outro: ×1; never right before DJ banter, ad, news, weather report, night show intro, show intro, show outro, night talk segment, talk segment, unnamed list 0x6eeb7fe4, unnamed list 0x395008d9, DJ story banter
+
+Weather line: 0 for 11:40 after the last weather line, then ×1.05; ×0 if a recent item was weather report, else ×1; never right before ad, DJ banter, news, weather report, show intro, night show intro, show outro, night show outro, night talk segment, talk segment, unnamed list 0x6eeb7fe4, unnamed list 0x395008d9, DJ story banter
+
+Recorded lines of voice RADIO_DJ_LEONIDA_JAZZ_RADIO: 5 morning, 5 afternoon, 5 evening, 10 good-weather and 5 bad-weather lines; 7 into the ads, 7 into the news.
+
+13Radio La Ola 19 rule rows · 2-ad breaks
+
+Station object radio_la_ola · host tag in the data GLORIAESTEFANMIAMISOUNDMACHINE · talk setting 0.5 · repeat number 22 on songs · 35 ads of 0:21–1:13 (median 0:40) · ad break: 2 ads, then ident ≈ 1:20 of ads* · station page
+
+What can follow what
+
+After | Next | Weight
+
+any other item | song | by songs in a row (0: ×0, 1: ×0, 2: ×1, 3+: ×2)
+
+ad | 0 for 8:00 after the last ad, rising to ×3 at 13:20
+
+news | a condition we can't read yet (class 0x26); [group: 0 for 5:00 after the last news, then ×1 / 0 for 60:00 after the last news, then ×1]; [group: ×1 for the first 5:00 after the last news, then 0]
+
+DJ banter | 0 for 8:25 after the last DJ banter, rising to ×2 at 11:42; ×1.5
+
+DJ story banter | ×1.5; 0 for 20:09 after the last DJ story banter, rising to ×4 at 30:00
+
+ident | ×1; 0 for 5:00 after the last ident, then ×1
+
+song | song | by songs in a row (0: ×0, 1: ×0, 2: ×1, 3+: ×2)
+
+ad | 0 for 8:00 after the last ad, rising to ×3 at 13:20
+
+news | a condition we can't read yet (class 0x26); [group: 0 for 5:00 after the last news, then ×1 / 0 for 60:00 after the last news, then ×1]; [group: ×1 for the first 5:00 after the last news, then 0]
+
+DJ banter | 0 for 8:25 after the last DJ banter, rising to ×2 at 11:42; ×1.5
+
+DJ story banter | ×1.5; 0 for 20:09 after the last DJ story banter, rising to ×4 at 30:00
+
+ident | ×1; 0 for 5:00 after the last ident, then ×1
+
+ad | ident | by ads in a row (0: ×0, 1: ×0, 2+: ×1)
+
+ad | by ads in a row (0: ×1, 1: ×1, 2+: ×0)
+
+ident | song | ×1
+
+news | ident | ×1
+
+DJ banter | song | ×1
+
+ident | ×0.1; 0 for 5:00 after the last ident, then ×1
+
+DJ story banter | song | ×1
+
+DJ at the start of a song
+
+Generic intro: ×0.5; ×0 if the song has its own line*, else ×1; a condition we can't read yet (class 0xc5); never right after DJ banter, DJ story banter, talk segment, night talk segment
+
+The song's own intro: ×1; a condition we can't read yet (class 0xc5); never right after DJ banter, night talk segment, talk segment, DJ story banter
+
+Time-of-day line: 0 for 8:20 after the last time-of-day line, rising to ×1.05 at 20:00; ×0 if the song has its own line*, else ×1; a condition we can't read yet (class 0xc5); never right after DJ banter, talk segment, night talk segment, DJ story banter
+
+Weather line: 0 for 11:40 after the last weather line, then ×1.05; ×0 if the song has its own line*, else ×1; a condition we can't read yet (class 0xc5); never right after weather report, DJ banter, talk segment, night talk segment, DJ story banter
+
+DJ at the end of a song
+
+Generic outro: ×0.5; ×0 if the song has its own line*, else ×1; never right after DJ banter, DJ story banter, unnamed list 0xf81459c1; never right before DJ banter, ad, news, weather report, night show intro, show intro, show outro, night show outro, talk segment, night talk segment, DJ story banter
+
+Link into the next item (ads, news, night): ×1; never right before DJ story banter
+
+Time-of-day line: 0 for 8:20 after the last time-of-day line, rising to ×1.05 at 20:00; never right before weather report, news, DJ banter, ad, night show intro, show intro, show outro, night show outro, talk segment, DJ story banter
+
+The song's own outro: ×1; never right before DJ banter, ad, news, weather report, night show intro, show intro, show outro, night show outro, night talk segment, talk segment, DJ story banter
+
+Weather line: 0 for 11:40 after the last weather line, then ×1.05; ×0 if a recent item was weather report, else ×1; never right before ad, DJ banter, news, weather report, show intro, night show intro, show outro, night show outro, night talk segment, talk segment, DJ story banter
+
+Recorded lines of voice RADIO_DJ_RADIO_LA_OLA: 5 morning, 7 afternoon, 8 evening, 6 good-weather and 6 bad-weather lines; 17 into the ads, 7 into the news.
+
+14Radio On-U 6 rule rows
+
+Station object radio_on_u · station page
+
+What can follow what
+
+After | Next | Weight
+
+any other item | song | ×2
+
+unnamed list 0x59afa5b6 | ×2
+
+song | song | ×2
+
+unnamed list 0x59afa5b6 | ×2
+
+unnamed list 0x59afa5b6 | song | ×2
+
+unnamed list 0x59afa5b6 | ×2
+
+15Stockyard FM 19 rule rows · 2-ad breaks
+
+Station object radio_stockyard_fm · host tag in the data PINKPANTHERESS · talk setting 0.5 · repeat number 25 on songs · 53 ads of 0:07–1:09 (median 0:35) · ad break: 2 ads, then ident ≈ 1:11 of ads* · station page
+
+What can follow what
+
+After | Next | Weight
+
+any other item | song | by songs in a row (0: ×0, 1: ×0, 2: ×1, 3+: ×2)
+
+ad | 0 for 8:00 after the last ad, rising to ×3 at 13:20
+
+news | a condition we can't read yet (class 0x26); [group: 0 for 5:00 after the last news, then ×1 / 0 for 60:00 after the last news, then ×1]; [group: ×1 for the first 5:00 after the last news, then 0]
+
+DJ banter | 0 for 8:25 after the last DJ banter, rising to ×2 at 11:42; ×1.5
+
+DJ story banter | ×1.5; 0 for 20:09 after the last DJ story banter, rising to ×4 at 30:00
+
+ident | ×1; 0 for 5:00 after the last ident, then ×1
+
+song | song | by songs in a row (0: ×0, 1: ×0, 2: ×1, 3+: ×2)
+
+ad | 0 for 8:00 after the last ad, rising to ×3 at 13:20
+
+news | a condition we can't read yet (class 0x26); [group: 0 for 5:00 after the last news, then ×1 / 0 for 60:00 after the last news, then ×1]; [group: ×1 for the first 5:00 after the last news, then 0]
+
+DJ banter | 0 for 8:25 after the last DJ banter, rising to ×2 at 11:42; ×1.5
+
+DJ story banter | ×1.5; 0 for 20:09 after the last DJ story banter, rising to ×4 at 30:00
+
+ident | ×1; 0 for 5:00 after the last ident, then ×1
+
+ad | ident | by ads in a row (0: ×0, 1: ×0, 2+: ×1)
+
+ad | by ads in a row (0: ×1, 1: ×1, 2+: ×0)
+
+ident | song | ×1
+
+news | ident | ×1
+
+DJ banter | song | ×1
+
+ident | ×0.1; 0 for 5:00 after the last ident, then ×1
+
+DJ story banter | song | ×1
+
+DJ at the start of a song
+
+Generic intro: ×0.5; ×0 if the song has its own line*, else ×1; never right after talk segment, night talk segment, DJ banter, DJ story banter
+
+The song's own intro: ×1; never right after night talk segment, talk segment, DJ banter, DJ story banter
+
+Time-of-day line: 0 for 8:20 after the last time-of-day line, rising to ×1.05 at 20:00; ×0 if the song has its own line*, else ×1; never right after talk segment, night talk segment, DJ banter, DJ story banter
+
+Weather line: 0 for 11:40 after the last weather line, then ×1.05; ×0 if the song has its own line*, else ×1; never right after weather report, talk segment, night talk segment, DJ banter, DJ story banter
+
+DJ at the end of a song
+
+Generic outro: ×0.5; ×0 if the song has its own line*, else ×1; never right after DJ banter, DJ story banter, unnamed list 0xf81459c1; never right before DJ banter, ad, news, weather report, night show intro, show intro, show outro, night show outro, talk segment, night talk segment, DJ story banter
+
+Link into the next item (ads, news, night): ×1; never right before DJ story banter
+
+Time-of-day line: 0 for 8:20 after the last time-of-day line, rising to ×1.05 at 20:00; never right before weather report, news, DJ banter, ad, night show intro, show intro, show outro, night show outro, talk segment, DJ story banter
+
+The song's own outro: ×1; never right before DJ banter, ad, news, weather report, night show intro, show intro, show outro, night show outro, night talk segment, talk segment, DJ story banter
+
+Weather line: 0 for 11:40 after the last weather line, then ×1.05; ×0 if a recent item was weather report, else ×1; never right before ad, DJ banter, news, weather report, show intro, night show intro, show outro, night show outro, night talk segment, talk segment, DJ story banter
+
+Recorded lines of voice RADIO_DJ_STOCKYARD_FM: 5 morning, 4 afternoon, 6 evening, 5 good-weather and 5 bad-weather lines; 7 into the ads, 7 into the news.
+
+16Symphony FM 20 rule rows · 1-ad breaks
+
+Station object radio_symphony_fm · repeat number 10 on songs · 25 ads of 0:17–0:20 (median 0:18) · ad break: 1 ad, then song or DJ banter or DJ story banter ≈ 0:18 of ads* · station page
+
+What can follow what
+
+After | Next | Weight
+
+any other item | song | by songs in a row (0: ×2, 1: ×1, 2+: ×0); ×0
+
+ad | ×1; 0 for 8:00 after the last ad, rising to ×3 at 13:20
+
+news | a condition we can't read yet (class 0x26); [group: 0 for 5:00 after the last news, then ×1 / 0 for 60:00 after the last news, then ×1]; [group: ×1 for the first 5:00 after the last news, then 0]
+
+DJ banter | ×1.5; 0 for 8:25 after the last DJ banter, rising to ×2 at 11:42
+
+DJ story banter | ×1.5; 0 for 20:09 after the last DJ story banter, rising to ×4 at 30:00
+
+ident | ×1; 0 for 5:00 after the last ident, then ×1
+
+song | song | by songs in a row (0: ×2, 1: ×1, 2+: ×0); ×0
+
+ad | ×1; 0 for 8:00 after the last ad, rising to ×3 at 13:20
+
+news | a condition we can't read yet (class 0x26); [group: 0 for 5:00 after the last news, then ×1 / 0 for 60:00 after the last news, then ×1]; [group: ×1 for the first 5:00 after the last news, then 0]
+
+DJ banter | ×1.5; 0 for 8:25 after the last DJ banter, rising to ×2 at 11:42
+
+DJ story banter | ×1.5; 0 for 20:09 after the last DJ story banter, rising to ×4 at 30:00
+
+ident | ×1; 0 for 5:00 after the last ident, then ×1
+
+ad | song | ×2; by songs in a row (0: ×0, 1: ×0, 2: ×1, 3+: ×2)
+
+DJ banter | ×1.5; 0 for 8:25 after the last DJ banter, rising to ×2 at 11:42
+
+DJ story banter | ×1.5; 0 for 20:09 after the last DJ story banter, rising to ×4 at 30:00
+
+ident | song | ×1
+
+news | ident | ×1
+
+DJ banter | song | ×1
+
+ident | 0 for 5:00 after the last ident, then ×1
+
+DJ story banter | song | ×1
+
+DJ at the start of a song
+
+Generic intro: ×0.5; ×0 if the DJ's last line was a generic outro, else ×1; never right after DJ banter
+
+The song's own intro: ×1; never right after DJ banter
+
+Time-of-day line: 0 for 8:20 after the last time-of-day line, rising to ×1.4 at 20:00; never right after DJ banter
+
+Weather line: 0 for 11:40 after the last weather line, then ×1.4; never right after DJ banter
+
+DJ at the end of a song
+
+Generic outro: ×0.5; never right after DJ banter; never right before DJ banter, ad, news, weather report, talk segment, DJ story banter
+
+Link into the next item (ads, news, night): ×1; never right before DJ banter, DJ story banter
+
+Time-of-day line: 0 for 8:20 after the last time-of-day line, rising to ×1.05 at 20:00; 0 for 8:20 after the last time-of-day line, rising to ×1.4 at 20:00; never right before weather report, news, DJ banter, ad, night show intro, show intro, show outro, night show outro, DJ story banter
+
+The song's own outro: ×1; never right before ad, news, weather report, night show intro, show intro, show outro, night show outro, night talk segment, DJ banter, DJ story banter
+
+Weather line: 0 for 11:40 after the last weather line, then ×1.05; 0 for 11:40 after the last weather line, then ×1.4; never right before ad, DJ banter, news, weather report, show intro, night show intro, show outro, night show outro, night talk segment, talk segment, DJ story banter
+
+Recorded lines of voice RADIO_DJ_SYMPHONY_FM: 5 morning, 5 afternoon, 5 evening, 10 good-weather and 5 bad-weather lines; 2 into the ads, 7 into the news.
+
+17The Vault Radio 6 rule rows
+
+Station object radio_the_vault · station page
+
+What can follow what
+
+After | Next | Weight
+
+any other item | song | ×2
+
+unnamed list 0x59afa5b6 | ×2
+
+song | song | ×2
+
+unnamed list 0x59afa5b6 | ×2
+
+unnamed list 0x59afa5b6 | song | ×2
+
+unnamed list 0x59afa5b6 | ×2
+
+18The Wipe Talk Radio 101 rule rows
+
+Station object radio_the_wipe · repeat number 0 on unnamed list 0x6acdaabes · repeat number 0 on unnamed list 0x588e8640s · repeat number 0 on unnamed list 0x4f39f397s · repeat number 0 on unnamed list 0xed092f33s · repeat number 0 on unnamed list 0xd74f5bb8s · repeat number 0 on unnamed list 0xe78cfc33s · repeat number 0 on unnamed list 0xa9c580a5s · repeat number 0 on unnamed list 0xbe28a96bs · repeat number 0 on unnamed list 0x00d9f0a2s · repeat number 0 on unnamed list 0x83e676b5s · repeat number 0 on unnamed list 0x711fd128s · station page
+
+101 rule rows over this talk station's show segments. The segment lists have no names in the data, so we don't list them here.
+
+19Vice City Rap Radio 22 rule rows · 2-ad breaks
+
+Station object radio_vcrr · host tag in the data JT · talk setting 0.5 · repeat number 30 on songs · repeat number 0 on unnamed list 0x20e2bcb0s · repeat number 0 on unnamed list 0x04cb381fs · 55 ads of 0:20–1:05 (median 0:38) · ad break: 2 ads, then ident ≈ 1:15 of ads* · station page
+
+What can follow what
+
+After | Next | Weight
+
+any other item | song | by songs in a row (0: ×0, 1: ×0, 2: ×1, 3+: ×2)
+
+ad | 0 for 8:00 after the last ad, rising to ×3 at 13:20
+
+news | a condition we can't read yet (class 0x26); [group: 0 for 5:00 after the last news, then ×1 / 0 for 60:00 after the last news, then ×1]; [group: ×1 for the first 5:00 after the last news, then 0]
+
+DJ banter | 0 for 8:25 after the last DJ banter, rising to ×2 at 11:42; ×1.5
+
+DJ story banter | ×1.5; 0 for 20:09 after the last DJ story banter, rising to ×4 at 30:00
+
+ident | ×1; 0 for 5:00 after the last ident, then ×1
+
+song | song | by songs in a row (0: ×0, 1: ×0, 2: ×0, 3+: ×3)
+
+ad | ×1; 0 for 8:00 after the last ad, rising to ×3 at 13:20
+
+news | a condition we can't read yet (class 0x26); [group: 0 for 5:00 after the last news, then ×1 / 0 for 60:00 after the last news, then ×1]; [group: ×1 for the first 5:00 after the last news, then 0]
+
+DJ banter | 0 for 8:25 after the last DJ banter, rising to ×2 at 11:42; ×1.5
+
+DJ story banter | ×1.5; 0 for 20:09 after the last DJ story banter, rising to ×4 at 30:00
+
+ident | ×1; 0 for 5:00 after the last ident, then ×1
+
+unnamed list 0x20e2bcb0 | only 07:00–11:00 (game hour*); 0 for 50:00 after the last 0x20e2bcb0, rising to ×1 at 53:20
+
+ad | ident | by ads in a row (0: ×0, 1: ×0, 2+: ×1)
+
+ad | by ads in a row (0: ×1, 1: ×1, 2+: ×0)
+
+ident | song | ×1
+
+news | ident | ×1
+
+DJ banter | song | ×1
+
+ident | ×0.1; 0 for 5:00 after the last ident, then ×1
+
+show outro | song | ×2
+
+unnamed list 0x20e2bcb0 | ident after talk | ×2
+
+ident after talk | show outro | ×2
+
+DJ at the start of a song
+
+Generic intro: ×0.5; ×0 if the song has its own line*, else ×1; never right after talk segment, night talk segment, DJ banter, DJ story banter
+
+The song's own intro: ×1; never right after night talk segment, talk segment, DJ banter, DJ story banter
+
+Time-of-day line: 0 for 8:20 after the last time-of-day line, rising to ×1.05 at 20:00; ×0 if the song has its own line*, else ×1; never right after talk segment, night talk segment, DJ banter, DJ story banter
+
+Weather line: 0 for 11:40 after the last weather line, then ×1.05; ×0 if the song has its own line*, else ×1; never right after weather report, talk segment, night talk segment, DJ banter, DJ story banter
+
+DJ at the end of a song
+
+Generic outro: ×0.5; ×0 if the song has its own line*, else ×1; never right after DJ banter, DJ story banter, unnamed list 0xf81459c1; never right before DJ banter, ad, news, weather report, night show intro, show intro, show outro, night show outro, talk segment, night talk segment, DJ story banter
+
+Link into the next item (ads, news, night): ×1; never right before DJ story banter, unnamed list 0x20e2bcb0, unnamed list 0x04cb381f
+
+Time-of-day line: 0 for 8:20 after the last time-of-day line, rising to ×1.05 at 20:00; never right before weather report, news, DJ banter, ad, night show intro, show intro, show outro, night show outro, talk segment, DJ story banter
+
+The song's own outro: ×1; never right before DJ banter, ad, news, weather report, night show intro, show intro, show outro, night show outro, night talk segment, talk segment, DJ story banter
+
+Weather line: 0 for 11:40 after the last weather line, then ×1.05; ×0 if a recent item was weather report, else ×1; never right before ad, DJ banter, news, weather report, show intro, night show intro, show outro, night show outro, night talk segment, talk segment, DJ story banter
+
+Recorded lines of voice RADIO_DJ_VCRR: 5 morning, 5 afternoon, 5 evening, 10 good-weather and 5 bad-weather lines; 7 into the ads, 7 into the news.
+
+20Vice City FM 20 rule rows · 2-ad breaks
+
+Station object radio_vice_city_fm · talk setting 1 / 2 · repeat number 60 on songs · 62 ads of 0:24–1:09 (median 0:41) · ad break: ident into the ads, then 2 ads, then ident ≈ 1:22 of ads* · station page
+
+What can follow what
+
+After | Next | Weight
+
+any other item | song | by songs in a row (0: ×0, 1: ×0, 2: ×1, 3+: ×2)
+
+ad | 0 for 8:00 after the last ad, rising to ×3 at 13:20
+
+news | a condition we can't read yet (class 0x26); [group: 0 for 5:00 after the last news, then ×1 / 0 for 60:00 after the last news, then ×1]; [group: ×1 for the first 5:00 after the last news, then 0]
+
+DJ banter | 0 for 8:25 after the last DJ banter, rising to ×2 at 11:42; ×1.5
+
+DJ story banter | ×1.5; 0 for 20:09 after the last DJ story banter, rising to ×4 at 30:00
+
+ident | ×1; 0 for 5:00 after the last ident, then ×1
+
+song | song | by songs in a row (0: ×0, 1: ×0, 2: ×0, 3+: ×3)
+
+ident into the ads | ×1; 0 for 8:00 after the last ad, rising to ×3 at 13:20
+
+news | a condition we can't read yet (class 0x26); [group: 0 for 5:00 after the last news, then ×1 / 0 for 60:00 after the last news, then ×1]; [group: ×1 for the first 5:00 after the last news, then 0]
+
+DJ banter | 0 for 8:25 after the last DJ banter, rising to ×2 at 11:42; ×1.5
+
+DJ story banter | ×1.5; 0 for 20:09 after the last DJ story banter, rising to ×4 at 30:00
+
+ident | ×1; 0 for 5:00 after the last ident, then ×1
+
+ad | ident | by ads in a row (0: ×0, 1: ×0, 2+: ×1)
+
+ad | by ads in a row (0: ×1, 1: ×1, 2+: ×0)
+
+ident | song | ×1
+
+news | ident | ×1
+
+DJ banter | song | ×1
+
+ident | ×0.1; 0 for 5:00 after the last ident, then ×1
+
+ident into the ads | ad | ×1
+
+DJ story banter | song | ×1
+
+DJ at the start of a song
+
+Generic intro: ×0.5; ×0 if the song has its own line*, else ×1; a condition we can't read yet (class 0xc5); never right after DJ banter, DJ story banter, talk segment, night talk segment
+
+The song's own intro: ×1; a condition we can't read yet (class 0xc5); never right after DJ banter, night talk segment, talk segment, DJ story banter
+
+Time-of-day line: 0 for 8:20 after the last time-of-day line, rising to ×1.05 at 20:00; ×0 if the song has its own line*, else ×1; a condition we can't read yet (class 0xc5); never right after DJ banter, talk segment, night talk segment, DJ story banter
+
+Weather line: 0 for 11:40 after the last weather line, then ×1.05; ×0 if the song has its own line*, else ×1; a condition we can't read yet (class 0xc5); never right after weather report, DJ banter, talk segment, night talk segment, DJ story banter
+
+DJ at the end of a song
+
+Generic outro: ×0.5; ×0 if the song has its own line*, else ×1; never right after DJ banter, DJ story banter, unnamed list 0xf81459c1; never right before DJ banter, ad, news, weather report, night show intro, show intro, show outro, night show outro, talk segment, night talk segment, DJ story banter
+
+Link into the next item (ads, news, night): ×1; never right before DJ story banter
+
+Time-of-day line: 0 for 8:20 after the last time-of-day line, rising to ×1.05 at 20:00; never right before weather report, news, DJ banter, ad, night show intro, show intro, show outro, night show outro, talk segment, DJ story banter
+
+The song's own outro: ×1; never right before DJ banter, ad, news, weather report, night show intro, show intro, show outro, night show outro, night talk segment, talk segment, DJ story banter
+
+Weather line: 0 for 11:40 after the last weather line, then ×1.05; ×0 if a recent item was weather report, else ×1; never right before ad, DJ banter, news, weather report, show intro, night show intro, show outro, night show outro, night talk segment, talk segment, DJ story banter
+
+Recorded lines of voice RADIO_DJ_VICE_CITY_FM: 5 morning, 5 afternoon, 5 evening, 10 good-weather and 6 bad-weather lines; 8 into the ads, 8 into the news.
+
+21V-Rock 22 rule rows · 2-ad breaks
+
+Station object radio_v_rock · host tag in the data STEVIENICKS · talk setting 0.5 · repeat number 43 on songs · 55 ads of 0:24–1:10 (median 0:40) · ad break: 2 ads, then ident ≈ 1:20 of ads* · station page
+
+What can follow what
+
+After | Next | Weight
+
+any other item | song | by songs in a row (0: ×0, 1: ×0, 2: ×0, 3+: ×3)
+
+ad | ×1; 0 for 8:00 after the last ad, rising to ×3 at 13:20
+
+news | a condition we can't read yet (class 0x26); [group: 0 for 5:00 after the last news, then ×1 / 0 for 60:00 after the last news, then ×1]; [group: ×1 for the first 5:00 after the last news, then 0]
+
+DJ banter | ×1.5; 0 for 8:25 after the last DJ banter, rising to ×2 at 11:42
+
+DJ story banter | ×1.5; 0 for 20:09 after the last DJ story banter, rising to ×4 at 30:00
+
+ident | ×1; 0 for 5:00 after the last ident, then ×1
+
+talk segment | 0 for 30:00 after the last talk segment, then ×1
+
+song | song | by songs in a row (0: ×0, 1: ×0, 2: ×0, 3+: ×3)
+
+ad | ×1; 0 for 8:00 after the last ad, rising to ×3 at 13:20
+
+news | a condition we can't read yet (class 0x26); [group: 0 for 5:00 after the last news, then ×1 / 0 for 60:00 after the last news, then ×1]; [group: ×1 for the first 5:00 after the last news, then 0]
+
+DJ banter | ×1.5; 0 for 8:25 after the last DJ banter, rising to ×2 at 11:42
+
+DJ story banter | ×1.5; 0 for 20:09 after the last DJ story banter, rising to ×4 at 30:00
+
+ident | ×1; 0 for 5:00 after the last ident, then ×1
+
+talk segment | 0 for 30:00 after the last talk segment, then ×1
+
+ad | ident | by ads in a row (0: ×0, 1: ×0, 2+: ×1)
+
+ad | by ads in a row (0: ×1, 1: ×1, 2+: ×0)
+
+ident | song | ×1
+
+news | ident | ×1
+
+DJ banter | song | ×1
+
+ident | ×0.1; 0 for 5:00 after the last ident, then ×1
+
+DJ story banter | song | ×1
+
+talk segment | ident | ×2
+
+DJ at the start of a song
+
+Generic intro: ×0.5; ×0 if the song has its own line*, else ×1; a condition we can't read yet (class 0xc5); never right after DJ banter, DJ story banter, talk segment, night talk segment
+
+The song's own intro: ×1; a condition we can't read yet (class 0xc5); never right after DJ banter, night talk segment, talk segment, DJ story banter
+
+Time-of-day line: 0 for 8:20 after the last time-of-day line, rising to ×1.05 at 20:00; ×0 if the song has its own line*, else ×1; a condition we can't read yet (class 0xc5); never right after DJ banter, talk segment, night talk segment, DJ story banter
+
+Weather line: 0 for 11:40 after the last weather line, then ×1.05; ×0 if the song has its own line*, else ×1; a condition we can't read yet (class 0xc5); never right after weather report, DJ banter, talk segment, night talk segment, DJ story banter
+
+DJ at the end of a song
+
+Generic outro: ×0.5; ×0 if the song has its own line*, else ×1; never right after DJ banter, DJ story banter, unnamed list 0xf81459c1; never right before DJ banter, ad, news, weather report, night show intro, show intro, show outro, night show outro, talk segment, night talk segment, DJ story banter
+
+Link into the next item (ads, news, night): ×1; never right before DJ story banter
+
+Time-of-day line: 0 for 8:20 after the last time-of-day line, rising to ×1.05 at 20:00; never right before weather report, news, DJ banter, ad, night show intro, show intro, show outro, night show outro, talk segment, DJ story banter
+
+The song's own outro: ×1; never right before DJ banter, ad, news, weather report, night show intro, show intro, show outro, night show outro, night talk segment, talk segment, DJ story banter
+
+Weather line: 0 for 11:40 after the last weather line, then ×1.05; ×0 if a recent item was weather report, else ×1; never right before ad, DJ banter, news, weather report, show intro, night show intro, show outro, night show outro, night talk segment, talk segment, DJ story banter
+
+Recorded lines of voice RADIO_DJ_V_ROCK: 6 morning, 6 afternoon, 5 evening, 10 good-weather and 7 bad-weather lines; 8 into the ads, 7 into the news.
+
+22WKTT Talk Radio 38 rule rows
+
+Station object radio_wktt · repeat number 0 on unnamed list 0xfd79e36es · repeat number 0 on unnamed list 0xdf102503s · repeat number 0 on unnamed list 0xb90d8504s · repeat number 0 on unnamed list 0x41d8a917s · station page
+
+38 rule rows over this talk station's show segments. The segment lists have no names in the data, so we don't list them here.
+
+23Worldwide FM 6 rule rows
+
+Station object radio_wwfm · station page
+
+What can follow what
+
+After | Next | Weight
+
+any other item | song | ×2
+
+unnamed list 0x59afa5b6 | ×2
+
+song | song | ×2
+
+unnamed list 0x59afa5b6 | ×2
+
+unnamed list 0x59afa5b6 | song | ×2
+
+unnamed list 0x59afa5b6 | ×2
+
+“A condition we can't read yet” marks condition classes whose layout we haven't decoded (for example 0x26 on news and 0xc5 on the stations with two talk settings). [group: …] is class 0x05: we don't know yet how its parts combine. “The song has its own line” is the simulator's reading of classes 0x34/0x35*. List names such as identfromads or dj_banter are exact: the simulator listed the spellings and we kept only those whose hash matches the game's.
+
+Stations on the wheel (23)
+
+In wheel order. Songs are the station's main list; “+n” are songs in lists flagged unlockable (our reading of a list flag: it matches the stations that have a separate DJ voice for unlockable songs). DJ lines are recorded takes. Open a station for its full playlist, DJ line counts by kind, clip lists and spacing rules.
+
+Slot | Station | Songs | Night | DJ lines | Ads | Idents
+
+1 | Afrobank FM* | 31 | | 146 | 39 | 32
+
+2 | Back Country Radio | 24 | | 135 | 47 | 32
+
+3 | The Chamber 106.6 | 21 +1 | | 163 | 29 | 19
+
+4 | Circoloco Records Radio | 27 | 27 | 167 | 46 | 34
+
+5 | Cocoteo FM | 28 +2 | | 144 | 73 | 36
+
+6 | Dirty South Classics | 39 | | 298 | 67 | 34
+
+7 | Emotion 98.3 | 34 +1 | | 170 | 42 | 23
+
+8 | Flash FM | 73 +10 | | 287 | 70 | 33
+
+9 | Gloriana Blues Radio | 23 | | 58 | 23 | 47
+
+10 | Honey FM | 36 | 19 +1 | 224 | 70 | 50
+
+11 | Kaleidoscope FM | 18 | | 122 | 22 | 25
+
+12 | Leonida Jazz Radio | 25 | | 253 | 22 | 20
+
+13 | Radio La Ola | 25 | | 154 | 35 | 30
+
+14 | Radio On-U | 1 mix | | | |
+
+15 | Stockyard FM | 34 +3 | | 155 | 53 | 27
+
+16 | Symphony FM | 14 +2 | | 110 | 25 | 16
+
+17 | The Vault Radio | 1 mix | | | |
+
+18 | The Wipe Talk Radio | talk | | | |
+
+19 | Vice City Rap Radio | 46 +36 | | 271 | 55 | 29
+
+20 | Vice City FM | 69 +3 | | 192 | 62 | 34
+
+21 | V-Rock | 54 +16 | | 174 | 55 | 23
+
+22 | WKTT Talk Radio | talk | | | |
+
+23 | Worldwide FM | 1 mix | | | |
+
+* name is our guess. Titles come from the site's song list (Rockstar's credits); a “Game text” tag means the title is from the game's own text and the site has none yet. “Site lists it under …” marks songs the credits file under another station.
+
+1Afrobank FM 31 songs · 146 DJ lines · 39 ads
+
+Wheel slot 1 · internal name radio_african · news breaks in its rotation · station page with hosts and credits
+
+The name is our guess: wheel slot 1000 (first), the only full station left unnamed; its music list holds the songs the site already files under Afrobank FM.
+
+Playlist (31 songs)
+
+Accuse Alaska 4:24 DJ intro & outro
+
+Assanssan Alafia 5:29 DJ intro & outro
+
+Bi Magni Souley Kanté 5:16 DJ intro & outro
+
+Bigger Burna Boy 2:47
+
+Black Pepper Yoruba Singers 2:58 DJ intro & outro
+
+Burning Jungle Ofege 3:08
+
+Disco Hi-Life Orlando Julius 5:07 DJ intro & outro
+
+Do I (Remix) Phyno & Burna Boy 2:18 DJ intro & outro
+
+Fantastic Man William Onyeabor 4:36 DJ intro & outro
+
+From London to Lagos (Bayaka Remix) Eparapo, Dele Sosimi, Bayaka (IT) 4:25 DJ intro & outro
+
+Giza Burna Boy ft. Seyi Vibez 2:50 DJ intro & outro
+
+Goro City Manu Dibango 5:05 DJ intro & outro
+
+Government Balcony Mix Africa, Lady Du, Focalistic, Major League DJz, LuuDadeejay, Aunty Gelato 3:47 DJ intro & outro
+
+Guap Up Zaylevelten 1:54
+
+Gye Wani Pat Thomas, Ebo Taylor 5:15 DJ intro & outro
+
+Holy Ghost Omah Lay 3:05 DJ intro & outro
+
+HOW FAR NO11 & Ayjay bobo ft. Monochrome 2:37 DJ intro & outro
+
+Isaka (6am) Ciza, Jazzwrld, Thukuthela 5:44 DJ intro & outro
+
+Joha Asake 2:29 DJ intro & outro
+
+Kakalika DopeNation 2:59 DJ intro & outro
+
+Keep On Dancing Kiki Gyan 5:11 DJ intro & outro
+
+Milandu Bhe (Dr Moruti Remix) Penny Penny 4:38 DJ intro & outro
+
+No Discrimination Tony Allen & The Afro Messengers 5:08 DJ intro & outro
+
+Oe Batla Kae De Mogul Sa ft. Ms Mo & Makhensa 5:22 DJ intro & outro
+
+Run No More (A Vuo Mo) Hugh Masekela 5:01
+
+Sarama Oumou Sangaré 3:34 DJ intro & outro
+
+SEX BILLS BASS THRILLS Ayra Starr 2:24
+
+Shay'sana DJ Lag, Robot Boii, Kamo Mphela 3:25 DJ intro & outro
+
+Tomorrow Ntombi Ndaba 4:21 DJ intro & outro
+
+Wadibusa Uncle Waffles ft. Royal MusiQ, OHP Sage, Pcee 4:17 DJ intro & outro
+
+YAWA Fireboy DML 3:00 DJ outro
+
+Talk
+
+146 DJ lines (voice RADIO_DJ_AFRICAN, 60 contexts). Counts are recorded takes per context:
+
+12 General intros
+
+25 General outros
+
+25 Song-specific intros
+
+26 Song-specific outros
+
+10 Into the ads
+
+10 Into the news
+
+8 Morning
+
+5 Afternoon
+
+7 Evening
+
+10 Good weather
+
+8 Bad weather
+
+Ads, idents and other clips
+
+Clip list | Clips | Lists | Lengths
+
+Ads | 38 | | 0:20–0:58
+
+Idents (station jingles) | 32 | | 0:07–0:14
+
+Music beds (under DJ talk, our reading) | 9 | | 0:29–0:58
+
+dj_banter_story UnlockableDJ story banter (game name, hash-checked) | 2 | | 0:14–0:45
+
+dj_banterDJ banter (game name, hash-checked) | 11 | | 0:14–1:06
+
+Spacing rules (our reading of the game's curves)
+
+Ads: not again for 8 min, then more and more likely, at full weight by 13.3 min.
+
+Idents: not again for 5 min after one plays.
+
+Repeat window for songs: 28 (probably “not one of the last 28”, our guess).
+
+2Back Country Radio 24 songs · 135 DJ lines · 47 ads
+
+Wheel slot 2 · internal name radio_back_country · news breaks in its rotation · station page with hosts and credits
+
+Playlist (24 songs)
+
+A Country Boy Can Survive Hank Williams, Jr. 4:12 DJ intro & outro
+
+Don't Come Home A-Drinkin' (With Lovin' On Your Mind) Loretta Lynn 2:06 DJ intro & outro
+
+Gold Dust Woman Waylon Jennings 3:45 DJ intro & outro
+
+I've Been Down Hank Williams, Jr. 3:38 DJ intro & outro
+
+Is There Any Way (You'd Stay Forever) Jessi Colter 2:38 DJ intro & outro
+
+Just to Satisfy You Waylon Jennings, Willie Nelson 2:41 DJ intro & outro
+
+Let Your Love Flow The Bellamy Brothers 3:08 DJ intro & outro
+
+Louisiana Saturday Night Mel McDaniel 2:11
+
+Love Is Alive The Judds 3:44 DJ intro & outro
+
+Need a Little Time Off for Bad Behavior David Allan Coe 2:51 DJ intro & outro
+
+Pickup Man Joe Diffie 3:24 DJ intro & outro
+
+Polk Salad Annie Tony Joe White 3:36 DJ intro & outro
+
+Rhinestone Cowboy Glen Campbell 2:59 DJ intro & outro
+
+Someone to Give My Love To Johnny Paycheck 2:49 DJ intro & outro
+
+Stop The World And Let Me Off Merle Haggard 3:13 DJ intro & outro
+
+Talkin' to Myself Again Tammy Wynette 3:20 DJ intro & outro
+
+Tennessee Flat Top Box Rosanne Cash 3:02 DJ intro & outro
+
+Thanks To The Cathouse (I'm In The Doghouse With You) Waylon Jennings 2:40 DJ intro & outro
+
+The Conversation Hank Williams, Jr., Waylon Jennings 3:45 DJ intro & outro
+
+The Fireman George Strait 2:30 DJ intro & outro
+
+Walk Softly On This Heart Of Mine The Kentucky Headhunters 3:35 DJ intro & outro
+
+Waymore's Blues Waylon Jennings 2:36 DJ intro & outro
+
+When You're Hot, You're Hot Jerry Reed 2:12 DJ intro & outro
+
+You Can Have Her George Jones, Johnny Paycheck 3:02 DJ intro & outro
+
+Talk
+
+135 DJ lines (voice RADIO_DJ_BACK_COUNTRY_RADIO, 55 contexts). Counts are recorded takes per context:
+
+25 General intros
+
+25 General outros
+
+27 Song-specific intros
+
+24 Song-specific outros
+
+7 Into the ads
+
+7 Into the news
+
+5 Morning
+
+4 Afternoon
+
+3 Evening
+
+5 Good weather
+
+3 Bad weather
+
+Ads, idents and other clips
+
+Clip list | Clips | Lists | Lengths
+
+Ads | 47 | | 0:26–1:10
+
+Idents (station jingles) | 32 | | 0:07–0:14
+
+Talk segments | 9 | | 0:16–0:31
+
+Music beds (under DJ talk, our reading) | 8 | | 0:28–0:58
+
+dj_banterDJ banter (game name, hash-checked) | 25 | | 0:09–0:23
+
+Spacing rules (our reading of the game's curves)
+
+Ads: not again for 8 min, then more and more likely, at full weight by 13.3 min.
+
+Idents: not again for 5 min after one plays.
+
+Talk segments: not again for 30 min after one plays.
+
+Repeat window for songs: 18 (probably “not one of the last 18”, our guess).
+
+3The Chamber 106.6 21 songs · 1 unlockable · 163 DJ lines · 29 ads
+
+Wheel slot 3 · internal name radio_the_chamber · news breaks in its rotation · station page with hosts and credits
+
+Playlist (21 songs, plus 1 unlockable)
+
+Blood and Thunder Mastodon 3:49 DJ intro & outro
+
+Bonded by Blood Exodus 3:17 DJ intro & outro
+
+Countess Bathory Venom 3:42 DJ intro & outro
+
+Freewheel Burning Judas Priest 4:22 DJ intro & outro
+
+Hammerhead Flotsam & Jetsam 5:50 DJ intro & outro
+
+I Black Sabbath 4:51 DJ intro & outro
+
+I Am the Law Anthrax 5:53 DJ intro & outro
+
+I'm Broken Pantera 4:01 DJ intro & outro
+
+Master of Puppets Metallica 8:23 DJ intro & outro
+
+Mutual Death Warrant Power Trip 3:42 Unlockable DJ intro & outro
+
+Over the Wall Testament 4:06 DJ intro & outro
+
+Panorama Voivod 3:07 DJ intro & outro
+
+Payback Slayer 3:02 DJ intro & outro
+
+Raining Blood Slayer 2:57 DJ intro & outro
+
+Rotten to the Core Overkill 5:00 DJ intro & outro
+
+Seek & Destroy Metallica 6:51 DJ intro & outro
+
+Sober TOOL 5:02 DJ intro & outro
+
+Sugar System Of A Down 2:34 DJ intro & outro
+
+Symphony of Destruction Megadeth 3:50 DJ intro & outro
+
+Territory Sepultura 4:48 DJ intro & outro
+
+The Trooper Iron Maiden 4:11 DJ intro & outro
+
+We Rock Dio 4:12 DJ intro & outro
+
+Talk
+
+163 DJ lines (voice RADIO_DJ_THE_CHAMBER, 51 contexts). Counts are recorded takes per context:
+
+19 General intros
+
+32 General outros
+
+39 Song-specific intros
+
+21 Song-specific outros
+
+6 Into the ads
+
+10 Into the news
+
+7 Morning
+
+6 Afternoon
+
+8 Evening
+
+9 Good weather
+
+6 Bad weather
+
+Plus 2 lines for the unlockable songs (voice RADIO_DJ_THE_CHAMBER_UNLOCKABLES: 1 song intros, 1 song outros).
+
+Ads, idents and other clips
+
+Clip list | Clips | Lists | Lengths
+
+Ads | 28 | | 0:26–1:06
+
+Idents (station jingles) | 19 | | 0:08–0:18
+
+Music beds (under DJ talk, our reading) | 6 | | 0:14–0:45
+
+dj_banter_story UnlockableDJ story banter (game name, hash-checked) | 1 | | 0:09–0:09
+
+dj_banterDJ banter (game name, hash-checked) | 23 | | 0:11–0:22
+
+Spacing rules (our reading of the game's curves)
+
+Ads: not again for 8 min, then more and more likely, at full weight by 13.3 min.
+
+Idents: not again for 5 min after one plays.
+
+Repeat window for songs: 18 (probably “not one of the last 18”, our guess).
+
+4Circoloco Records Radio 27 songs · 27 at night · 167 DJ lines · 46 ads
+
+Wheel slot 4 · internal name radio_circoloco · station page with hosts and credits
+
+Playlist (27 songs)
+
+Addicted Larry Latenight 3:40 DJ intro & outro
+
+Baby Brandy 3:14 DJ intro & outro site lists it under Honey FM
+
+Bickering (Max Dean Remix) Black Lounge 3:31 DJ intro & outro
+
+Body Rock FM PAWSA & Fast Eddie 2:42 DJ intro & outro
+
+Bootlicker Seth Troxler 3:26 DJ intro & outro
+
+CeeSeeMee Pional 3:39 DJ intro & outro
+
+CLOWN The Ghostbusters 3:14 DJ intro & outro
+
+COLLECT THE COMMAS PAWSA 3:42 DJ intro & outro
+
+Coming Back To Life Aline Umber, Maxime dB ft. André Baum 3:50
+
+Deep n Sexy Rossi. & Demi 3:40 DJ intro & outro
+
+Don't Break My Heart Jimi Jules 4:04
+
+Floral Skream 4:40
+
+Home Now Aline Umber & Krol ft. Tillmann Ostendarp 3:36 DJ intro & outro
+
+I FEEL LOVE Chloé Caillet & MYD 6:03 DJ intro & outro
+
+Last Night Carlita & Bakar 3:16 DJ intro & outro
+
+Let It Go Mind Against 3:32 DJ intro & outro
+
+MYSTERY OF RAW Michael Bibi & KETTAMA 3:50
+
+Never Look Back DJ Tennis ft. Tomike 3:11 DJ intro & outro
+
+Positive Jamback 2:48 DJ intro & outro
+
+Rhythm of the Night Michael Bibi 3:38 DJ intro & outro
+
+ROCKMI Map.ache 3:16 DJ intro & outro
+
+Silver Lines ANOTR ft. Emily Warren 3:18 DJ intro & outro
+
+The Attention Deficit Track Skream & Jackmaster 3:49 DJ intro & outro
+
+The Church (DJ Lag & Palms Trax Remix) Rampa 3:33 DJ intro & outro
+
+This Rhythm Prospa ft. RAHH 3:10 DJ intro & outro
+
+Turbo Rosso Jimi Jules 3:34 DJ outro
+
+We On This Ride CHRIS STASSY 3:43 DJ outro
+
+Night playlist (27 songs, category music_night)
+
+Addicted Larry Latenight 3:40 DJ intro & outro
+
+Baby Brandy 3:14 DJ intro & outro site lists it under Honey FM
+
+Bickering (Max Dean Remix) Black Lounge 3:31 DJ intro & outro
+
+Body Rock FM PAWSA & Fast Eddie 2:42 DJ intro & outro
+
+Bootlicker Seth Troxler 3:26 DJ intro & outro
+
+CeeSeeMee Pional 3:39 DJ intro & outro
+
+CLOWN The Ghostbusters 3:14 DJ intro & outro
+
+COLLECT THE COMMAS PAWSA 3:42 DJ intro & outro
+
+Coming Back To Life Aline Umber, Maxime dB ft. André Baum 3:50
+
+Deep n Sexy Rossi. & Demi 3:40 DJ intro & outro
+
+Don't Break My Heart Jimi Jules 4:04
+
+Floral Skream 4:40
+
+Home Now Aline Umber & Krol ft. Tillmann Ostendarp 3:36 DJ intro & outro
+
+I FEEL LOVE Chloé Caillet & MYD 6:03 DJ intro & outro
+
+Last Night Carlita & Bakar 3:16 DJ intro & outro
+
+Let It Go Mind Against 3:32 DJ intro & outro
+
+MYSTERY OF RAW Michael Bibi & KETTAMA 3:50
+
+Never Look Back DJ Tennis ft. Tomike 3:11 DJ intro & outro
+
+Positive Jamback 2:48 DJ intro & outro
+
+Rhythm of the Night Michael Bibi 3:38 DJ intro & outro
+
+ROCKMI Map.ache 3:16 DJ intro & outro
+
+Silver Lines ANOTR ft. Emily Warren 3:18 DJ intro & outro
+
+The Attention Deficit Track Skream & Jackmaster 3:49 DJ intro & outro
+
+The Church (DJ Lag & Palms Trax Remix) Rampa 3:33 DJ intro & outro
+
+This Rhythm Prospa ft. RAHH 3:10 DJ intro & outro
+
+Turbo Rosso Jimi Jules 3:34 DJ outro
+
+We On This Ride CHRIS STASSY 3:43 DJ outro
+
+Talk
+
+167 DJ lines (voice RADIO_DJ_CIRCOLOCO, 53 contexts). Counts are recorded takes per context:
+
+30 General intros
+
+16 General outros
+
+26 Song-specific intros
+
+28 Song-specific outros
+
+10 Into the ads
+
+9 Into the news
+
+12 Morning
+
+10 Afternoon
+
+5 Evening
+
+12 Good weather
+
+9 Bad weather
+
+Ads, idents and other clips
+
+Clip list | Clips | Lists | Lengths
+
+Ads | 44 | | 0:08–0:58
+
+Idents (station jingles) | 30 | | 0:06–0:15
+
+Idents, second set | 4 | | 0:04–0:04
+
+Music beds (under DJ talk, our reading) | 6 | | 0:15–0:58
+
+dj_banter_nightnight DJ banter (game name, hash-checked) | 16 | | 0:02–0:15
+
+dj_banterDJ banter (game name, hash-checked) | 32 | | 0:10–0:42
+
+Spacing rules (our reading of the game's curves)
+
+Repeat window for songs: 11 (probably “not one of the last 11”, our guess).
+
+Repeat window for night songs: 11 (probably “not one of the last 11”, our guess).
+
+5Cocoteo FM 28 songs · 2 unlockable · 144 DJ lines · 73 ads
+
+Wheel slot 5 · internal name radio_cocoteo_fm · news breaks in its rotation · station page with hosts and credits
+
+Playlist (28 songs, plus 2 unlockable)
+
+Amanece Anuel AA, Haze 3:07 DJ intro & outro
+
+Besito Judeline 2:56 DJ intro & outro
+
+Canalla Romeo Santos, El Chaval de la Bachata 3:44 DJ intro & outro
+
+Candy Mandy Moore 3:03 DJ intro & outro site lists it under Flash FM
+
+CELOS Tokischa, Bulin 47 2:31 DJ intro & outro
+
+CHORRITO PA LAS ANIMAS FEID 2:34 DJ intro & outro
+
+Dumbai CA7RIEL & Paco Amoroso 2:28 DJ intro & outro
+
+EL MAKINON KAROL G, Mariah Angeliq 3:09 DJ intro & outro
+
+EoO Bad Bunny 3:24 DJ intro & outro
+
+Girl Myke Towers 3:00 DJ intro & outro
+
+Hecho para ti Latin Mafia & Omar Apollo 2:25 DJ intro & outro
+
+Intocable Don Omar 2:49 DJ intro & outro
+
+La Mamá de la Mamá El Alfa, CJ, Chael Produciendo, El Cherry Scom 3:32 DJ intro & outro
+
+La Pari MJ Nebreda 2:38 DJ intro & outro
+
+Largate Kali Uchis & Helado Negro 3:16 Unlockable
+
+MACACOA internal id only, no title found 2:51 DJ intro & outro
+
+Malvada Bb Trickz 1:54 DJ intro & outro
+
+mariposas en el estómago RaiNao & El Laberinto del Coco 3:38 DJ intro & outro
+
+MOJABI GHOST Tainy, Bad Bunny 3:46
+
+Ni le cabe Young Miko 2:58
+
+Nuestra Canción Elvis Crespo 3:28 DJ intro & outro
+
+Otra Noche en Miami Bad Bunny 3:41 DJ intro & outro
+
+Pepas Farruko 4:42 DJ intro & outro
+
+Sandunguea Arca 2:42 DJ intro & outro
+
+Se Me Nota (Agarrame) (Prod by B-One) Chimbala, Omega 2:47 DJ intro & outro
+
+Si Es Trucho Es Trucho (Remix) Axel Rulay ft. Farruko & El Alfa 3:33 DJ intro & outro
+
+Sin Dormir Slow Jamz 3:16 DJ intro
+
+Suave Mix (Blass Remix) Calle 13 3:20 DJ intro & outro
+
+Suzuki Fuerza Regida 1:36 Unlockable
+
+X Jhayco 3:11 DJ intro & outro
+
+Talk
+
+144 DJ lines (voice RADIO_DJ_COCOTEO_FM, 60 contexts). Counts are recorded takes per context:
+
+18 General intros
+
+25 General outros
+
+26 Song-specific intros
+
+25 Song-specific outros
+
+7 Into the ads
+
+8 Into the news
+
+7 Morning
+
+7 Afternoon
+
+7 Evening
+
+7 Good weather
+
+7 Bad weather
+
+Ads, idents and other clips
+
+Clip list | Clips | Lists | Lengths
+
+Ads | 70 | | 0:20–1:09
+
+Idents (station jingles) | 36 | | 0:06–0:16
+
+Music beds (under DJ talk, our reading) | 6 | | 0:29–1:46
+
+dj_banter_story UnlockableDJ story banter (game name, hash-checked) | 2 | | 0:14–0:14
+
+dj_banterDJ banter (game name, hash-checked) | 22 | | 0:09–0:32
+
+Spacing rules (our reading of the game's curves)
+
+Ads: not again for 8 min, then more and more likely, at full weight by 13.3 min.
+
+Idents: not again for 5 min after one plays.
+
+Repeat window for songs: 23 (probably “not one of the last 23”, our guess).
+
+6Dirty South Classics 39 songs · 298 DJ lines · 67 ads
+
+Wheel slot 6 · internal name radio_dirty_south_classics · news breaks in its rotation · station page with hosts and credits
+
+Playlist (39 songs)
+
+#1 Stunna Big Tymers, Juvenile, Lil Wayne 4:42 DJ intro & outro
+
+A Milli Lil Wayne 3:27 DJ intro & outro
+
+Back Then Mike Jones 4:03 DJ intro & outro
+
+Big Pimpin' JAŸ-Z, UGK 4:26 DJ intro & outro
+
+Bitch I'm Me Brisco 2:24 DJ intro & outro
+
+Bling Bling B.G. ft. Hot Boys & Big Tymers 5:08 DJ intro & outro
+
+Born N Raised DJ Khaled, Trick Daddy, Rick Ross, Pitbull 4:13 DJ intro & outro
+
+Choppa Style Choppa Style ft. Master P 4:12
+
+Da Baddest Bitch Trina 3:12 DJ intro & outro
+
+Damn It Feels Good to Be a Gangsta Geto Boys 3:14 DJ intro & outro
+
+Dey Know Shawty Lo 3:12 DJ intro & outro
+
+Freaky Girl Gucci Mane 3:38 DJ intro & outro
+
+Freek-A-Leek Petey Pablo 3:05 DJ intro & outro
+
+Hard Out Here for a Pimp Three 6 Mafia, Paula Campbell 2:40 DJ intro & outro
+
+HelluvaLife Gorilla Zoe, Gucci Mane, OJ da Juiceman 3:22 DJ intro & outro
+
+Holidae In Chingy, Ludacris, Snoop Dogg 5:06 DJ intro & outro
+
+Hustlin' Rick Ross 4:03 DJ intro & outro
+
+I'm a Thug Trick Daddy 4:02 DJ intro & outro
+
+It's Goin' Down Yung Joc, Nitti 3:51 DJ intro & outro
+
+Knuck If You Buck Crime Mob ft. Lil Scrappy 3:27 DJ intro & outro
+
+Lemonade Gucci Mane 4:07 DJ intro & outro
+
+LIKE_A_PIMP_DSC internal id only, no title found 4:08 DJ intro & outro
+
+No Lie 2 Chainz, Drake 3:58 DJ intro & outro
+
+Player's Ball Outkast 4:18 DJ intro & outro
+
+Pop Bottles Birdman, Lil Wayne 3:20 DJ intro & outro
+
+Push It Rick Ross 3:28 DJ intro & outro
+
+Rubber Band Man T.I. 4:23 DJ intro & outro
+
+Seen It All Jeezy, JAŸ-Z 3:12 DJ intro & outro
+
+Shorty Wanna Ride Young Buck 4:18 DJ intro & outro
+
+SIDE_TO_SIDE internal id only, no title found 3:28 DJ intro & outro
+
+Skrilla Kodak Black 3:23 DJ intro & outro
+
+Slow Motion Juvenile, Soulja Slim 4:06 DJ intro & outro
+
+Step In The Arena Gang Starr 3:23 DJ intro & outro
+
+Still Ballin' (Nitty Remix) 2Pac, Trick Daddy 2:42 DJ intro & outro
+
+What U Gon' Do Lil Jon & the Eastside Boyz ft. Lil Scrappy 4:56 DJ intro & outro
+
+What's Happenin! Ying Yang Twins, Trick Daddy 4:11 DJ intro & outro
+
+Where Dem Dollas At Gangsta Boo ft. DJ Paul & Juicy J 4:21 DJ intro & outro
+
+White Tee Dem Franchize Boyz 4:14 DJ intro
+
+Who Dat JT Money ft. Solé 3:42 DJ intro & outro
+
+Talk
+
+298 DJ lines (voice RADIO_DJ_DIRTY_SOUTH_CLASSICS, 85 contexts). Counts are recorded takes per context:
+
+35 General intros
+
+19 General outros
+
+93 Song-specific intros
+
+78 Song-specific outros
+
+8 Into the ads
+
+7 Into the news
+
+26 Into the night
+
+6 Morning
+
+3 Afternoon
+
+6 Evening
+
+11 Good weather
+
+6 Bad weather
+
+Ads, idents and other clips
+
+Clip list | Clips | Lists | Lengths
+
+Ads | 65 | | 0:20–1:05
+
+Idents (station jingles) | 34 | | 0:08–0:15
+
+Music beds (under DJ talk, our reading) | 8 | | 0:23–1:03
+
+dj_banter_story UnlockableDJ story banter (game name, hash-checked) | 2 | | 0:13–0:15
+
+dj_banterDJ banter (game name, hash-checked) | 13 | | 0:08–0:19
+
+Unnamed category 0xf8bf94e8our guess: short clips (station promos, jingles or DJ solo pieces?) | 25 | | 0:30–0:56
+
+Spacing rules (our reading of the game's curves)
+
+Ads: not again for 8 min, then more and more likely, at full weight by 13.3 min.
+
+Idents: not again for 5 min after one plays.
+
+Clips of category 0xf8bf94e8: not again for 45 min after one plays.
+
+Repeat window for songs: 25 (probably “not one of the last 25”, our guess).
+
+7Emotion 98.3 34 songs · 1 unlockable · 170 DJ lines · 42 ads
+
+Wheel slot 7 · internal name radio_emotion · station page with hosts and credits
+
+Playlist (34 songs, plus 1 unlockable)
+
+Against All Odds (Take a Look at Me Now) Phil Collins 3:13 DJ intro & outro
+
+All By Myself Eric Carmen 4:18 DJ intro & outro
+
+All Out of Love Air Supply 3:53 DJ intro & outro
+
+Alone Heart 3:30 DJ intro
+
+Angel Of The Morning Juice Newton 4:01 DJ intro & outro
+
+Baby, I Love Your Way / Freebird Will to Power 3:57 DJ intro & outro
+
+But I Think It's A Dream Captain & Tennille 4:03 DJ intro & outro
+
+Coming Around Again Carly Simon 3:28 DJ intro & outro
+
+Devil Woman Cliff Richard 3:27 DJ intro & outro
+
+Dream Weaver Gary Wright 3:16 DJ intro & outro
+
+Drive The Cars 3:48 DJ intro & outro
+
+Father Figure George Michael 5:29 DJ intro & outro
+
+Fool (If You Think It's Over) Chris Rea 4:31 DJ intro & outro
+
+Hard to Say I'm Sorry / Get Away Chicago 5:04 DJ intro & outro
+
+How Long Ace 3:04 DJ intro & outro
+
+I Guess That's Why They Call It The Blues Elton John 4:38 DJ intro & outro
+
+In the Air Tonight Phil Collins 4:40 DJ intro & outro
+
+In The Mood Robert Plant 4:01 DJ intro & outro
+
+It Keeps You Runnin' The Doobie Brothers 3:56 DJ intro & outro
+
+Kiss You All Over Exile 3:25
+
+Lie To Me Chris Isaak 4:09 DJ intro
+
+Listen to Your Heart Roxette 5:06 DJ intro & outro
+
+Love Bites Def Leppard 5:04 DJ intro & outro
+
+No Regrets The Walker Brothers 5:28 DJ intro & outro
+
+On My Own Patti Labelle, Michael McDonald 4:34 DJ intro & outro
+
+Overnite Scritti Politti 4:19 DJ intro & outro
+
+STOP_DRAGGIN_MY_HEART internal id only, no title found 3:46 DJ intro & outro
+
+Stranger In My House Ronnie Milsap 3:57 DJ intro & outro
+
+The Captain of Her Heart Double 4:21 DJ intro & outro
+
+The Flame Cheap Trick 5:15 DJ intro & outro
+
+The Way It Is Bruce Hornsby And The Range 4:01 DJ intro & outro
+
+Tonight, Tonight, Tonight Genesis 8:41 DJ intro & outro
+
+Trouble Lindsey Buckingham 3:32 Unlockable DJ intro & outro
+
+Voices Russ Ballard 4:56 DJ intro & outro
+
+When You're in Love With a Beautiful Woman Dr. Hook 2:40 DJ intro & outro
+
+Talk
+
+170 DJ lines (voice RADIO_DJ_EMOTION, 69 contexts). Counts are recorded takes per context:
+
+25 General intros
+
+20 General outros
+
+38 Song-specific intros
+
+33 Song-specific outros
+
+9 Into the ads
+
+10 Into the news
+
+7 Morning
+
+7 Afternoon
+
+7 Evening
+
+8 Good weather
+
+6 Bad weather
+
+Plus 8 lines for the unlockable songs (voice RADIO_DJ_EMOTION_UNLOCKABLES: 4 song intros, 4 song outros).
+
+Ads, idents and other clips
+
+Clip list | Clips | Lists | Lengths
+
+Ads | 41 | | 0:21–1:09
+
+Idents (station jingles) | 23 | | 0:11–0:20
+
+Talk segments | 7 | | 1:31–3:32
+
+Night talk segments | 3 | | 1:34–3:07
+
+Music beds (under DJ talk, our reading) | 9 | | 0:23–2:46
+
+dj_banter_story UnlockableDJ story banter (game name, hash-checked) | 1 | | 1:34–1:34
+
+dj_banterDJ banter (game name, hash-checked) | 16 | | 0:12–0:36
+
+Spacing rules (our reading of the game's curves)
+
+Repeat window for songs: 25 (probably “not one of the last 25”, our guess).
+
+8Flash FM 73 songs · 10 unlockable · 287 DJ lines · 70 ads
+
+Wheel slot 8 · internal name radio_flash_fm · news breaks in its rotation · station page with hosts and credits
+
+Playlist (73 songs, plus 10 unlockable)
+
+1901 Phoenix 3:10 DJ intro & outro
+
+Adventure of a Lifetime Coldplay 4:14 DJ intro & outro
+
+All Again Rose Gray 3:35 DJ intro & outro
+
+Around The World Daft Punk 3:51 DJ intro & outro
+
+Be Her Ella Langley 3:22 DJ intro & outro
+
+Blood In Your Eyes Tove Lo 2:23 Unlockable DJ intro & outro
+
+Blow My Mind (CA7RIEL & Paco Amoroso Version) Robyn, CA7RIEL & Paco Amoroso 2:47 DJ intro & outro
+
+Break Free Ariana Grande, Zedd 3:34 DJ intro & outro
+
+Bulletproof La Roux 3:11 DJ intro & outro
+
+Candy Mandy Moore 3:29 DJ intro & outro
+
+Cheap Thrills Sia 3:03 DJ intro & outro
+
+Cola CamelPhat, Elderbrook 3:34 DJ intro & outro
+
+Cool Kids Echosmith 3:29 DJ intro & outro
+
+Crazy For You Lana Del Rey 3:36 Unlockable DJ intro & outro
+
+Crush Jennifer Paige 3:09 DJ intro & outro
+
+DARE Gorillaz, Shaun Ryder, Roses Gabor 4:04 DJ intro & outro
+
+Disparate Youth Santigold 4:30 DJ intro & outro
+
+DJ Got Us Fallin' In Love Usher, Pitbull 3:39 DJ intro & outro
+
+DVNO Justice 3:51 DJ intro & outro
+
+earthquake JISOO 3:08 DJ intro & outro
+
+Electric Feel MGMT 3:37 DJ intro & outro
+
+Fame is a Gun Addison Rae 3:02 DJ intro & outro
+
+Fast Emotion Zara Larsson 2:51 DJ intro & outro
+
+Fastlove, Pt. 1 George Michael 4:21 DJ intro & outro
+
+Feels Calvin Harris, Pharrell Williams, Katy Perry, Big Sean 3:21 DJ intro & outro
+
+FLOWERS_IN_A_HURRICANE internal id only, no title found 3:00 Unlockable
+
+Forever More Tom Browne 3:45 DJ intro & outro site lists it under Leonida Jazz Radio
+
+Friends Justin Bieber, BloodPop® 3:05 DJ intro & outro
+
+Gabriela KATSEYE 3:13
+
+Girls TSHA, Rose Gray 3:24 DJ intro & outro
+
+Give Me All Your Luvin' Madonna, Nicki Minaj, M.I.A. 3:21 DJ intro & outro
+
+Go Easy Dua Lipa 3:11 Unlockable DJ intro & outro
+
+good 4 u Olivia Rodrigo 2:50 DJ intro & outro
+
+Good Ones Charli xcx 2:12 DJ intro & outro
+
+Got Your Money Ol' Dirty Bastard, Kelis 3:45 DJ intro & outro
+
+Green Light Lorde 3:52 DJ intro & outro
+
+HEAT Tove Lo, SG Lewis 3:14 DJ intro & outro
+
+Hold On, We're Going Home Drake, Majid Jordan 3:24 DJ intro & outro
+
+HOT TO GO! Chappell Roan 3:01 DJ intro & outro
+
+Houdini Dua Lipa 3:02 DJ intro & outro
+
+Inner Smile Texas 3:35 DJ intro & outro
+
+Jaded Disclosure 4:08 DJ intro & outro
+
+Last Thing You Need Morgan Wallen 3:08 DJ intro & outro
+
+Lazy X-Press 2, David Byrne 3:55 DJ intro & outro
+
+Lean On Major Lazer, DJ Snake, MØ 2:48 DJ intro & outro
+
+Lemon U2 4:22 DJ intro & outro
+
+Lost Frank Ocean 3:33 DJ intro & outro
+
+Love Sex Magic Ciara, Justin Timberlake 3:37 DJ intro & outro
+
+LUNCH Billie Eilish 2:54 DJ intro & outro
+
+Midnight Sun (Girls Trip) Zara Larsson, PinkPantheress 2:48 DJ intro & outro
+
+Mine O' Mine Aluna, Jayda G 3:03 DJ intro & outro
+
+Motivation Kelly Rowland, Lil Wayne 3:47 DJ intro & outro
+
+Move Your Body Xpansions 3:34
+
+Mr. Cool Kenya Grace 3:36 DJ intro & outro
+
+My Only Vice Justice Ft. The Weeknd 4:42 Unlockable Game text
+
+No Rain, No Flowers The Black Keys 3:03 DJ intro & outro
+
+Only Happy When It Rains Garbage 3:39 DJ intro & outro
+
+oyster chloe moriondo 2:54 DJ intro & outro
+
+People Watching Sam Fender 4:57
+
+Persuasive Doechii, SZA 2:42 DJ intro & outro
+
+Power Trip JENNIE 3:15 Unlockable DJ intro & outro
+
+Prove It To You Brittany Howard 3:03 DJ intro & outro
+
+Pumped Up Kicks Foster the People 3:36 DJ intro & outro
+
+Rich Girl Gwen Stefani, Eve 3:26 DJ intro & outro
+
+ROBYN_SHOW_ME_LOVE internal id only, no title found 3:44 DJ intro
+
+Run Away With Me Carly Rae Jepsen 4:08 Unlockable DJ intro & outro
+
+Sexy Magic CA7RIEL & Paco Amoroso, PinkPantheress, Fred again.., Etienne de Crécy 3:10 Unlockable DJ intro & outro
+
+Shine Booty Luv 3:12
+
+So Hot Prospa ft. Halsey 2:38 Unlockable DJ intro & outro
+
+Someday Mariah Carey 3:53
+
+Spinning Around Kylie Minogue 3:02 DJ intro & outro
+
+Sports Car Tate McRae 2:44 DJ intro & outro
+
+Strict Machine Goldfrapp 3:30 DJ intro & outro
+
+Sweet Like Candy Camila Cabello 2:58 DJ intro & outro
+
+Tenderoni Kele 4:25 DJ intro
+
+That's Not My Name The Ting Tings 4:38 DJ intro & outro
+
+The Night's Coming Justice Ft. Djo 4:16 Unlockable DJ intro & outro Game text site lists it under Gloriana Blues Radio
+
+TRDWFE Rina Sawayama 2:35 DJ intro & outro
+
+Turn Me On Kevin Lyttle 3:07
+
+Unwritten Natasha Bedingfield 3:56
+
+Wanderlust The Weeknd 4:43 DJ intro & outro
+
+What You Waiting For? Gwen Stefani 3:16 DJ intro & outro
+
+Wild Ones Jessie Murph, Jelly Roll 2:23 DJ intro & outro
+
+Talk
+
+287 DJ lines (voice RADIO_DJ_FLASH_FM, 139 contexts). Counts are recorded takes per context:
+
+54 General intros
+
+26 General outros
+
+69 Song-specific intros
+
+68 Song-specific outros
+
+8 Into the ads
+
+14 Into the news
+
+10 Morning
+
+7 Afternoon
+
+9 Evening
+
+10 Good weather
+
+10 Bad weather
+
+2 Unnamed context
+
+Plus 18 lines for the unlockable songs (voice RADIO_DJ_FLASH_FM_UNLOCKABLES: 9 song intros, 9 song outros).
+
+Ads, idents and other clips
+
+Clip list | Clips | Lists | Lengths
+
+Ads | 70 | | 0:07–1:10
+
+Idents (station jingles) | 33 | | 0:06–0:16
+
+Music beds (under DJ talk, our reading) | 8 | | 0:31–1:07
+
+dj_banter_story UnlockableDJ story banter (game name, hash-checked) | 4 | 4 | 0:08–0:22
+
+Unnamed category 0x4888d0absame clips as the idents list | 33 | | 0:06–0:16
+
+Unnamed category 0x56f6ab6four guess: very short clips (stingers or sweepers?) | 5 | | 0:07–0:11
+
+dj_banterDJ banter (game name, hash-checked) | 35 | | 0:07–0:44
+
+Unnamed category 0x6b540834our guess: short clips (station promos, jingles or DJ solo pieces?) | 5 | | 0:09–0:12
+
+Unnamed category 0xef7ff3e4same clips as the idents list | 33 | | 0:06–0:16
+
+Spacing rules (our reading of the game's curves)
+
+Ads: not again for 8 min, then more and more likely, at full weight by 13.3 min.
+
+Idents: not again for 5 min after one plays.
+
+Repeat window for songs: 64 (probably “not one of the last 64”, our guess).
+
+9Gloriana Blues Radio 23 songs · 58 DJ lines · 23 ads
+
+Wheel slot 9 · internal name radio_gloriana_blues · news breaks in its rotation · station page with hosts and credits
+
+Playlist (23 songs)
+
+Baby Scratch My Back Slim Harpo 2:50 DJ intro & outro
+
+Back to New Orleans Lightnin' Hopkins 3:20 DJ intro & outro
+
+Blue Guitar Earl Hooker 2:38 DJ intro & outro
+
+Boogie Chillen' John Lee Hooker 3:07 DJ intro
+
+Bright Lights, Big City Keith Richards 3:21 DJ intro
+
+Bring It On Home Sonny Boy Williamson II 2:32
+
+Bumble Bee Big Mama Thornton 4:09 DJ intro
+
+Chains and Things B.B. King 4:53 DJ intro & outro
+
+Didn't It Rain Sister Rosetta Tharpe, Marie Knight, Sam Price Trio 2:34 DJ intro
+
+Dimples John Lee Hooker 2:10 DJ intro & outro
+
+Feels So Good #1 Junior Kimbrough 2:12 DJ intro & outro
+
+Got My Mojo Working Muddy Waters 2:47 DJ intro & outro
+
+Hoodoo Blues Lightnin' Slim 3:12
+
+I Got What It Takes Koko Taylor 3:42
+
+I'm a Man Bo Diddley 2:42 DJ intro & outro
+
+Ice Pick Albert Collins 3:08 DJ intro & outro
+
+Me and my Chauffeur Little Walter Ft. Memphis Minnie 2:50 Game text
+
+One Scotch, One Bourbon, One Beer Champion Jack Dupree 4:07 DJ intro & outro
+
+Smokestack Lightnin' Howlin' Wolf 3:03 DJ intro & outro
+
+Stone Crazy Buddy Guy 2:57 DJ intro & outro
+
+That's All Right Jimmy Rogers 2:46 DJ intro
+
+Trouble In Mind Ella Fitzgerald 3:32
+
+Yonder Wall Freddie King 3:18 DJ intro & outro
+
+Talk
+
+58 DJ lines (voice RADIO_DJ_GLORIANA_BLUES_RADIO, 34 contexts). Counts are recorded takes per context:
+
+14 General intros
+
+21 Song-specific intros
+
+13 Song-specific outros
+
+4 Into the ads
+
+6 Into the news
+
+Ads, idents and other clips
+
+Clip list | Clips | Lists | Lengths
+
+Ads | 23 | | 0:27–1:10
+
+Idents (station jingles) | 47 | | 0:05–0:18
+
+Music beds (under DJ talk, our reading) | 5 | | 1:36–3:02
+
+dj_banter_story UnlockableDJ story banter (game name, hash-checked) | 1 | | 0:15–0:15
+
+dj_banterDJ banter (game name, hash-checked) | 14 | | 0:23–1:41
+
+Spacing rules (our reading of the game's curves)
+
+Ads: not again for 8 min, then more and more likely, at full weight by 13.3 min.
+
+Idents: not again for 5 min after one plays.
+
+Repeat window for songs: 19 (probably “not one of the last 19”, our guess).
+
+10Honey FM 36 songs · 19 at night · 224 DJ lines · 70 ads
+
+Wheel slot 10 · internal name radio_honey_fm · station page with hosts and credits
+
+Playlist (36 songs)
+
+Baby Brandy 5:04 DJ intro & outro
+
+Bad Girl Usher 4:20
+
+Buy U a Drank (Shawty Snappin') T-Pain, Yung Joc 3:49 DJ intro & outro
+
+Can't You See Total, The Notorious B.I.G. 3:47 DJ intro & outro
+
+Creep TLC 3:49 DJ intro & outro
+
+Cyclone Baby Bash ft. T-Pain 3:18 DJ intro & outro site lists it under Bodega the DJ
+
+DANCE_WITH_ME title shared by more than one song: Dance With Me (A Boogie Wit Da Hoodie Ft. Elkan) or Dance With Me (112) 2:54 DJ intro & outro
+
+Feels Good Tony! Toni! Toné! 3:51 DJ intro & outro
+
+Feenin' Jodeci 5:12
+
+Get It On Tonite Montell Jordan 4:04 DJ intro & outro
+
+GET_YOUR_NUMBER internal id only, no title found 3:15 DJ intro & outro
+
+Here We Go Again! Portrait 4:08 DJ intro & outro
+
+Hey Mr. D.J. Zhané 4:03 DJ intro & outro
+
+Hit 'Em up Style (Oops!) Blu Cantrell 3:40 DJ intro & outro
+
+Hit The Freeway Toni Braxton, Loon 3:49 DJ intro & outro
+
+Humpin' Around Bobby Brown 5:44 DJ intro & outro
+
+I Adore Mi Amor Color Me Badd 4:32 DJ intro & outro
+
+Lady D'Angelo 4:04 DJ intro & outro
+
+Locked Up Akon, Styles P 3:45 DJ intro & outro
+
+Looking For A New Love Jody Watley 4:52
+
+Love Like This Faith Evans 4:23 DJ intro & outro
+
+My Life Mary J. Blige 4:00 DJ intro & outro
+
+No Letting Go Wayne Wonder 3:13 DJ intro & outro
+
+On the Hotline Pretty Ricky 3:49 DJ intro & outro
+
+Optimistic Sounds of Blackness 3:50 DJ intro & outro
+
+Pullin' Me Back Chingy, Tyrese 3:25 DJ intro & outro
+
+Ride Wit U Joe, G-Unit 3:37 DJ intro & outro
+
+Silk Fuse One 4:19 DJ intro & outro Game text
+
+Tell Me Groove Theory 3:38 DJ intro & outro
+
+The Boy Is Mine Brandy, Monica 4:19 DJ intro & outro
+
+Too Close Next 4:05 DJ intro & outro
+
+Twisted Keith Sweat 4:02 DJ intro & outro
+
+What About Your Friends TLC 4:21 DJ intro & outro
+
+Where The Party At ft. Nelly Jagged Edge 3:34 DJ intro & outro
+
+Whip Appeal Babyface 4:12 DJ intro & outro
+
+You're Makin' Me High Toni Braxton 3:56 DJ intro & outro
+
+Night playlist (19 songs, plus 1 unlockable, category music_night)
+
+After the Love Has Gone Earth, Wind and Fire 4:21
+
+BAD_GIRL_NIGHT internal id only, no title found 4:20
+
+Birthday Sex Jeremih 3:38
+
+Casanova LeVert 4:01
+
+FEENIN_NIGHT internal id only, no title found 5:12
+
+Freak Me Silk 4:24
+
+Handcuffs Parliament 3:46
+
+I Need A Freak Egyptian Lover 4:49
+
+I'm N Luv (Wit a Stripper) T-Pain, Mike Jones 4:11
+
+Intimate Connection Kleeer 4:11
+
+Love Don't Live Here Anymore Rose Royce 3:50
+
+Shake You Down Gregory Abbott 3:54 Unlockable
+
+She Blew My Mind (69 Times) Rick James 4:07
+
+Slow Down Loose Ends 4:46
+
+Slow Jam Midnight Star 3:51
+
+Solid Ashford & Simpson 5:02
+
+Sweet Love Anita Baker 4:09
+
+The Vampire That Ate Miami Blowfly 4:43
+
+Vision of Love Mariah Carey 3:22
+
+Your Sweetness Is My Weakness Barry White 7:53
+
+Other song list (19, unnamed category 0x35224942)
+
+Our guess: song list.
+
+After the Love Has Gone Earth, Wind and Fire 4:21
+
+BAD_GIRL_NIGHT internal id only, no title found 4:20
+
+Birthday Sex Jeremih 3:38
+
+Casanova LeVert 4:01
+
+FEENIN_NIGHT internal id only, no title found 5:12
+
+Freak Me Silk 4:24
+
+Handcuffs Parliament 3:46
+
+I Need A Freak Egyptian Lover 4:49
+
+I'm N Luv (Wit a Stripper) T-Pain, Mike Jones 4:11
+
+Intimate Connection Kleeer 4:11
+
+Love Don't Live Here Anymore Rose Royce 3:50
+
+She Blew My Mind (69 Times) Rick James 4:07
+
+Slow Down Loose Ends 4:46
+
+Slow Jam Midnight Star 3:51
+
+Solid Ashford & Simpson 5:02
+
+Sweet Love Anita Baker 4:09
+
+The Vampire That Ate Miami Blowfly 4:43
+
+Vision of Love Mariah Carey 3:22
+
+Your Sweetness Is My Weakness Barry White 7:53
+
+Talk
+
+224 DJ lines (voice RADIO_DJ_HONEY_FM, 76 contexts). Counts are recorded takes per context:
+
+38 General intros
+
+26 General outros
+
+45 Song-specific intros
+
+45 Song-specific outros
+
+8 Into the ads
+
+10 Into the news
+
+4 Into the night
+
+10 Morning
+
+7 Afternoon
+
+7 Evening
+
+14 Good weather
+
+10 Bad weather
+
+Ads, idents and other clips
+
+Clip list | Clips | Lists | Lengths
+
+Ads | 68 | | 0:20–1:09
+
+Idents (station jingles) | 33 | | 0:09–0:19
+
+Night idents | 17 | | 0:08–0:17
+
+Night talk segments | 13 | | 1:27–4:49
+
+Music beds (under DJ talk, our reading) | 6 | | 0:21–1:13
+
+dj_banterDJ banter (game name, hash-checked) | 19 | | 0:15–0:55
+
+showintroshow intro (game name, hash-checked) | 11 | | 0:46–1:34
+
+showintro_nightnight show intro (game name, hash-checked) | 9 | | 0:48–7:30
+
+showoutro_nightnight show outro (game name, hash-checked) | 9 | | 0:26–1:42
+
+Spacing rules (our reading of the game's curves)
+
+Repeat window for songs: 30 (probably “not one of the last 30”, our guess).
+
+Repeat window for night songs: 13 (probably “not one of the last 13”, our guess).
+
+11Kaleidoscope FM 18 songs · 122 DJ lines · 22 ads
+
+Wheel slot 11 · internal name radio_kaleidoscope_fm · news breaks in its rotation · station page with hosts and credits
+
+Playlist (18 songs)
+
+Al Zman Saib Fadoul 3:47 DJ intro & outro
+
+Danse ta vie Sylvie Vartan 3:45 DJ intro & outro
+
+Gan Ai Gan Zuo George Lam 4:32 DJ intro & outro
+
+Geburt einer Nation Laibach 4:11 DJ intro & outro
+
+Gloria Mona Carita 3:52 DJ intro & outro
+
+Hai capito o no? Ron 3:41 DJ intro & outro
+
+Ies Manziel Wim Damri 4:44 DJ intro & outro
+
+Kumbia Dark Kumbia Queers 3:56 DJ intro & outro
+
+Lola Heinz Rudolf Kunze 3:21
+
+Nobel Touré Kunda 5:07 DJ intro & outro
+
+OLA_AUTA_POU_FOVAMAI internal id only, no title found 3:57 DJ intro & outro
+
+Rokkibaby Rolf Bergström, Pyhimykset 2:59 DJ intro & outro
+
+Say It Right Alim Qasimov, Fargana Qasimova 3:50 DJ intro & outro
+
+Sinfonía Agridulce Mexican Institute of Sound 3:52 DJ intro & outro
+
+Stupid Girl Trevor M. Simpson, Hi Lo Singers 4:18 DJ intro & outro
+
+T' Materiaal Don Melody Club 3:52 DJ intro & outro
+
+Tvoj Svijet Brazil 3:26 DJ intro & outro
+
+WALKING_IN_THE_RAIN internal id only, no title found 6:16
+
+Talk
+
+122 DJ lines (voice RADIO_DJ_KALEIDOSCOPE_FM, 40 contexts). Counts are recorded takes per context:
+
+34 General intros
+
+32 Song-specific intros
+
+16 Song-specific outros
+
+6 Into the ads
+
+10 Into the news
+
+6 Morning
+
+6 Afternoon
+
+5 Evening
+
+3 Good weather
+
+4 Bad weather
+
+Ads, idents and other clips
+
+Clip list | Clips | Lists | Lengths
+
+Ads | 21 | | 0:19–1:04
+
+Idents (station jingles) | 25 | | 0:08–0:17
+
+dj_banter_story UnlockableDJ story banter (game name, hash-checked) | 2 | | 0:24–0:37
+
+dj_banterDJ banter (game name, hash-checked) | 21 | | 0:20–0:54
+
+dj_banter_welcomeDJ welcome banter (game name, hash-checked) | 6 | | 0:05–0:18
+
+Spacing rules (our reading of the game's curves)
+
+Ads: not again for 4.4 min, then more and more likely, at full weight by 8.3 min.
+
+Idents: not again for 5 min after one plays.
+
+Repeat window for songs: 14 (probably “not one of the last 14”, our guess).
+
+12Leonida Jazz Radio 25 songs · 253 DJ lines · 22 ads
+
+Wheel slot 12 · internal name radio_leonida_jazz_radio · news breaks in its rotation · station page with hosts and credits
+
+Playlist (25 songs)
+
+Always There Ronnie Laws 4:34 DJ intro & outro
+
+Betcha Don't Know Najee 4:58 DJ intro & outro
+
+Birdland Weather Report 5:56 DJ intro & outro
+
+Breaking Point David Sanborn 4:10 DJ intro & outro
+
+Crosswind Billy Cobham 3:40 DJ intro & outro
+
+Forever More Tom Browne 3:04 DJ intro & outro
+
+Friends and Strangers Dave Grusin 5:09 DJ intro & outro
+
+Funky Sea, Funky Dew The Brecker Brothers 5:00 DJ intro & outro
+
+Humpty Dumpty Placebo 2:27 DJ intro & outro
+
+Maputo Bob James, David Sanborn 5:58 DJ intro & outro
+
+Mister Magic Grover Washington Jr. 6:52 DJ intro & outro
+
+Modaji Dave Grusin 6:06 DJ intro & outro
+
+Mr. Groove Euge Groove 4:53
+
+MYSERY internal id only, no title found 3:52 DJ intro & outro
+
+Night Crawler Bob James 5:40 DJ intro & outro
+
+Power Marcus Miller 4:28
+
+Rotation Herb Alpert 4:36 DJ intro & outro
+
+School Days Stanley Clarke 7:39 DJ intro & outro
+
+Scrunch The Brecker Brothers 4:14 DJ intro & outro
+
+Silk Fuse One 6:42 DJ intro & outro
+
+Sorceress Return to Forever 6:07 DJ intro & outro
+
+Time Limit Casiopea 3:06 DJ intro & outro
+
+Valdez in the Country Donny Hathaway 3:12 DJ intro & outro
+
+Wild Dog Stanley Clarke, George Duke 3:30 DJ intro & outro
+
+Águia não come mosca Azymuth 3:25 DJ intro & outro
+
+Other song list (11, unnamed category 0x59afa5b6)
+
+Our guess: song list.
+
+Blowin' Smoke BADBADNOTGOOD, Randy Brecker 3:55
+
+Fleer Ultra Thundercat 2:15
+
+Hotel Alphonso Joe Armon-Jones 4:56
+
+On My Way The Kount, CARRTOONS 2:38
+
+Overtown Lights Stanley Clarke, Yussef Dayes, Robert Glasper 4:56
+
+Rye Lane Shuffle Moses Boyd 4:15
+
+Sicily' Box Venna, Yussef Dayes, Marco Bernardis, Rocco Palladino 3:56
+
+Stro Kyat Kaidi Tatham ft. Stro Elliot 5:01
+
+TOJONO internal id only, no title found 3:52
+
+WHATUP DOMi & JD BECK 2:12
+
+WHIP internal id only, no title found 1:32
+
+Talk
+
+253 DJ lines (voice RADIO_DJ_LEONIDA_JAZZ_RADIO, 56 contexts). Counts are recorded takes per context:
+
+41 General intros
+
+26 General outros
+
+70 Song-specific intros
+
+67 Song-specific outros
+
+7 Into the ads
+
+7 Into the news
+
+5 Into the night
+
+5 Morning
+
+5 Afternoon
+
+5 Evening
+
+10 Good weather
+
+5 Bad weather
+
+Ads, idents and other clips
+
+Clip list | Clips | Lists | Lengths
+
+Ads | 22 | | 0:27–0:57
+
+Idents (station jingles) | 17 | | 0:05–0:21
+
+Idents, second set | 3 | | 0:08–0:11
+
+Music beds (under DJ talk, our reading) | 6 | | 0:34–1:49
+
+Unnamed category 0x395008d9our guess: short clips (station promos, jingles or DJ solo pieces?) | 7 | | 0:10–0:28
+
+dj_banterDJ banter (game name, hash-checked) | 15 | | 0:17–0:29
+
+Unnamed category 0x6eeb7fe4same clips as the idents list | 17 | | 0:05–0:21
+
+Spacing rules (our reading of the game's curves)
+
+Ads: not again for 8 min, then more and more likely, at full weight by 13.3 min.
+
+Idents: not again for 5 min after one plays.
+
+Repeat window for songs: 19 (probably “not one of the last 19”, our guess).
+
+Repeat window for category 0x59afa5b6: 8 (probably “not one of the last 8”, our guess).
+
+13Radio La Ola 25 songs · 154 DJ lines · 35 ads
+
+Wheel slot 13 · internal name radio_la_ola · news breaks in its rotation · station page with hosts and credits
+
+Playlist (25 songs)
+
+Abusadora Wilfrido Vargas 4:08 DJ intro
+
+Anacaona Cheo Feliciano 4:10 DJ intro & outro
+
+Bemba Colorá Celia Cruz 3:27 DJ intro & outro
+
+Besito de coco Celia Cruz, Justo Betancourt, Johnny Pacheco & Papo Lucca 4:23 DJ intro & outro
+
+Brujeria El Gran Combo de Puerto Rico 3:23 DJ intro & outro
+
+Caballo Viejo Roberto Torres 4:02 DJ intro & outro
+
+Catalina la O Pete “El Conde” Rodríguez 5:10 DJ intro & outro
+
+Descarga Cubana Cachao 2:56 DJ intro & outro
+
+El Tigueron Jossie Esteban & La Patrulla 15 5:03 DJ intro & outro
+
+Kuku-Cha Ku-Cha Hansel y Raúl 4:17 DJ intro & outro
+
+La Cartera Orquesta Harlow, Larry Harlow, Junior Gonzalez 6:25 DJ intro & outro
+
+La Hija De Lola Charlie Palmieri 4:30 DJ intro & outro
+
+Ligia Elena Rubén Blades, Willie Colón 5:51 DJ intro & outro
+
+Llorarás Oscar D'León 3:40 DJ intro & outro
+
+Mi Tierra Gloria Estefan 4:28 DJ intro & outro
+
+No Hay Cama Pa' Tanta Gente El Gran Combo de Puerto Rico 4:27 DJ intro & outro
+
+Pavo Real José Luis Rodríguez 3:50 DJ intro & outro
+
+Pedro Navaja Willie Colón, Rubén Blades 7:11 DJ intro & outro
+
+Periódico de Ayer Héctor Lavoe 6:36 DJ intro & outro
+
+Que Bueno Baila Usted Benny Moré 3:14 DJ intro & outro
+
+Que Viva Chango Albita Rodríguez & Willy Chirino 4:40 DJ intro & outro
+
+Rebelión (No Le Pegue a la Negra) Joe Arroyo y La Verdad 6:08 DJ intro & outro
+
+Sopa de Caracol (Original Caribe Mix) Banda Blanca 4:45 DJ intro & outro
+
+Soy Guajiro Willy Chirino 5:10 DJ intro & outro
+
+Tú Con Él Frankie Ruiz 5:00 DJ intro & outro
+
+Talk
+
+154 DJ lines (voice RADIO_DJ_RADIO_LA_OLA, 58 contexts). Counts are recorded takes per context:
+
+14 General intros
+
+9 General outros
+
+51 Song-specific intros
+
+24 Song-specific outros
+
+17 Into the ads
+
+7 Into the news
+
+5 Morning
+
+7 Afternoon
+
+8 Evening
+
+6 Good weather
+
+6 Bad weather
+
+Ads, idents and other clips
+
+Clip list | Clips | Lists | Lengths
+
+Ads | 35 | | 0:21–1:13
+
+Idents (station jingles) | 30 | | 0:06–0:17
+
+Music beds (under DJ talk, our reading) | 7 | | 0:19–1:13
+
+dj_banter_story UnlockableDJ story banter (game name, hash-checked) | 1 | | 0:12–0:12
+
+dj_banterDJ banter (game name, hash-checked) | 19 | | 0:07–0:30
+
+Spacing rules (our reading of the game's curves)
+
+Ads: not again for 8 min, then more and more likely, at full weight by 13.3 min.
+
+Idents: not again for 5 min after one plays.
+
+Repeat window for songs: 22 (probably “not one of the last 22”, our guess).
+
+14Radio On-U one long mix
+
+Wheel slot 14 · internal name radio_on_u · station page with hosts and credits
+
+This station plays one long mix (50:05, 0.8 h); the game picks the start point.
+
+Talk
+
+No DJ voice is linked to this station in the speech data.
+
+15Stockyard FM 34 songs · 3 unlockable · 155 DJ lines · 53 ads
+
+Wheel slot 15 · internal name radio_stockyard_fm · news breaks in its rotation · station page with hosts and credits
+
+Playlist (34 songs, plus 3 unlockable)
+
+4eva Shygirl, Empress Of & Kingdom 2:18 DJ intro & outro
+
+Abu Simbel WhoMadeWho, Rampa 4:22 DJ intro & outro
+
+Across That Fine Line Nation of Language 4:58 DJ intro & outro
+
+Afterimage Justice ft. RIMON 4:06
+
+All U Writers !!! 4:51 DJ intro & outro
+
+Bring Me Down Fred Jesse 3:19 DJ intro & outro
+
+Do It underscores 3:26 DJ intro & outro
+
+Emerge Fischerspooner 3:49 DJ intro & outro
+
+Even Angels Ghost Overmono, Kindora 4:21
+
+French Dip Psychic Mirrors 3:49
+
+Good Lies Overmono 2:42
+
+Hungry Child Hot Chip 3:25 DJ intro & outro
+
+I WANNA BE YOUR SLAVE Måneskin 2:48 Unlockable
+
+Illegal PinkPantheress 2:30 DJ intro & outro
+
+Inner Light Elderbrook, Bob Moses 4:16 DJ intro & outro
+
+Interesting The Dare 3:21 DJ intro & outro
+
+internet $tar Slayyyter 3:20 DJ intro & outro
+
+mangetout (The Dare Remix) Wet Leg, The Dare 3:06 Unlockable DJ intro & outro
+
+MILLION DOLLAR BABY Tommy Richman 2:35 Unlockable DJ intro & outro
+
+Monroe Mount Kimbie 4:11 DJ intro & outro
+
+Never Come Back Caribou 4:24 DJ intro & outro
+
+NIGHTMARE HEALTH 3:23 DJ intro & outro
+
+No Stress CMD/CTRL 3:27 DJ intro & outro
+
+North American Scum LCD Soundsystem 5:08 DJ intro & outro
+
+Off The Grid !!! ft. Meah Pace 3:38 DJ intro & outro
+
+One Night/All Night Justice, Tame Impala 4:20
+
+Only One Fcukers 2:24 DJ intro & outro
+
+Overpowered Róisín Murphy 4:42 DJ intro & outro
+
+Paradise ANOTR 3:55 DJ intro & outro
+
+Playa Rosa Alex Frankel 3:50 DJ intro & outro Game text
+
+Soon Holy Ghost! 4:12 DJ intro & outro
+
+Space Invaders Digitalism 2:53 DJ intro & outro
+
+STORM I GENER8ION, Yung Lean 3:25 DJ intro & outro
+
+There Is Only Us Favored Nations 4:25 DJ intro & outro
+
+Time Machine Kitty Ca$h, Thundercat & James Fauntleroy 4:06 DJ intro & outro
+
+What Love Is Zimmer90 3:38 DJ outro
+
+You Move Me Neil Frances 4:02 DJ intro & outro
+
+Talk
+
+155 DJ lines (voice RADIO_DJ_STOCKYARD_FM, 66 contexts). Counts are recorded takes per context:
+
+32 General intros
+
+17 General outros
+
+33 Song-specific intros
+
+34 Song-specific outros
+
+7 Into the ads
+
+7 Into the news
+
+5 Morning
+
+4 Afternoon
+
+6 Evening
+
+5 Good weather
+
+5 Bad weather
+
+Plus 4 lines for the unlockable songs (voice RADIO_DJ_STOCKYARD_FM_UNLOCKABLES: 2 song intros, 2 song outros).
+
+Ads, idents and other clips
+
+Clip list | Clips | Lists | Lengths
+
+Ads | 52 | | 0:07–1:09
+
+Idents (station jingles) | 27 | | 0:09–0:20
+
+Music beds (under DJ talk, our reading) | 7 | | 0:32–0:53
+
+dj_banterDJ banter (game name, hash-checked) | 17 | | 0:07–0:22
+
+Spacing rules (our reading of the game's curves)
+
+Ads: not again for 8 min, then more and more likely, at full weight by 13.3 min.
+
+Idents: not again for 5 min after one plays.
+
+Repeat window for songs: 25 (probably “not one of the last 25”, our guess).
+
+16Symphony FM 14 songs · 2 unlockable · 110 DJ lines · 25 ads
+
+Wheel slot 16 · internal name radio_symphony_fm · news breaks in its rotation · station page with hosts and credits
+
+Playlist (14 songs, plus 2 unlockable)
+
+BEETHOVEN_SYMPHONY_SEVEN internal id only, no title found 8:04 DJ intro
+
+La valse, M. 72 Maurice Ravel 11:38 DJ intro & outro
+
+Mass in B Minor, BWV 232: Sanctus Johann Sebastian Bach 5:17 DJ intro & outro
+
+Messiah, HWV 56: Pt. III: Aria. I know That my Redeemer liveth (Soprano) George Frideric Handel 5:24
+
+Piano Concerto No. 2 in G Minor, Op. 16: IV. Finale (Allegro tempestoso) Sergei Prokofiev 10:28 DJ intro & outro
+
+Sinfonia concertante for Violin and Viola in E-Flat Major, K. 364: II. Andante Wolfgang Amadeus Mozart 11:05
+
+Sinfonietta, JW VI/18: V. Allegro Leoš Janáček 6:31 DJ intro & outro
+
+Symphony No. 3 in F Major, Op. 90: III. Poco allegretto (Goodbye Again) Johannes Brahms 5:49 Unlockable DJ intro & outro
+
+Symphony No. 5 in E Minor, Op. 64, TH 29: IV. Andante maestoso - Allegro vivace Pyotr Il'yich Tchaikovsky 12:21 DJ intro & outro
+
+Symphony No. 6 in A Minor "Tragic": I. Allegro energico, ma non troppo. Heftig, aber markig Gustav Mahler 7:03 DJ intro & outro
+
+symphonyfm_debussy_nocturnesl91nocturnesfetes internal id only, no title found 6:34 DJ intro
+
+SymphonyFM_Liszt_LesPreludes internal id only, no title found 11:05 DJ intro & outro
+
+SymphonyFM_LUTOSLAWSKI_Concerto_Intrada_Allegro internal id only, no title found 5:06 DJ intro & outro
+
+SYMPHONYFM_SCHUBERT_ERLKONIG internal id only, no title found 4:24 Unlockable DJ intro & outro
+
+SymphonyFM_Sibelius_SymphonyNo5E_Flat Major_IIIAllegroMolto internal id only, no title found 8:34 DJ intro & outro
+
+untitled track (no name in the data) 10:30
+
+Talk
+
+110 DJ lines (voice RADIO_DJ_SYMPHONY_FM, 31 contexts). Counts are recorded takes per context:
+
+36 General intros
+
+4 General outros
+
+17 Song-specific intros
+
+10 Song-specific outros
+
+2 Into the ads
+
+7 Into the news
+
+5 Morning
+
+5 Afternoon
+
+5 Evening
+
+10 Good weather
+
+5 Bad weather
+
+4 Unnamed context
+
+Plus 5 lines for the unlockable songs (voice RADIO_DJ_SYMPHONY_FM_UNLOCKABLES: 3 song intros, 2 song outros).
+
+Ads, idents and other clips
+
+Clip list | Clips | Lists | Lengths
+
+Ads | 25 | | 0:17–0:20
+
+Idents (station jingles) | 16 | | 0:05–0:07
+
+dj_banter_story UnlockableDJ story banter (game name, hash-checked) | 2 | | 0:13–0:16
+
+dj_banterDJ banter (game name, hash-checked) | 12 | | 0:10–0:25
+
+Spacing rules (our reading of the game's curves)
+
+Ads: not again for 8 min, then more and more likely, at full weight by 13.3 min.
+
+Idents: not again for 5 min after one plays.
+
+Repeat window for songs: 10 (probably “not one of the last 10”, our guess).
+
+17The Vault Radio one long mix
+
+Wheel slot 17 · internal name radio_the_vault · station page with hosts and credits
+
+This station plays one long mix (83:34, 1.4 h); the game picks the start point.
+
+Talk
+
+No DJ voice is linked to this station in the speech data.
+
+18The Wipe Talk Radio talk station
+
+Wheel slot 18 · internal name radio_the_wipe
+
+A talk station: 88 segment lists with 3,638 entries (196 different clips, 3.9 hours in all). The same clip can sit in several lists; the lists' categories are not named in the data, so we read them as a graph of show segments the game walks through.
+
+Talk
+
+No DJ voice is linked to this station in the speech data.
+
+19Vice City Rap Radio 46 songs · 36 unlockable · 271 DJ lines · 55 ads
+
+Wheel slot 19 · internal name radio_vcrr · news breaks in its rotation · station page with hosts and credits
+
+Playlist (46 songs, plus 36 unlockable)
+
+The in-game list differs from the credits: the site files 31 of these songs under Bodega the DJ, 19 of these songs under DJ Stevie J.
+
+2 Phones Kevin Gates 3:34 Unlockable DJ intro & outro site lists it under Bodega the DJ
+
+7.62 God Pooh Shiesty 2:32 Unlockable DJ intro & outro site lists it under Bodega the DJ
+
+712PM Future 2:32 Unlockable DJ intro & outro site lists it under Bodega the DJ
+
+AHH YEA Playboi Carti 1:45 DJ intro & outro
+
+All da Smoke Future & Young Thug 2:44 Unlockable DJ intro & outro site lists it under Bodega the DJ
+
+All There Jeezy ft. Bankroll Fresh 3:03 DJ intro & outro
+
+Back On The Road Icewear Vezzo 1:37 DJ intro & outro site lists it under Bodega the DJ
+
+Bad and Boujee Migos & Lil Uzi Vert 5:11 DJ intro & outro site lists it under Bodega the DJ
+
+BAND4BAND Central Cee & Lil Baby 2:19 Unlockable DJ intro & outro site lists it under DJ Stevie J
+
+Big Mama (2nd Half Only) Latto 1:27 Unlockable DJ intro & outro site lists it under DJ Stevie J
+
+BILLS PAID DJ Khaled ft. Latto & City Girls 3:13 DJ intro & outro
+
+Blow a Check Zoey Dollaz 2:59 DJ intro & outro site lists it under Bodega the DJ
+
+Boss Shit RushDee, ATL Jacob, Big Boss Vette 2:16 Unlockable DJ intro & outro site lists it under Bodega the DJ
+
+Brokey Latto 3:39 Unlockable DJ intro & outro site lists it under Bodega the DJ
+
+Bulletproof Ski Mask Dwnply Ft. Real Dimez 3:47 Unlockable DJ intro & outro Game text
+
+CASHOUT SoFaygo 1:26 DJ intro & outro
+
+CONTEST Travis Scott & SoFaygo 4:34 Unlockable DJ intro & outro site lists it under Bodega the DJ
+
+Cookin 21 Savage 1:51 DJ intro & outro
+
+Cooties (Remix) Real Dimez Ft. Sexyy Red 2:44 Unlockable DJ intro & outro Game text
+
+COUNT UP Gunna 2:31 DJ intro & outro site lists it under Bodega the DJ
+
+DANCE_WITH_ME title shared by more than one song: Dance With Me (A Boogie Wit Da Hoodie Ft. Elkan) or Dance With Me (112) 2:19 Unlockable DJ intro & outro
+
+Digits Young Thug 2:48 DJ intro & outro site lists it under DJ Stevie J
+
+DIMEZ_FTH_CLEAN internal id only, no title found 2:06 Unlockable
+
+DIMEZ_FTH_DIRTY internal id only, no title found 2:06 Unlockable
+
+Dior Pop Smoke 3:15 DJ intro & outro site lists it under DJ Stevie J
+
+Don Da Da Young Nudy 3:18 DJ intro & outro
+
+Don't Chart Cardi B 2:41 DJ intro & outro
+
+Dum, Dumb, and Dumber Lil Baby, Young Thug, Future 3:43 Unlockable DJ intro & outro site lists it under DJ Stevie J
+
+DUMMY (Prod. Tay Keith) Key Glock 2:25 DJ intro & outro site lists it under DJ Stevie J
+
+FIEN internal id only, no title found 3:12 Unlockable DJ intro & outro
+
+FLA Flow Denzel Curry ft. 454 3:02
+
+Fried (She a Vibe) Future, Metro Boomin 3:16 Unlockable DJ intro & outro site lists it under DJ Stevie J
+
+Friend Do Remix Belly Gang Kushington ft. YKNiece 2:43 DJ intro & outro site lists it under Bodega the DJ
+
+GASS Nemzzz ft. Travis Scott 2:01 DJ outro site lists it under Bodega the DJ
+
+GET_MONEY_ANTHEM internal id only, no title found 2:09 DJ intro & outro
+
+Go Go Go BunnaB 2:23 DJ intro & outro site lists it under Bodega the DJ
+
+Go Shorty Latto Ft. Flo Milli 2:27 DJ intro & outro Game text site lists it under Bodega the DJ
+
+Got Dat Pooh Shiesty 3:10 DJ intro & outro
+
+H_TWO_O internal id only, no title found 2:27 Unlockable DJ intro & outro
+
+Help Me Real Boston Richey 2:46 DJ intro & outro site lists it under Bodega the DJ
+
+Hoochie Coochie Sexyy Red 2:22 Unlockable DJ intro & outro site lists it under Bodega the DJ
+
+I Just Came To Pop It Offset 2:09 DJ intro & outro
+
+I'm A Monster ATL Jacob 2:10 Unlockable DJ intro & outro site lists it under DJ Stevie J
+
+IKYFL Tee Grizzley 2:20 DJ intro & outro
+
+Just Wanna Rock Lil Uzi Vert 1:52 Unlockable DJ intro & outro site lists it under DJ Stevie J
+
+Left Wrist BossMan Dlow 1:41 Unlockable DJ intro & outro
+
+Let's Rock Kodak Black & Don Toliver 2:29 DJ intro & outro
+
+Maybach Coupe Key Glock & Tay Keith 2:12 Unlockable DJ intro & outro site lists it under Bodega the DJ
+
+Mo Bamba Sheck Wes 2:52 Unlockable DJ intro site lists it under DJ Stevie J
+
+Mr. Pot Scraper BossMan Dlow 2:07 DJ intro & outro site lists it under DJ Stevie J
+
+No Flockin’ Kodak Black 2:38 Unlockable DJ intro & outro site lists it under Bodega the DJ
+
+No Sucker Lil Baby & Moneybagg Yo 3:02 DJ intro & outro site lists it under Bodega the DJ
+
+NOKIA Drake 4:01 DJ intro & outro site lists it under DJ Stevie J
+
+Nonstop Drake 3:57 DJ intro & outro site lists it under Bodega the DJ
+
+OFF MY CHEST Stevie J 1:27 Unlockable DJ intro & outro site lists it under DJ Stevie J
+
+One of Them Ones Mustard ft. Quavo & Rob49 3:12 DJ intro & outro site lists it under Bodega the DJ
+
+Outside Cardi B 3:25 Unlockable DJ intro & outro site lists it under Bodega the DJ
+
+Players Coi Leray 2:19 DJ intro & outro
+
+Pound Town Sexyy Red, Tay Keith 1:49 DJ intro & outro
+
+Rake It Up Yo Gotti, Nicki Minaj 4:24 Unlockable DJ intro & outro site lists it under Bodega the DJ
+
+RCKSTRL!VING HXG ft. Tana & Quavo 3:05 DJ intro & outro
+
+RHYNO Travis Scott 2:43 DJ intro & outro
+
+Rock N Roll Central Cee 1:56 DJ outro
+
+Roll in Peace Kodak Black, XXXTENTACION 3:03 DJ intro & outro site lists it under DJ Stevie J
+
+Shake Dat Ass (Twerk Song) BossMan Dlow 3:07 Unlockable DJ intro & outro site lists it under Bodega the DJ
+
+She Make It Clap (Remix) Soulja Boy & French Montana 2:57 Unlockable DJ intro & outro site lists it under Bodega the DJ
+
+SICKO MODE Travis Scott 5:00 DJ intro & outro site lists it under DJ Stevie J
+
+SkeeYee Sexyy Red 2:33 Unlockable DJ intro & outro site lists it under DJ Stevie J
+
+Soak City 310babii ft. Mustard, Tyga, Blueface, OhGeesy & BlueBucksClan 3:59 DJ intro & outro site lists it under Bodega the DJ
+
+Super Gremlin Kodak Black 2:52 Unlockable DJ intro & outro site lists it under Bodega the DJ
+
+T-Shirt Migos 3:56 Unlockable site lists it under DJ Stevie J
+
+TGIF GloRilla 2:39 Unlockable DJ intro & outro site lists it under DJ Stevie J
+
+That's It Yung Lean ft. Future & Metro Boomin 2:38 DJ intro & outro
+
+Type Shit Future, Metro Boomin, Travis Scott & Playboi Carti 3:46 DJ intro & outro site lists it under Bodega the DJ
+
+Unforgettable French Montana, Swae Lee 3:49 DJ intro & outro
+
+Up Cardi B 2:34 Unlockable DJ intro & outro site lists it under DJ Stevie J
+
+Vibin' With The Dimez Real Dimez 1:58 Unlockable DJ intro & outro Game text
+
+WAKIN UP FLEX Young Thug 1:49 DJ intro & outro
+
+Wassup Gway Famous Sally & YB 2:14 DJ intro & outro
+
+WHATCHU KNOW ABOUT ME GloRilla, Sexyy Red 2:31 site lists it under Bodega the DJ
+
+WHIM WHAMIEE PLUTO & YKNIECE 2:01 DJ intro & outro site lists it under Bodega the DJ
+
+Xanny Family Future 2:41 DJ intro & outro
+
+VCRR also has 14 small unlockable lists (2–7 untitled tracks each, category 0x20e2bcb0). They look like back-to-back song blocks (our guess).
+
+Talk
+
+271 DJ lines (voice RADIO_DJ_VCRR, 157 contexts). Counts are recorded takes per context:
+
+39 General intros
+
+15 General outros
+
+89 Song-specific intros
+
+80 Song-specific outros
+
+7 Into the ads
+
+7 Into the news
+
+2 Into the night
+
+5 Morning
+
+5 Afternoon
+
+5 Evening
+
+10 Good weather
+
+5 Bad weather
+
+2 Unnamed context
+
+Plus 12 lines for the unlockable songs (voice RADIO_DJ_VCRR_UNLOCKABLES: 6 song intros, 6 song outros).
+
+Ads, idents and other clips
+
+Clip list | Clips | Lists | Lengths
+
+Ads | 54 | | 0:20–1:05
+
+Idents (station jingles) | 29 | | 0:07–0:18
+
+Music beds (under DJ talk, our reading) | 10 | | 0:27–1:39
+
+dj_banterDJ banter (game name, hash-checked) | 20 | | 0:12–0:31
+
+Unnamed category 0xb106f180same clips as the idents list | 29 | | 0:07–0:18
+
+showoutroshow outro (game name, hash-checked) | 5 | | 0:03–0:08
+
+Spacing rules (our reading of the game's curves)
+
+Ads: not again for 8 min, then more and more likely, at full weight by 13.3 min.
+
+Idents: not again for 5 min after one plays.
+
+Repeat window for songs: 30 (probably “not one of the last 30”, our guess).
+
+20Vice City FM 69 songs · 3 unlockable · 192 DJ lines · 62 ads
+
+Wheel slot 20 · internal name radio_vice_city_fm · news breaks in its rotation · station page with hosts and credits
+
+Playlist (69 songs, plus 3 unlockable)
+
+A Good Heart Feargal Sharkey 4:31 DJ intro & outro
+
+Alive and Kicking Simple Minds 5:17 DJ intro & outro
+
+All Night Long (All Night) Lionel Richie 6:10 DJ intro & outro
+
+Another Life Kano 7:03 DJ intro & outro
+
+Bakerman Laid Back 4:25
+
+Blow the House Down Living In A Box 4:13 DJ intro & outro
+
+Break My Stride Matthew Wilder 2:47
+
+Bridge To Your Heart Wax 3:55 DJ intro & outro
+
+Cars and Girls Prefab Sprout 4:21
+
+Crime Pays Daryl Hall & John Oates 4:06 Unlockable DJ intro & outro
+
+Dancing On The Ceiling Lionel Richie 4:18 DJ intro & outro
+
+Don't Tell Me Blancmange 3:18 DJ intro & outro
+
+Dr. Beat Miami Sound Machine 4:06 DJ intro
+
+Duel (Bittersweet) Propaganda 6:52 DJ intro & outro Game text
+
+E = MC2 Big Audio Dynamite 5:54 DJ intro & outro
+
+Everybody Have Fun Tonight Wang Chung 4:29 DJ intro & outro
+
+Fake Alexander O'Neal 3:39 DJ intro & outro
+
+Flesh For Fantasy Billy Idol 4:31 DJ intro & outro
+
+Good Thing Fine Young Cannibals 3:08 DJ outro
+
+Head Over Heels Tears For Fears 4:05 DJ intro & outro
+
+Heartbeat Red 7 4:06 DJ intro & outro
+
+Hot Together The Pointer Sisters 4:06 DJ intro
+
+I Didn't Mean To Turn You On Robert Palmer 3:19 DJ intro & outro
+
+I'm Alright Kenny Loggins 3:36
+
+If You Leave Orchestral Manoeuvres in the Dark 4:19 DJ intro & outro
+
+If You Love Somebody Set Them Free Sting 4:07 DJ intro & outro
+
+Imagination Belouis Some 3:27
+
+Infatuation Rod Stewart 4:58 DJ intro & outro
+
+Just Like Heaven The Cure 3:25
+
+Kiss and Tell Bryan Ferry 4:23 DJ intro & outro
+
+Kiss The Bride Elton John 4:11 DJ intro & outro
+
+Land Of Confusion Genesis 4:38
+
+Lips Like Sugar Echo & the Bunnymen 4:39 DJ intro & outro
+
+Love On Your Side The Thompson Twins 3:12 DJ intro & outro
+
+Love Song Simple Minds 4:55 DJ intro & outro
+
+Loverboy Billy Ocean 5:12 DJ intro & outro
+
+Lucretia My Reflection The Sisters Of Mercy 4:31 DJ intro & outro
+
+Miss Me Blind Culture Club 4:31
+
+Money For Nothing Dire Straits 3:33 Unlockable site lists it under V-Rock
+
+Money's Too Tight (To Mention) Simply Red 4:17 DJ intro & outro
+
+Name and Number Curiosity Killed The Cat 3:45
+
+Neutron Dance The Pointer Sisters 4:01 DJ intro & outro
+
+Passion The Flirts 4:57
+
+People Are People Depeche Mode 3:28 DJ intro & outro
+
+Precious Little Diamond Fox The Fox 4:52 DJ intro & outro
+
+Searching Change 7:41 DJ intro & outro
+
+Shattered Dreams Johnny Hates Jazz 3:13 DJ intro & outro
+
+She Works Hard For The Money Donna Summer 5:08 Unlockable DJ intro & outro
+
+Sometimes Erasure 3:26 DJ intro & outro
+
+State of Independence Donna Summer 5:40 DJ intro & outro
+
+Steamy Windows Tina Turner 3:48
+
+Steppin' Out Joe Jackson 4:02 DJ intro & outro
+
+Suddenly Last Summer The Motels 3:22 DJ intro & outro
+
+Talk Talk Talk Talk 3:03
+
+Thieves Like Us New Order 3:51 DJ intro & outro
+
+Things Can Only Get Better Howard Jones 3:37 DJ intro & outro
+
+This Is the Day The The 4:20
+
+Valerie Steve Winwood 4:06 DJ intro & outro
+
+Vanity Kills ABC 3:29 DJ intro & outro
+
+Walking On The Moon The Police 4:58
+
+We Don't Have To Take Our Clothes Off Jermaine Stewart 3:59
+
+We Don't Need Another Hero (Thunderdome) Tina Turner 4:01 DJ intro & outro
+
+What's On Your Mind (Pure Energy) Information Society 4:30 DJ intro & outro
+
+When The Lights Go Out Naked Eyes 2:59
+
+White Horse Laid Back 3:54 DJ intro & outro
+
+Who Found Who Jellybean ft. Elisa Fiorillo 4:42 DJ intro & outro
+
+Wild Heart Stevie Nicks 5:58 DJ intro & outro
+
+Winners Stanley Clarke & George Duke 3:52 DJ intro & outro
+
+Wishing (If I Had a Photograph of You) A Flock Of Seagulls 5:29 DJ intro & outro
+
+Words Missing Persons 4:05
+
+Working With Fire And Steel China Crisis 3:35 DJ outro
+
+You Might Think The Cars 3:00
+
+Talk
+
+192 DJ lines (voice RADIO_DJ_VICE_CITY_FM, 107 contexts). Counts are recorded takes per context:
+
+28 General intros
+
+14 General outros
+
+52 Song-specific intros
+
+51 Song-specific outros
+
+8 Into the ads
+
+8 Into the news
+
+5 Morning
+
+5 Afternoon
+
+5 Evening
+
+10 Good weather
+
+6 Bad weather
+
+Plus 4 lines for the unlockable songs (voice RADIO_DJ_VICE_CITY_FM_UNLOCKABLES: 2 song intros, 2 song outros).
+
+Ads, idents and other clips
+
+Clip list | Clips | Lists | Lengths
+
+Ads | 62 | | 0:24–1:09
+
+Idents (station jingles) | 34 | | 0:06–0:25
+
+Music beds (under DJ talk, our reading) | 8 | | 0:17–1:02
+
+dj_banter_story UnlockableDJ story banter (game name, hash-checked) | 2 | 2 | 0:15–0:20
+
+dj_banterDJ banter (game name, hash-checked) | 30 | | 0:09–1:03
+
+ident_to_adsident into the ads (game name, hash-checked) | 30 | | 0:06–0:17
+
+Spacing rules (our reading of the game's curves)
+
+Ads: not again for 8 min, then more and more likely, at full weight by 13.3 min.
+
+Idents: not again for 5 min after one plays.
+
+Repeat window for songs: 60 (probably “not one of the last 60”, our guess).
+
+21V-Rock 54 songs · 16 unlockable · 174 DJ lines · 55 ads
+
+Wheel slot 21 · internal name radio_v_rock · news breaks in its rotation · station page with hosts and credits
+
+Playlist (54 songs, plus 16 unlockable)
+
+Bad Love Eric Clapton 4:32 DJ intro & outro
+
+Bargain The Who 5:13
+
+Better Be Good to Me Tina Turner 3:26
+
+Between Two Worlds Tom Petty 4:39 Unlockable
+
+Big Love Fleetwood Mac 3:32
+
+Black Cars Gino Vannelli 3:04 DJ intro & outro
+
+Cherry Pie Warrant 3:10
+
+Cocaine Eric Clapton 3:22 DJ intro & outro
+
+Comin' Under Fire Def Leppard 4:09 Unlockable
+
+Dogs on the Run Tom Petty 3:24 Unlockable
+
+Dr. Feelgood Mötley Crüe 4:30 DJ intro & outro
+
+Driven To Tears The Police 3:18
+
+Emotional Rescue The Rolling Stones 5:06 DJ intro
+
+Everybody Wants You Billy Squier 3:29 DJ intro & outro
+
+Find Your Way Back Jefferson Starship 3:57 DJ intro & outro
+
+Freedom Overspill Steve Winwood 5:15
+
+Georgy Porgy Toto 3:57 DJ intro & outro
+
+Get It Right Next Time Gerry Rafferty 4:14 DJ intro & outro
+
+Give Me All Your Love Whitesnake 3:26 DJ intro & outro
+
+Go Insane Lindsey Buckingham 2:45 DJ intro & outro
+
+Got Me Under Pressure ZZ Top 3:47
+
+Had a Dad Jane's Addiction 3:46 Unlockable
+
+Hammer To Fall Queen 4:13
+
+Heart To Heart Kenny Loggins 5:14 DJ intro & outro
+
+I Gotta Try Michael McDonald 3:30 DJ intro & outro
+
+I Saw the Light Todd Rundgren 2:49 DJ intro & outro
+
+I Want a New Drug Huey Lewis & The News 4:26
+
+Jack & Diane John Mellencamp 4:00 DJ intro & outro
+
+Jump into the Fire Harry Nilsson 5:05 DJ intro & outro
+
+Just Like Paradise David Lee Roth 4:04 Unlockable DJ intro & outro
+
+Lawyers, Guns and Money Warren Zevon 3:02 DJ intro & outro
+
+Let My Love Open The Door Pete Townshend 2:27
+
+Livin' On The Edge Aerosmith 4:23 DJ intro & outro
+
+Living On A Thin Line The Kinks 4:00 Unlockable DJ intro & outro
+
+Love Is A Long Road Tom Petty 4:00 Unlockable DJ intro & outro
+
+Love the One You're With Stephen Stills 2:59 DJ intro & outro
+
+Lovin' Every Minute of It Loverboy 3:26 DJ intro & outro
+
+Lunatic Fringe Red Rider 3:31 DJ intro & outro
+
+Money For Nothing Dire Straits 3:33 Unlockable
+
+Naughty Naughty John Parr 3:25 DJ intro & outro
+
+Nothin' But A Good Time Poison 3:43 DJ intro & outro
+
+Panama Van Halen 3:31 DJ intro & outro
+
+Pour Some Sugar On Me Def Leppard 4:26 Unlockable DJ intro & outro
+
+Rhythm of Love Yes 4:36
+
+Ride Like the Wind Christopher Cross 4:12 DJ intro & outro
+
+Right Down the Line Gerry Rafferty 4:14 DJ intro & outro
+
+Rock The Casbah The Clash 3:30
+
+Rock ‘N' Roll Fantasy Bad Company 3:12
+
+Rockin' Into The Night 38 Special 3:37
+
+Roller April Wine 4:17 DJ intro & outro
+
+Rooms on Fire Stevie Nicks 4:23
+
+Runaway Bon Jovi 3:43 DJ intro & outro
+
+Shakedown Bob Seger 3:44 DJ intro & outro
+
+Shooting Shark Blue Öyster Cult 6:48
+
+Sin City AC/DC 4:40 Unlockable DJ intro & outro
+
+Stranger Stephen Stills 2:51 DJ intro & outro
+
+Sure Know Something Kiss 3:43 DJ intro & outro
+
+Take It On the Run REO Speedwagon 3:55 DJ intro & outro
+
+Take Me Home Tonight Eddie Money 3:20 DJ intro & outro
+
+Take The Money And Run The Steve Miller Band 2:38 Unlockable DJ intro & outro
+
+Takin' It to the Streets The Doobie Brothers 3:36 DJ intro & outro
+
+Talking In Your Sleep The Romantics 3:36 DJ intro & outro
+
+The Damage You've Done Tom Petty 3:37 Unlockable
+
+The Unforgettable Fire U2 4:05
+
+The Wild One, Forever Tom Petty 2:48 Unlockable
+
+Thunder Island Jay Ferguson 3:40 DJ intro & outro
+
+Too Much Time On My Hands Styx 4:11 DJ intro & outro
+
+Urgent Foreigner 4:16 Unlockable DJ intro & outro
+
+Wildflowers Tom Petty 3:06 Unlockable
+
+You Wreck Me Tom Petty 3:15 Unlockable
+
+Talk
+
+174 DJ lines (voice RADIO_DJ_V_ROCK, 82 contexts). Counts are recorded takes per context:
+
+41 General intros
+
+10 General outros
+
+37 Song-specific intros
+
+37 Song-specific outros
+
+8 Into the ads
+
+7 Into the news
+
+6 Morning
+
+6 Afternoon
+
+5 Evening
+
+10 Good weather
+
+7 Bad weather
+
+Plus 16 lines for the unlockable songs (voice RADIO_DJ_V_ROCK_UNLOCKABLES: 8 song intros, 8 song outros).
+
+Ads, idents and other clips
+
+Clip list | Clips | Lists | Lengths
+
+Ads | 55 | | 0:24–1:10
+
+Idents (station jingles) | 23 | | 0:06–0:16
+
+Talk segments | 17 | | 0:41–1:08
+
+Talk segments Unlockable | 1 | | 0:45–0:45
+
+Music beds (under DJ talk, our reading) | 8 | | 0:14–1:27
+
+dj_banter_story UnlockableDJ story banter (game name, hash-checked) | 2 | 2 | 0:12–0:16
+
+dj_banterDJ banter (game name, hash-checked) | 10 | | 0:10–0:21
+
+Spacing rules (our reading of the game's curves)
+
+Ads: not again for 8 min, then more and more likely, at full weight by 13.3 min.
+
+Idents: not again for 5 min after one plays.
+
+Talk segments: not again for 30 min after one plays.
+
+Repeat window for songs: 43 (probably “not one of the last 43”, our guess).
+
+22WKTT Talk Radio talk station
+
+Wheel slot 22 · internal name radio_wktt
+
+A talk station: 32 segment lists with 1,019 entries (138 different clips, 2.3 hours in all). The same clip can sit in several lists; the lists' categories are not named in the data, so we read them as a graph of show segments the game walks through.
+
+Talk
+
+No DJ voice is linked to this station in the speech data.
+
+23Worldwide FM one long mix
+
+Wheel slot 23 · internal name radio_wwfm · station page with hosts and credits
+
+This station plays one long mix (120:32, 2.0 h); the game picks the start point.
+
+Talk
+
+No DJ voice is linked to this station in the speech data.
+
+Hidden radios & venues
+
+Station records that are not on the wheel. 18 of them are named after a place or a kind of background music; they play in that venue or interior. The labels below are ours, made from the internal names.
+
+Cellerica 1 track
+
+Internal name hidden_radio_cellerica
+
+Tracks (1)
+
+untitled track (no name in the data) 4:00
+
+Delights (cabaret club) 33 tracks
+
+Internal name hidden_radio_delights
+
+Tracks (33)
+
+Bad Love Eric Clapton 4:32
+
+Cocaine Eric Clapton 3:22
+
+Devil Woman Cliff Richard 3:27
+
+Dr. Feelgood Mötley Crüe 4:30
+
+Emerge Fischerspooner 3:49
+
+Everybody Wants You Billy Squier 3:29
+
+Father Figure George Michael 5:29
+
+Flesh For Fantasy Billy Idol 4:31
+
+Got Me Under Pressure ZZ Top 3:47
+
+Had a Dad Jane's Addiction 3:46 Unlockable
+
+I WANNA BE YOUR SLAVE Måneskin 2:48 Unlockable
+
+Infatuation Rod Stewart 4:58
+
+Just Like Paradise David Lee Roth 4:04
+
+Kiss and Tell Bryan Ferry 4:23
+
+Lie To Me Chris Isaak 4:09
+
+Living On A Thin Line The Kinks 4:00 Unlockable
+
+Lovin' Every Minute of It Loverboy 3:26
+
+MILLION DOLLAR BABY Tommy Richman 2:35 Unlockable
+
+Naughty Naughty John Parr 3:25
+
+Nothin' But A Good Time Poison 3:43
+
+Panama Van Halen 3:31
+
+Pour Some Sugar On Me Def Leppard 4:26 Unlockable
+
+Rock ‘N' Roll Fantasy Bad Company 3:12
+
+Roller April Wine 4:17
+
+Runaway Bon Jovi 3:43
+
+Sin City AC/DC 4:40 Unlockable
+
+Strict Machine Goldfrapp 3:30
+
+Sure Know Something Kiss 3:43
+
+Take It On the Run REO Speedwagon 3:55
+
+Take Me Home Tonight Eddie Money 3:20
+
+Talking In Your Sleep The Romantics 3:36
+
+Urgent Foreigner 4:16 Unlockable
+
+White Horse Laid Back 3:54
+
+Dungeon club (clb_evi) 1 track
+
+Internal name hidden_radio_clb_evi_dungeon
+
+Tracks (1)
+
+untitled track (no name in the data) 2:59
+
+Hotel lobby 2 tracks
+
+Internal name hidden_radio_hotel_lobby_generic
+
+Tracks (2)
+
+untitled track (no name in the data) 16:24
+
+untitled track (no name in the data) 16:24
+
+Jukebox no tracks
+
+Internal name hidden_radio_jukebox
+
+No list of its own in this data: it probably plays songs from elsewhere (our reading).
+
+Kolt & Associates gang hideout 23 tracks
+
+Internal name hidden_radio_kolt
+
+Tracks (23)
+
+Blood and Thunder Mastodon 3:49
+
+Bonded by Blood Exodus 3:17
+
+Freak On A Leash Korn 4:11 Game text
+
+Freewheel Burning Judas Priest 4:22
+
+Hammerhead Flotsam & Jetsam 5:50
+
+I Black Sabbath 4:51
+
+I Am the Law Anthrax 5:53
+
+I'm Broken Pantera 4:01
+
+In The End Linkin Park 3:21 Game text
+
+Master of Puppets Metallica 8:23
+
+Over the Wall Testament 4:06
+
+Panorama Voivod 3:07
+
+Payback Slayer 3:02
+
+Raining Blood Slayer 2:57
+
+Rotten to the Core Overkill 5:00
+
+Seek & Destroy Metallica 6:51
+
+Sober TOOL 5:02
+
+Sugar System Of A Down 2:34
+
+Symphony of Destruction Megadeth 3:50
+
+Territory Sepultura 4:48
+
+The Trooper Iron Maiden 4:11
+
+untitled track (no name in the data) 3:46
+
+We Rock Dio 4:12
+
+Minigolf course 7 tracks
+
+Internal name hidden_radio_minigolf
+
+Tracks (7)
+
+untitled track (no name in the data) 1:00
+
+untitled track (no name in the data) 1:00
+
+untitled track (no name in the data) 1:00
+
+untitled track (no name in the data) 1:00
+
+untitled track (no name in the data) 1:01
+
+untitled track (no name in the data) 1:01
+
+untitled track (no name in the data) 1:01
+
+Minigolf course, Wild West hole 1 track
+
+Internal name hidden_radio_minigolf_wildwest
+
+Tracks (1)
+
+untitled track (no name in the data) 2:25
+
+Muzak: backbeat 6 tracks
+
+Internal name hidden_radio_muzak_backbeat
+
+Tracks (6)
+
+untitled track (no name in the data) 3:35
+
+untitled track (no name in the data) 3:16
+
+untitled track (no name in the data) 2:35
+
+untitled track (no name in the data) 2:29
+
+untitled track (no name in the data) 2:00
+
+untitled track (no name in the data) 3:00
+
+Muzak: country 9 tracks
+
+Internal name hidden_radio_muzak_country
+
+Tracks (9)
+
+untitled track (no name in the data) 2:00
+
+untitled track (no name in the data) 2:12
+
+untitled track (no name in the data) 2:00
+
+untitled track (no name in the data) 1:53
+
+untitled track (no name in the data) 2:38
+
+untitled track (no name in the data) 2:36
+
+untitled track (no name in the data) 1:32
+
+untitled track (no name in the data) 1:11
+
+untitled track (no name in the data) 2:14
+
+Muzak: Latin classic 8 tracks
+
+Internal name hidden_radio_muzak_latin_classic
+
+Tracks (8)
+
+untitled track (no name in the data) 1:00
+
+untitled track (no name in the data) 2:04
+
+untitled track (no name in the data) 3:00
+
+untitled track (no name in the data) 1:04
+
+untitled track (no name in the data) 3:18
+
+untitled track (no name in the data) 1:04
+
+untitled track (no name in the data) 1:56
+
+untitled track (no name in the data) 2:32
+
+Muzak: Latin modern 5 tracks
+
+Internal name hidden_radio_muzak_latin_modern
+
+Tracks (5)
+
+untitled track (no name in the data) 1:04
+
+untitled track (no name in the data) 2:43
+
+untitled track (no name in the data) 2:28
+
+untitled track (no name in the data) 3:12
+
+untitled track (no name in the data) 1:56
+
+Muzak: soft rock 7 tracks
+
+Internal name hidden_radio_muzak_soft_rock
+
+Tracks (7)
+
+untitled track (no name in the data) 2:35
+
+untitled track (no name in the data) 1:57
+
+untitled track (no name in the data) 2:14
+
+untitled track (no name in the data) 3:24
+
+untitled track (no name in the data) 2:17
+
+untitled track (no name in the data) 2:04
+
+untitled track (no name in the data) 2:16
+
+Rusty Anchor 52 tracks
+
+Internal name hidden_radio_rusty_anchor
+
+Tracks (24)
+
+Abusadora Wilfrido Vargas 4:08
+
+Anacaona Cheo Feliciano 4:10
+
+Bemba Colorá Celia Cruz 3:27
+
+Besito de coco Celia Cruz, Justo Betancourt, Johnny Pacheco & Papo Lucca 4:23
+
+Brujeria El Gran Combo de Puerto Rico 3:23
+
+Caballo Viejo Roberto Torres 4:02
+
+Catalina la O Pete “El Conde” Rodríguez 5:10
+
+Descarga Cubana Cachao 2:56
+
+El Tigueron Jossie Esteban & La Patrulla 15 5:03
+
+La Cartera Orquesta Harlow, Larry Harlow, Junior Gonzalez 6:25
+
+La Hija De Lola Charlie Palmieri 4:30
+
+Ligia Elena Rubén Blades, Willie Colón 5:51
+
+Llorarás Oscar D'León 3:40
+
+Mi Tierra Gloria Estefan 4:28
+
+No Hay Cama Pa' Tanta Gente El Gran Combo de Puerto Rico 4:27
+
+Pavo Real José Luis Rodríguez 3:50
+
+Pedro Navaja Willie Colón, Rubén Blades 7:11
+
+Periódico de Ayer Héctor Lavoe 6:36
+
+Que Bueno Baila Usted Benny Moré 3:14
+
+Que Viva Chango Albita Rodríguez & Willy Chirino 4:40
+
+Rebelión (No Le Pegue a la Negra) Joe Arroyo y La Verdad 6:08
+
+Sopa de Caracol (Original Caribe Mix) Banda Blanca 4:45
+
+Soy Guajiro Willy Chirino 5:10
+
+Tú Con Él Frankie Ruiz 5:00
+
+Second list, category music_night (28)
+
+Bad Love Eric Clapton 4:32
+
+Big Love Fleetwood Mac 3:32
+
+Cocaine Eric Clapton 3:22
+
+Dr. Feelgood Mötley Crüe 4:30
+
+Everybody Wants You Billy Squier 3:29
+
+Freedom Overspill Steve Winwood 5:15
+
+Georgy Porgy Toto 3:57
+
+Get It Right Next Time Gerry Rafferty 4:14
+
+Give Me All Your Love Whitesnake 3:26
+
+Go Insane Lindsey Buckingham 2:45
+
+Got Me Under Pressure ZZ Top 3:47
+
+I Gotta Try Michael McDonald 3:30
+
+I Saw the Light Todd Rundgren 2:49
+
+Jump into the Fire Harry Nilsson 5:05
+
+Lawyers, Guns and Money Warren Zevon 3:02
+
+Livin' On The Edge Aerosmith 4:23
+
+Love the One You're With Stephen Stills 2:59
+
+Lunatic Fringe Red Rider 3:31
+
+Nothin' But A Good Time Poison 3:43
+
+Panama Van Halen 3:31
+
+Right Down the Line Gerry Rafferty 4:14
+
+Rock ‘N' Roll Fantasy Bad Company 3:12
+
+Rockin' Into The Night 38 Special 3:37
+
+Runaway Bon Jovi 3:43
+
+Shakedown Bob Seger 3:44
+
+Takin' It to the Streets The Doobie Brothers 3:36
+
+Thunder Island Jay Ferguson 3:40
+
+Too Much Time On My Hands Styx 4:11
+
+The Sniper of La Perle (mixtape) 22 tracks
+
+Internal name hidden_radio_haitian_mixtape · station page
+
+Tracks (22)
+
+Are You Ready Carimi 5:21
+
+Child Support Zenglen 4:49
+
+Chokola Alan Cavé 5:24
+
+Flanm Emeline Michel 4:46
+
+Fresh From Head To Toe Billy Blue 3:31
+
+Guantanamera Wyclef Jean ft. Ms. Lauryn Hill, Celia Cruz & Jeni Fujita 4:25
+
+Haiti John Wicks ft. Kodak Black 3:34
+
+Haitian Scarface Kodak Black 2:14
+
+Imma Zoe Black Dada 3:55
+
+Jessica Michaël Brun w/ J Balvin, SAINt JHN, Charly Black & J Perry 2:58
+
+Kanpe devan'm 5Lan featuring TonyMix 4:59
+
+Koul Non King Posse 7:59
+
+La Familia Djakout 6:57
+
+Magic Gouyad #6 R Dydy 3:48
+
+Ou Pa Ka Fè Sa DJ Platinum D 5:33
+
+Ou Paka Gangster Barikad Crew 4:14
+
+SIX_FOUR_FIVE internal id only, no title found 3:18
+
+THREE_HUNDRED_BLACKOUT internal id only, no title found 2:45
+
+Tranble Roody Roodboy 3:50
+
+Tu Me Touches T-Vice 7:17
+
+Tèt Kale Bobis Kodak Black & Michaël Brun 3:26
+
+Ville Top Adlerman 4:36
+
+The Vault club no tracks
+
+Internal name hidden_radio_vault_club
+
+No list of its own in this data: it probably plays songs from elsewhere (our reading).
+
+Thrillbilly Mud Club Radio 20 tracks
+
+Internal name radio_mudclub
+
+Tracks (20)
+
+Blood and Thunder Mastodon 3:49
+
+Freak On A Leash Korn 4:11 Game text
+
+Freewheel Burning Judas Priest 4:22
+
+Hard Out Here for a Pimp Three 6 Mafia, Paula Campbell 2:40
+
+I Am the Law Anthrax 5:53
+
+I'm Broken Pantera 4:01
+
+In The End Linkin Park 3:21 Game text
+
+It's Goin' Down Yung Joc, Nitti 3:51
+
+Knuck If You Buck Crime Mob ft. Lil Scrappy 3:27
+
+LIKE_A_PIMP_DSC internal id only, no title found 4:08
+
+Master of Puppets Metallica 8:23
+
+Panorama Voivod 3:07
+
+Payback Slayer 3:02
+
+Raining Blood Slayer 2:57
+
+Seek & Destroy Metallica 6:51
+
+Shorty Wanna Ride Young Buck 4:18
+
+Sugar System Of A Down 2:34
+
+Symphony of Destruction Megadeth 3:50
+
+What U Gon' Do Lil Jon & the Eastside Boyz ft. Lil Scrappy 4:56
+
+White Tee Dem Franchize Boyz 4:14
+
+VYB club no tracks
+
+Internal name hidden_radio_vyb_club
+
+No list of its own in this data: it probably plays songs from elsewhere (our reading).
+
+Extra packs of wheel stations (18)
+
+Each hidden_radio_<station> record holds the songs of a wheel station again. What they are for is not in the data (perhaps in-world radios in buildings and vehicles, our guess).
+
+Record | Station | Songs | Compared with the wheel list
+
+hidden_radio_back_country | Back Country Radio | 24 | same songs as the wheel station
+
+hidden_radio_circoloco | Circoloco Records Radio | 27 | same songs as the wheel station
+
+hidden_radio_cocoteo_fm | Cocoteo FM | 30 | same songs as the wheel station
+
+hidden_radio_dirty_south_classics | Dirty South Classics | 39 | same songs as the wheel station
+
+hidden_radio_emotion | Emotion 98.3 | 35 | same songs as the wheel station
+
+hidden_radio_flash_fm | Flash FM | 83 | same songs as the wheel station
+
+hidden_radio_honey_fm | Honey FM | 36 | 36 of the wheel station's 56
+
+hidden_radio_kaleidoscope_fm | Kaleidoscope FM | 18 | same songs as the wheel station
+
+hidden_radio_leonida_jazz_radio | Leonida Jazz Radio | 36 | same songs as the wheel station
+
+hidden_radio_la_ola | Radio La Ola | 25 | same songs as the wheel station
+
+hidden_radio_on_u | Radio On-U | 16 | 0 shared with the wheel list, 16 only here
+
+hidden_radio_stockyard_fm | Stockyard FM | 37 | same songs as the wheel station
+
+hidden_radio_symphony_fm | Symphony FM | 16 | same songs as the wheel station
+
+hidden_radio_the_chamber | The Chamber 106.6 | 22 | same songs as the wheel station
+
+hidden_radio_v_rock | V-Rock | 70 | same songs as the wheel station
+
+hidden_radio_vice_city_fm | Vice City FM | 71 | 71 of the wheel station's 72
+
+hidden_radio_vcrr | Vice City Rap Radio | 82 | 80 shared with the wheel list, 2 only here
+
+hidden_radio_wwfm | Worldwide FM | 40 | 0 shared with the wheel list, 40 only here
+
+Radio On-U: the 16 songs only in hidden_radio_on_u
+
+Big Ship Freddie McGregor 3:05
+
+Black Panta Lee Perry & The Upsetters 4:08
+
+Caught You in a Lie Louisa Mark 4:16
+
+Dub Inspector Adrian Sherwood 3:30
+
+Everything I Own Ken Boothe 3:44
+
+Frontline Dub Creation Rebel 3:06
+
+Hurt So Good Susan Cadogan 3:00
+
+I Am in Love Jennifer Lara 5:16
+
+I'm So Sorry Carroll Thompson 4:20
+
+Jah Jah Dub The Conqueror The Aggrovators, Linval Thompson, Bunny Lee & Prince Fatty 3:30
+
+Mr. Cop Gregory Isaacs 3:45
+
+Ragnampaiza Version The Revolutionaries 2:52
+
+Silly Games Janet Kay 3:46
+
+Skylarking Horace Andy 2:49
+
+Under Me Sleng Teng Version King Jammy 3:52
+
+untitled track (no name in the data) 2:27
+
+Worldwide FM: the 40 songs only in hidden_radio_wwfm
+
+Aaj Shanibar Rupa 7:53
+
+Ain't It Time Queen Yahna 3:47
+
+Atmosphere Strut Cloud One 9:14
+
+Brasil da Capoeira fejao & Samtheman 3:46
+
+Del Oro Floating Points 5:58
+
+Do It For You Moses Ideka & phil 3:29
+
+Don't Send Me Away Garfield Fleming 4:46
+
+Don't You Know Jan Hammer Group 2:28
+
+Fanga Narasimha 3:28
+
+Free As The Wind The Crusaders 5:41
+
+Glad To Know You (Todd Terje Re-Edit) Chaz Jankel 5:36
+
+Hold Tight Change 4:19
+
+I'm a Sucker For Your Love Teena Marie 5:49
+
+If There Are Health Food Stores, Then What Is Everything Else Food Courts 4:40
+
+International Man Champion, BAKEY, Jamakabi 2:54
+
+Japan Greatly IZCO ft. Reek0 & S.I 3:00
+
+Lion Lil Simz & Obongjayar 3:00
+
+Love From The Sun (Louie Vega's We Out Here Edit) Elements Of Life ft. Rahsaan Patterson & Cindy Mizelle 8:10
+
+Maktoub Alewya 2:24
+
+McDonalds Drug Money Roy Ayers, Thundercat, Om'Mas Keith 3:22
+
+MILITANT DON Mala & Magugu 2:32
+
+Moral Tem Hora (Ray Mang Edit) Cristina Camargo 6:52
+
+MY LOVE YOUR LOVE ZENA 6:00
+
+NO ME BUSQUES Omar Apollo 2:09
+
+Qué es lo que Hare para Amarte Luis Antonio Diaz y Su Sol Banda 2:40
+
+REBIRTH OF SLICK (COOL LIKE DAT) Kassa Overall 5:34
+
+Rebirth of Slick (Cool Like Dat) Digable Planets 4:16
+
+SAMURAI (Samba House Remix) Jazztronik 7:35
+
+Si Phan Don Lovers Rock Srirajah Sound System ft. Molam Inteng Keawbuala 5:04
+
+Skhaftin' Saka Fonque Atmos Blaq 6:16
+
+SLoPE VIP Facta ft. Warrior Queen & Killa P 3:52
+
+Smile Jamiroquai 5:11
+
+Star Chasers 4hero 4:54
+
+STONE_KOLD_KRAZY_LOVE internal id only, no title found 5:12
+
+Thank You Deeply Mystery Tiime 3:35
+
+The First Time Ever I Saw Your Face Roberta Flack 4:18
+
+THINK_TWICE_REMIX internal id only, no title found 6:53
+
+untitled track (no name in the data) 3:50
+
+WHAT_YOU_WONT_DO internal id only, no title found 4:41
+
+Yoppa Ratta DONGURIZU 3:54
+
+Unnamed lists (84)
+
+84 more station records have only a hash for a name, with 1,504 track entries in all. Most are probably venue or interior radios. The ones with tracks:
+
+Show the unnamed lists
+
+0x5cb42e44 76 tracks (site stations: Bodega the DJ 31, Vice City Rap Radio 22, DJ Stevie J 19)2 Phones, 7.62 God, 712PM, AHH YEA, All da Smoke, All There, Back On The Road, Bad and Boujee, BAND4BAND, Big Mama (2nd Half Only), BILLS PAID, Blow a Check, Boss Shit, Brokey, CASHOUT, CONTEST, Cookin, COUNT UP, DANCE_WITH_ME, Digits, Dior, Don Da Da, Don&#x27;t Chart, Dum, Dumb, and Dumber, DUMMY (Prod. Tay Keith), FIEN, FLA Flow, Fried (She a Vibe), Friend Do Remix, GASS, GET_MONEY_ANTHEM, Go Go Go, Go Shorty, Got Dat, H_TWO_O, Help Me, Hoochie Coochie, I Just Came To Pop It, I&#x27;m A Monster, IKYFL, Just Wanna Rock, Let&#x27;s Rock, Maybach Coupe, Mo Bamba, Mr. Pot Scraper, No Flockin’, No Sucker, NOKIA, Nonstop, OFF MY CHEST, One of Them Ones, Outside, Players, Pound Town, Rake It Up, RCKSTRL!VING, RHYNO, Rock N Roll, Roll in Peace, Shake Dat Ass (Twerk Song), She Make It Clap (Remix), SICKO MODE, SkeeYee, Soak City, Super Gremlin, T-Shirt, TGIF, That&#x27;s It, Type Shit, Unforgettable, Up, WAKIN UP FLEX, Wassup Gway, WHATCHU KNOW ABOUT ME, WHIM WHAMIEE, Xanny Family
+
+0x590d6b85 76 tracks (site stations: Bodega the DJ 31, Vice City Rap Radio 22, DJ Stevie J 19)2 Phones, 7.62 God, 712PM, AHH YEA, All da Smoke, All There, Back On The Road, Bad and Boujee, BAND4BAND, Big Mama (2nd Half Only), BILLS PAID, Blow a Check, Boss Shit, Brokey, CASHOUT, CONTEST, Cookin, COUNT UP, DANCE_WITH_ME, Digits, Dior, Don Da Da, Don&#x27;t Chart, Dum, Dumb, and Dumber, DUMMY (Prod. Tay Keith), FIEN, FLA Flow, Fried (She a Vibe), Friend Do Remix, GASS, GET_MONEY_ANTHEM, Go Go Go, Go Shorty, Got Dat, H_TWO_O, Help Me, Hoochie Coochie, I Just Came To Pop It, I&#x27;m A Monster, IKYFL, Just Wanna Rock, Let&#x27;s Rock, Maybach Coupe, Mo Bamba, Mr. Pot Scraper, No Flockin’, No Sucker, NOKIA, Nonstop, OFF MY CHEST, One of Them Ones, Outside, Players, Pound Town, Rake It Up, RCKSTRL!VING, RHYNO, Rock N Roll, Roll in Peace, Shake Dat Ass (Twerk Song), She Make It Clap (Remix), SICKO MODE, SkeeYee, Soak City, Super Gremlin, T-Shirt, TGIF, That&#x27;s It, Type Shit, Unforgettable, Up, WAKIN UP FLEX, Wassup Gway, WHATCHU KNOW ABOUT ME, WHIM WHAMIEE, Xanny Family
+
+0x347d22cd 72 tracks (site stations: Flash FM 71, Leonida Jazz Radio 1)1901, Adventure of a Lifetime, All Again, Around The World, Be Her, Blow My Mind (CA7RIEL &amp; Paco Amoroso Version), Break Free, Bulletproof, Candy, Cheap Thrills, Cola, Cool Kids, Crush, DARE, Disparate Youth, DJ Got Us Fallin&#x27; In Love, DVNO, earthquake, Electric Feel, Fame is a Gun, Fast Emotion, Fastlove, Pt. 1, Feels, Forever More, Friends, Gabriela, Girls, Give Me All Your Luvin&#x27;, good 4 u, Good Ones, Got Your Money, Green Light, HEAT, Hold On, We&#x27;re Going Home, HOT TO GO!, Houdini, Inner Smile, Jaded, Last Thing You Need, Lean On, Lemon, Lost, Love Sex Magic, LUNCH, Midnight Sun (Girls Trip), Mine O&#x27; Mine, Motivation, Move Your Body, Mr. Cool, No Rain, No Flowers, Only Happy When It Rains, oyster, People Watching, Persuasive, Prove It To You, Pumped Up Kicks, Rich Girl, ROBYN_SHOW_ME_LOVE, Shine, Someday, Spinning Around, Sports Car, Strict Machine, Sweet Like Candy, Tenderoni, That&#x27;s Not My Name, TRDWFE, Turn Me On, Unwritten, Wanderlust, What You Waiting For?, Wild Ones
+
+0x8e6b22f1 72 tracks (site stations: Flash FM 71, Leonida Jazz Radio 1)1901, Adventure of a Lifetime, All Again, Around The World, Be Her, Blow My Mind (CA7RIEL &amp; Paco Amoroso Version), Break Free, Bulletproof, Candy, Cheap Thrills, Cola, Cool Kids, Crush, DARE, Disparate Youth, DJ Got Us Fallin&#x27; In Love, DVNO, earthquake, Electric Feel, Fame is a Gun, Fast Emotion, Fastlove, Pt. 1, Feels, Forever More, Friends, Gabriela, Girls, Give Me All Your Luvin&#x27;, good 4 u, Good Ones, Got Your Money, Green Light, HEAT, Hold On, We&#x27;re Going Home, HOT TO GO!, Houdini, Inner Smile, Jaded, Last Thing You Need, Lean On, Lemon, Lost, Love Sex Magic, LUNCH, Midnight Sun (Girls Trip), Mine O&#x27; Mine, Motivation, Move Your Body, Mr. Cool, No Rain, No Flowers, Only Happy When It Rains, oyster, People Watching, Persuasive, Prove It To You, Pumped Up Kicks, Rich Girl, ROBYN_SHOW_ME_LOVE, Shine, Someday, Spinning Around, Sports Car, Strict Machine, Sweet Like Candy, Tenderoni, That&#x27;s Not My Name, TRDWFE, Turn Me On, Unwritten, Wanderlust, What You Waiting For?, Wild Ones
+
+0xbe7be10d 71 tracks (site stations: Bodega the DJ 30, Vice City Rap Radio 18, DJ Stevie J 17)2 Phones, 7.62 God, 712PM, AHH YEA, All da Smoke, All There, Back On The Road, Bad and Boujee, Big Mama (2nd Half Only), BILLS PAID, Blow a Check, Boss Shit, Brokey, CASHOUT, CONTEST, Cookin, COUNT UP, DANCE_WITH_ME, Digits, Dior, Don Da Da, Don&#x27;t Chart, DUMMY (Prod. Tay Keith), FIEN, Fried (She a Vibe), Friend Do Remix, GET_MONEY_ANTHEM, Go Go Go, Go Shorty, Got Dat, H_TWO_O, Help Me, Hoochie Coochie, I Just Came To Pop It, I&#x27;m A Monster, Just Wanna Rock, Let&#x27;s Rock, Maybach Coupe, Mo Bamba, Mr. Pot Scraper, No Flockin’, No Sucker, NOKIA, Nonstop, OFF MY CHEST, One of Them Ones, Outside, Pound Town, Rake It Up, RCKSTRL!VING, RHYNO, Roll in Peace, Shake Dat Ass (Twerk Song), She Make It Clap (Remix), SICKO MODE, SkeeYee, Soak City, Super Gremlin, T-Shirt, TGIF, That&#x27;s It, Type Shit, Unforgettable, untitled track (no name in the data), Up, WAKIN UP FLEX, Wassup Gway, WHATCHU KNOW ABOUT ME, WHIM WHAMIEE, Xanny Family
+
+0xc1bc0dba 65 tracks (site stations: Bodega the DJ 28, Vice City Rap Radio 19, DJ Stevie J 14)2 Phones, 7.62 God, 712PM, AHH YEA, All da Smoke, All There, Back On The Road, Bad and Boujee, BAND4BAND, Big Mama (2nd Half Only), BILLS PAID, Blow a Check, Boss Shit, Brokey, CASHOUT, CONTEST, Cookin, COUNT UP, DANCE_WITH_ME, Digits, Dior, Don Da Da, Don&#x27;t Chart, Dum, Dumb, and Dumber, FIEN, FLA Flow, Fried (She a Vibe), Friend Do Remix, GET_MONEY_ANTHEM, Go Go Go, Go Shorty, Got Dat, H_TWO_O, Help Me, I Just Came To Pop It, IKYFL, Just Wanna Rock, Let&#x27;s Rock, Maybach Coupe, Mo Bamba, No Flockin’, No Sucker, NOKIA, Nonstop, OFF MY CHEST, One of Them Ones, Outside, Rake It Up, RCKSTRL!VING, RHYNO, Roll in Peace, Shake Dat Ass (Twerk Song), She Make It Clap (Remix), Soak City, Super Gremlin, T-Shirt, TGIF, That&#x27;s It, Type Shit, Unforgettable, Up, WAKIN UP FLEX, Wassup Gway, WHIM WHAMIEE, Xanny Family
+
+0xf16ef943 53 tracks (site stations: V-Rock 53)Bad Love, Bargain, Better Be Good to Me, Big Love, Black Cars, Cherry Pie, Cocaine, Driven To Tears, Emotional Rescue, Everybody Wants You, Find Your Way Back, Freedom Overspill, Georgy Porgy, Get It Right Next Time, Give Me All Your Love, Go Insane, Got Me Under Pressure, Hammer To Fall, Heart To Heart, I Gotta Try, I Saw the Light, I Want a New Drug, Jack &amp; Diane, Jump into the Fire, Lawyers, Guns and Money, Let My Love Open The Door, Livin&#x27; On The Edge, Love the One You&#x27;re With, Lovin&#x27; Every Minute of It, Lunatic Fringe, Naughty Naughty, Nothin&#x27; But A Good Time, Panama, Rhythm of Love, Ride Like the Wind, Right Down the Line, Rock The Casbah, Rock ‘N&#x27; Roll Fantasy, Rockin&#x27; Into The Night, Roller, Rooms on Fire, Runaway, Shakedown, Shooting Shark, Stranger, Sure Know Something, Take It On the Run, Take Me Home Tonight, Takin&#x27; It to the Streets, Talking In Your Sleep, The Unforgettable Fire, Thunder Island, Too Much Time On My Hands
+
+0xd96e28f5 53 tracks (site stations: V-Rock 53)Bad Love, Bargain, Better Be Good to Me, Big Love, Black Cars, Cherry Pie, Cocaine, Driven To Tears, Emotional Rescue, Everybody Wants You, Find Your Way Back, Freedom Overspill, Georgy Porgy, Get It Right Next Time, Give Me All Your Love, Go Insane, Got Me Under Pressure, Hammer To Fall, Heart To Heart, I Gotta Try, I Saw the Light, I Want a New Drug, Jack &amp; Diane, Jump into the Fire, Lawyers, Guns and Money, Let My Love Open The Door, Livin&#x27; On The Edge, Love the One You&#x27;re With, Lovin&#x27; Every Minute of It, Lunatic Fringe, Naughty Naughty, Nothin&#x27; But A Good Time, Panama, Rhythm of Love, Ride Like the Wind, Right Down the Line, Rock The Casbah, Rock ‘N&#x27; Roll Fantasy, Rockin&#x27; Into The Night, Roller, Rooms on Fire, Runaway, Shakedown, Shooting Shark, Stranger, Sure Know Something, Take It On the Run, Take Me Home Tonight, Takin&#x27; It to the Streets, Talking In Your Sleep, The Unforgettable Fire, Thunder Island, Too Much Time On My Hands
+
+0x231ee310 39 tracks (site stations: Bodega the DJ 34, Vice City Rap Radio 2)2 Phones, 7.62 God, 712PM, AHH YEA, All da Smoke, All There, Back On The Road, Bad and Boujee, Bitcoin, Blow a Check, Boss Shit, Brokey, CONTEST, COUNT UP, Dale, DANCE_WITH_ME, FLACKITO JODYE, Friend Do Remix, Go Go Go, H_TWO_O, Help Me, Hoochie Coochie, Maybach Coupe, No Flockin’, No Sucker, Nonstop, One of Them Ones, Outside, PA QUE LO BAILES (BAILALO ROCKY), Rake It Up, ROBOCOP, Shake Dat Ass (Twerk Song), She Make It Clap (Remix), Soak City, Super Gremlin, Type Shit, untitled track (no name in the data), WHATCHU KNOW ABOUT ME, WHIM WHAMIEE
+
+0x801ec66a 39 tracks (site stations: Dirty South Classics 39)#1 Stunna, A Milli, Back Then, Big Pimpin&#x27;, Bitch I&#x27;m Me, Bling Bling, Born N Raised, Choppa Style, Da Baddest Bitch, Damn It Feels Good to Be a Gangsta, Dey Know, Freaky Girl, Freek-A-Leek, Hard Out Here for a Pimp, HelluvaLife, Holidae In, Hustlin&#x27;, I&#x27;m a Thug, It&#x27;s Goin&#x27; Down, Knuck If You Buck, Lemonade, LIKE_A_PIMP_DSC, No Lie, Player&#x27;s Ball, Pop Bottles, Push It, Rubber Band Man, Seen It All, Shorty Wanna Ride, SIDE_TO_SIDE, Skrilla, Slow Motion, Step In The Arena, Still Ballin&#x27; (Nitty Remix), What U Gon&#x27; Do, What&#x27;s Happenin!, Where Dem Dollas At, White Tee, Who Dat
+
+0x12533170 39 tracks (site stations: Dirty South Classics 39)#1 Stunna, A Milli, Back Then, Big Pimpin&#x27;, Bitch I&#x27;m Me, Bling Bling, Born N Raised, Choppa Style, Da Baddest Bitch, Damn It Feels Good to Be a Gangsta, Dey Know, Freaky Girl, Freek-A-Leek, Hard Out Here for a Pimp, HelluvaLife, Holidae In, Hustlin&#x27;, I&#x27;m a Thug, It&#x27;s Goin&#x27; Down, Knuck If You Buck, Lemonade, LIKE_A_PIMP_DSC, No Lie, Player&#x27;s Ball, Pop Bottles, Push It, Rubber Band Man, Seen It All, Shorty Wanna Ride, SIDE_TO_SIDE, Skrilla, Slow Motion, Step In The Arena, Still Ballin&#x27; (Nitty Remix), What U Gon&#x27; Do, What&#x27;s Happenin!, Where Dem Dollas At, White Tee, Who Dat
+
+0xa4957f6f 36 tracks (site stations: Honey FM 34, Bodega the DJ 1)Baby, Bad Girl, Buy U a Drank (Shawty Snappin&#x27;), Can&#x27;t You See, Creep, Cyclone, DANCE_WITH_ME, Feels Good, Feenin&#x27;, Get It On Tonite, GET_YOUR_NUMBER, Here We Go Again!, Hey Mr. D.J., Hit &#x27;Em up Style (Oops!), Hit The Freeway, Humpin&#x27; Around, I Adore Mi Amor, Lady, Locked Up, Looking For A New Love, Love Like This, My Life, No Letting Go, On the Hotline, Optimistic, Pullin&#x27; Me Back, Ride Wit U, Silk, Tell Me, The Boy Is Mine, Too Close, Twisted, What About Your Friends, Where The Party At ft. Nelly, Whip Appeal, You&#x27;re Makin&#x27; Me High
+
+0x37cdd02f 31 tracks (site stations: Emotion 98.3 31)Against All Odds (Take a Look at Me Now), All By Myself, All Out of Love, Alone, Angel Of The Morning, Baby, I Love Your Way / Freebird, But I Think It&#x27;s A Dream, Coming Around Again, Devil Woman, Dream Weaver, Father Figure, Fool (If You Think It&#x27;s Over), Hard to Say I&#x27;m Sorry / Get Away, How Long, In the Air Tonight, In The Mood, It Keeps You Runnin&#x27;, Lie To Me, Listen to Your Heart, Love Bites, No Regrets, On My Own, Overnite, STOP_DRAGGIN_MY_HEART, Stranger In My House, The Captain of Her Heart, The Flame, The Way It Is, Tonight, Tonight, Tonight, Voices, When You&#x27;re in Love With a Beautiful Woman
+
+0x998b2843 31 tracks (site stations: Emotion 98.3 31)Against All Odds (Take a Look at Me Now), All By Myself, All Out of Love, Alone, Angel Of The Morning, Baby, I Love Your Way / Freebird, But I Think It&#x27;s A Dream, Coming Around Again, Devil Woman, Dream Weaver, Father Figure, Fool (If You Think It&#x27;s Over), Hard to Say I&#x27;m Sorry / Get Away, How Long, In the Air Tonight, In The Mood, It Keeps You Runnin&#x27;, Lie To Me, Listen to Your Heart, Love Bites, No Regrets, On My Own, Overnite, STOP_DRAGGIN_MY_HEART, Stranger In My House, The Captain of Her Heart, The Flame, The Way It Is, Tonight, Tonight, Tonight, Voices, When You&#x27;re in Love With a Beautiful Woman
+
+0x15c1d9fb 31 tracks (site stations: Afrobank FM 31)Accuse, Assanssan, Bi Magni, Bigger, Black Pepper, Burning Jungle, Disco Hi-Life, Do I (Remix), Fantastic Man, From London to Lagos (Bayaka Remix), Giza, Goro City, Government, Guap Up, Gye Wani, Holy Ghost, HOW FAR, Isaka (6am), Joha, Kakalika, Keep On Dancing, Milandu Bhe (Dr Moruti Remix), No Discrimination, Oe Batla Kae, Run No More (A Vuo Mo), Sarama, SEX BILLS BASS THRILLS, Shay&#x27;sana, Tomorrow, Wadibusa, YAWA
+
+0x903f5ec3 28 tracks (site stations: Cocoteo FM 27, Flash FM 1)Amanece, Besito, Canalla, Candy, CELOS, CHORRITO PA LAS ANIMAS, Dumbai, EL MAKINON, EoO, Girl, Hecho para ti, Intocable, La Mamá de la Mamá, La Pari, MACACOA, Malvada, mariposas en el estómago, MOJABI GHOST, Ni le cabe, Nuestra Canción, Otra Noche en Miami, Pepas, Sandunguea, Se Me Nota (Agarrame) (Prod by B-One), Si Es Trucho Es Trucho (Remix), Sin Dormir, Suave Mix (Blass Remix), X
+
+0x8fb1ebd3 28 tracks (site stations: Cocoteo FM 27, Flash FM 1)Amanece, Besito, Canalla, Candy, CELOS, CHORRITO PA LAS ANIMAS, Dumbai, EL MAKINON, EoO, Girl, Hecho para ti, Intocable, La Mamá de la Mamá, La Pari, MACACOA, Malvada, mariposas en el estómago, MOJABI GHOST, Ni le cabe, Nuestra Canción, Otra Noche en Miami, Pepas, Sandunguea, Se Me Nota (Agarrame) (Prod by B-One), Si Es Trucho Es Trucho (Remix), Sin Dormir, Suave Mix (Blass Remix), X
+
+0x964c0806 27 tracks (site stations: Circoloco Records Radio 26, Honey FM 1)Addicted, Baby, Bickering (Max Dean Remix), Body Rock FM, Bootlicker, CeeSeeMee, CLOWN, COLLECT THE COMMAS, Coming Back To Life, Deep n Sexy, Don&#x27;t Break My Heart, Floral, Home Now, I FEEL LOVE, Last Night, Let It Go, MYSTERY OF RAW, Never Look Back, Positive, Rhythm of the Night, ROCKMI, Silver Lines, The Attention Deficit Track, The Church (DJ Lag &amp; Palms Trax Remix), This Rhythm, Turbo Rosso, We On This Ride
+
+0xabe6852a 27 tracks (site stations: Flash FM 18, Stockyard FM 6, Circoloco Records Radio 2)4eva, All Again, Around The World, Blood In Your Eyes, Break Free, Cola, DARE, DJ Got Us Fallin&#x27; In Love, Electric Feel, Fast Emotion, Girls, Go Easy, HEAT, Illegal, Inner Light, internet $tar, Lean On, mangetout (The Dare Remix), Never Look Back, North American Scum, Prove It To You, SEX BILLS BASS THRILLS, Sexy Magic, Tenderoni, This Rhythm, What You Waiting For?
+
+0x6dea7657 27 tracks (site stations: Circoloco Records Radio 26, Honey FM 1)Addicted, Baby, Bickering (Max Dean Remix), Body Rock FM, Bootlicker, CeeSeeMee, CLOWN, COLLECT THE COMMAS, Coming Back To Life, Deep n Sexy, Don&#x27;t Break My Heart, Floral, Home Now, I FEEL LOVE, Last Night, Let It Go, MYSTERY OF RAW, Never Look Back, Positive, Rhythm of the Night, ROCKMI, Silver Lines, The Attention Deficit Track, The Church (DJ Lag &amp; Palms Trax Remix), This Rhythm, Turbo Rosso, We On This Ride
+
+0x58eda63a 25 tracks (site stations: Radio La Ola 25)Abusadora, Anacaona, Bemba Colorá, Besito de coco, Brujeria, Caballo Viejo, Catalina la O, Descarga Cubana, El Tigueron, Kuku-Cha Ku-Cha, La Cartera, La Hija De Lola, Ligia Elena, Llorarás, Mi Tierra, No Hay Cama Pa&#x27; Tanta Gente, Pavo Real, Pedro Navaja, Periódico de Ayer, Que Bueno Baila Usted, Que Viva Chango, Rebelión (No Le Pegue a la Negra), Sopa de Caracol (Original Caribe Mix), Soy Guajiro, Tú Con Él
+
+0x5a9bf03c 25 tracks (site stations: Leonida Jazz Radio 25)Always There, Betcha Don&#x27;t Know, Birdland, Breaking Point, Crosswind, Forever More, Friends and Strangers, Funky Sea, Funky Dew, Humpty Dumpty, Maputo, Mister Magic, Modaji, Mr. Groove, MYSERY, Night Crawler, Power, Rotation, School Days, Scrunch, Silk, Sorceress, Time Limit, Valdez in the Country, Wild Dog, Águia não come mosca
+
+0x131e8287 25 tracks (site stations: Flash FM 17, Cocoteo FM 4, Stockyard FM 2)All Again, Around The World, Blood In Your Eyes, Break Free, Bulletproof, Cheap Thrills, Cola, DJ Got Us Fallin&#x27; In Love, Fame is a Gun, Fanga, Girls, HEAT, Illegal, Jaded, La Mamá de la Mamá, La Pari, Lean On, Midnight Sun (Girls Trip), Only One, Pepas, SEX BILLS BASS THRILLS, Shine, Tenderoni, TRDWFE, X
+
+0xc60a90d9 24 tracks (site stations: Vice City Rap Radio 15, DJ Stevie J 4, Bodega the DJ 4)AHH YEA, All There, Back On The Road, CASHOUT, Cookin, Dior, Don Da Da, Dum, Dumb, and Dumber, FLA Flow, GET_MONEY_ANTHEM, Go Shorty, Got Dat, I Just Came To Pop It, I&#x27;m A Monster, IKYFL, Let&#x27;s Rock, Mo Bamba, Pound Town, RCKSTRL!VING, RHYNO, Type Shit, WAKIN UP FLEX, Wassup Gway, WHATCHU KNOW ABOUT ME
+
+0x29fa37df 24 tracksuntitled track (no name in the data)
+
+0x106c5f3a 23 tracks (site stations: Gloriana Blues Radio 23)Baby Scratch My Back, Back to New Orleans, Blue Guitar, Boogie Chillen&#x27;, Bright Lights, Big City, Bring It On Home, Bumble Bee, Chains and Things, Didn&#x27;t It Rain, Dimples, Feels So Good #1, Got My Mojo Working, Hoodoo Blues, I Got What It Takes, I&#x27;m a Man, Ice Pick, Me and my Chauffeur, One Scotch, One Bourbon, One Beer, Smokestack Lightnin&#x27;, Stone Crazy, That&#x27;s All Right, Trouble In Mind, Yonder Wall
+
+0x1832c067 22 tracks (site stations: The Sniper of La Perle 22)Are You Ready, Child Support, Chokola, Flanm, Fresh From Head To Toe, Guantanamera, Haiti, Haitian Scarface, Imma Zoe, Jessica, Kanpe devan&#x27;m, Koul Non, La Familia, Magic Gouyad #6, Ou Pa Ka Fè Sa, Ou Paka Gangster, SIX_FOUR_FIVE, THREE_HUNDRED_BLACKOUT, Tranble, Tu Me Touches, Tèt Kale Bobis, Ville
+
+0x13302f6d 22 tracks (site stations: The Sniper of La Perle 22)Are You Ready, Child Support, Chokola, Flanm, Fresh From Head To Toe, Guantanamera, Haiti, Haitian Scarface, Imma Zoe, Jessica, Kanpe devan&#x27;m, Koul Non, La Familia, Magic Gouyad #6, Ou Pa Ka Fè Sa, Ou Paka Gangster, SIX_FOUR_FIVE, THREE_HUNDRED_BLACKOUT, Tranble, Tu Me Touches, Tèt Kale Bobis, Ville
+
+0xf990f970 22 tracks (site stations: The Sniper of La Perle 22)Are You Ready, Child Support, Chokola, Flanm, Fresh From Head To Toe, Guantanamera, Haiti, Haitian Scarface, Imma Zoe, Jessica, Kanpe devan&#x27;m, Koul Non, La Familia, Magic Gouyad #6, Ou Pa Ka Fè Sa, Ou Paka Gangster, SIX_FOUR_FIVE, THREE_HUNDRED_BLACKOUT, Tranble, Tu Me Touches, Tèt Kale Bobis, Ville
+
+0x24d6f405 21 tracks (site stations: The Chamber 106.6 21)Blood and Thunder, Bonded by Blood, Countess Bathory, Freewheel Burning, Hammerhead, I, I Am the Law, I&#x27;m Broken, Master of Puppets, Over the Wall, Panorama, Payback, Raining Blood, Rotten to the Core, Seek &amp; Destroy, Sober, Sugar, Symphony of Destruction, Territory, The Trooper, We Rock
+
+0x9f272907 21 tracks (site stations: The Chamber 106.6 21)Blood and Thunder, Bonded by Blood, Countess Bathory, Freewheel Burning, Hammerhead, I, I Am the Law, I&#x27;m Broken, Master of Puppets, Over the Wall, Panorama, Payback, Raining Blood, Rotten to the Core, Seek &amp; Destroy, Sober, Sugar, Symphony of Destruction, Territory, The Trooper, We Rock
+
+0x6df05132 21 tracks (site stations: The Chamber 106.6 21)Blood and Thunder, Bonded by Blood, Countess Bathory, Freewheel Burning, Hammerhead, I, I Am the Law, I&#x27;m Broken, Master of Puppets, Over the Wall, Panorama, Payback, Raining Blood, Rotten to the Core, Seek &amp; Destroy, Sober, Sugar, Symphony of Destruction, Territory, The Trooper, We Rock
+
+0x5aae6ad2 21 tracks (site stations: The Chamber 106.6 21)Blood and Thunder, Bonded by Blood, Countess Bathory, Freewheel Burning, Hammerhead, I, I Am the Law, I&#x27;m Broken, Master of Puppets, Over the Wall, Panorama, Payback, Raining Blood, Rotten to the Core, Seek &amp; Destroy, Sober, Sugar, Symphony of Destruction, Territory, The Trooper, We Rock
+
+0x2b429b06 20 tracks (site stations: Honey FM 20)After the Love Has Gone, BAD_GIRL_NIGHT, Birthday Sex, Casanova, FEENIN_NIGHT, Freak Me, Handcuffs, I Need A Freak, I&#x27;m N Luv (Wit a Stripper), Intimate Connection, Love Don&#x27;t Live Here Anymore, Shake You Down, She Blew My Mind (69 Times), Slow Down, Slow Jam, Solid, Sweet Love, The Vampire That Ate Miami, Vision of Love, Your Sweetness Is My Weakness
+
+0xea9efcc7 20 tracks (site stations: Cocoteo FM 20)Amanece, Besito, CELOS, CHORRITO PA LAS ANIMAS, Dumbai, EL MAKINON, EoO, Girl, Intocable, La Mamá de la Mamá, La Pari, MACACOA, Otra Noche en Miami, Pepas, Sandunguea, Se Me Nota (Agarrame) (Prod by B-One), Si Es Trucho Es Trucho (Remix), Sin Dormir, Suave Mix (Blass Remix), X
+
+0x56b1bae5 19 tracks (site stations: Honey FM 19)After the Love Has Gone, BAD_GIRL_NIGHT, Birthday Sex, Casanova, FEENIN_NIGHT, Freak Me, Handcuffs, I Need A Freak, I&#x27;m N Luv (Wit a Stripper), Intimate Connection, Love Don&#x27;t Live Here Anymore, She Blew My Mind (69 Times), Slow Down, Slow Jam, Solid, Sweet Love, The Vampire That Ate Miami, Vision of Love, Your Sweetness Is My Weakness
+
+0x710b62c8 18 tracks (site stations: Kaleidoscope FM 18)Al Zman Saib, Danse ta vie, Gan Ai Gan Zuo, Geburt einer Nation, Gloria, Hai capito o no?, Ies Manziel, Kumbia Dark, Lola, Nobel, OLA_AUTA_POU_FOVAMAI, Rokkibaby, Say It Right, Sinfonía Agridulce, Stupid Girl, T&#x27; Materiaal, Tvoj Svijet, WALKING_IN_THE_RAIN
+
+0xae41bfee 18 tracks (site stations: Circoloco Records Radio 17, Honey FM 1)Addicted, Baby, Bickering (Max Dean Remix), Body Rock FM, Bootlicker, CeeSeeMee, Deep n Sexy, Home Now, I FEEL LOVE, Last Night, Let It Go, Never Look Back, Positive, ROCKMI, Silver Lines, The Attention Deficit Track, This Rhythm, We On This Ride
+
+0x83d7b97a 16 tracks (site stations: Flash FM 12, Stockyard FM 2, Leonida Jazz Radio 1)DARE, Emerge, Forever More, Friends, Give Me All Your Luvin&#x27;, good 4 u, Hold On, We&#x27;re Going Home, Lost, Motivation, North American Scum, Pumped Up Kicks, ROBYN_SHOW_ME_LOVE, Strict Machine, What You Waiting For?, YAWA
+
+0xef250100 15 tracks (site stations: Cocoteo FM 10, Radio La Ola 5)Bemba Colorá, Besito de coco, CELOS, Girl, Intocable, Kuku-Cha Ku-Cha, La Mamá de la Mamá, MACACOA, Malvada, Que Viva Chango, Se Me Nota (Agarrame) (Prod by B-One), Si Es Trucho Es Trucho (Remix), Soy Guajiro, Suave Mix (Blass Remix), X
+
+0xb99b9823 14 tracks (site stations: Symphony FM 14)BEETHOVEN_SYMPHONY_SEVEN, La valse, M. 72, Mass in B Minor, BWV 232: Sanctus, Messiah, HWV 56: Pt. III: Aria. I know That my Redeemer liveth (Soprano), Piano Concerto No. 2 in G Minor, Op. 16: IV. Finale (Allegro tempestoso), Sinfonia concertante for Violin and Viola in E-Flat Major, K. 364: II. Andante, Sinfonietta, JW VI/18: V. Allegro, Symphony No. 5 in E Minor, Op. 64, TH 29: IV. Andante maestoso - Allegro vivace, Symphony No. 6 in A Minor &quot;Tragic&quot;: I. Allegro energico, ma non troppo. Heftig, aber markig, symphonyfm_debussy_nocturnesl91nocturnesfetes, SymphonyFM_Liszt_LesPreludes, SymphonyFM_LUTOSLAWSKI_Concerto_Intrada_Allegro, SymphonyFM_Sibelius_SymphonyNo5E_Flat Major_IIIAllegroMolto, untitled track (no name in the data)
+
+0x9683e902 12 tracks (site stations: Cocoteo FM 8, Bodega the DJ 4)Bitcoin, CELOS, Dale, EoO, Girl, Intocable, La Mamá de la Mamá, MACACOA, PA QUE LO BAILES (BAILALO ROCKY), ROBOCOP, Se Me Nota (Agarrame) (Prod by B-One), Suave Mix (Blass Remix)
+
+0x54991618 11 tracksuntitled track (no name in the data)
+
+0x908ff862 10 tracks (site stations: Afrobank FM 10)Giza, Government, Holy Ghost, Isaka (6am), Joha, Milandu Bhe (Dr Moruti Remix), Sarama, Shay&#x27;sana, Wadibusa, YAWA
+
+0x36e1bfef 9 tracksuntitled track (no name in the data)
+
+0x7cc849d7 8 tracksuntitled track (no name in the data)
+
+0xc66a23db 8 tracks (site stations: The Chamber 106.6 8)Bonded by Blood, I Am the Law, I&#x27;m Broken, Payback, Rotten to the Core, Seek &amp; Destroy, Symphony of Destruction, The Trooper
+
+0xe7b14958 7 tracksuntitled track (no name in the data)
+
+0x55bcc976 7 tracksuntitled track (no name in the data)
+
+0xc74c7bd8 7 tracksuntitled track (no name in the data)
+
+0xf18d9e5d 6 tracksuntitled track (no name in the data)
+
+0x4f5957fa 6 tracksuntitled track (no name in the data)
+
+0x96c08010 5 tracksuntitled track (no name in the data)
+
+0x17ebe21b 5 tracksuntitled track (no name in the data)
+
+0x205d9826 5 tracksuntitled track (no name in the data)
+
+0x70492037 5 tracks (site stations: Flash FM 5)Break Free, Girls, HEAT, Shine, Tenderoni
+
+0x15d95c7f 5 tracksuntitled track (no name in the data)
+
+0x87514712 4 tracks (site stations: Flash FM 3, Stockyard FM 1)DARE, Emerge, ROBYN_SHOW_ME_LOVE, What You Waiting For?
+
+0xeaa10c60 4 tracksuntitled track (no name in the data)
+
+0x89cf2cea 3 tracksBulletproof Ski Mask, COOTIES, Vibin&#x27; With The Dimez
+
+0x1c9b892d 2 tracks (site stations: Emotion 98.3 2)untitled track (no name in the data)
+
+0xe2b6cd8c 2 tracks (site stations: Kaleidoscope FM 2)untitled track (no name in the data)
+
+0x399f7ac7 2 tracks (site stations: Emotion 98.3 1)untitled track (no name in the data)
+
+0x8cb40205 1 tracksuntitled track (no name in the data)
+
+0x3ffb342f 1 tracksuntitled track (no name in the data)
+
+0x8afb1a2f 1 tracksuntitled track (no name in the data)
+
+0x9615ce53 1 tracks (site stations: Gloriana Blues Radio 1)untitled track (no name in the data)
+
+0x6712376b 1 tracksuntitled track (no name in the data)
+
+0xa3b82e71 1 tracks (site stations: Radio La Ola 1)untitled track (no name in the data)
+
+0xe2b55a7b 1 tracks (site stations: Circoloco Records Radio 1)untitled track (no name in the data)
+
+0xfe18d07d 1 tracksuntitled track (no name in the data)
+
+0xba74c495 1 tracks (site stations: Emotion 98.3 1)untitled track (no name in the data)
+
+0xbdb27099 1 tracksuntitled track (no name in the data)
+
+0x190b59c2 1 tracksuntitled track (no name in the data)
+
+0x12d03fc5 1 tracksuntitled track (no name in the data)
+
+0x9a6d8cce 1 tracks (site stations: Radio La Ola 1)untitled track (no name in the data)
+
+0xc74b75f4 1 tracksuntitled track (no name in the data)
+
+Podcasts (5 shows, 20 episodes)
+
+Episode titles are the game's own text. Each episode's sound bank carries a TRACKID marker with its text id, which ties titles to recordings: 18 of 20 episodes are matched this way. The other 2 (marked *) have no marker and get the two titles left over in their show.
+
+Fuck, Marry, Murder
+
+6 episodes · 66 min in all
+
+Eddie Low * 11:06
+
+Russo Assassination 12:15
+
+Fatal Incursion 10:40
+
+Brenda Strokes * 10:23
+
+Bohan Beach Killer 10:42
+
+Crime Couples 10:31
+
+The Safe Trap
+
+3 episodes · 35 min in all
+
+Episode #021 - Countdown to Lockdown 8:48
+
+Episode #022 - The Alchemist 14:24
+
+Episode #023 - Too Late Now 12:01
+
+Drunk Kings
+
+5 episodes · 40 min in all
+
+Episode #403 - The Real Dimez 11:44
+
+Episode #404 - DWNPLY 10:09
+
+Episode #405 - Wax 6:58
+
+Episode #402 - Family 5:33
+
+Episode #406 - Stevie J 5:47
+
+Final Act
+
+4 episodes · 51 min in all
+
+I Was In a Titty Bar 13:18
+
+Juggling with Dog Turds 10:53
+
+Sucked Into a Girl-Pool 12:38
+
+Meltdown 14:10
+
+Vice City True Stories
+
+2 episodes · 24 min in all
+
+Episode #047 - Camila Fuentes 14:06
+
+Episode #048 - The Last Frontier 10:12
+
+Source
+
+Station lists, songs in each list, lengths, DJ line counts, clip counts, tunables, weight curves and podcast episode titles come from the audio config and text of GTA VI (version 1.0.2.1, Xbox Series). No audio was read or decoded; for the podcasts only the TRACKID marker tags in the sound-bank headers were read. Song titles are the site's (from Rockstar's credits) or, where marked, the game's own text. Ours: the A–Z order, the unlockable reading, the spacing minutes, the repeat-window reading, the AfroBank FM name, the two podcast episodes placed by elimination, the wording of the station rules and the minutes and hours read off their curves, the venue labels and the guesses for unnamed categories.
+
+Credit: the station rule tables, the curve layout, the talk setting, the podcast markers and the spellings of 12 list names (checked by us against the game's hashes) were found with the help of the format notes in GTA VI Radio Simulator by CherryXIV (MIT licence). The decoding on this page is our own code reading the game files.
+
+Song details, hosts and credits are on each station page; every song A–Z is on the soundtrack page.
+
+Spotted a mistake? Tell us on Discord.
+

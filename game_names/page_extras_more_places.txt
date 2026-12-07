@@ -1,0 +1,662 @@
+PAGE: More places: bars, cafes, stalls, salons and shops
+Source: https://six.mics.dev/extras/more-places
+========================================================================
+GTA VI · From the game's own text
+
+More places: bars, cafes, stalls, salons and shops
+
+Short descriptions of bars, cafes, stalls, stores, salons, tattoo parlors and mod shops from GTA VI's text that our other place pages don't show, plus the shops' help text. The text doesn't say which place each description belongs to, so a name appears only where the line itself has one; the sections by kind of place are ours.
+
+Bars and clubs (14)
+
+In alphabetical order.
+
+Bar by the Waxman Island pier serving beer, cocktails, and other drinks.
+
+Biker bar on the coast serving beer, hard liquor, and other drinks.
+
+Colorful cocktail bar near Ocean Beach serving beer, cocktails, and other drinks.
+
+Day club along the boardwalk with DJs and poolside drinks.
+
+High-end bar offering outdoor seating, a relaxed ambience, and cocktails.
+
+Live entertainment with a bar serving a range of drinks to take away.
+
+Outdoor sports bar next to the Sahara Arena where you can grab a quick drink.
+
+Pier-side bar outside the museum where you can grab a quick drink.
+
+Relaxed waterside bar serving beer, cocktails, and other drinks.
+
+Run-down Port Gellhorn strip club with local talent. Features multiple stages and offers private dances.
+
+Seafront dive bar in Key Lento, and a popular hangout for locals and tourists alike.Bar frente al mar en Cayo Lento, un lugar de reunión popular entre los lugareños y los turistas.
+
+Stylish condo bar overlooking Catalan Bay serving beer, cocktails, and other drinks.
+
+Trendy bar on the pier, popular for its cocktails and ambience.
+
+Vice City's very own ultra nightclub-strip club hybrid where luxury hospitality is delivered to private VIP lounges. A top destination for the wealthy and famous.
+
+Cafes, coffee and bakeries (17)
+
+In alphabetical order.
+
+Artisanal bakery and cafe serving fresh coffee and baked goods.
+
+Coffee stall serving drinks and baked goods.
+
+Coffee stand along the Beacon Lane Market stalls, serving fresh coffee and baked goods.
+
+Coffee stand at the heart of the Beacon Lane Market, serving fresh coffee and baked goods.
+
+Coffeehouse serving fresh coffee and baked goods.
+
+Counter-service bakery, good for a cheap bite to eat.
+
+Country-style cafe serving coffees, slushies, and milkshakes.
+
+Family-run Cuban cafe at the Centro Shopping Mall, good for a cheap bite to eat.
+
+Family-run Cuban cafe, good for a cheap bite to eat.Cafetería familiar cubana; perfecta para comer algo sin gastar mucho.
+
+Kiosk along the Beacon Lane Market stalls, selling teas and baked goods.
+
+Kiosk at the Vice Civic Center for a quick snack before catching the train.
+
+Kiosk at the Vice Civic Center, good for a cheap bite to eat.
+
+Kiosk at the Vice Civic Center, good for a cheap coffee and bite to eat.
+
+Large, family-friendly cafe and deli at the Grassrivers Visitor Center.
+
+Popular bakery and cafe serving fresh coffee and baked goods.
+
+Small cafe serving coffee, snacks, and sandwiches.
+
+Stylish coffeehouse surrounded by famed street art, serving fresh coffee and baked goods.
+
+Delis and fast food (16)
+
+In alphabetical order.
+
+A fast-food outlet offering both dine-in and drive-thru meals.
+
+A fast-food outlet offering somewhere to sit while you eat your meal.
+
+Cheap Mexican deli serving drinks and snacks to go.
+
+Curbside hot dog stand, good for a quick bite on the go.Puesto de perritos calientes, ideal para comer algo rápido sobre la marcha.
+
+Family-run deli serving comfort food and drinks.
+
+Family-run soul food spot serving authentic Haitian meals and drinks.Restaurante de comida tradicional de gestión familiar que sirve comidas y bebidas haitianas auténticas.
+
+Fast casual Mexican chain, good for a cheap bite to eat.Cadena mexicana informal y rápida; perfecta para comer algo sin gastar mucho.
+
+Fast, casual Cuban deli serving empanadas, sandwiches, and drinks.
+
+Fast-food chain known for its painfully hot fried chicken, with dine-in and drive-thru options.
+
+Japanese chain serving tea, soft drinks, and sandwiches to go.Cadena japonesa que sirve té, refrescos y bocadillos para llevar.
+
+Popular waffle house chain serving breakfast staples and an all-day menu.
+
+Roadside takeout window near the airport, good for a cheap bite to eat.
+
+Shack serving freshly caught seafood and drinks.
+
+Takeout spot near the Sahara Arena, good for a cheap bite to eat.Lugar de comida para llevar cerca del Sahara Arena. Perfecto para comer barato.
+
+Taqueria serving classic Mexican meals and drinks.Taquería que sirve platos y bebidas mexicanas clásicas.
+
+Unpretentious soul food takeout window, good for a cheap bite to eat.Ventanilla de comida afroamericana para llevar sin pretensiones; perfecta para comer algo sin gastar mucho.
+
+Dessert shops (6)
+
+In alphabetical order.
+
+Famous roadside dessert shop, good for a sweet treat.
+
+Medieval-themed dessert shop serving ice cream and shakes to go.
+
+Roadside dessert shop with counter service and outdoor seating.
+
+Stylish dessert counter serving ice cream, shakes, and donuts to go.
+
+Touristy seaside dessert shop serving ice cream and shakes to go.
+
+Western-themed dessert shop serving ice cream and shakes to golfers.
+
+Market stalls and kiosks (13)
+
+Food and drink stalls; the clothing and souvenir stalls are under Clothing. In alphabetical order.
+
+Beachside stall serving cold drinks and snacks.
+
+Drink stall serving fresh fruit beverages to go.
+
+Food stall at the Ambrosia rodeo grounds serving BBQ and drinks.
+
+Kiosk that serves fresh coconut water.
+
+Outdoor market stall selling burgers, beer, and soft drinks.
+
+Outdoor market stall selling hot and cold beverages and baked goods.
+
+Outdoor market stall selling hot and cold beverages and snacks.
+
+Outdoor produce stall selling fresh fruit.
+
+Produce stall selling fresh fruit to eat on the go.
+
+Roadside stand in Hamlet selling freshly squeezed fruit juices to go.
+
+Stall selling boiled peanuts and drinks to go.
+
+Stall selling disposable vapes.
+
+Stall serving barbeque sandwiches and drinks to go.Puesto que sirve bocadillos de barbacoa y bebidas para llevar.
+
+Convenience stores and bodegas (11)
+
+In alphabetical order.
+
+A one-stop shop for snacks, groceries for your fridge, clothing essentials, and souvenirs.Una tienda con aperitivos, comida, ropa y souvenirs.
+
+Convenience store selling grab-and-go snacks, drinks, and other essentials.
+
+Convenience store where you can fill up on gas or grab some snacks, drinks, and other essentials.
+
+Convenience store where you can grab a cheap bite or some snacks, drinks, and other essentials.Minisúper que ofrece aperitivos, bebidas y otros artículos esenciales para llevar.
+
+Neighborhood bodega at Warren Thacker Manor, selling snacks, drinks, and smokes.
+
+Neighborhood convenience store at a gas station, selling snacks, drinks, and smokes.
+
+One-stop shop selling snacks, clothes, and other essentials at a bargain.Tienda que vende aperitivos, ropa y otros artículos de primera necesidad a precios de ganga.
+
+Pirate-themed liquor store selling beer, snacks, and smokes.
+
+Roadside farm shop selling sandwiches, drinks, and ice cream.
+
+Rural convenience store at a gas station, selling smokes and other essentials.
+
+Trendy convenience store in the middle of the city, selling snacks, drinks, and smokes.
+
+Clothing and accessories (8)
+
+In alphabetical order.
+
+Boutique retailer selling everyday attire, footwear, and accessories.
+
+Celebrate Leonida with some souvenir clothing.Vístete al estilo de Leónida con ropa de recuerdo.
+
+Multi-level Eris complex at the Sahara Arena, selling branded apparel, footwear, and accessories.Complejo multinivel de Eris en el Sahara Arena que vende ropa, calzado y accesorios de marca.
+
+Outdoor accessories stall specializing in sunglasses.
+
+Outdoor souvenir stall selling accessories and summer wear.
+
+Retail chain selling athletic clothing, footwear, and accessories.Cadena minorista que vende ropa, calzado y accesorios deportivos.
+
+Retail chain specializing in jerseys, selling team apparel, footwear, and accessories.Cadena minorista especializada en camisetas deportivas que vende equipación, calzado y accesorios.
+
+Souvenir stall selling cheap sunglasses and other accessories.
+
+Hair salons and barbershops (12)
+
+In alphabetical order.
+
+A small hair salon offering quick trims and basic cuts.
+
+Award winning beauty salon with the latest techniques and trends.
+
+Basic barbershop offering no-fuss grooming.
+
+Beauty salon known for its trendy braids and curls.Salón de belleza conocido por sus trenzas y estilos rizados.
+
+Boutique salon specializing in uniquely conformative styles.
+
+Hair salon and hidden gem, known for its edgy styles and creative buzzcuts. Part of the Ultimate Edition.Peluquería y joya oculta conocida por sus estilos rompedores y rapados creativos. Es parte de la Ultimate Edition.
+
+High-end beauty salon with high-end styles for high-end people.
+
+Laidback salon known for its relaxed beachy vibes.Salón de belleza relajado conocido por su apacible ambiente playero.
+
+Luxury beauty salon for timeless cuts and sophisticated styling.Salón de belleza de lujo para cortes atemporales y un estilo sofisticado.
+
+Popular barbershop and hangout spot known for its fades and tapers.
+
+The best Port Gellhorn has to offer, a salon for no-frills choppy cuts.Lo mejor de Port Gellhorn; un salón de belleza para cortes desfilados y sin florituras.
+
+Trendy beauty salon featuring the latest styles.
+
+Tattoo parlors (6)
+
+In alphabetical order.
+
+Pop-up tattoo parlor at the Hub Gallery with designs by FAILE. Part of the Ultimate Edition.
+
+Tattoo parlor known for bold, vibrant artwork, also offering facial jewelry.
+
+Tattoo parlor known for delicate, hand-inked designs, also offering facial jewelry.
+
+Tattoo parlor known for designs inspired by Japanese animation, also offering facial jewelry.
+
+Tattoo parlor known for their modern take on classic designs, also offering facial jewelry.
+
+This parlor specializes in couples' tattoos. Head over and take a look together.
+
+Mod shops (4)
+
+In alphabetical order.
+
+Euroform Automotive offers exclusive builds to style and tune high-end vehiclesEuroform Automotive ofrece diseños exclusivos para decorar y tunear vehículos de lujo.
+
+One-Eyed Willie's Auto Shop offers exclusive paint jobs and styling with an off-roading lookEl taller de One-Eyed Willie ofrece pinturas exclusivas con estilo todoterreno.
+
+Repair your vehicle, get a respray, and apply a range of mods to improve its look and performance.
+
+They specialize in interiors and wheels, and offer basic services for a range of vehicles.
+
+Help text (27)
+
+The game's general help and notice text for these shops. In alphabetical order.
+
+Barbershops, salons and hair stylists can be found all over, offering a choice of classic and exclusive styles.
+
+Buy a quick fruit juice or smoothie to fill up on the move.
+
+Buy a quick fruit juice, smoothie, protein shake, or health snack to boost your recovery.
+
+Buy a quick meal, snack, or drink to fill up on the move.
+
+Buy some new clothes. Shop around or get clothes for cheap at Bargain World.Compra ropa nueva. Ve de tiendas o consigue ropa barata en Bargain World.
+
+Choose from a range of drinks at the bar and enjoy the music.
+
+Clothing stores offer a choice of tops, bottoms, jackets, footwear, and accessories to personalize your look.Las tiendas de ropa ofrecen una variedad de prendas superiores e inferiores, chaquetas, calzado y accesorios para personalizar tu aspecto.
+
+Each tattoo parlor has a different resident artist offering unique designs in their signature style.
+
+Fast-food counters are the quickest way to grab a meal on the go.
+
+Free new styles are available at any salon and a weapon wrap is available at any Ammu-Nation
+
+Grab a quick snack to eat on the move.Compra un aperitivo para comértelo sobre la marcha.
+
+New tattoo designs are available at most parlorsHay nuevos diseños de tatuajes disponibles en la mayoría de estudios.
+
+Pay 'n' Sprays can respray vehicles so the cops can't recognize themPuedes llevar tu vehículo a un Pay 'n' Spray para que te lo pinten, y así la policía no lo reconocerá.
+
+Quickly repair your vehicle at a Pay 'n' Spray or mod shop.Repara tu vehículo rápidamente en un Pay 'n' Spray o en un taller.
+
+Repair your vehicle at any Pay 'n' Spray or mod shopRepara tu vehículo en cualquier Pay 'n' Spray o en un taller.
+
+Some shoe stores specialize in a particular type of footwear, while others offer formal and informal styles for a range of occasions.
+
+The mod shop requires to repair the current damage to your vehicle before it can be modified.El taller requiere para reparar el daño actual de tu vehículo y poder así modificarlo.
+
+The mod shop won't service this vehicle.
+
+These stores offer mass-market consumer electronics and accessories like headphones and phone cases.Tiendas con dispositivos electrónicos y accesorios para el público general como auriculares y carcasas de móvil.
+
+This mod shop only services cars Take this vehicle to a motorcycle mod shopEste taller solo trabaja con coches. Lleva este vehículo a un taller de motos.
+
+This mod shop only services motorcycles Take this vehicle to a car mod shopEste taller solo trabaja con motos. Lleva este vehículo a un taller de coches.
+
+Visit a clothing store to buy new clothes and accessories.Visita una tienda de ropa para comprar ropa y accesorios.
+
+Visit a salon to get styles longer than your current cut.
+
+Visit Pearl House Hair Salon to change your hair.Ve a la peluquería Pearl House para cambiar de peinado.
+
+Visit the bar and choose from a range of popular drinks to take away.Visita el bar y elige entre una selección de bebidas populares para llevar.
+
+Visit the bar for a range of popular drinks to take away, or enjoy a meal at a table.Visita el bar y elige entre una selección de bebidas populares para llevar, o disfruta de una comida allí mismo.
+
+You've found a unique livery which can be reclaimed at any mod shop.
+
+Many more places, with their names, are on Bars, food and stores and Shops and what they sell.
+
+Mod shops by name (16)
+
+Notices that a shop's vehicles can't be stolen, which name the shop, plus an ad and two shop descriptions. In alphabetical order.
+
+Lowballers Customs offers exclusive builds and styling mods for lowriders
+
+MORE LEONIDA SHOPS TO LEVEL-UP YOUR RIDE RIDEOUT CUSTOMS Crosstown EUROFORM AUTOMOTIVE Little Cuba CAPRI CLASSIC Capri
+
+Rideout Customs offers exclusive builds and styling mods for donks and hi-risers
+
+These vehicles belong to Capri Classic and can't be stolen.
+
+These vehicles belong to Dirt Merchants and can't be stolen.
+
+These vehicles belong to Euroform Automotive and can't be stolen.
+
+These vehicles belong to Ledford Motorcycle Workshop and can't be stolen.
+
+These vehicles belong to Lowballers Customs and can't be stolen.
+
+These vehicles belong to One-Eyed Willie's Auto Shop and can't be stolen.
+
+These vehicles belong to Rideout Customs and can't be stolen.
+
+These vehicles belong to Stockyard Speedshop and can't be stolen.
+
+These vehicles belong to Two Wheel Fury Motorsports and can't be stolen.
+
+These vehicles belong to Vice Auto Customs and can't be stolen.
+
+These vehicles belong to Vice Vinyl and can't be stolen.Estos vehículos pertenecen a Vice Vinyl y no se pueden robar.
+
+These vehicles belong to Wasteland Off-Road and can't be stolen.
+
+These vehicles belong to Whisler Motorsport and can't be stolen.
+
+What the mod shops specialize in (14)
+
+Specialty lines from the mod shop text. The game fills in the shop's name, so the text doesn't say which line goes with which shop. In alphabetical order.
+
+They specialize in American muscle cars, but offer basic services for any vehicle.
+
+They specialize in all-terrain vehicles, but offer basic services for any vehicle.
+
+They specialize in antique cars, but offer basic services for any vehicle.
+
+They specialize in classic American motorcycles, but offer basic services for any vehicle.
+
+They specialize in classic and antique sedans, but offer basic services for any vehicle.
+
+They specialize in cosmetic mods for a range of vehicles.
+
+They specialize in dirt bikes, but offer basic services for any motorcycle.Son especialistas en motos todoterreno, pero ofrecen servicios básicos para cualquier moto.
+
+They specialize in luxury sports cars and SUVs, but offer basic services for any vehicle.
+
+They specialize in sports cars, but offer basic services for any vehicle.
+
+They specialize in styling for a range of vehicles.
+
+They specialize in superbikes, but offer basic services for any motorcycle.
+
+is a specialty garage for classic American vehicles.es un taller especializado en vehículos clásicos estadounidenses.
+
+is a specialty garage for high-performance vehicles.
+
+is a specialty garage for suspension and rims.
+
+Mod shop and repair help (16)
+
+Notices about new parts, resprays and engine damage. In alphabetical order.
+
+Mod shops in Leonida each specialize in different cosmetic and performance mods.Cada uno de los talleres de Leónida se especializa en distintas modificaciones estéticas o de rendimiento.
+
+Respray may be affected by liveries.Las cubiertas podrían afectar al repintado.
+
+You've unlocked new front and rear underglow lights for selected vehicles at Euroform Automotive and Vice Auto Customs
+
+You've unlocked new front window decals for selected vehicles at Wasteland Off-Road
+
+You've unlocked new front window decals for selected vehicles at Whisler MotorsportHas desbloqueado nuevas pegatinas para ventanillas delanteras para vehículos seleccionados en Whisler Motorsport.
+
+You've unlocked new headlights for selected vehicles at Vice Auto Customs
+
+You've unlocked new rear window decals for selected vehicles at Euroform Automotive and Vice Auto CustomsHas desbloqueado nuevas pegatinas para ventanillas traseras para vehículos seleccionados en Euroform Automotive y Vice Auto Customs.
+
+You've unlocked new rear window decals for selected vehicles at One-Eyed Willie's Auto ShopHas desbloqueado nuevas pegatinas para ventanillas traseras para vehículos seleccionados en el taller de One-Eyed Willie.
+
+You've unlocked new rear window decals for selected vehicles at Wasteland Off-Road
+
+You've unlocked new rims for selected vehicles at Vice Auto CustomsHas desbloqueado llantas nuevas para vehículos seleccionados en Vice Auto Customs.
+
+You've unlocked new rims for selected vehicles at Wasteland Off-Road
+
+You've unlocked new rims for selected vehicles at Whisler Motorsport
+
+You've unlocked new tires for certain vehicles at mod shops that specialize in off-roadingHas desbloqueado neumáticos nuevos para ciertos vehículos en talleres especializados en todoterrenos.
+
+You've unlocked new tires for selected vehicles at Vice Auto Customs Euroform Automotive and Whisler MotorsportHas desbloqueado neumáticos nuevos para vehículos seleccionados en Vice Auto Customs, Euroform Automotive y Whisler Motorsport.
+
+You've unlocked new tires for selected vehicles at Wasteland Off-RoadHas desbloqueado neumáticos nuevos para vehículos seleccionados en Wasteland Off-Road.
+
+Your vehicle's engine can sustain damage from impacts and other hazards. Good condition Moderate damage Critical damage Engine destroyed To have your vehicle repaired, visit a Pay 'n' Spray or mod shop Tip: You can also get minor repairs at a gas station
+
+Route signs (10)
+
+Route numbers with where each route starts and ends, one to three routes per line, 11 routes in all. We think they're bus signs, but the text doesn't say. The text has more lines that combine the same routes in other ways; we've left those out.
+
+1024 - Salton to Decor District1024: Salton - Decor District
+
+1029 - Southside to Washington Beach
+
+1050 - Balsero to Washington Beach
+
+1071 - Rockridge to Virginia Key1071: Rockridge - Cayo Virginia
+
+1618 - Decor District to Washington Beach1618: Decor District - Washington Beach
+
+420 - Rockridge to Peacock Bay
+
+N02 - VCIA to Washington BeachN02: AIVC - Washington Beach
+
+1024 - Salton to Decor District 1032 - Balsero to Southside
+
+1024 - Salton to Decor District LC - Crosstown to Little Cuba1024: Salton - Decor District LC: Crosstown - Little Cuba
+
+A55 - Downtown to Balsero 69 - Salton to Port Vice City
+
+Businesses by area (78)
+
+Business names followed by an area, as they appear in the text. Several chains have more than one. The text doesn't say what these labels are used for; they may be map or job markers. In alphabetical order.
+
+Alpha Convenience Store - Belville
+
+Alpha Convenience Store - GellhornMinisúper Alpha (Gellhorn)
+
+Basic Beach - Washington BeachBasic Beach (Washington Beach)
+
+Big City Coconuts - Waning SandsBig City Coconuts (Waning Sands)
+
+Big City Coconuts - Waxman Island
+
+Brodies Snack Bar - Catalan Key
+
+Brodies Snack Bar - DowntownBrodies Snack Bar (Centro)
+
+Brodies Snack Bar - Waning Sands
+
+Buckets 437 - Washington Beach
+
+Chihuahua Hotdogs - Balsero
+
+Chihuahua Hotdogs - DowntownChihuahua Hotdogs (Centro)
+
+Chihuahua Hotdogs - Emerald SpringsChihuahua Hotdogs (Emerald Springs)
+
+Chihuahua Hotdogs - GrassriversChihuahua Hotdogs (Grassrivers)
+
+Chihuahua Hotdogs - Key LentoChihuahua Hotdogs (Cayo Lento)
+
+Chihuahua Hotdogs - SaltonChihuahua Hotdogs (Salton)
+
+Chihuahua Hotdogs - SouthsideChihuahua Hotdogs (Southside)
+
+Chihuahua Hotdogs - Waxman Island
+
+Cody's Famous Fresh Road Grill - Ambrosia
+
+Cody's Famous Fresh Road Grill - GellhornCody's Famous Fresh Road Grill (Gellhorn)
+
+Ferruccio Tucci - CapriFerruccio Tucci (Capri)
+
+Ferruccio Tucci - Decor District
+
+Ferruccio Tucci - Ocean BeachFerruccio Tucci (Ocean Beach)
+
+Ferruccio Tucci - Waning SandsFerruccio Tucci (Waning Sands)
+
+Globe Oil Food Center - Crosstown
+
+Globe Oil Food Center - Hamlet
+
+Hit Payday Loans Store - Rockridge
+
+Hit Payday Loans Store - Southside
+
+La Sombrilla - Ocean Beach
+
+La Sombrilla - Washington BeachLa Sombrilla (Washington Beach)
+
+Mamma Cita's Cafe - Downtown
+
+Mamma Cita's Cafe - Ocean BeachMamma Cita's Café (Ocean Beach)
+
+Mamma Cita's Cafe - Tequesta
+
+Mezzasega Espresso - CapriMezzasega Espresso (Capri)
+
+Mezzasega Espresso - Decor District
+
+Mezzasega Espresso - Ocean Beach
+
+Mezzasega Espresso - TequestaMezzasega Espresso (Tequesta)
+
+Mezzasega Espresso - Waning SandsMezzasega Espresso (Waning Sands)
+
+Payday Loans Store - Little CubaNegocio de préstamos a corto plazo (Little Cuba)
+
+Payday Loans Store - Rockridge
+
+Payday Loans Store - Southside
+
+RON Stop'N'Snack - Balsero
+
+RON Stop'N'Snack - BaysideRON Stop 'N' Snack (Bayside)
+
+RON Stop'N'Snack - Little Cuba
+
+RON Stop'N'Snack - Salton
+
+RON Stop'N'Snack - Southside
+
+RON Stop'N'Snack - Washington Beach
+
+Shiners Leonida - Downtown
+
+Shiners Leonida - Waning SandsShiners Leónida (Waning Sands)
+
+Shiners Leonida - Waxman IslandShiners Leónida (Isla Waxman)
+
+The Toss Spot - CapriThe Toss Spot (Capri)
+
+The Toss Spot - Decor DistrictThe Toss Spot (Decor District)
+
+Top Fun Drones - Ambrosia
+
+Top Fun Drones - Buckskin Swamp
+
+Top Fun Drones - Capri
+
+Top Fun Drones - Downtown
+
+Top Fun Drones - Draper Island
+
+Top Fun Drones - Millport
+
+Top Fun Drones - Port Gellhorn
+
+Top Fun Drones - Waning Sands
+
+Top Fun Drones - Watson Bay
+
+Uncle Jack's Liquor - Bayside
+
+Uncle Jack's Liquor - Port GellhornLicorería Uncle Jack's (Port Gellhorn)
+
+Uncle Jack's Liquor - TequestaLicorería Uncle Jack's (Tequesta)
+
+Xero Food Mart - AmbrosiaAlimentación Xero (Ambrosía)
+
+Xero Food Mart - Belville
+
+Xero Food Mart - Buckskin Swamp
+
+Xero Food Mart - Capri
+
+Xero Food Mart - CrosstownAlimentación Xero (Crosstown)
+
+Xero Food Mart - Grassrivers
+
+Xero Food Mart - La Perle
+
+Xero Food Mart - MillportAlimentación Xero (Millport)
+
+Xero Food Mart - RockridgeAlimentación Xero (Rockridge)
+
+Xero Food Mart - Salton
+
+Xero Food Mart - South Kelly County
+
+Xero Food Mart - SouthsideAlimentación Xero (Southside)
+
+Xero Food Mart - Southwind
+
+Xero Food Mart - TequestaAlimentación Xero (Tequesta)
+
+Xero Food Mart - Waning Sands
+
+Bar names (8)
+
+Names of hotel, apartment and beach club bars, as the text gives them. In alphabetical order.
+
+Beach Rose Apartments Poolside BarBar de la piscina de los apartamentos Beach Rose.
+
+Cleave's Seafood Bar & Restaurant
+
+Crastenburg Hotel Poolside BarBar de la piscina del hotel Crastenburg
+
+Crystal Beach Club Outdoor Bar
+
+Ocean Bay Apartments Rooftop Bar
+
+Peacock Bay South Tower Rooftop Bar
+
+Rico Huxley Hotels Poolside Bar
+
+Rico Huxley Hotels Rooftop Bar
+
+More salon and tattoo text (6)
+
+Help text, unlock messages, a shop name and a barbershop description about salons and tattoo parlors. The text doesn't say which shop the description belongs to. In alphabetical order.
+
+Classic barbershop favored by bikers and renegades.
+
+Find unique hairstyles, tattoos, makeup, and luxury watches.Encuentra peinados, tatuajes, maquillaje y relojes de lujo únicos.
+
+Look for tattoos to get together.
+
+Scarred For Life Tattoo StudioEstudio de tatuajes Scarred For Life
+
+You've unlocked a new makeup style for Lucia available at any salon.
+
+You've unlocked a new tattoo style available at any tattoo parlor.
+
+Texts from the tattoo shop (4)
+
+Messages asking someone to meet at a tattoo shop, and what gets sent when they don't show. The text doesn't name the sender. In alphabetical order.
+
+Getting stood up at the tattoo shop. That's a new one.
+
+Where'd you go? I'm still at the tattoo shopDónde te has metido? Sigo en el salón de tatuajes
+
+Yo, at this tattoo shop, some of this stuff might be speaking to me, wanna meet me?Ey, estoy en un salón de tatuajes, hay algunos diseños que creo que me flipan, te vienes?
+
+Yo, at this tattoo spot. Before I get something I wanna know you like it. You wanna meet?
+
+Signs and boards (10)
+
+Business and place names written in capitals or as labels, which we think a

@@ -1,0 +1,506 @@
+PAGE: Trains in GTA VI: every train and its carriages
+Source: https://six.mics.dev/vehicles/trains
+========================================================================
+GTA VI · From the game's train configuration file
+
+Trains in GTA VI: every train and its carriages
+
+All 46 train configurations in the game, each shown as its carriages in order from the engine back (314 carriages in all, from 1 to 17 per train), with the top speed, station stop time and passenger room, sorted into the game's 5 train groups. Click a carriage to open its vehicle page or 3D model.
+
+Every configuration waits 20 s at a station (6 s when the player rides, 22 s with the player's group; seconds and the player readings are our assumptions). The first carriage, outlined, is the engine or lead car. "peds" is the most people a carriage can hold; "reversed" means the car faces the other way. The group names in the headings are our plain versions of the game's names.
+
+Freight trains (24)
+
+Game name: freight_group
+
+freight_config0
+
+3 carriages · max speed 8 · stops 20 s · gap 0.1 · no random spawn
+
+1Freight Train2FREIGHTCAR3FREIGHTCAR
+
+freight_config1
+
+9 carriages · max speed 8 · stops 20 s · gap 0.1
+
+1Freight Train2FREIGHTCAR3FREIGHTCAR4FREIGHTCAR5FREIGHTCAR6FREIGHTCAR7FREIGHTCAR8FREIGHTCAR9FREIGHTCAR
+
+freight_config2
+
+6 carriages · max speed 8 · stops 20 s · gap 0.1 · no random spawn
+
+1Freight Train2FREIGHTCAR3FREIGHTCAR4freightgrain5tankercar6FREIGHTCAR
+
+freight_config3
+
+11 carriages · max speed 8 · stops 20 s · gap 0.1
+
+1Freight Train2no picture(no model)FREIGHTCAR_TANKERCAR3no picture(no model)FREIGHTCAR_TANKERCAR4no picture(no model)FREIGHTCAR_TANKERCAR5no picture(no model)FREIGHTCAR_TANKERCAR6no picture(no model)FREIGHTCAR_TANKERCAR7no picture(no model)FREIGHTCAR_TANKERCAR8no picture(no model)FREIGHTCAR_TANKERCAR9no picture(no model)FREIGHTCAR_TANKERCAR10no picture(no model)FREIGHTCAR_TANKERCAR11no picture(no model)FREIGHTCAR_TANKERCAR
+
+freight_config4
+
+10 carriages · max speed 8 · stops 20 s · gap 0.1
+
+1Freight Train2freightgrain3freightgrain4FREIGHTCARFREIGHTGRAIN5freightgrain6FREIGHTCAR7FREIGHTCAR8FREIGHTCAR9freightgrain10freightgrain
+
+freight_config5
+
+7 carriages · max speed 8 · stops 20 s · gap 0.1
+
+1Freight Train2FREIGHTCAR3FREIGHTCAR4FREIGHTCAR5FREIGHTCAR6freightgrain7FREIGHTCAR
+
+freight_config6
+
+5 carriages · max speed 8 · stops 20 s · gap 0.1 · no random spawn
+
+1Freight Train2FREIGHTCAR3FREIGHTCAR4FREIGHTCAR5tankercar
+
+freight_config7
+
+9 carriages · max speed 8 · stops 20 s · gap 0.1
+
+1Freight Train2FREIGHTCAR3FREIGHTCAR4FREIGHTCAR5FREIGHTCAR6FREIGHTCAR7FREIGHTCAR8FREIGHTCAR9FREIGHTCAR
+
+freight_config8
+
+8 carriages · max speed 8 · stops 20 s · gap 0.1
+
+1Freight Train2FREIGHTCAR3FREIGHTCAR4FREIGHTCAR5FREIGHTCAR6FREIGHTCAR7FREIGHTCAR8tankercar
+
+freight_config9
+
+7 carriages · max speed 8 · stops 20 s · gap 0.1
+
+1Freight Train2FREIGHTCAR3freightgrain4freightgrain5FREIGHTCAR6FREIGHTCAR7freightgrain
+
+freight_config10
+
+9 carriages · max speed 8 · stops 20 s · gap 0.1
+
+1Freight Train2FREIGHTCAR3FREIGHTCAR4FREIGHTCAR5FREIGHTCAR6FREIGHTCAR7FREIGHTCAR8FREIGHTCAR9FREIGHTCAR
+
+freight_config11
+
+8 carriages · max speed 8 · stops 20 s · gap 0.1
+
+1Freight Train2FREIGHTCAR3FREIGHTCAR4FREIGHTCARFFREIGHTCAR5FREIGHTCAR6FREIGHTCAR7FREIGHTCAR8FREIGHTCAR
+
+freight_config12
+
+7 carriages · max speed 8 · stops 20 s · gap 0.1
+
+1Freight Train2freightgrain3freightgrain4freightgrain5FREIGHTCAR6freightgrain7freightgrain
+
+freight_config13
+
+9 carriages · max speed 8 · stops 20 s · gap 0.1
+
+1Freight Train2FREIGHTCAR3FREIGHTCAR4tankercar5tankercar6tankercar7FREIGHTCAR8FREIGHTCAR9FREIGHTCAR
+
+freight_config14
+
+9 carriages · max speed 8 · stops 20 s · gap 0.1
+
+1Freight Train2FREIGHTCAR3FREIGHTCAR4FREIGHTCAR5no picturefFREIGHTCARFREIGHTCAR6FREIGHTCAR7FREIGHTCAR8FREIGHTCAR9FREIGHTCAR
+
+freight_config15
+
+9 carriages · max speed 8 · stops 20 s · gap 0.1
+
+1Freight Train2freightgrain3freightgrain4freightgrain5FREIGHTCAR6FREIGHTCAR7FREIGHTCAR8freightgrain9FREIGHTCAR
+
+freight_config16
+
+8 carriages · max speed 8 · stops 20 s · gap 0.1
+
+1Freight Train2FREIGHTCAR3tankercar4tankercar5tankercar6FREIGHTCAR7tankercar8tankercar
+
+freight_config17
+
+9 carriages · max speed 8 · stops 20 s · gap 0 · no random spawn
+
+1Freight Train2FREIGHTCAR3FREIGHTCAR4FREIGHTCAR5FREIGHTCAR6FREIGHTCAR7FREIGHTCAR8FREIGHTCAR9FREIGHTCAR
+
+freight_config18
+
+1 carriage · max speed 8 · stops 20 s · gap 0 · no random spawn
+
+1Freight Train
+
+freight_config19
+
+3 carriages · max speed 8 · stops 20 s · gap 0.1 · no random spawn
+
+1Freight Train2tankercar3tankercar
+
+freight_config20
+
+4 carriages · max speed 8 · stops 20 s · gap 0.1 · no random spawn
+
+1Freight Train2FREIGHTCAR3FREIGHTCAR4FREIGHTCAR
+
+freight_config21
+
+1 carriage · max speed 8 · stops 20 s · gap 0.1 · no random spawn
+
+1Freight Train
+
+freight_config22
+
+10 carriages · max speed 8 · stops 20 s · gap 0.1
+Groups: Freight trains, Port Gellhorn
+1Freight Train2FREIGHTCAR3FREIGHTCAR4FREIGHTCAR5FREIGHTCAR6FREIGHTCAR7FREIGHTCAR8FREIGHTCAR9FREIGHTCAR10FREIGHTCAR
+
+freight_config23
+
+8 carriages · max speed 8 · stops 20 s · gap 0.1 · no random spawn
+
+1Freight Train2FREIGHTCAR3FREIGHTCAR4FREIGHTCAR5FREIGHTCAR6FREIGHTCAR7FREIGHTCAR8FREIGHTCAR
+
+Metromule (4)
+
+Game name: metromule_group
+
+metromule_config0
+
+1 carriage · max speed 8 · stops 20 s · gap -0.5 · up to 8 peds aboard
+
+1Metromule8 peds
+
+metromule_config1
+
+1 carriage · max speed 8 · stops 20 s · gap -0.5 · up to 8 peds aboard
+
+1Metromule8 peds
+
+metromule_config2
+
+1 carriage · max speed 8 · stops 20 s · gap -0.5 · up to 8 peds aboard
+
+1Metromule8 peds
+
+metromule_config3
+
+1 carriage · max speed 8 · stops 20 s · gap -0.5 · up to 8 peds aboard
+
+1Metromule8 peds
+
+Passenger trains (5)
+
+Game name: passenger_group
+
+passenger_config0
+
+4 carriages · max speed 15 · stops 20 s · gap -0.5 · up to 36 peds aboard
+
+1Traindoors stay shut2Traincar2TRAINCAR2_FRONT12 peds3Traincar2TRAINCAR2_MID12 peds4Traincar2TRAINCAR2_REAR12 peds
+
+passenger_config1
+
+9 carriages · max speed 15 · stops 20 s · gap -0.5 · up to 32 peds aboard
+
+1Train2Traincar2TRAINCAR2_FRONT4 peds3Traincar2TRAINCAR2_MID4 peds4Traincar2TRAINCAR2_MID4 peds5Traincar2TRAINCAR2_MID4 peds6Traincar2TRAINCAR2_MID4 peds7Traincar2TRAINCAR2_MID4 peds8Traincar2TRAINCAR2_MID4 peds9Traincar2TRAINCAR2_REAR4 peds
+
+passenger_config2
+
+9 carriages · max speed 15 · stops 20 s · gap -0.5 · up to 32 peds aboard
+Groups: Passenger trains, Port Gellhorn
+1Train2Traincar2TRAINCAR2_FRONT4 peds3Traincar2TRAINCAR2_MID4 peds4Traincar2TRAINCAR2_MID4 peds5Traincar2TRAINCAR2_MID4 peds6Traincar2TRAINCAR2_MID4 peds7Traincar2TRAINCAR2_MID4 peds8Traincar2TRAINCAR2_MID4 peds9Traincar2TRAINCAR2_REAR4 peds
+
+passenger_config3
+
+10 carriages · max speed 15 · stops 20 s · gap -0.5 · up to 36 peds aboard
+
+1Train2Traincar2TRAINCAR2_FRONT4 peds3Traincar2TRAINCAR2_MID4 peds4Traincar2TRAINCAR2_MID4 peds5Traincar2TRAINCAR2_MID4 peds6Traincar2TRAINCAR2_MID4 peds7Traincar2TRAINCAR2_MID4 peds8Traincar2TRAINCAR2_MID4 peds9Traincar2TRAINCAR2_MID4 peds10Traincar2TRAINCAR2_REAR4 peds
+
+passenger_config4
+
+14 carriages · max speed 15 · stops 20 s · gap -0.5 · up to 52 peds aboard
+
+1Train2Traincar2TRAINCAR2_FRONT4 peds3Traincar2TRAINCAR2_MID4 peds4Traincar2TRAINCAR2_MID4 peds5Traincar2TRAINCAR2_MID4 peds6Traincar2TRAINCAR2_MID4 peds7Traincar2TRAINCAR2_MID4 peds8Traincar2TRAINCAR2_MID4 peds9Traincar2TRAINCAR2_MID4 peds10Traincar2TRAINCAR2_MID4 peds11Traincar2TRAINCAR2_MID4 peds12Traincar2TRAINCAR2_MID4 peds13Traincar2TRAINCAR2_MID4 peds14Traincar2TRAINCAR2_REAR4 peds
+
+Army train (1)
+
+Game name: army_group
+
+army_config0
+
+14 carriages · max speed 8 · stops 20 s · gap 0.1 · no random spawn
+
+1Freight Train2no pictureARMYCOACH3no pictureARMYFLATBED4no pictureARMYBOXCAR5no pictureARMYFLATBED6no pictureARMYFLATBED7FREIGHTCAR8no pictureARMYBOXCAR9no pictureARMYCOACH10no pictureARMYBOXCAR11FREIGHTCAR12no pictureARMYFLATBED13no pictureARMYBOXCAR14no pictureARMYCOACH
+
+Port Gellhorn (2)
+
+Game name: portgellhorn_group
+
+This group holds no configurations of its own: it re-uses one freight and one passenger configuration that are also listed above. Port Gellhorn is a place in the game; what the group is for is not stated in this file.
+
+freight_config22 see above
+
+10 carriages · max speed 8 · stops 20 s · gap 0.1
+Groups: Freight trains, Port Gellhorn
+1Freight Train2FREIGHTCAR3FREIGHTCAR4FREIGHTCAR5FREIGHTCAR6FREIGHTCAR7FREIGHTCAR8FREIGHTCAR9FREIGHTCAR10FREIGHTCAR
+
+passenger_config2 see above
+
+9 carriages · max speed 15 · stops 20 s · gap -0.5 · up to 32 peds aboard
+Groups: Passenger trains, Port Gellhorn
+1Train2Traincar2TRAINCAR2_FRONT4 peds3Traincar2TRAINCAR2_MID4 peds4Traincar2TRAINCAR2_MID4 peds5Traincar2TRAINCAR2_MID4 peds6Traincar2TRAINCAR2_MID4 peds7Traincar2TRAINCAR2_MID4 peds8Traincar2TRAINCAR2_MID4 peds9Traincar2TRAINCAR2_REAR4 peds
+
+Not in a group (12)
+
+Configurations that no train group lists, in file order. The names suggest some are for missions (_mis_) or one-off jobs, but that is only our reading of the names.
+
+freight_config24
+
+17 carriages · max speed 8 · stops 20 s · gap 0.1 · no random spawn
+
+1Freight Train2freightgrain3freightgrain4freightgrain5freightgrain6freightgrain7freightgrain8freightgrain9freightgrain10freightgrain11freightgrain12freightgrain13freightgrain14freightgrain15freightgrain16freightgrain17freightgrain
+
+airmule_config0
+
+2 carriages · max speed 8 · stops 20 s · gap -0.5 · up to 16 peds aboard
+
+1airmule8 peds2airmule8 peds
+
+metromule_config4
+
+2 carriages · max speed 8 · stops 20 s · gap -0.5 · up to 16 peds aboard
+
+1Metromule8 peds2Metromule8 peds
+
+metrotrain_config0
+
+4 carriages · max speed 12 · stops 20 s · gap -0.5 · up to 16 peds aboard
+
+1Metrotrain4 peds2Metrotrain4 pedsreversed3Metrotrain4 peds4Metrotrain4 pedsreversed
+
+metrotrain2_config0
+
+4 carriages · max speed 12 · stops 20 s · gap -0.5 · up to 48 peds aboard
+
+1Metrotrain12 peds2Metrotrain12 pedsreversed3Metrotrain12 peds4Metrotrain12 pedsreversed
+
+metromule_mis_robber_get_vehicle
+
+2 carriages · max speed 8 · stops 20 s · gap -0.5 · up to 12 peds aboard
+
+1MetromuleMETROMULE_MIS_NO_TAPE_MOD6 peds2MetromuleMETROMULE_MIS_TAPE_MOD6 peds
+
+metromule_excon_artpuzzle_preset
+
+2 carriages · max speed 8 · stops 20 s · gap -0.5 · up to 12 peds aboard
+
+1MetromuleExCon_Unique_METROMULE_PRESET16 peds2MetromuleExCon_Unique_METROMULE_PRESET26 peds
+
+Ambient_Freight_Config0
+
+10 carriages · max speed 8 · stops 20 s · gap 0.1
+
+1Freight TrainFREIGHT_ALLIEDCRYSTAL2FREIGHTCARFREIGHTCAR_FLATBED3FREIGHTCARFREIGHTCAR_FLATBED4FREIGHTCARFREIGHTCAR_CONTAINER_LOOT5FREIGHTCARFREIGHTCAR_CONTAINER_LOOT6FREIGHTGRAINFREIGHTGRAIN_DOORS_FRONT_OPEN7FREIGHTGRAINFREIGHTGRAIN_DOORS_FRONT_OPEN8FREIGHTGRAINFREIGHTGRAIN_DOORS_FRONT_OPEN9TANKERCAR10TANKERCAR
+
+Ambient_Freight_Config1
+
+10 carriages · max speed 8 · stops 20 s · gap 0.1
+
+1Freight TrainFREIGHT_XTRX2TANKERCAR3TANKERCAR4FREIGHTCARFREIGHTCAR_CONTAINER5FREIGHTCARFREIGHTCAR_FLATBED6FREIGHTGRAINFREIGHTGRAIN_DOORS_FRONT_OPEN7FREIGHTCARFREIGHTCAR_CONTAINER_LOOT8FREIGHTGRAINFREIGHTGRAIN_DOORS_FRONT_OPEN9FREIGHTCARFREIGHTCAR_CONTAINER_LOOT10FREIGHTGRAINFREIGHTGRAIN_DOORS_FRONT_OPEN
+
+Ambient_Freight_Config2
+
+9 carriages · max speed 8 · stops 20 s · gap 0.1
+
+1Freight TrainFREIGHT_XTRX2FREIGHTGRAIN3FREIGHTCARFREIGHTCAR_CONTAINER4FREIGHTCARFREIGHTCAR_CONTAINER_LOOT5FREIGHTGRAINFREIGHTGRAIN_DOORS_FRONT_OPEN6FREIGHTGRAINFREIGHTGRAIN_DOORS_FRONT_OPEN7FREIGHTGRAINFREIGHTGRAIN_DOORS_FRONT_OPEN8FREIGHTCARFREIGHTCAR_CONTAINER_LOOT9FREIGHTCARFREIGHTCAR_FLATBED
+
+Ambient_Freight_Config3
+
+9 carriages · max speed 8 · stops 20 s · gap 0.1
+
+1Freight TrainFREIGHT_XTRX2TANKERCAR3FREIGHTGRAIN4FREIGHTCARFREIGHTCAR_FLATBED5FREIGHTCARFREIGHTCAR_CONTAINER_LOOT6FREIGHTCARFREIGHTCAR_FLATBED7FREIGHTGRAINFREIGHTGRAIN_DOORS_FRONT_OPEN8FREIGHTGRAINFREIGHTGRAIN_DOORS_FRONT_OPEN9FREIGHTCARFREIGHTCAR_CONTAINER_LOOT
+
+Ambient_Freight_Config4
+
+9 carriages · max speed 8 · stops 20 s · gap 0.1
+
+1Freight TrainFREIGHT_ALLIEDCRYSTAL2FREIGHTCARFREIGHTCAR_CONTAINER3FREIGHTCARFREIGHTCAR_CONTAINER_LOOT4FREIGHTCARFREIGHTCAR_FLATBED5FREIGHTGRAINFREIGHTGRAIN_DOORS_FRONT_OPEN6FREIGHTGRAINFREIGHTGRAIN_DOORS_FRONT_OPEN7FREIGHTCARFREIGHTCAR_CONTAINER8FREIGHTCARFREIGHTCAR_CONTAINER_LOOT9FREIGHTCARFREIGHTCAR_CONTAINER
+
+Carriage models (13)
+
+Every model the configurations use, with how often. Names like Freight Train, Metromule and Metrotrain are the game's own; the others have no name in the game text, so we show the model name. The file mixes upper and lower case for the same model, so we count them together.
+
+freightcar
+
+Written as FREIGHTCAR
+
+127 carriages in 26 configurations. Model sets: FREIGHTCAR 101, FREIGHTCAR_CONTAINER_LOOT 10, FREIGHTCAR_FLATBED 7, FREIGHTCAR_CONTAINER 5, (no set) 2, FREIGHTGRAIN 1, FFREIGHTCAR 1
+3D model in the explorer
+
+freightgrain
+
+Written as freightgrain, FREIGHTGRAIN
+
+50 carriages in 12 configurations. Model sets: FREIGHTGRAIN 37, FREIGHTGRAIN_DOORS_FRONT_OPEN 13
+3D model in the explorer
+
+traincar2
+
+Written as Traincar2
+
+41 carriages in 5 configurations. Model sets: TRAINCAR2_MID 31, TRAINCAR2_FRONT 5, TRAINCAR2_REAR 5
+3D model in the explorer
+
+Freight Train
+Locomotora
+Written as FREIGHT
+
+31 carriages in 31 configurations. Model sets: FREIGHT 25, FREIGHT_XTRX 3, FREIGHT_ALLIEDCRYSTAL 2, (no set) 1
+Vehicle page
+
+tankercar
+
+Written as tankercar, TANKERCAR
+
+18 carriages in 9 configurations. Model sets: TANKERCAR 18
+3D model in the explorer
+
+no picture
+
+No model named
+
+Written as (no model named)
+
+10 carriages in 1 configurations. Model sets: FREIGHTCAR_TANKERCAR 10
+
+These carriages store only a model set name and no model name.
+
+Metromule
+Metromula
+Written as metromule
+
+10 carriages in 7 configurations. Model sets: METROMULE 6, METROMULE_MIS_NO_TAPE_MOD 1, METROMULE_MIS_TAPE_MOD 1, ExCon_Unique_METROMULE_PRESET1 1, ExCon_Unique_METROMULE_PRESET2 1
+Vehicle page
+
+Metrotrain
+Metrotrén
+Written as metrotrain2
+
+8 carriages in 2 configurations. Model sets: METROTRAIN2 8
+Vehicle page
+
+train
+
+Written as Train
+
+5 carriages in 5 configurations. Model sets: TRAIN 5
+3D model in the explorer
+
+no picture
+
+armyflatbed
+
+Written as ARMYFLATBED
+
+4 carriages in 1 configurations. Model sets: (no set) 4
+
+Not among the vehicle models we extracted, so there is no picture or page.
+
+no picture
+
+armyboxcar
+
+Written as ARMYBOXCAR
+
+4 carriages in 1 configurations. Model sets: (no set) 4
+
+Not among the vehicle models we extracted, so there is no picture or page.
+
+no picture
+
+armycoach
+
+Written as ARMYCOACH
+
+3 carriages in 1 configurations. Model sets: (no set) 3
+
+Not among the vehicle models we extracted, so there is no picture or page.
+
+airmule
+
+Written as airmule
+
+2 carriages in 1 configurations. Model sets: AIRMULE 2
+3D model in the explorer
+
+no picture
+
+ffreightcar
+
+Written as fFREIGHTCAR
+
+1 carriages in 1 configurations. Model sets: FREIGHTCAR 1
+
+Not a model in our files. It looks like a typo for FREIGHTCAR in the game file (our reading).
+
+What the values mean
+
+The field names are the game's. Where a value is the same in all 46 configurations we show it once; otherwise each value is followed by how many configurations use it. The explanations and units are our reading of the field names, not text from the game.
+
+Field | Value | Meaning (ours)
+
+populateTrainDist | 40 | Distance used when the game populates trains (unit not stated; metres is our guess).
+
+stopAtStationDurationNormal | 20 | How long a train waits at a station (seconds, our assumption).
+
+stopAtStationDurationPlayer | 6 | Station wait when the player is involved, read as: riding the train (our reading).
+
+stopAtStationDurationPlayerWithGang | 22 | Station wait when the player has a group with them (our reading).
+
+announceStations | false | Station announcements on board.
+
+doorsBeep | false | Door warning beeps.
+
+carriagesHang | false | Carriages hang from the track (as a cable car would).
+
+carriagesSwing | false | Carriages swing.
+
+carriagesUseEvenTrackSpacing | false | Space carriages evenly along the track.
+
+bLinkTracksWithAdjacentStations | true | Link tracks that have stations next to each other.
+
+noRandomSpawn | false (35), true (11) | When true, the train is not spawned at random (our reading: only on request, e.g. by a script).
+
+noDriver | false | The train runs without a driver.
+
+carriageGap | 0.1 (29), -0.5 (15), 0 (2) | Gap between carriages (metres is our guess; negative values push them closer).
+
+deathToReviveTime | 7200 | Time before a destroyed train comes back (unit not stated).
+
+defaultMaxSpeed | 8 (39), 15 (5), 12 (2) | Top speed. If the unit is metres per second (our assumption), 8 = 29 km/h, 12 = 43 km/h, 15 = 54 km/h.
+
+maxAcceleration | 1 | Maximum acceleration.
+
+maxDeceleration | 2 | Maximum braking.
+
+Per carriage
+
+Field | Meaning (ours)
+
+modelName | The vehicle model of the carriage.
+
+modelSetName | A named set for the carriage (for example FREIGHTCAR_CONTAINER_LOOT, FREIGHTGRAIN_DOORS_FRONT_OPEN, FREIGHT_ALLIEDCRYSTAL). What a set changes is not in this file; the names hint at loads, open doors or a company look (our reading).
+
+maxPedsPerCarriage | Most people (peds) the carriage can carry: 0 on freight, 4 to 12 on passenger and metro trains.
+
+flipModelDir | The carriage faces the other way (used on every second metrotrain car).
+
+doInteriorLights | Interior lights on (true for every carriage).
+
+blockDoorsOpeningAtStation | Doors stay shut at stations (only the passenger_config0 engine has it).
+
+Each group entry also stores an index number. Counted against the order of the configurations in the file, the index matches for 25 entries and is one lower for 11: from metromule_config0 on, as if one configuration before it (freight_config24 or airmule_config0, which are in no group) were not counted. We go by the names. The file has no track routes or station list, so this page has none.
+
+Source
+
+Train configurations, carriage order, model names, model set names, groups and all values come from the train configuration file in the game files of GTA VI (version 1.0.2.1, Xbox Series). Vehicle names, Spanish names and pictures are from our vehicle pages. The group labels, the explanations of each field, the units, the km/h figures, the totals and the layout are ours.
+
+Spotted a mistake? Tell us on Discord.
+

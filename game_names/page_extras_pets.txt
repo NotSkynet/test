@@ -1,0 +1,441 @@
+PAGE: Pets: cats, dogs and more wildlife
+Source: https://six.mics.dev/extras/pets
+========================================================================
+GTA VI · From the game's own text
+
+Pets: cats, dogs and more wildlife
+
+GTA VI's text describes 16 kinds of cat and 14 dog breeds, from the mackerel tabby to the Rottweiler, plus pets in costumes. Below them is more wildlife: animal descriptions that our wildlife field guide page doesn't show yet.
+
+Cats (16)
+
+Sorted alphabetically by description. Where an animal name from the game text is shown in bold, the pairing is ours: we added it only when the name plainly matches the description.
+
+Mackerel Tabby · A common cat that gets its name from the fishbone pattern of its striped fur, the mackerel tabby can be found in most inhabited areas.
+
+Chocolate Longhair · A common housecat whose long fur is a rich chocolate brown. Frequently seen wherever there are people.
+
+A long-haired domestic cat with piercing blue eyes, the Balinese has been a popular pet in Leonida for decades.
+
+Russian Blue · A short-haired pedigree cat easily identified by its luxurious blue-gray coat, the Russian blue is also known for its intelligence and gentle disposition.
+
+Blotched Tabby · An enduringly popular domestic breed, the blotched tabby is found everywhere, and thrives both as a housecat and a stray.
+
+Bengal · An unusual housecat resulting from exotic crossbreeding, the Bengal is easily recognized by its distinctive leopard print fur.El bengalí, un gato doméstico poco común fruto de cruces exóticos, es fácil de reconocer por su característico pelaje moteado como un leopardo.
+
+Persian · Famed for its long, thick fur, the Persian cat is a popular choice among pet owners with a taste for luxury, and is known for its laid-back demeanor.
+
+Ginger Longhair · Identifiable by its long, ginger fur, this cat is often seen in urban centers and beyond, thriving in most environments.Reconocible por su pelaje largo y rojizo, este gato se ve a menudo tanto en los centros urbanos como en las afueras, y se adapta perfectamente a la mayoría de los entornos.
+
+Calico · Known for its black, white, and orange fur, the calico cat makes a pleasing addition to any Leonida home, but is equally comfortable roaming the streets.
+
+Larger than most domestic cat species, the Bullworth coon can also be identified by its unusually shaggy coat. These rare attributes make it a highly sought-after pet.
+
+Bombay · The Bombay cat has a jet black coat and striking golden eyes. Its muscular build makes it look almost like a miniature black panther.
+
+Ginger Tabby · The ever-adaptable ginger tabby has been a staple of Leonida's streets for most of its history, and is a common sight across the region.El gato atigrado naranja, con una gran capacidad de adaptación, ha formado parte de las calles de Leónida durante la mayor parte de su historia, y es común verlo por toda la región.
+
+Red Tabby · The friendly, outgoing red tabby is known for its affectionate personality, and can be recognized across Leonida by its distinctive coloration.
+
+Ragdoll · The large, silky ragdoll cat is named for its tendency to go limp when picked up, and can be spotted in Leonida wherever there are people.El gato ragdoll (muñeca de trapo), grande y de pelaje sedoso, recibe ese nombre por su costumbre de dejarse coger sin oponer resistencia. En Leónida, siempre están donde hay gente.
+
+Striped Tabby · The striped tabby roams the streets and alleyways of Leonida. Like all tabbies, it can be recognized by the dark, M-shaped mark on its forehead.
+
+Cream Longhair · This long-haired, cream-colored cat can be found prowling Leonida's streets and alleyways in search of prey.
+
+Dogs (14)
+
+Sorted alphabetically by description. Where an animal name from the game text is shown in bold, the pairing is ours: we added it only when the name plainly matches the description.
+
+Catahoula Cur · A large, muscular dog with an angular physique, the Catahoula Cur was bred for hunting and herding livestock. In Leonida, it's often employed as a guard dog.
+
+French Bulldog · A sought-after pet breed, especially among city dwellers, the French bulldog is known for its soft, wrinkled coat, short nose, and large ears. Playful and alert.
+
+Australian Shepherd · Bred for herding livestock, the Australian shepherd can be spotted around Leonida and is notable for its its dense, multicolored coat. Playful, and highly intelligent.
+
+Maltese Dog · Friendly and intelligent, the Maltese dog can be recognized by its silky coat, and is a popular choice among Leonidan dog owners.
+
+Intelligent, athletic, and with a reputation for ferocity, Dobermans are often used as guard dogs. Similar to the Rottweiler, but sleeker and less stocky.
+
+Known for its luxurious, woolly coat, the poodle has long been a popular choice for those seeking a fancier pet. They originated as working dogs, and are friendly, alert, and smart.
+
+Gloriana Dog · Often used as a guard dog, the Gloriana dog bears a resemblance to the wild Australian dingo, with large, slender ears, a long snout, and a graceful build.
+
+Labrador Retriever · Playful, energetic, and forever eager to please, the Labrador retriever is hugely popular as a pet. It's known for its intelligence, and is also a very strong swimmer.
+
+Stocky and powerful with a smooth, bullet-like head, pit bulls are found around Leonida, both as domestic pets and employed as guard dogs.De complexión robusta y gran fuerza, y con una cabeza amplia en forma de bala, los pitbulls abundan en los alrededores de Leónida, tanto como mascotas como perros guardianes.
+
+Belgian Malinois · The Belgian Malinois is a well-muscled, short-haired sheepdog, and is often employed by militaries worldwide thanks to its athleticism and intelligence.
+
+German Shepherd · The German shepherd is frequently used by law enforcement and as a guard dog, thanks to its speed, strength, and remarkable intelligence. Recognizable by its long neck, thick coat, and strong jaw.
+
+Rottweiler · The Rottweiler is the Doberman's beefier cousin, sharing its black and tan coloration but sacrificing elegance and athleticism for power and muscle. A popular guard dog, for obvious reasons.
+
+American Foxhound · The athletic American foxhound was bred for hunting, and is known for its boundless energy and loyal nature. Muscular and friendly.El atlético foxhound americano fue criado para la cacería y es conocido por su energía inagotable y su lealtad. Musculoso y amigable.
+
+The world's tiniest dog breed, chihuahuas originated in Mexico and are popular as pets. They crave human attention, but occasionally reward it with surprising levels of aggression.
+
+Dressed-up and odd pets (15)
+
+Sorted alphabetically by description. Where an animal name from the game text is shown in bold, the pairing is ours: we added it only when the name plainly matches the description.
+
+A French bulldog dressed up like a visitor from another planet.
+
+Bob-cut Maltese · A Maltese with a questionable haircut, inflicted by a tasteless groomer.
+
+A black cat raised from the dead in a strange ritual.
+
+Baby Bonnet Cat · A cat dressed up in an old-fashioned baby bonnet and bow.
+
+Patriot Cat · A house cat dyed head to toe with the American flag.Un gato doméstico teñido de cabo a rabo con los colores de la bandera de los Estados Unidos.
+
+A labrador humorously decorated with a marker pen.Un labrador con dibujos divertidos a rotulador.
+
+A large pig wearing a surprisingly well-fitting ruffled dress.Un cerdo enorme con un vestido de volantes que, contra todo pronóstico, le sienta de lujo.
+
+Police Poodle · A poodle dressed in a novelty cop costume by a well-meaning human.Un caniche disfrazado de policía por un humano bienintencionado.
+
+A poodle with a distinctive multicolor dye job and mohawk.Un caniche con un irrepetible tinte multicolor y cresta.
+
+A poodle with a garish pink and green dye job. Hard to miss.Un caniche con un llamativo tinte rosa y verde. Cuesta no verlo.
+
+Festive Poodle · A poodle with a holiday-themed trim and dye job, and a jingle bell collar.Un caniche con un corte y un tinte de pelaje con motivos navideños y un collar con cascabeles.
+
+A poodle with an extravagant salon trim and dye job.
+
+A raccoon wearing a relaxed, Leonida-style ensemble.Un mapache con un conjunto desenfadado, muy al estilo de Leónida.
+
+A raccoon wearing a stars and stripes shirt and hat.
+
+Ride 'em Chihuahua · A tiny chihuahua ridden by an even tinier cowboy.Un diminuto chihuahua con un vaquero aún más diminuto a lomos.
+
+Pet posts (17)
+
+Social posts tagged #petspetspets or #dogsofsnapmatic, in alphabetical order. The text doesn't say who posts each one.
+
+Always check the wedding reception vicinity for gators #stayalert #gatorlove #petspetspetsInspecciona siempre los alrededores del banquete de bodas por si hay caimanes #mantentealerta #amordecaimán #mascotasmascotas
+
+Bitch knows how to get him out on a wholesome walkies #doggystyle #woof #petspetspets #dating #dogsofsnapmaticLa perra sabe cómo sacarlo a dar buenos paseos #acuatropatas #guau #mascotasmascotas #cita #perrosdesnapmatic
+
+Cruisn' down da beach in my ATV. Clocking dem bitches N' Gator snappin' dem hoes. That's how that song goes... right? #petspetspets #redneckpets #gatorsnappin #atvEn la playa con mi quad fardando. A las perrillas las voy fichando Y el caiman se las ira jalando. Ya sabeis como sigue la cancion, verdad? #mascotasmascotas #mascotasdepaleto #caimanjalando #quad
+
+Feathered. Faded. Fully Caffeinated. #petspetspets #cafecitoEmplumado. Acicalado. Y de cafeína hasta las trancas. #bichitosbichitosbichitos #cafecito
+
+Have you heard the joke about two weiners on a boat?? #petspetspets #weiners #leonida #dogsofsnapmaticOs sabéis el chiste de los dos perros salchicha en un barco?? #mascotasmascotas #perrossalchicha #leonida #perrosdesnapmatic
+
+Hot dog #cuteness #dogsofsnapmaticPerrito caliente #cucada #perretesdesnapmatic
+
+Lounging with my main one! #petspetspets #mansbestfriend #sunbathingDe tranquis con mi mejor colega! #mascotasmascotas #mejorcolegadelhombre #alsolete
+
+Mami, with me its always a double date! #petspetspets #datenightMami, conmigo siempre es cita doble! #mascotasmascotas #citanocturna
+
+Pooooooooooooooooooooooooooop alert #petspetspets #shitstinksAlerta de cacaaaaaaaaaaaaaaa #mascotasmascotasmascotas #mierdapestosa
+
+Take me back to shore... I need my litterbox. #petspetspets #cats #leonidaLlévame de vuelta a tierra... Necesito mi caja de arena. #mascotasmascotas #gatos #leonida
+
+The best boys in #Leonida have four legs, fluffy ears and a waggy tail. #petspetspets #pupsquadLos mejores chicos de #Leónida tienen cuatro patas, orejas peludas y una colita muy inquieta. #mascotasmascotas #quadsycachorros
+
+This is NOT #LibertyCity... we have Iguanas not Rats! Wtf, Vice City can get weird but this is outta pocket. #petspetspets #shearatEsto NO es #LibertyCity... tenemos iguanas no ratas! Qué cojones. Vice City puede ser rara, pero esto es pasarse. #mascotasmascotas #esunarata
+
+This is how you stop your roommate from walking all over you... and the counters... and the window sill... and everywhere else lol #petspetspets #catdog #bestiesAsí es como evitas que tu compi de piso se te suba encima... o a la encimera... o al alféizar de la ventana... o a todo quisqui xD #mascotasmascotas #perrogato #mejorescolegas
+
+Treats for the princess #stillsingle #petspetspets #sweettreatBocaditos para la princesa #todaviasoltera #mascotasmascotas #bocaditodulce
+
+Unbothered Queen with her babies and enforcers! #petspetspets #dontmesswithherReina imperturbable con sus bebés y escoltas! #mascotasmascotas #notemetasconella
+
+When your emotional support turns into your #accountability buddy! #petspetspets #womansbestfriendCuando tu apoyo emocional se convierte en tu compi de #disciplina! #mascotasmascotas #mejorcolegadelamujer
+
+You see a snake, I see a pool noodle! #petspetspets #swimready #vicecityTú ves una serpiente, yo veo un churro de piscina! #mascotasmascotas #ganasdebañarme #vicecity
+
+More wildlife: land animals and birds (75)
+
+Wild and farm animal descriptions that /extras/wildlife does not show. Sorted alphabetically by description. Where an animal name from the game text is shown in bold, the pairing is ours: we added it only when the name plainly matches the description.
+
+Red-Shouldered Hawk · A bird of prey with reddish plumage and a long tail, the red-shouldered hawk is common across Leonida, favoring wetlands and forests.
+
+Gulf Coast Sheep · A common sight on farmland across the region, the Gulf Coast sheep is a relatively small species with no wool on its face, legs, or belly - an adaptation to the hot climate.
+
+A large bird of prey found near bodies of water, the osprey is an specialist hunter of fish, aided by excellent visual acuity and reversible toes for gripping its quarry.
+
+Red-Tailed Hawk · A large bird of prey named for its signature plumage, the red-tailed hawk can be seen across Leonida, predominantly in forests, and has a distinctive cry.
+
+A large turkey commonly found in Leonida's forested areas and grassy lowlands. A gentle kill will preserve the quality of the carcass.
+
+A rare variant of the more common Leonida panther with a darker, spotted coat. It is best hunted from a safe distance.
+
+A rare, albino variant of the spectacled caiman, a small species of crocodile found in Leonida's wetlands. A low-power rifle will take it down in one piece.
+
+A rare, colored variant of the more common mottled duck, sometimes sighted on bodies of fresh water around Leonida. A gentle kill will preserve the quality of the carcass.
+
+A semi-aquatic mammal resembling a large rat, the invasive nutria can be sighted in Leonida's wetlands. Hunters using overpowered weapons risk ruining the carcass.
+
+Northern Mockingbird · A small gray-brown bird famed for its intelligence and mimicry, northern mockingbirds can be seen squabbling in forests across Leonida, particularly in northern regions.
+
+American Robin · A small migratory songbird with a reddish breast and gray-black head, the American robin can be occasionally be found in both urban areas and the countryside.
+
+A small wading bird with a distinctive cry, found foraging in coastal areas. Recognizable by the double black bands around its breast.Una pequeña ave zancuda con un graznido muy singular que busca alimento en regiones costeras. Su rasgo más representativo son las franjas negras que le surcan el pecho.
+
+Although rare, this black variant of the Leonida bobcat can occasionally be seen in forested areas. Dangerous if approached, it is safest to hunt at long range.
+
+Although rare, this black-furred fox can occasionally be seen in multiple regions of Leonida. Hunt with a low-power rifle to preserve the carcass.
+
+Spectacled Caiman · Although smaller than the other alligator species with which it shares the wetlands, the spectacled caiman is just as resilient. Hunters stalking this predator are advised to engage from a distance.
+
+Bengal Tiger · An apex predator native to Asia, some Bengal tigers can be found in Leonida's wildlife parks and illegal zoos. Powerful and ferocious, it should be approached with extreme caution.
+
+An uncommon, albino variant of the northern raccoon, found in forests, wetlands and areas with a human population. It's nocturnal, and hunters looking to bag it should stick to low-power weapons.
+
+An uncommon, white-feathered variant of the Leonida wild turkey. Occasionally spotted around Leonida's forested areas and grassy lowlands, and best hunted with a low-power rifle.
+
+An unusual, black and white variant of the eastern cottontail, occasionally seen in multiple regions of Leonida. Hunters should use limited firepower, or risk ruining the carcass.
+
+Despite its rarity, this red-scaled iguana can occasionally be sighted roaming warmer regions of Leonida. It has adapted well to urban environments and seeks out sources of fresh water. A low-power rifle will take it down in one piece.
+
+Despite its rarity, this silver-furred variant of the more common northern coyote can sometimes be seen prowling through forests and wetlands. Best engaged from a distance.
+
+Distinguishable from the better-known American herring gull by its black head and distinctive call, the laughing gull can be seen in coastal regions and urban centers.
+
+Distinguishable from the common box turtle by its bright orange shell, this Gulf Coast species is fond of water and is mostly found in wetlands. A gentle kill will preserve the quality of the carcass.
+
+American Quarter Horse · Famed for its speed over short distances, the American quarter horse can be found grazing on ranches around rural Leonida.
+
+Yellow-Crested Cockatoo · Famous for its signature crest, the yellow-crested cockatoo is a member of the parrot family and is only found in captivity.
+
+Rock Pigeon · Few regions are untouched by the common rock pigeon, and Leonida is no exception. It has adapted particularly well to urban areas.
+
+Found in Vice City's more suburban areas, the spot-breasted oriole is a small songbird, distinguished by the black spots that decorate its orange plumage.
+
+Great Egret · Found in wetlands and occasionally in coastal regions, the great egret is a large wading bird with white plumage and a long, pointed beak. It is highly territorial.
+
+Canada Goose · Identifiable by its black head and white cheeks, the Canada goose is a common sight in wetlands and other bodies of fresh water. Territorial and known to charge humans, hunters are advised to use restraint.
+
+Whooping Crane · Known for its singular call, the whooping crane is a tall, white wading bird with black-tipped wings and a red splash on its forehead. It can be found in wetlands and northern coastal regions.
+
+American Red Fox · Larger than its gray cousins and bearing a white tip on its tail, the American red fox is non-native to Leonida. Found in northern forested areas, it should be hunted with a low-power rifle.
+
+American Pekin Duck · Larger than many other duck species in Leonida, the American Pekin duck can be identified by its robust build, white feathers, and long bill. It can be sighted on farms around the region.
+
+Nile Monitor · Leonida's Nile monitor population owes its existence to escaped or released pets that found a home in the region's wetlands. One of the world's largest lizards, a low-power rifle will put it down clean, but its tough skin makes headshots all the more important.
+
+Scarlet Macaw · Like many parrots, the scarlet macaw is known for its brightly-colored plumage and talent for mimicry, and has been a popular pet for decades. A few can be found in captivity in Leonida.
+
+Polar Bear · Massive and powerful, the polar bear is native to the arctic and is considered the world's most dangerous bear.
+
+Golden Eagle · Named for its distinctive coloration, the golden eagle is a massive bird of prey that hunts small mammals. It can be observed in mountainous northern regions.
+
+Gopher Tortoise · Named for its habit of digging deep burrows, the gopher tortoise can be found in sandy hills and coastal areas. Timid, and quick to withdraw into its shell if threatened.
+
+Blue Jay · Often seen flocking in Leonida's forests and occasionally in urban centers, the blue jay is one of the region's most distinctive birds. It has striking blue plumage and an unmistakable crest.
+
+American Black Bear · Omnivorous and adept at swimming and climbing, the American black bear is at home in a range of habitats, typically favoring forested areas, and is best engaged from a distance.
+
+White-Headed Capuchin · One of Leonida's smaller monkeys, the white-headed capuchin was imported from Central America and a few specimens can be found living in captivity. Noted for its intelligence, it is identifiable by the white fur surrounding its face.
+
+Indian Peacock · Recognizable by its iridescent tail, the Indian peacock can occasionally be spotted running feral in urban areas. Beautiful but loud.
+
+Nine-Banded Armadillo · Seen predominantly in Leonida's northern forests, the nine-banded armadillo is timid, heavily-armored, and surprisingly quick on its feet. Hunters should aim for the head with a low-power rifle, or risk destroying the carcass.
+
+Similar to the blue jay but lacking its signature crest, the blue-gray scrub jay keeps to wetlands and coastal areas, where it can be seen flocking.
+
+Trumpeter Swan · Sleek and elegant, the trumpeter swan can mostly be sighted on ornamental ponds and lakes. Known for its elaborate mating dances and for harassing curious humans.
+
+Orchard Oriole · Smaller and less striking than some of its cousins, the orchard oriole is a small songbird with ochre plumage, and can be seen in mountainous, northern regions.
+
+Alpine Goat · The Alpine goat can be seen in Leonida's farmland and is known to charge careless visitors. Easily recognized by its horns and beard.
+
+American Barn Owl · The American barn owl can be sighted throughout Leonida, especially the northern regions. It is among the region's most successful nocturnal hunters, relying almost entirely on its acute sense of hearing.
+
+American Crocodile · The American crocodile is the largest reptile in Leonida. More comfortable in salt water than an alligator, it can be most commonly sighted in tropical regions and should be engaged from a safe distance.
+
+American Flamingo · The American flamingo can occasionally be spotted in Leonida's wetlands. Once thought extinct in America, it is unmistakable thanks to the pink plumage caused by its shrimp-based diet.
+
+Green Tree Frog · The American green tree frog is found in Leonida's wetlands. Tiny, nocturnal, and well-camouflaged, it is recognizable by its bulbous eyes and spindly legs.
+
+American White Pelican · The American white pelican is the larger of Leonida's two pelican species, and can be found foraging in wetlands, near rivers, and in coastal regions.
+
+Burmese Python · The Burmese python has no predators in Leonida, and thankfully can be found only in captivity. It kills by constriction.
+
+Leonida Bobcat · The Leonida bobcat prowls the forests in search of prey between dusk and dawn, and can be recognized by its shaggy, mottled coat. Naturally shy but dangerous if cornered, it is safest to hunt from a distance.
+
+Leonida Cottonmouth · The Leonida cottonmouth is a highly venomous snake found in the wetlands, and is recognizable by the dark bands running around its thick body. Hunters should use restraint for best results.
+
+Blue Land Crab · The blue land crab can be observed all around Leonida's coastline, where it makes its home in burrows near the water. Recognizable by the bluish tint on its carapace.
+
+Box Turtle · The box turtle is found across Leonida, but is especially common in wetlands, and is named for its ability to seal up its hinged shell like a protective box. Hunters should use restraint or risk destroying the carcass.
+
+Double-Crested Cormorant · The double-crested cormorant is a black-feathered water bird with a hooked beak and an orange face, and is found in wetlands, rivers and coastal regions, mostly in the south of Leonida. They are expert divers.
+
+Eastern Brown Pelican · The eastern brown pelican can be sighted in coastal regions, including urban centers, and is best known for diving into the water to scoop up fish in a specialized pouch beneath its giant bill. The smaller of the region's two pelican species.
+
+Eastern Cottontail Rabbit · The eastern cottontail rabbit is found in most regions of Leonida, and is easily recognized by its fluffy white tail. They're quick to flee and hard to catch, but a low-power rifle will take them down in one piece.
+
+Eastern Gray Squirrel · The eastern gray squirrel is common across Leonida, and can be sighted foraging for acorns, nuts, and seeds. Easy to hunt with a low-power rifle.
+
+Glossy Ibis · The glossy ibis wades through shallow waters, spearing prey with its sickle-shaped bill. This dark-feathered water bird can be found in wetlands and coastal regions.
+
+Gray Fox · The gray fox makes its home throughout Leonida, and can be recognized by its mottled gray and tan fur. Hunt with a low-power rifle to preserve the carcass.
+
+Green Iguana · The invasive green iguana has spread all over warm, southern regions of Leonida, including urban centers. It seeks out sources of water, and like most cold-blooded reptiles, spends the day basking in the sun to maintain its body temperature.
+
+Caspian Tern · The largest bird in the tern family, the Caspian tern is found all around the Leonida coast. Recognizable by its black cap and bright orange beak.
+
+American Alligator · The most famous resident of the wetlands, the American alligator is an apex predator perfectly adapted to its environment. Well camouflaged and easy to miss, hunters should engage it from a distance.
+
+Northern Raccoon · The northern raccoon is nocturnal and can be found in urban areas where a human population provides easy scavenging, as well as forests and wetlands. Hunt with a low-power rifle to preserve the carcass.
+
+Herring Gull · The opportunistic herring gull takes full advantage of human populations, and can be seen scavenging in any urban area with a nearby source of water.La gaviota argéntea es un ave oportunista que ha aprendido a subsistir con los despojos de la población humana, y se la puede ver rapiñando en cualquier zona urbana con aguas cercanas.
+
+Purple Gallinule · The purple gallinule is a small wading bird with blue-green plumage and extremely long toes. While they can fly, they are typically seen running or swimming through the wetlands of Leonida.
+
+Roseate Spoonbill · The roseate spoonbill is a large wading bird with a wide-tipped bill and bright pink plumage resulting from its diet. Once hunted to near extinction in North America, they can now be found in Leonida's wetlands.
+
+The sanderling is a small wading bird found in sandy coastal areas across Leonida. It has mottled gray-white plumage and a pointed, elongated bill which it uses to hunt buried prey.
+
+Southern Toad · The southern toad is nocturnal, spending the day in a burrow that it digs in areas with soft soil. It can be spotted in wetlands and farmland.
+
+American Goldfinch · The striking American goldfinch is easily spotted thanks to its bright plumage, and is mostly found in northern forests. It is surprisingly territorial.
+
+The tiny house mouse is a common pest most likely to be found in urban centers. Mostly nocturnal.
+
+This blue, gray, and white heron can be found in wetlands. Smaller than many of its relatives in the heron family.
+
+This rare iguana lacks any red or yellow pigment in its scales, making it a striking electric blue. It prefers warmer, southern regions including urban centers with a source of fresh water. A low-power rifle will take it down in one piece.
+
+Huntable animals and their carcass conditions are on Wildlife.
+
+More wildlife: fish and sea life (28)
+
+Fish and sea animal descriptions that /extras/wildlife does not show. Sorted alphabetically by description. Where an animal name from the game text is shown in bold, the pairing is ours: we added it only when the name plainly matches the description.
+
+A bright blue fish with a striking yellow tail, the damselfish favors warmer waters to the south and west of Leonida.Un pez de color azul brillante con una llamativa cola amarilla. El pez damisela prefiere las aguas más cálidas del sur y el oeste de Leónida.
+
+Tiger Shark · A huge nocturnal predator, the tiger shark is found throughout Leonida's oceans. Easily identified by the stripes decorating its skin.
+
+Atlantic Tarpon · A large-mouthed fish with silver-green scales, the Atlantic tarpon is found everywhere in Leonida's oceans, in both coastal and deeper waters.
+
+A midsize freshwater fish with dull brown scales and a spiny dorsal fin, found living in Lake Leonida. Some members of the species have been spotted exhibiting unusual changes.Este pez de agua dulce de tamaño medio, color parduzco y aleta dorsal espinosa mora en las aguas del lago Leónida. Se han observado cambios atípicos en algunos ejemplares de la especie.
+
+A mutated form of the common salt fish, this unusual variant owes its appearance to industrial waste in Lake Leonida.
+
+Atlantic Spadefish · A small, disc-shaped fish with a distinctive dorsal fin and black stripes, the Atlantic spadefish can be found in most regions of the Leonida coast.
+
+Red Lionfish · Among the most dangerous fish on earth, the red lionfish is an invasive species that can deliver a powerful venom through its colorful spines. It can be found in southern coastal waters.
+
+Black Drum · Easily recognizable by its black stripes and beard-like barbels, the black drum can be found in coastal waters to the north and west.
+
+Mahi-Mahi · Easily recognized by its blue-green coloration, bulbous head, and thick dorsal fin, the mahi-mahi can be found in coastal reefs and deeper waters surrounding Leonida.
+
+Bottlenose Dolphin · Famed for its intelligence, the bottlenose dolphin is a common sight in the oceans surrounding Leonida, and can be recognized by its long snout and the distinctive clicking sound it makes.
+
+Known for its mottled, brightly-colored scales, the koi was created through the selective breeding of domestic carp. Many can be found in man-made freshwater ponds, serving as status symbols for the elite.
+
+Yellowtail Snapper · Named for its forked, brightly-colored tail, the yellowtail snapper lives in coastal waters to the south and deeper waters to the west.
+
+Blacktip Shark · One of the region's smaller shark species, the blacktip shark can be seen in the ocean west of Leonida, and gets its name from the distinctive coloration of its fin tips.
+
+Atlantic Sailfish · The Atlantic sailfish can be found in the cold, deep waters to the east of Leonida. With its huge dorsal fin, needle-like snout, and vivid scales, it is one of the region's most recognizable fish species.
+
+Black Grouper · The black grouper is actually olive-colored with a mottled tortoiseshell pattern, and mostly lives in coastal and deeper waters to the west of Leonida.
+
+Giant Oceanic Manta Ray · The giant oceanic manta ray glides through the deep oceans, propelled by its massive, wing-like fins. It has an enormous brain and is thought to be very intelligent.
+
+The goliath grouper is a large saltwater fish with mottled, brownish scales, and favors tropical coastal waters and reefs.
+
+Green Moray Eel · The green moray eel is easily recognized by its slim profile and distinctive coloration. It makes its home in the coral reefs of Leonida's coastal waters.
+
+Humpback Whale · The humpback whale is best known for breaching the deep ocean surface in acrobatic displays. Easily distinguished from other large whales by its elongated flippers and the bumps on its head.
+
+The largest of all tuna fish, the massive bluefin swims throughout Leonida's deep oceans, propelled by powerful muscles and a big appetite. It is one of the few warm-blooded fish, and a popular ingredient in sushi.
+
+Sperm Whale · The largest toothed predator on earth, the sperm whale also has the biggest brain of any animal. Occasionally glimpsed in the deep oceans surrounding Leonida, it can be identified by its large, angular head.
+
+Channel Catfish · The most common catfish in North America, the channel catfish can be identified by its whisker-like barbels and is found in wetlands.
+
+Nurse Shark · The shy, docile nurse shark favors ocean reefs, but can be seen gathering in large groups near the coast at night. Recognizable by the barbels that dangle above its jaws.
+
+The silver-scaled permit can be identified by its bulbous profile and scythe-shaped dorsal fin, and is found throughout Leonida's oceans.
+
+American Eel · The slender American eel can be recognized by the dorsal and ventral fins that run down its length, connecting at the tip of its tail. It can be found in nearly all bodies of fresh water.A la esbelta anguila americana se la reconoce por las aletas dorsales y pectorales que sobresalen de la alargada silueta que va de la cabeza a la cola. Se encuentra en prácticamente cualquier masa de agua dulce.
+
+Spotted Moray Eel · The spotted moray eel uses its distinctive pigmentation to blend in against the coastal coral reefs where it makes its home.
+
+Atlantic Thread Herring · The tiny Atlantic thread herring is notable for its trailing, hair-like dorsal fin, and is found off Leonida's west coast and in deeper waters to the east.
+
+The world's largest hammerhead shark, the great hammerhead is an apex predator found in the waters surrounding Leonida. It has little interest in humans.
+
+Fishing spots and catches are on Fishing.
+
+More wildlife: famous and mutated animals (15)
+
+Descriptions of one-off, famous and mutated animals. Sorted alphabetically by description. Where an animal name from the game text is shown in bold, the pairing is ours: we added it only when the name plainly matches the description.
+
+A common land crab that escaped from a lab, where it was artificially mutated to monstrous proportions.Un cangrejo terrestre común que ha escapado de un laboratorio en el que lo sometieron a mutaciones artificiales hasta que adquirió un tamaño monstruoso.
+
+Mutated American Crocodile · A grotesquely mutated American crocodile with an extra appendage.Un cocodrilo americano con una mutación grotesca que le ha proporcionado un apéndice adicional.
+
+Mutated Mottled Duck · A mottled duck, mutated and deformed by industrial waste.Un pato moteado que, a causa de los vertidos industriales, ha sufrido mutaciones y deformidades.
+
+A pelican mutated by industrial waste. Has too many eyes.Un pelícano que ha mutado debido a los vertidos industriales. Tiene más ojos de la cuenta.
+
+A two-headed American alligator, the result of an unusual mutation.
+
+Mutated American Herring Gull · An American herring gull suffering from unnatural mutations.Una gaviota argéntea americana que ha sufrido mutaciones antinaturales.
+
+Bizarre and highly belligerent boar with a unique coat and exceptionally long mane. Its broken tusks can still be lethal.Un verraco insólito y sumamente agresivo con excepcional pelaje y crines más largas de lo habitual. Aunque quebrados, sus colmillos pueden ser letales.
+
+Highly unusual fox whose snow-white fur and long ears give it a mystical, otherworldly quality. Said to have eaten a Snapmatic-famous parrot.
+
+Jet-black crocodile whose overgrown fangs have penetrated its own snout. Highly dangerous, more closely resembling a prehistoric creature than a present-day animal.
+
+Large bear that has evaded the Wildlife Conservation Department for years, with sometimes fatal results. Dangerous if provoked.
+
+Notably shaggier than other members of its species, this orange-gold coyote is infamous for devouring neighborhood cats, and will attack humans on sight.Este coyote de pelaje pajizo anaranjado, más desgreñado que el ejemplar medio, se ha ganado muy mala fama devorando gatos del vecindario. Si se topa con humanos, ataca sin dudar.
+
+The first dodo seen on earth for hundreds of years, created for a publicity stunt using advanced cloning techniques.El primer dodo visto sobre la faz de la Tierra desde hace siglos. Fue creado como reclamo publicitario utilizando técnicas avanzadas de clonación.
+
+This heavily-scarred alligator is said to have killed several people. The wounds covering its swamp-stained body suggest that it is extremely resilient.
+
+This uncanny, purple-furred panther resembles a saber-toothed ancestor, and is exceptionally dangerous. Rumored to have killed and eaten multiple runners.
+
+Unique Buck · Unique whitetail buck with overgrown antlers, suggesting that it enjoys dominance over other members of its species. Hostile, and very likely to charge human intruders.Excepcional ejemplar de ciervo macho de cola blanca con cuernas descomunales que dan a entender una tendencia a dominar a sus congéneres. Es de temperamento hostil, por lo que cabe esperar que embista a quien invada su hábitat.
+
+More sea life (1)
+
+One more field guide text.
+
+Famed for its bizarre appearance and potentially lethal sting, the Portuguese man o' war can be spotted floating on the ocean surface from the southeast to the northwest. To be avoided.
+
+Holstein cattle (1)
+
+One more field guide text.
+
+Holstein cattle are found in farmland, and are unmistakable thanks to their black and white coloration. The backbone of Leonida's dairy industry.
+
+Chimpanzees (1)
+
+One more field guide text.
+
+Powerful, intelligent, and highly adaptable, chimps can be found in some of Leonida's research facilities and exotic zoos.Fuertes, inteligentes y con una gran capacidad de adaptación, puedes ver chimpancés en algunas de las instalaciones de investigación de Leónida y en los zoológicos de especies exóticas.
+
+Naming a pet (1)
+
+A piece of advice about pet names. The text doesn't say where it appears.
+
+Word of advice: Never name a pet after an ex-wife. The next one will not see the humor.
+
+Muffins (1)
+
+A memorial line for a pet called Muffins. The text doesn't say where it appears or what kind of animal Muffins was.
+
+You have left Paw Prints on Our hearts! MUFFINS¡Has dejado una huella en nuestros corazones! MUFFINS
+
+Source
+
+Every line comes from the text in the game files of GTA VI (version 1.0.2.1, Xbox Series), with the Spanish (Spain) text where we could pair it. The summary at the top, the sections, the order of the objectives and the headings are ours. Some posts contain strong language, as in the game.
+
+Spotted a mistake? Tell us on Discord.
+
+More lists
+
+More challengesStunt jumpsDrug labsMore placesMissing personsHome lifeRacesGarages and vehiclesMore unique carsBuckMe bankMemesRobberiesWellnessMore tipsCryptoFurriesMagazinesNavy ORCAsPranks and challengesBooksJournals and notesWinesComicsBurg IndustriesAhol Sniffs GlueCamila FuentesKirk and Mr MangroveAbandoned placesBeefslapValentinaKilltelligencePreppersMattia and KatPresident RussoDodos Rising1010 muralsFire tower logsHalifaxGiorgioPeeweesTyroneNavarro familyWymanKordellAbeCalRaulBrian and DonnieBoobieDunkFOILEDReal DimezBillyKentonNo FlushersCellericaPapa AudacityRules and quick tipsGangs and gang operationsGyms and fitnessCar thefts and robbery jobsSide activitiesWAiNK app descriptionsFishing guideControls: every buttonCheatsUnique cars and where to find themWildlife field guideTrading cardsNews articlesTV news broadcastsTreasure: doubloons and meteoritesHow to play, in the game's own wordsBars, food and storesArcade perks (zombie survival)ChallengesFood and drinksActivities: races, mini golf, shooting ranges and moreShops and what they sell
+

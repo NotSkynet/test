@@ -1,0 +1,557 @@
+PAGE: Races and time trials
+Source: https://six.mics.dev/extras/races
+========================================================================
+GTA VI · From the game's own text
+
+Races and time trials
+
+GTA VI's races and time trials in the game's own text: the race routes, the time trials and stunt runs at the raceways, Thrillbilly Mud Club and Mount Kalaga, the help text, where the street and off-road crews meet, the raceway ads and the messages about races. The route descriptions don't say which track they belong to, so they are listed on their own.
+
+Track race routes (10)
+
+Route descriptions for the track races, including the demolition and figure 8 races, in alphabetical order. The text doesn't say which track each one is on.
+
+A demolition race around the oval's edge.
+
+A figure 8 demolition race across the oval.
+
+A figure 8 race across the oval.
+
+A high-speed, mid-length race with challenging corners.
+
+A lengthy, counterclockwise race with sweeping turns and fast straights.
+
+A mid-length race that starts out simple but gets tougher.
+
+A quick race with sharp corners and fast straights.
+
+A quick, counterclockwise race with sharp corners and fast straights.
+
+A simple race with sharp turns and big jumps.
+
+The raceway's longest, most demanding counterclockwise route.
+
+Street and cross-country routes (5)
+
+Route descriptions for races away from the tracks, in alphabetical order.
+
+Max out your speed and race down Vice City's busiest freeways.
+
+Race around the hazardous remnants of Lummox County's mining operations.
+
+Race in a loop through the dense orchards and steep ravines of Manifest Canyon.
+
+Race in a loop through the sprawling wetlands of Grassrivers.
+
+Race north through Vice City, along the edge of Catalan Bay.
+
+Time trial and event names (11)
+
+Names of time trials, stunt runs and race events, in alphabetical order.
+
+Boone Speedway - Elimination Races
+
+Boone Speedway - Speedway Trial
+
+Gellhorn Raceway - Dragway Trial
+
+Gellhorn Raceway - Raceway Trial
+
+Mud Club: Time Trial Challenge
+
+Thrillbilly Mud Club - Air Time Stunt Run
+
+Thrillbilly Mud Club - Dirt Track Races
+
+Thrillbilly Mud Club - Oval Trial
+
+Thrillbilly Mud Club - Swamp Run Trial
+
+Waning Sands - Motocross Stunt Run
+
+Waning Sands Motocross Stunt Run
+
+Time trials and stunt runs (19)
+
+What each time trial or stunt run asks of you, in alphabetical order. Only some lines name the place.
+
+A stunt run at Thrillbilly Mud Club. Max your score by staying airborne as long as possible.
+
+A stunt run on a makeshift BMX track. Max your score by pulling off stunts and air time.
+
+A stunt run on the motocross track at Waning Sands. Max your score by pulling off stunts and air time.
+
+A swampy foot race at Thrillbilly Mud Club. Cross the finish line as fast as possible.
+
+A time trial at Ambrosia Raceway. Cross the finish line as fast as possible.
+
+A time trial at Gellhorn Dragway. Cross the finish line as fast as possible.
+
+A time trial at Thrillbilly Mud Club's dirt track. Complete laps as fast as possible.
+
+A time trial at Thrillbilly Mud Club's oval track. Complete laps as fast as possible.
+
+A time trial down the slopes of Mount Kalaga. Cross the finish line as fast as possible.
+
+A time trial on Thrillbilly Mud Club's drag strip. Cross the finish line as fast as possible.
+
+Compete in a time trial at Thrillbilly Mud Club. Drive to the top of the hill in the fastest time possible.
+
+Race a bicycle down the slopes of Mount Kalaga and cross the finish line as fast as possible.
+
+Race a single lap around the motocross track and complete laps as fast as possible.
+
+Race around the speedway and cross the finish line as fast as possible.
+
+Race around the track and complete laps as fast as possible.
+
+Race straight down the drag strip and cross the finish line as fast as possible.
+
+Race straight down the dragway and cross the finish line as fast as possible.
+
+Scramble up the Mud Club's steepest slope and reach the summit as fast as possible.
+
+Speed around the raceway and cross the finish line as fast as possible.
+
+Drone time trials (16)
+
+Descriptions of the Top Fun drone time trials around Leonida, then the entry and help text.
+
+Compete in drone time trials around Vice Beach and St. Vitus Medical Center.
+
+Compete in drone time trials around the docks and factories of Draper Island.
+
+Compete in drone time trials around the hotels and industrial buildings of Dalton Island.
+
+Compete in drone time trials around the industrial sites and public spaces of Hamlet.
+
+Compete in drone time trials around the logging sites and lakeside cabins of Millport.
+
+Compete in drone time trials around the luxury resorts of Vice Beach and the St. Vitus Medical Center.
+
+Compete in drone time trials around the pristine streets and landmarks of wealthy Capri.
+
+Compete in drone time trials around the rugged hills, mines, and factories of Moreau.
+
+Compete in drone time trials around the streets and farmland of Port Gellhorn.
+
+Compete in drone time trials around the tourist attractions, shopping malls, and construction sites of Waning Sands.
+
+Compete in drone time trials around the tourist spots and construction sites of Waning Sands.
+
+Compete in drone time trials around the tourist spots and shopping districts of Downtown.
+
+Compete in drone time trials around the tourist spots of Buckskin Swamp.
+
+Compete in drone time trials around the winding industrial and commercial districts of Balsero.
+
+Pay the entry fee to unlock Top Fun Drones at this location.
+
+Look for a Top Fun van in spots around Leonida to enter drone time trials and win cash prizes. Pilot a drone around a variety of courses as fast as possible without missing any checkpoints. While racing, hold to fly up and to fly down. Tip: Hold and steer with to keep your momentum when flying the drone.
+
+Race help and notices (8)
+
+The game's help text and notices about races.
+
+Complete available race routes to unlock new ones.
+
+Racing in Leonida requires a vehicle with a certain street or off-road rating. Check your engine to view its ratings.
+
+Your vehicle will be allowed entry into an organized race only if it has a suitable race rating. Race ratings can be improved by upgrading your vehicle at a mod shop Asphalt rating Off-road rating If the rating doesn't meet the requirements, you'll have to bring another vehicle or rent one for a fee. Tip: Get in a vehicle and hold to reveal a vehicle's stats, including its race ratings.
+
+Your vehicle will be allowed entry into an organized race only if it has a suitable race rating. Race ratings can be improved by upgrading your vehicle at a mod shop Asphalt rating Off-road rating If the rating doesn't meet the requirements, you'll have to bring another vehicle or rent one for a fee. Tip: Get in a vehicle then hold and release to reveal a vehicle's stats, including its race ratings.
+
+Dirt racing is now available on the map.Las carreras en tierra ya están disponibles en el mapa.
+
+More street races are available at Xero Gas in La Perle.Hay más carreras urbanas disponibles en la gasolinera Xero de La Perle.
+
+The Mud Club has shut down due to a disturbance. Come back when things cool down.
+
+You've unlocked a new racing tattoo design available at any parlorHas desbloqueado un nuevo diseño de tatuaje de carreras, disponible en cualquier salón de tatuajes.
+
+Where the races are (17)
+
+Map and event descriptions for the race venues and the crews that meet for illegal races, in alphabetical order.
+
+A crew regularly meets and races out of Salton. If you prefer, they'll loan you a decent car for $100.
+
+Beat the other racers and take home the cash.
+
+Check out track racing at Gellhorn Motorsports Park.
+
+Churn up some mud and win cash prizes at Leonida's wildest dedicated off-roading park.
+
+Hit 'n' Run VC regularly meet at this Ocean Beach parking garage for illegal street races through Vice City.
+
+Hit 'n' Run VC regularly meet at this gas station in La Perle for illegal street races through Vice City.
+
+Hit 'n' Run VC regularly meet at this old stadium in Gloriana Key for illegal street races through Vice City.
+
+Join and earn cash racing with the Hit 'n' Run VC racers in Salton.Únete y gana dinero compitiendo con los corredores de Hit 'n' Run VC en Salton.
+
+Mud track where dirt racers compete in off-road vehicles.Pista de barro donde se disputan carreras de todoterrenos.
+
+Put your skills to the test against the Animal Crackers off-road enthusiasts, and win cash prizes on the most challenging cross-country routes in Leonida.
+
+Smash your way to victory in demolition events and earn cash prizes for winning - or simply surviving.
+
+Tear around the mud oval in an ultra-light race buggy, and earn cash prizes for beating your rivals.
+
+The Animal Crackers off-road enthusiasts regularly meet at this store for illegal cross-country races.Los amantes del todoterreno, los Animalotes, se juntan regularmente en esta tienda para hacer carreras ilegales campo a través.
+
+The Animal Crackers off-road enthusiasts regularly meet by this bar for illegal cross-country races.
+
+The Animal Crackers off-road enthusiasts regularly meet by this old barn for illegal cross-country races.Los amantes del todoterreno, los Animalotes, se juntan regularmente en este viejo granero para hacer carreras ilegales campo a través.
+
+The Animal Crackers off-road enthusiasts regularly meet here for illegal races.
+
+There's prize money to be won at Thrillbilly Mud Club if you're willing to get down and dirty.
+
+At Thrillbilly Mud Club (5)
+
+The stalls and services at the Mud Club, in alphabetical order.
+
+Merch stall selling souvenir Mud Club clothes and accessories.
+
+Small garage at Thrillbilly Mud Club offering minor vehicle repairs.
+
+Tent at Thrillbilly Mud Club, serving Mexican sandwiches, beer, and soft drinks.
+
+Thrillbilly Mud Club Drinks Tent
+
+Thrillbilly Mud Club Merch Stall
+
+Race vehicle classes (6)
+
+Descriptions of the race vehicle classes, in alphabetical order.
+
+Bespoke, race-ready motorcycles, prepped for Leonida's track and off-road circuits.
+
+Custom race cars, tuned and modded for Vice City's illegal street scene.Coches de carreras tuneados y preparados para competir en careras clandestinas de las calles de Vice City.
+
+One-of-a-kind vehicles, specially modded to tear up Thrillbilly Mud Club.
+
+Specialized off-road vehicles, ideal for cross-country racing and adventuring.Vehículos todoterreno especializados, ideales para carreras campo a través y vivir aventuras.
+
+Stripped-down, reinforced cars used in destructive track races where survival is not guaranteed.
+
+Track racing cars, tuned and modified for competitive performance.
+
+Racing mod shops (4)
+
+Shops that tune vehicles for racing, in alphabetical order.
+
+They specialize in racing mods for a range of vehicles.
+
+Two Wheel Fury Motorsports offers exclusive builds to style and tune bikes for street racingTwo Wheel Fury Motorsports ofrece diseños exclusivos para decorar y tunear motos para carreras urbanas.
+
+Vice Auto Customs offers exclusive builds to style and tune vehicles for street racing
+
+Whisler Motorsport offers exclusive builds to style and tune vehicles for track racing
+
+Race cars (3)
+
+Unique vehicles the text describes as built for racing, in alphabetical order.
+
+'90 Annis Elegy with an anime-inspired design. Uniquely modded for street racing by Jason and Yago.
+
+One-of-a-kind '90 Annis Elegy, customized for street racing with a striking livery. Special GTA+ reward.
+
+Track-ready Grotti Itali RSX with a racing livery. Found at Gellhorn International Raceway.
+
+Raceway ads (7)
+
+Posters and ads for Gellhorn International Raceway.
+
+GELLHORN INTERNATIONAL RACEWAY 500500 MILLAS DE LA PISTA DE CARRERAS INTERNACIONAL DE GELLHORN
+
+GELLHORN INTERNATIONAL RACEWAY 500 America's premier endurance race is back! Join us for another year of the Gellhorn 500 where the world's best drivers will compete for the ultimate prize in American motorsports. Get your tickets now by calling: 1-999-FAST Kinetline | LTD | Patriot Beer | Lombank Atomic | Want | Xero Gas | Oilio Crowex | Chepalle | Sidio
+
+GELLHORN INTERNATIONAL RACEWAY In association with Lombank
+
+GELLHORN INTERNATIONAL RACEWAY RALLY X RALLY-CROSS HAS ARRIVED! Lombank | Atomic | Kinetline | Sprunk
+
+Come and see America's finest take on a mix of technical tarmac and dirt track sections in a true test of racing ability! Call: 1-999-RACE-DAY WHERE TO FIND US We're located just south of Port Gellhorn, off the Interstate 404 highway.
+
+Welcome to HELLHORN! Take on Leonida's most famous and longest racing circuit. Set a new PB or duke it out with your buddies to see who'll be crowned king of the 'horn! Learn from our racing professionals and get the chance to drive race-spec, derestricted cars that you won't find anywhere else. BOOK YOUR TRACK DAY NOW! SCAN ME¡Gellhorn te da la bienvenida al infierno! Compite en el circuito de carreras más famoso y largo de Leónida. ¡Bate tu récord o desafía a tus colegas para ver quién emerge triunfante! Aprende de nuestros profesionales de las carreras y obtén la oportunidad de conducir coches de competición sin restricciones que no encontrarás en ningún otro sitio. ¡RESERVA TU FECHA YA! ESCANÉAME
+
+TAG US while you race! @GELLHORNRACEWAY¡Etiquétanos mientras corres! @GELLHORNRACEWAY
+
+Headlines (2)
+
+News headlines about racing, in alphabetical order.
+
+Drones strike Vice City: is the fun new racing trend something to worry about?
+
+The Thrillbilly Mud Club – a primordial love letter to AmericaEl club del barro Thrillbilly: una rústica carta de amor a Estados Unidos
+
+Racing with Yago (4)
+
+Yago's street-racing jobs. The order is our best guess; the text doesn't number them. The last line gives away part of the story.
+
+Yago, a street racer, wants you to mentor him. Visit his restaurant in Little Cuba to lend a hand.Yago, un piloto callejero, quiere que lo asesores. Visita su restaurante en Little Cuba para echarle una mano.
+
+Yago's car is beat up, but it has potential. Help him get it ready for the next race.
+
+Yago has invited you to join a race with him.
+
+Hey, you know that guy Yago from the races? Dude was a cop.sabes Yago, el d las carreras? resulta q era poli.
+
+Messages about races (35)
+
+Texts and posts about races. The four mud-racing tips come first, then the rest in alphabetical order. The text doesn't always say who sends each one.
+
+Hey, just thinking, if you like fucking up some mud, you should race these dudes that meet up at Rancher's Roadhouse. North side of Millport. They ride on anything, streets, backroads, dirt trails, backyards and shit. Check it out. Or don't. I ain't your boss.Os comento: si os gusta gozar en el barro, deberíais enfrentaros a estos tíos que se reúnen en el Ranchers Roadhouse. En la zona norte de Millport. Compiten donde sea: calles, carreteras secundarias, caminos de tierra, patios y toda la pesca. Echad un vistazo. O no. No soy vuestro jefe.
+
+Hey, just thinking, if you like fucking up some mud, you should race these dudes that meet up at Redshaw's, off Forest Mill Road, north of Kalaga Reservoir. They race on anything, streets, backroads, dirt trails, backyards and shit. Check it out if you want. Or don't. I ain't your boss.
+
+Hey, just thinking, if you like fucking up some mud, you should race these dudes that meet up at the gas station on the southside of Grayson. They ride on anything, streets, backroads, dirt trails, backyards and shit. Check it out. Or don't. I ain't your boss.
+
+Hey, just thinking, if you like fucking up some mud, you should race these dudes that meet up near Big Pine. Head north outta Watson Bay on Sweetbay Road and look for the fucked up barn off the road to the right. Those guys ride on anything, streets, backroads, dirt trails, backyards and shit. Check it out. Or don't. I ain't your boss.Os comento: si os gusta gozar en el barro, deberíais enfrentaros a estos tíos que se reúnen cerca de Big Pine. Id hacia el norte desde Watson Bay, por Sweetbay Road, y buscad un granero hecho polvo junto a la carretera, a mano derecha. Compiten donde sea: calles, carreteras secundarias, caminos de tierra, patios y toda la pesca. Echad un vistazo. O no. No soy vuestro jefe.
+
+Damn, I heard about that shit at the raceway. I knew that shit was risky, but goddamn. What went wrong?
+
+Did yall see this?? MORE weekend warriors. Supercars suuuuuck.
+
+Gonna see what's going on with this street race.
+
+Hey. If u wanna race a bunch of us get into it up at Grayson. Come thru bring ur moneyBuenas. Si te animas a una carrera vamos unos cuantos a Grayson. Vente y trae pasta
+
+I better see u at this next race, bro! we have motion now we gotta keep it, right??
+
+I don't race bikers its against my sexuality.No corro contra moteros, va en contra de mi sexualidad.
+
+It's official yall, these supercar WWs think they OWN this place. One of yall needs to set em right.
+
+K SOMEONE needs to show these WW supercar douchebags whats upppp.
+
+K who's gonna race these weekend warriors yall, someone needs to shit on these dorks.
+
+OK that's it, pack it up yall, if no one here is gonna show these superbike assholes how to race we should just go on home.
+
+Race day baby! Shoutout Jason and Lucia – spots open!!
+
+Races are lame, I went and got a coffee. Have fun!Paso de las carreras, me he ido a tomar un café. ¡Pásalo bien!
+
+THAT SHIT WAS A MOVIE!! Easily best race! EASILY!
+
+Thanks again, I won the race! As a thank you, visit my buddy's customs shop. Get a free car mod, on me.
+
+That race was wild had to take the ride to the car wash haha.Qué locura de carrera. Me ha tocado ir al autolavado jaja.
+
+That's the one! You know, some idiot took a GT to the mud club once. Knowin that place, it never left.
+
+YO! When's the next race?! Let's get to it!
+
+Yo so we headin up to Ranchers to race if you wanna roll I need some beer money for the weekend
+
+Yo! this race gonna be SICK! inviting EVERYONE!
+
+ay! we trynna get this race going! PULL UP!
+
+bro took me right back to that first racem recordo a mi primera carrera
+
+bro u missed a great race bro!colega t perdiste una pedazo de carrera!
+
+cause of that first race bro u don't remember??
+
+every race gotta be like that one, shit was
+
+good race, next one gotta be even betterbuena carrera, la próxima será aún mejor
+
+got some races goin in Gloriana Key, slide thruestamos haciendo carreras en Cayo Gloriana, animaos
+
+whatever. U wanna race so bad pull up in Salton bro. Alley off Westbrook Dr.
+
+whatever. U wanna race so bad pull up in Salton. Alley off Westbrook Dr.
+
+whoevers looking to race, pull up to Salton
+
+yo race boutta start, pull up yall
+
+yooo how bout that race?? it's been a minute bro I need u out there!
+
+More race descriptions (3)
+
+Route descriptions that name their place, in alphabetical order. The text doesn't say which race or time trial each one is.
+
+Speed down the runways of VCIA, and watch out for the cops.
+
+Speed through Millport, negotiating treacherous logging sites and lumber yards.
+
+Tear across the manicured greens and fairways of Mount Hailes Country Club.
+
+More about Yago (6)
+
+Objectives and messages about Yago outside the races: a deal he's brought in on, laying low, and his car. Several give away what happens to him. The text doesn't name every sender. In alphabetical order.
+
+Guys I got bad news... Yago got in a fucked up crash and he didn't pull thru.
+
+Join Yago at a meeting with a local drug dealer. He's waiting at the restaurant.
+
+Yago is finally being brought in on a deal. Back him up and make sure it goes smoothly.
+
+Yago, don't fucking invite anyone bro, we been thru this.
+
+Yago, stfu. jay, while we lay low, get Yago's ride fixed up. I want it fresh for my drive home
+
+yo, anyone got Yago's ride? that ugly ass car had a fire set up. RIP fr though
+
+New route posts (3)
+
+Three posts or messages announcing a new route or track. The text doesn't say which race they're about. In alphabetical order.
+
+YO! NEW ROUTE ALERT!! This shit is
+
+Yooo yall we got the new track set up who's down for some offroad shit lets goooooooo!!!
+
+yall peep this new route? looks fun
+
+Nice riding (1)
+
+A text after a ride, saying to beat "one of my guys" next time. The text doesn't name the sender; that it's about a race is our reading.
+
+Yo, nice riding. U kinda sucked, but u handled your shit. Get out there again and beat one of my guys and maybe we'll talk about getting some real money.
+
+Racing crew chat (5)
+
+Group-chat lines about racing: Redshaw's and Big Pine (two of the Animal Crackers meet-ups above), the throttle, and nitrous on a turn. The text doesn't say who sends them. "redshaws = colbys now" is a joke in the chat; we don't know of any renamed place. In alphabetical order.
+
+Big Pine crew ftw! Get up there, gimme some competition.
+
+Redshaws was lit! LMK when yall wanna get smoked again
+
+Yall still tryin' to toggle the throttle or what?! Show these bikers wassup! C'mon!Seguís intentando atinarle al acelerador o qué?! Que estos moteros se enteren de lo que es bueno! Vamos!
+
+name change yall redshaws = colbys nowcambio de nombre gente. ahora redshaws = colbys
+
+really can't use nos on a turn? like ever?
+
+A RIP text (1)
+
+A text about someone who died, joking about his driving. That it's about the raceway crash in the messages above ("I heard about that shit at the raceway") is our guess.
+
+Shit. RIP. Guess he can suck at driving in heaven now.Joder. DEP. Ahora podrá correr como la mierda en el cielo.
+
+Meet us at Redshaw's (1)
+
+One more invite to race at Redshaw's, one of the Animal Crackers meet-ups above. The text doesn't say who sends it.
+
+Sup. We gon hit up Redshaw's if you lookin to get smoked. Meet us up there
+
+Grayson again (1)
+
+A text about going back to Grayson, where one of the Animal Crackers meet-ups above is. That it's about racing is our guess.
+
+We should hit up Grayson again
+
+After the race (3)
+
+Three more texts in the style of the race messages above: running "that one back", "That shit was a movie!" (like "THAT SHIT WAS A MOVIE!! Easily best race!" above), and someone who already raced "em" and crashed. The text doesn't name the senders; that they're about the races is our reading. In alphabetical order.
+
+That shit was a movie! thnx again for taking us out.
+
+Ye I already raced em I took two of em out before I crashed I already did my duty.
+
+def gotta run that one back, shit was on another level
+
+Round 2 in La Perle (1)
+
+A text about "pulling up to the La Perle spot for round 2". Hit 'n' Run VC meet at a gas station in La Perle (see the venues above); that this is that spot is our reading. The sender isn't named.
+
+good shit guys. we pulling up to the La Perle spot for round 2. if not, catch you on the next onebuen material chicos. paramos en el sitio de La Perle para la segunda ronda. si no, nos vemos en la proxima
+
+A route name and a ticket sign (2)
+
+A route name, "Country Counterclockwise Route", and a shouted version of the ticket line in the raceway ad above ("call 1-999-FAST"). The text doesn't say which race the route is for. In alphabetical order.
+
+Country Counterclockwise Route
+
+GET YOUR TICKETS! CALL 1-999-FAST
+
+More race chat (6)
+
+Six more texts in the style of the racing crew chat above: Grayson again, Ranchers again (Rancher's Roadhouse is where the mud racers meet), a crazy run, a legendary night. The text doesn't name the senders; that they're about the races is our reading. In alphabetical order.
+
+Grayson was fast and WEIRD lol. Gotta do that againEn Grayson era todo rápido y raro XD. Hay que repetir
+
+THATS WAT IM TALKIN BOUT!! RUN THAT BACK!!
+
+We gotta do Ranchers again! Yall messed me up
+
+ayyyy that run was crazy!!! cant believe I almost didn't pull up!
+
+been racin like crazy and I'm SPANKIN homies out therepilotndo y apalizando rivales como si n hubiera mañana
+
+legendary night. all yall that bailed fucked up
+
+Next level route (1)
+
+One more route text, like the new route posts above: "this route I came up on, next level". The sender isn't named.
+
+yo fam, this route I came up on, next level
+
+Your student (12)
+
+Twelve texts from someone you were teaching: "I was doin everythin u taught me", "ur not even gonna check on ur student", "I was killin it for like 5 seconds", and upset texts after being left behind. Yago wants you to mentor him ("Racing with Yago" above), so that these are from Yago is our guess; the text doesn't name the sender or say what the lessons were. In alphabetical order.
+
+I thought u wanted to teach me.
+
+I told u about my brothers n shit man that's cold.te hable de mis hermanos y todo! mira que eres frio.
+
+I was doin everythin u taught me
+
+I was doin everythin u taught me. n shoulda seen the car broAplike todo lo que m enseñaste, tnias q haber visto el coche tío
+
+I was killin it for like 5 seconds. it was
+
+it was crazy. I was killin it for like 5 seconds.
+
+man what'd I do? I thought we were cool...
+
+nahhh bro don't tell me you left. that's messed up...
+
+they're never gonna trust me now bro u blew this for me!ahora nunca me creeran, me has jodido!
+
+ur makin me look like an asshole bro! how could u do this to me after everything?
+
+ur still gonna come thru for me right? ur just takin a walk or somethin?vas a vnir a x mi no? tas ido a dar un paseo o ké?
+
+wowwww ur not even gonna check on ur student bro??buaaaah q poco t preocupas x tu alumno no?
+
+More RIP texts (4)
+
+Four short replies about someone who died, like "A RIP text" above. That they're about Yago's crash in "More about Yago" is our guess; the text doesn't say who died or who sends them. In alphabetical order.
+
+RIP, but yeah, he was into some shit
+
+Yeah. He's not around anymore, but damn
+
+heartbreaking man RIP to a real onequé puta mierda DEP a un grande
+
+lowkey saw that coming. RIP though
+
+See you at the next one (2)
+
+Two short replies about "the next one": I'll come to the next one, and I'll miss u, see u at the next one. Like "bro u missed a great race" above, that the next one is a race is our guess; the text doesn't say who sends them or what the next one is. In alphabetical order.
+
+Okay, bro, I'll come to the next one.
+
+ok well I'll miss u bro! see u at the next one
+
+He's in heaven (1)
+
+A reply insisting "I said he's in heaven yo! The rest is just facts." It reads like an answer to "Guess he can suck at driving in heaven now" above, but that is our guess; the text doesn't say who sends it or who he is.
+
+I said he's in heaven yo! The rest is just facts.q he dicho que está en el cielo! El resto son factos.
+
+Source
+
+Every line comes from the text in the game files of GTA VI (version 1.0.2.1, Xbox Series), with the Spanish (Spain) text where we could pair it. The summary at the top, the sections, the order of the objectives and the headings are ours. Some posts contain strong language, as in the game.
+
+Spotted a mistake? Tell us on Discord.
+
+More lists
+
+More challengesStunt jumpsDrug labsMore placesMissing personsHome lifeRobberiesGarages and vehiclesMore unique carsBuckMe bankMemesPetsWellnessMore tipsCryptoFurriesMagazinesNavy ORCAsPranks and challengesBooksJournals and notesWinesComicsBurg IndustriesAhol Sniffs GlueCamila FuentesKirk and Mr MangroveAbandoned placesBeefslapValentinaKilltelligencePreppersMattia and KatPresident RussoDodos Rising1010 muralsFire tower logsHalifaxGiorgioPeeweesTyroneNavarro familyWymanKordellAbeCalRaulBrian and DonnieBoobieDunkFOILEDReal DimezBillyKentonNo FlushersCellericaPapa AudacityRules and quick tipsGangs and gang operationsGyms and fitnessCar thefts and robbery jobsSide activitiesWAiNK app descriptionsFishing guideControls: every buttonCheatsUnique cars and where to find themWildlife field guideTrading cardsNews articlesTV news broadcastsTreasure: doubloons and meteoritesHow to play, in the game's own wordsBars, food and storesArcade perks (zombie survival)ChallengesFood and drinksActivities: races, mini golf, shooting ranges and moreShops and what they sell
+

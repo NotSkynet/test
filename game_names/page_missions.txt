@@ -1,0 +1,359 @@
+PAGE: Missions
+Source: https://six.mics.dev/missions
+========================================================================
+GTA VI · From the game's own files
+
+Missions
+
+All 110 story missions of GTA VI in the order of the game's own mission list, chapter by chapter, with the game's descriptions, objectives and ways to fail where its text has them.
+
+Guides: How to play · Game rules and tips · Controls · Cheats
+
+Also from the story files: Cutscenes · Dialogue
+
+Story spoilers ahead.
+
+58 of the 110 missions have a title in the game's text; the rest are shown by their code. The game file lists them from the Prologue to the end with the chapter numbers rising in step, so this is very likely the story order, but the file does not say so.
+
+Chapter 1
+
+PrologueAttend an appointment with your new prison counselor.
+
+Gone Fishing
+
+Gear Up
+
+Just a Scratch
+
+Lab Fees
+
+Unwanted AttentionWork with Cal to recover a car from a police impound lot for Brian.
+
+Hey Arnold!
+
+PipeworkWhile collecting rent from Mandy, one of Brian's tenants, Jason helps out with some home repairs.
+
+Feng ShuiCatch up with Cal at the house.
+
+Coming HomeWhen Lucia is released from prison, Jason takes her to the Rusty Anchor to celebrate with some friends. Lucia's old cellmate Kat arrives with her…
+
+Buck Me
+
+CTI_PIL_RD_BC_PARENTJason retrieves a package Donnie mistakenly dropped out in the Grassrivers when he was drunk.
+
+Down to Earth
+
+Clear SkiesHead out with Donnie and help him with another job for Brian.
+
+Day ReleaseMattia meets Jason and Lucia at the Rusty Anchor and one of his men removes Lucia's ankle tag. They head out to hook up with Kat and a bunch of…
+
+SwampedGo with Brian and Lori to meet the Kingfishers and end their beef with Donnie.
+
+Don GoneClean up Donnie's trailer by removing any evidence of his connection to Brian.
+
+RecalibrationCal is depressed after Donnie's death. Jason and Lucia take him fishing to cheer him up and pay their respects to their fallen friend.
+
+Tourist Trap
+
+Home Sweet Home
+
+Discharge Time
+
+Island DreamsJason helps Kenton by leading a bachelor party on a dive to a shipwreck as cover for hunting treasure. The dive goes wrong, but Jason finds treasure…
+
+COM_SFH_FLTPKSpend some quality time assembling furniture with Lucia.
+
+Chapter 2
+
+What's in the Bag?
+
+Just Moved In
+
+Girls' TripSearch the trashed campsite for a way into this safe.
+
+MosesVicki said a mechanic named Moses could set you up with a ride. Take a low-key vehicle to his auto shop.
+
+Daily DriverSteal and deliver the '82 Canis Crawler to Moses to complete the job.
+
+Slam Dunk
+
+Breakfast Run
+
+Coffee Break
+
+Afternoon DelightWork together to rob Delights during ladies' night.
+
+ThrillbilliesTake a look around the mud club and find out what it has to offer.
+
+Twist Wrist, Smash, GrabFollow Billy's lead and rob the armored van with the rest of the crew.
+
+Checking OutEscape the motel as quickly as possible and head to Vice City.
+
+Welcome to Vice City
+
+Play NurseLucia has set up some wheels, got supplies and found a way to earn some money.
+
+UP_MLSPMThe motel manager, Linda, wants payment for the room upfront. When ready, talk to her again to pay the bill.
+
+Behind on Payments
+
+Chapter 3
+
+Car ServiceRaul has another test before he will meet Jason and Lucia. He asks Lucia to take a car from a gang front chop shop in Salton. When she has the car,…
+
+Dealer's ChoiceBoobie gave you a place to stay, but you owe him something in return.
+
+Meet the Heders
+
+ANT_SRCH
+
+Dubious Provenance
+
+Mami Knows BestLucia meets her mom, Mia, who has just opened her own real estate business. They go to the new property Mia has to sell only to find it's in an…
+
+TyroneJason asks Boobie's contact, Tyrone, for more work. Tyrone wants to get into Kitty Litter - a new synthetic narcotic that's sweeping Vice City.
+
+Here, Kitty KittyTrack down Charles and find out where the Kitty Litter is coming from.
+
+Kitty Litter LabsKitty Litter is taking out Tyrone's customers, and he wants all the synthetics labs producing it destroyed.
+
+Top BillingThe Real Dimez are headlining the Jack of Hearts, and Dre'Quan invited you to watch them perform.
+
+Boobie TimeBoobie has business around town, and he needs a driver.
+
+First Impressions
+
+Caught SlippingThe apartment has been broken into. Catch the robbers before they escape.
+
+Crosstown TrafficWork with Lucia to rob the Guardia Brothers and prove to Raul that you're a good team.
+
+Credit Check
+
+Clonin' Keys, Makin' GsSteal and deliver the Granforma Zorrusso to Randy to complete the job.
+
+Randy's Wish ListRandy Kozlov provided a list of high-end cars he wants stolen and brought to his showroom.
+
+Sinfrontera National BankGather information on the Sinfrontera National Bank's security measures.
+
+Security ExpertKidnap the safe expert and deliver her to Raul.
+
+Ride or DieDre'Quan has a plan to get revenge on DWNPLY and get the Dimez back on top. Jason helps him steal DWNPLY's car from the Eris Flagship store by…
+
+Company PropertyBrian's old friend, Pete, is supplying hardware for the job. Collect it for Raul.
+
+The Missing LinkAndrea has arranged a meet with Monty, a high up La Polilla Negra enforcer at a cockfight in Watson Bay. He makes Andrea and Lucia pose for the…
+
+Safe Word
+
+CootiesHelp the Real Dimez shoot their new music video, starring DWNPLY's car.
+
+Bricked Up
+
+FT_BAN_DISTRPlant explosives on at least one cell tower near the bank to create a distraction for the heist.
+
+The Cartel HeistAll the planning and preparation is set. Join Raul's crew and rob the Sinfrontera National Bank.
+
+ANT_RECOV
+
+Dubious ProvenanceFind out what the statue is worth at an antique store in Capri.
+
+ANT_GIVEGo back to the antique store in Capri and speak to Halifax.
+
+Hidden ChargesKarim is coming along to show you where to plant the explosives.
+
+Chapter 4
+
+Ocean BeachJason and Lucia move into a suite at the Y hotel, organized by Valentina as part of her money laundering efforts. They meet the concierge, Santino,…
+
+Company CarsValentina has provided two high-end cars, both paid for. Bring your new vehicles back to the hotel.
+
+Lawyer UpMeet the lawyer Valentina has set you up with, Abraham Gonzalez.
+
+Party HardJason and Lucia work security for telenovela star, Andrés de León, in order to secure the services of their lawyer. At the Megamundo Network…
+
+Heavy LiftingTail the armored car crew and gain access to one of their phones.
+
+Photo/Shoot
+
+Making GainzGet to know Kordell's crew by working out at the gym.
+
+Watch ItHelp Dre'Quan impress club promoter Royce Jones.
+
+Cash InjectionsNate is selling some synthol. Join him on the deal.
+
+Amateur HourCisco asks Lucia to help him confront a porn director who owes him money. Seeing a chance to win him over, she accepts.
+
+Dirty Work
+
+Too Much BaggageScope out the airport while posing as a worker and help Karim access the network.
+
+Adventures in BabysittingAccompany Andrés and work personal security for him.
+
+Fresh EvidenceBreak into Dante's mansion and steal his private tapes.
+
+Power Play
+
+Child's PlayRescue Andrés and Petra's son, Rafa, from FAP.
+
+HeadlinersJason and Lucia help set up the Dimez' headline set at VYB, then have to fight DWNPLY and his goons when they attempt to take over. They rescue the…
+
+Close SurveillanceJason and Karim use a drone to spy on Nate and Cisco in Ocean Beach. They track them to Omar's apartment, the head of baggage handling at VCIA,…
+
+Delivery MethodInfiltrate the TSS offices and plant Lucia's fingerprints in their database.
+
+Team BuildingKordell wants to introduce you to some people.
+
+Fully CateredSteal the catering truck and deliver it to the drop-off location.
+
+VCIA TakedownWork with Raul and his crew to rip off the bodybuilders and steal their take.
+
+Blood Sweat and GearHoping to earn their trust, Lucia works out with Kordell's crew in their private space at Ajax Gym.
+
+Chapter 5
+
+Another LifeLucia recalls the last morning she spent with Tomás, and the hours that led up to her arrest.
+
+SunsetCatch up with Raul on his boat at Ocean Beach Marina.
+
+Starting From ZeroRaul is dead, and the whole city is after you. Keep a low profile and get back your valuables.
+
+Bird in the HandHelp Giorgio and the ORCAs scope out the National Coast Guard.
+
+Taking LibertiesGiorgio's double dealings has landed him in more hot water.
+
+VC BabyKat is in labor and Mattia will miss it unless you help.
+
+Doggie BagHead to the cruise ship and steal Rocco, the famous sniffer dog.
+
+COA_SHIPMake your move on the Coast Guard and get back Giorgio's coke.
+
+Protective CustodyAfter meeting with Abe, Giorgio reveals he has betrayed Jason and Lucia. They are separately taken into custody, and Lucia is told by the statewide…
+
+The End of the Road
+
+Operation Savage GloryVisit Abe Gonzalez to talk about a possible deal.
+
+The End of the RoadReturn to the game pre-finale and progress toward 100% completion, or start a new game.
+
+No chapter given in the list
+
+South Leonida Real EstateMia has been kidnapped by M7, and while trying to save her, Lucia is captured too. About to be executed, Mia offers to help find Terro, an M7 boss,…
+
+Spin on ThisShut down the synthetics operation, permanently.
+
+Delivery DayRandy needs the final two cars taken to the docks in Millport for export.
+
+Find Donnie's PackageOne of the packages from Donnie's botched delivery is sending a signal near a fishing spot in Hamlet.
+
+Prologue
+
+Other entries in the game's mission list (53)
+
+Side activities the game keeps with its missions: races, safehouses, meditations, jobs and more.
+
+A Favor for Shirley
+
+Advanced Skunk Apeonomics
+
+Annis Hellion
+
+AudaCity Stunts: VCIA
+
+BF Bandito
+
+Biker Hideout
+
+Billy - Job Offer
+
+Bravado Gauntlet Hellfire
+
+Bumper to Bumper
+
+Catching a Whale
+
+Cigar Import
+
+Climbing the Cellerichain
+
+Couples Tattoo
+
+Criminal Gas Station Meth
+
+Dodo, Rise!
+
+Elimination Races
+
+Farm Fix Meth Lab
+
+June Warehouse
+
+Karin Futo
+
+Kenton
+
+Kingfishers Fishing Shacks
+
+Lucia Tutorial Meditation 02
+
+Mall Rats
+
+Manatee Motel
+
+No Paws Clause
+
+One for the Road
+
+PEACH!
+
+Pegassi Vitello
+
+Piccia Furia
+
+Pick Up the Deviant
+
+Puff Puff Pass
+
+Quit Your Job, Sell Your House
+
+SAY YES TO YIELD
+
+See You Again
+
+Smooth Sand Meditation
+
+Superbike Races
+
+Swamp Meditation
+
+That's Where The Money Is...
+
+The AudaCity
+
+The Chimpathon
+
+The Final Flush
+
+The Impaler
+
+The Unknown Stuntman
+
+This is a Free Call From...
+
+Trailer Park Photo
+
+Trial by Tire
+
+Twin Flames
+
+VC Oceanarium
+
+Walker Farm
+
+Water Wheel Meditation
+
+Watson Bay Safehouse
+
+Western Nightblade
+
+Worn Stone Meditation
+

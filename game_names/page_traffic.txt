@@ -1,0 +1,455 @@
+PAGE: Traffic by area and hour
+Source: https://six.mics.dev/traffic
+========================================================================
+GTA VI · From the game's traffic zones and population schedules
+
+Traffic by area and hour
+
+How busy Leonida's roads are at each time of day. The game splits the map into 200 traffic zones plus one catch-all box; each zone has a traffic density for every 2-hour slot and a schedule that sets its vehicle mix: which kinds of vehicle spawn, in which groups, and how clean or rusty they are. Pick an hour, then tap a zone.
+
+Traffic map
+
+Time14:00–16:00
+
+000204060810121416182022
+
+Density:0–19%20–39%40–59%60–79%80–99%100%no density curve stored(our colours)
+
+Find an areaChoose…Atlee RiverBalsero (1 of 7)Balsero (2 of 7)Balsero (3 of 7)Balsero (4 of 7)Balsero (5 of 7)Balsero (6 of 7)Balsero (7 of 7)Belville (1 of 4)Belville (2 of 4)Belville (3 of 4)Belville (4 of 4)BluegrassBuckskin SwampCapri (1 of 9)Capri (2 of 9)Capri (3 of 9)Capri (4 of 9)Capri (5 of 9)Capri (6 of 9)Capri (7 of 9)Capri (8 of 9)Capri (9 of 9)Dalton IslandDecor District (1 of 3)Decor District (2 of 3)Decor District (3 of 3)Downtown (1 of 8)Downtown (2 of 8)Downtown (3 of 8)Downtown (4 of 8)Downtown (5 of 8)Downtown (6 of 8)Downtown (7 of 8)Downtown (8 of 8)Draper BayEast Lummox CountyEmerald Springs (1 of 3)Emerald Springs (2 of 3)Emerald Springs (3 of 3)Gloriana Key (1 of 2)Gloriana Key (2 of 2)Gulf of Leonida (1 of 2)Gulf of Leonida (2 of 2)Hamlet (1 of 10)Hamlet (2 of 10)Hamlet (3 of 10)Hamlet (4 of 10)Hamlet (5 of 10)Hamlet (6 of 10)Hamlet (7 of 10)Hamlet (8 of 10)Hamlet (9 of 10)Hamlet (10 of 10)Key Lento (1 of 6)Key Lento (2 of 6)Key Lento (3 of 6)Key Lento (4 of 6)Key Lento (5 of 6)Key Lento (6 of 6)Leonida BayMount Kalaga National Park (1 of 2)Mount Kalaga National Park (2 of 2)near 247 (1 of 2)near 247 (2 of 2)near 3rd Eye Psychic (1 of 2)near 3rd Eye Psychic (2 of 2)near Abandoned Barnnear Abandoned Hangar (1 of 2)near Abandoned Hangar (2 of 2)near Ambrosia Liquors (1 of 2)near Ambrosia Liquors (2 of 2)near Anderson Murphynear Anglin Courthouse (1 of 2)near Anglin Courthouse (2 of 2)near Autograph Aviation (1 of 2)near Autograph Aviation (2 of 2)near Black Bear Cafenear Buck's Pawn Shopnear Cell Towernear Community Centernear Electric Fang Tattoonear Farmfixnear Frank's Wafflesnear Freedom Tattoonear Gellhorn Outfittersnear Grime Fighters (1 of 2)near Grime Fighters (2 of 2)near Hank's Wafflesnear Hickston Haul (1 of 3)near Hickston Haul (2 of 3)near Hickston Haul (3 of 3)near Hog Starsnear Hornback Farm (1 of 2)near Hornback Farm (2 of 2)near Jetsam Ariellenear Kingfishers Stilt Housenear La Madre Cafeterianear Leonida Truck Stop (1 of 2)near Leonida Truck Stop (2 of 2)near Little Cuba Souvenirsnear LPL Substationnear Navio de Lixo (1 of 2)near Navio de Lixo (2 of 2)near Otarianear Payday Loans Store (1 of 2)near Payday Loans Store (2 of 2)near Pearl Hair Salonnear Peeweesnear Platypus IVnear Pollo Diablonear Port VC Officesnear Powell's Constructionnear Presidential Bunkernear Raceway Garagenear Raul's Houseboat (1 of 3)near Raul's Houseboat (2 of 3)near Raul's Houseboat (3 of 3)near RON Gas Station (1 of 3)near RON Gas Station (2 of 3)near RON Gas Station (3 of 3)near Schlott Constructionnear ShoreFront HQnear Skalanear Sky Veranda Motelnear Sumeriannear Synthetics Lab (1 of 3)near Synthetics Lab (2 of 3)near Synthetics Lab (3 of 3)near Taco Bombnear Three Sheets Liquornear Tureaud Block Companynear Uncle Jack's Liquornear VCIA Concourse Enear VCIA Manatee Parkingnear Vice-Dale Sewage (1 of 5)near Vice-Dale Sewage (2 of 5)near Vice-Dale Sewage (3 of 5)near Vice-Dale Sewage (4 of 5)near Vice-Dale Sewage (5 of 5)near Waste Services (1 of 2)near Waste Services (2 of 2)near Watson Bay Safehousenear Xero Gas Station (1 of 11)near Xero Gas Station (2 of 11)near Xero Gas Station (3 of 11)near Xero Gas Station (4 of 11)near Xero Gas Station (5 of 11)near Xero Gas Station (6 of 11)near Xero Gas Station (7 of 11)near Xero Gas Station (8 of 11)near Xero Gas Station (9 of 11)near Xero Gas Station (10 of 11)near Xero Gas Station (11 of 11)Ocean Beach (1 of 8)Ocean Beach (2 of 8)Ocean Beach (3 of 8)Ocean Beach (4 of 8)Ocean Beach (5 of 8)Ocean Beach (6 of 8)Ocean Beach (7 of 8)Ocean Beach (8 of 8)Oldby IslandPelican ValleyPenmarch IsleRest of the map (fallback box)Rialto IslandsS-17 Canal (1 of 3)S-17 Canal (2 of 3)S-17 Canal (3 of 3)South Kelly County (1 of 6)South Kelly County (2 of 6)South Kelly County (3 of 6)South Kelly County (4 of 6)South Kelly County (5 of 6)South Kelly County (6 of 6)South Vice-Dale County (1 of 2)South Vice-Dale County (2 of 2)Southwind CreekTequesta (1 of 2)Tequesta (2 of 2)Tequesta RetreatThrillbilly Mud ClubVice Beach (1 of 2)Vice Beach (2 of 2)Vice City River (1 of 3)Vice City River (2 of 3)Vice City River (3 of 3)Washington Beach (1 of 2)Washington Beach (2 of 2)Watson Bay (1 of 3)Watson Bay (2 of 3)Watson Bay (3 of 3)Waxman Island (1 of 2)Waxman Island (2 of 2)West Vice-Dale County (1 of 6)West Vice-Dale County (2 of 6)West Vice-Dale County (3 of 6)West Vice-Dale County (4 of 6)West Vice-Dale County (5 of 6)West Vice-Dale County (6 of 6)
+
+Loading zones…
+
+Tap or click a zone on the map to see its traffic.
+
+Drag to move, pinch or scroll to zoom. Zone names are our guess from the named areas and places around them; the game stores the zones without names. Background: our relief map of the game's terrain.
+
+How it works
+
+Zones. Each traffic zone is a polygon drawn on the map in the game files, 475 km² in all (the catch-all box not counted). Zones overlap a lot: most places sit inside two or three of them. The game data we read has no field that says which zone wins where they overlap. This page uses the smallest zone at a point (our guess): the map paints smaller zones on top, and a tap picks the smallest one, with the other zones at that point listed in the panel.
+
+Time slots. The day is split into 12 two-hour slots, 00:00–02:00 to 22:00–24:00. 174 zones store a density for each slot, from 1% to 100% (shown on the map; the 27 zones without one are hatched). 149 zones also store a spawn probability per slot (0.50 to 1.00). Reading the two lists as "share of full traffic" and "chance a spawn attempt goes ahead" is our interpretation; the game names the second one SpawnProbability.
+
+Average density of the zones that store one, by slot:
+
+460038023004440669087810811281147816751866205522
+
+Schedules. Each zone points to one of 137 population schedules (some are shared by many zones). A schedule lists vehicle categories with a weight per slot. Of its 1,334 category rows only 50 change weight during the day, so in most zones the mix stays the same and only the amount of traffic changes. We show a category's share as its weight divided by the total weight of the schedule in that slot (our reading).
+
+Categories, groups, condition. 15 of the 23 categories have a known name: Sedans (cars_sedan), SUVs (cars_suv), Pickups (cars_pickup), Vans (vans), Muscle cars (cars_muscle), Coupes (cars_coupe), Sports cars (cars_sport), Trucks (trucks), Taxis (cars_taxi), Utility (utility), Off-road (cars_offroad), Compacts (cars_compact), Semi trucks (semi), Misc (misc), Business (business). The friendly labels are ours. Each category is split into vehicle groups with a percentage; only 4 of the 79 group names are known, so most show as a hash. Each group has a condition mix: clean, used, an unnamed condition (cc751d74, listed by the game between used and worn), worn and rusty.
+
+Vehicles of this type. The game file that lists which models belong to each group could not be decoded. Instead the panel lists vehicles whose own type tag matches the category (for example the tag "sedan" for cars_sedan), linked to their pages. These are vehicles of that type, not the game's spawn list for the zone. Taxis, trucks, semis and misc have no matching tag.
+
+All zones (201)
+
+Density and spawn probability at 3 am (02:00–04:00) and 3 pm (14:00–16:00). Names are our guess; * marks a zone named after the nearest place, or the catch-all box. Click a name to show it on the map.
+
+Zone | Density 3 am | Density 3 pm | Spawn 3 am | Spawn 3 pm | km²
+
+– | – | 0.50 | 0.80 | 0.10
+
+10% | 30% | 0.75 | 0.60 | 0.05
+
+5% | 100% | 0.90 | 0.90 | 0.18
+
+5% | 90% | 0.75 | 0.85 | 0.24
+
+60% | 100% | 0.90 | 0.90 | 0.30
+
+10% | 80% | 0.90 | 0.90 | 0.49
+
+– | – | – | – | 0.57
+
+West Vice-Dale County | – | – | – | – | 1.84
+
+10% | 70% | 0.60 | 0.80 | 0.36
+
+80% | 100% | 0.75 | 0.85 | 0.42
+
+40% | 100% | 0.60 | 0.80 | 0.46
+
+10% | 90% | 0.75 | 0.70 | 0.53
+
+South Vice-Dale County | 30% | 80% | 0.55 | 0.75 | 1.21
+
+– | – | 0.50 | 0.80 | 0.23
+
+10% | 90% | 0.70 | 0.85 | 0.04
+
+5% | 50% | 0.75 | 0.70 | 0.06
+
+South Kelly County | 20% | 80% | 0.60 | 0.80 | 0.11
+
+5% | 10% | 0.75 | 0.70 | 0.14
+
+5% | 20% | 0.60 | 0.80 | 0.20
+
+10% | 80% | 0.60 | 0.80 | 0.20
+
+10% | 80% | 0.60 | 0.70 | 0.24
+
+5% | 50% | 0.75 | 0.70 | 0.35
+
+5% | 10% | 0.55 | 0.75 | 0.49
+
+40% | 40% | 0.75 | 0.70 | 0.92
+
+90% | 100% | 0.75 | 0.85 | 0.11
+
+70% | 100% | 0.70 | 0.75 | 0.19
+
+100% | 100% | 0.75 | 0.85 | 0.25
+
+100% | 100% | – | – | 0.02
+
+100% | 100% | – | – | 0.03
+
+90% | 100% | – | – | 0.07
+
+90% | 100% | 0.75 | 0.85 | 0.10
+
+100% | 100% | 0.75 | 0.85 | 0.13
+
+20% | 100% | 0.75 | 0.85 | 0.38
+
+25% | 100% | 0.75 | 0.85 | 0.39
+
+60% | 100% | 0.75 | 0.85 | 0.58
+
+5% | 10% | 0.75 | 0.60 | 0.19
+
+East Lummox County | 10% | 50% | 0.55 | 0.75 | 1.46
+
+40% | 50% | – | – | 0.48
+
+– | – | – | – | 0.68
+
+30% | 70% | – | – | 2.59
+
+30% | 50% | 0.60 | 0.80 | 0.43
+
+20% | 80% | 0.75 | 0.85 | 1.26
+
+– | – | – | – | 8.50
+
+South Kelly County | – | – | – | – | 33.97
+
+5% | 5% | 0.60 | 0.80 | 0.03
+
+40% | 100% | – | – | 0.06
+
+5% | 70% | 0.60 | 0.80 | 0.07
+
+5% | 70% | 0.60 | 0.80 | 0.08
+
+40% | 100% | – | – | 0.08
+
+5% | 70% | 0.60 | 0.80 | 0.15
+
+South Vice-Dale County | 60% | 100% | – | – | 0.17
+
+South Vice-Dale County | 5% | 70% | – | – | 0.19
+
+5% | 80% | 0.60 | 0.80 | 0.21
+
+30% | 80% | 0.65 | 0.85 | 0.23
+
+10% | 70% | 1.00 | 1.00 | 0.06
+
+10% | 90% | 0.75 | 0.70 | 0.15
+
+10% | 70% | 0.75 | 0.70 | 0.18
+
+40% | 100% | 0.60 | 0.80 | 0.26
+
+40% | 100% | 0.60 | 0.80 | 0.27
+
+10% | 70% | 0.75 | 0.70 | 0.38
+
+10% | 70% | 0.55 | 0.75 | 1.20
+
+East Lummox County | 5% | 50% | – | – | 1.27
+
+North Kelly County | 20% | 60% | – | – | 1.72
+
+*East Lummox County | 5% | 70% | 0.55 | 0.75 | 28.12
+
+*East Lummox County | – | – | – | – | 33.64
+
+* | 5% | 15% | 0.60 | 0.80 | 0.41
+
+* | 10% | 40% | 0.55 | 0.75 | 0.46
+
+* | 40% | 70% | – | – | 0.60
+
+* | 1% | 100% | – | – | 0.20
+
+*South Vice-Dale County | 30% | 100% | – | – | 0.28
+
+* | 10% | 10% | 0.60 | 0.80 | 0.19
+
+*North Kelly County | 50% | 80% | 0.60 | 0.80 | 0.28
+
+* | 30% | 70% | 0.75 | 0.70 | 1.58
+
+* | 100% | 100% | 0.75 | 0.85 | 0.08
+
+* | 55% | 100% | 0.60 | 0.80 | 0.19
+
+*West Vice-Dale County | 100% | 100% | – | – | 0.47
+
+* | 100% | 100% | 0.75 | 0.95 | 1.23
+
+*South Kelly County | – | – | – | – | 12.09
+
+* | 30% | 80% | 0.60 | 0.80 | 0.36
+
+*North Kelly County | 5% | 60% | 0.55 | 0.75 | 0.14
+
+* | 20% | 50% | 0.75 | 0.60 | 0.07
+
+* | 100% | 100% | 0.70 | 0.75 | 0.11
+
+* | 5% | 60% | 0.55 | 0.75 | 13.50
+
+* | 100% | 100% | 0.75 | 0.85 | 0.10
+
+* | 20% | 85% | 0.60 | 0.80 | 0.16
+
+* | 5% | 10% | 0.75 | 0.70 | 0.16
+
+* | 90% | 100% | – | – | 0.14
+
+* | 5% | 100% | 0.70 | 0.75 | 0.61
+
+* | 30% | 90% | 0.55 | 0.75 | 4.03
+
+* | – | – | 0.90 | 0.90 | 0.44
+
+* | – | – | 0.90 | 0.90 | 0.61
+
+*West Vice-Dale County | – | – | – | – | 6.13
+
+* | 50% | 80% | 0.90 | 0.90 | 0.49
+
+* | 40% | 90% | – | – | 0.32
+
+* | 30% | 80% | 0.90 | 0.90 | 0.40
+
+* | 50% | 100% | – | – | 0.08
+
+* | 30% | 80% | 0.75 | 0.85 | 0.88
+
+* | 20% | 95% | 0.80 | 0.85 | 0.08
+
+* | 40% | 85% | – | – | 0.03
+
+* | – | – | 0.50 | 0.80 | 0.05
+
+* | 80% | 100% | 0.80 | 0.85 | 0.12
+
+* | 90% | 100% | 0.75 | 0.85 | 0.02
+
+* | 80% | 100% | 0.90 | 0.90 | 0.64
+
+* | – | – | – | – | 14.25
+
+* | – | – | – | – | 15.08
+
+* | 100% | 100% | – | – | 0.02
+
+* | 20% | 100% | 0.75 | 0.85 | 0.10
+
+*South Kelly County | 5% | 70% | 0.55 | 0.75 | 33.65
+
+*South Vice-Dale County | 75% | 100% | 0.75 | 0.85 | 0.13
+
+*East Lummox County | 20% | 50% | 0.90 | 0.90 | 0.67
+
+* | 5% | 20% | 0.55 | 0.75 | 0.93
+
+* | 40% | 100% | 0.75 | 0.85 | 0.73
+
+* | 40% | 90% | 0.60 | 0.80 | 0.67
+
+* | 50% | 95% | – | – | 0.18
+
+* | 30% | 85% | – | – | 0.10
+
+* | 40% | 100% | 0.75 | 0.85 | 1.00
+
+* | 5% | 80% | 0.75 | 0.70 | 1.33
+
+* | – | – | – | – | 10.87
+
+* | 30% | 100% | 0.75 | 0.85 | 0.11
+
+* | 30% | 95% | 0.80 | 0.85 | 0.20
+
+*West Vice-Dale County | 10% | 80% | 0.75 | 0.85 | 0.87
+
+* | 10% | 50% | 0.75 | 0.60 | 0.10
+
+*West Vice-Dale County | 5% | 80% | – | – | 33.97
+
+* | 5% | 90% | 0.60 | 0.80 | 0.91
+
+* | 5% | 80% | – | – | 55.83
+
+* | 60% | 100% | 0.75 | 0.85 | 0.29
+
+* | 100% | 100% | 0.75 | 0.85 | 0.04
+
+* | 5% | 100% | 0.80 | 0.75 | 0.14
+
+* | 5% | 100% | 0.75 | 0.60 | 0.15
+
+* | 30% | 60% | – | – | 2.60
+
+*South Vice-Dale County | – | – | – | – | 59.94
+
+* | – | – | 0.90 | 0.90 | 0.93
+
+* | 60% | 100% | 0.75 | 0.85 | 0.19
+
+* | 100% | 100% | 0.75 | 0.95 | 1.13
+
+* | 100% | 100% | 0.75 | 0.85 | 0.29
+
+* | – | – | 0.90 | 0.90 | 0.22
+
+* | – | – | 0.50 | 0.80 | 0.23
+
+* | 20% | 80% | 0.75 | 0.85 | 0.28
+
+*South Vice-Dale County | 20% | 30% | 0.75 | 0.70 | 0.33
+
+* | 30% | 80% | 0.90 | 0.90 | 0.55
+
+* | 40% | 60% | – | – | 0.12
+
+*North Kelly County | – | – | – | – | 7.38
+
+* | 5% | 50% | 0.55 | 0.75 | 5.97
+
+* | 90% | 100% | 0.75 | 0.85 | 0.02
+
+* | 70% | 100% | – | – | 0.11
+
+* | 10% | 10% | 0.60 | 0.80 | 0.13
+
+* | 40% | 85% | – | – | 0.16
+
+* | 10% | 100% | 0.75 | 0.85 | 0.21
+
+* | 30% | 80% | 0.90 | 0.90 | 0.22
+
+*South Kelly County | – | – | 0.55 | 0.75 | 0.26
+
+* | 50% | 80% | 0.60 | 0.80 | 0.30
+
+* | 30% | 85% | – | – | 0.33
+
+*North Kelly County | – | – | – | – | 7.07
+
+* | – | – | – | – | 19.50
+
+100% | 100% | – | – | 0.02
+
+80% | 100% | 0.75 | 0.80 | 0.09
+
+90% | 100% | 0.60 | 0.80 | 0.21
+
+90% | 100% | 0.70 | 0.80 | 0.24
+
+90% | 100% | 0.75 | 0.85 | 0.35
+
+70% | 100% | 0.75 | 0.85 | 0.45
+
+80% | 90% | 0.75 | 0.85 | 0.59
+
+100% | 100% | 0.75 | 0.85 | 0.81
+
+50% | 100% | 0.70 | 0.80 | 0.15
+
+– | – | 0.50 | 0.80 | 0.06
+
+30% | 100% | 0.75 | 0.85 | 0.42
+
+* | 30% | 100% | 0.75 | 0.75 | 264.04
+
+50% | 100% | 0.75 | 0.70 | 1.26
+
+80% | 90% | – | – | 0.07
+
+75% | 100% | – | – | 0.11
+
+80% | 100% | 0.75 | 0.85 | 0.33
+
+South Kelly County | – | – | 0.55 | 0.75 | 0.16
+
+West Vice-Dale County | 5% | 70% | – | – | 0.31
+
+West Vice-Dale County | 90% | 95% | – | – | 0.31
+
+South Kelly County | 75% | 95% | – | – | 0.32
+
+South Kelly County | 20% | 90% | 0.50 | 0.80 | 0.38
+
+South Kelly County | 10% | 90% | 0.55 | 0.75 | 0.46
+
+South Vice-Dale County | 10% | 75% | 0.75 | 0.85 | 0.27
+
+South Vice-Dale County | 20% | 60% | 0.90 | 0.90 | 0.95
+
+5% | 40% | 0.60 | 0.80 | 0.27
+
+20% | 100% | 0.70 | 0.75 | 0.33
+
+40% | 100% | 0.70 | 0.70 | 0.61
+
+20% | 75% | 0.75 | 0.85 | 0.33
+
+25% | 100% | 1.00 | 1.00 | 0.74
+
+5% | 5% | 0.75 | 0.70 | 0.38
+
+5% | 5% | 0.75 | 0.70 | 0.66
+
+20% | 95% | 0.75 | 0.85 | 0.07
+
+30% | 95% | 0.80 | 0.85 | 0.09
+
+20% | 100% | 0.90 | 0.90 | 0.30
+
+5% | 90% | 0.70 | 0.75 | 0.16
+
+50% | 100% | 0.70 | 0.75 | 1.30
+
+20% | 90% | 0.60 | 0.75 | 0.24
+
+20% | 100% | 0.60 | 0.80 | 0.28
+
+20% | 100% | 0.60 | 0.80 | 0.37
+
+100% | 100% | – | – | 0.09
+
+75% | 100% | 0.75 | 0.85 | 0.66
+
+West Vice-Dale County | 20% | 80% | 0.50 | 0.80 | 0.06
+
+West Vice-Dale County | 90% | 100% | – | – | 0.19
+
+West Vice-Dale County | 5% | 70% | 0.90 | 0.90 | 0.20
+
+West Vice-Dale County | 20% | 80% | 0.50 | 0.80 | 0.24
+
+West Vice-Dale County | 5% | 80% | 0.90 | 0.90 | 0.28
+
+West Vice-Dale County | – | – | 0.90 | 0.90 | 0.33
+
+Source
+
+Traffic zones, their outlines, density and spawn probability per time slot, population schedules, category weights, group percentages and condition mixes come from the game files of GTA VI (version 1.0.2.1, Xbox Series): the population schedule and the game-shape layers in levels.rpf. Area and place names are the game's own text. Which name goes with which zone, the friendly category labels, the overlap rule, the share calculation, the vehicle-type matches, the colours and the layout are ours. See also Map and places and Vehicles.
+
+Spotted a mistake? Tell us on Discord.
+

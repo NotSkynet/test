@@ -1,0 +1,583 @@
+PAGE: Brian and Donnie
+Source: https://six.mics.dev/extras/brian
+========================================================================
+GTA VI · From the game's own text
+
+Brian and Donnie
+
+Brian Heder is the smuggler Jason works for, on jobs with Donnie Carter and Cal: smuggling runs, lost drug packages and rent collections. Donnie's feud with the Kingfishers ends with his death, and Brian announces his retirement from the smuggling game. Here is everything GTA VI's text has about them.
+
+The story so far (14)
+
+The game's own summaries of the jobs with Brian and Donnie. The order is our best guess; the text doesn't number them.
+
+When a smuggling run goes bad, Jason has to rescue Donnie from the Kingfishers in Pelican Valley. He returns to his house in the Keys where Lucia calls him and tells him she will be released early.
+
+Jason retrieves a package Donnie mistakenly dropped out in the Grassrivers when he was drunk.Jason recupera un paquete que Donnie perdió en Grassrivers cuando iba borracho.
+
+Jason heads to the swamps to recover a drug package mislaid by Donnie.Jason se dirige al pantano para recuperar un paquete de droga extraviado por Donnie.
+
+After escorting a smuggler plane into Leonida under the radar for Brian, Donnie convinces Jason to make an unscheduled stop so he can sell some stolen product to a local biker gang. Donnie's plan goes badly wrong but Jason gets them out alive.Tras escoltar un avión de contrabando hasta Leónida para Brian, Donnie convence a Jason de hacer una parada extra para poder vender productos robados a una banda local de moteros. El plan de Donnie acaba en desastre, pero Jason consigue que salgan con vida.
+
+Cal and Jason drive to Hamlet to recover a payment owed to Brian. It's in the trunk of an Imponte Phoenix at the police impound. Jason rescues the car, takes it to Pay 'n' Spray, and drops it at Brian's storage.Cal y Jason conducen hasta Hamlet para recuperar un pago que se le debe a Brian y que se encuentra en el maletero de un Imponte Phoenix en el depósito de vehículos de la policía. Jason recupera el coche, lo lleva a un Pay 'n' Spray y lo deja en el almacén de Brian.
+
+Jason heads to a gift shop (that's a front for an acid lab) to collect rent for Brian. They have no money, so Jason takes product instead.
+
+While collecting rent from Mandy, one of Brian's tenants, Jason helps out with some home repairs.Al ir a cobrar el alquiler a Mandy en nombre de Brian, Jason le echa una mano con un par de chapuzas caseras.
+
+As a repercussion for their run-in with the Kingfishers, Brian is ghosted by his long-time broker, Arnold. Jason and Cal help track him down and a confrontation ensues.
+
+Jason joins Brian and Lori to resolve Donnie's conflict with the Kingfishers. The meeting is a setup. Jason finds Donnie's body and in the ensuing gunfight Lori is taken hostage. Brian and Jason give chase across the Grassrivers, saving Lori. Brian announces his retirement from the smuggling game. Jason debates telling Lucia.Jason se une a Brian y Lori para poner fin al conflicto de Donnie con los Kingfishers, pero la reunión con estos resulta ser una trampa. Jason encuentra el cadáver de Donnie y, durante el tiroteo consiguiente, se llevan a Lori como rehén. Brian y Jason los persiguen a lo largo de Grassrivers y salvan a Lori. Brian anuncia que se retira de las operaciones de contrabando y Jason se debate entre contárselo a Lucía o no.
+
+With Donnie dead, Brian asks Jason to visit Donnie's trailer and make it look like he skipped town.
+
+Cal is depressed after Donnie's death. Jason and Lucia take him fishing to cheer him up and pay their respects to their fallen friend.Cal está deprimido tras la muerte de Donnie. Jason y Lucía lo llevan de pesca para animarlo y rendir así homenaje a su amigo fallecido.
+
+Jason and Lucia meet Brian and Lori for dinner at a rooftop bar where Brian agrees to put them in touch with his old contact, Raul, who might be able to get them work and decrypt the hard drive. Raul messages saying that before he'll help he wants one of them to steal a car from Port VC. Lucia completes Raul's task and finds a decapitated head in the trunk of the stolen car. Raul sends her surveillance footage of the lift.
+
+Jason takes Lucia on a smuggling run in Brian's seaplane, but they run into trouble with the Brian's new suppliers. After dropping off the packages from the plane, Lucia realizes she's missed calls from her P.O. She and Jason get back home just in time.
+
+Raul has told Brian he owes him a favor after giving Jason and Lucia a place in his crew. In return, Brian arranges to receive a shipment of weapons from his old smuggler contact, Pilot Pete, that Raul needs for his heist. Jason, Lucia, Brian, and Pete are unloading the weapons but are forced to flee when the IAA and cops show up.Raúl le dice a Brian que le debe un favor por haber hecho hueco en la banda a Jason y a Lucía. A cambio, Brian organiza con su antiguo contacto, el contrabandista Pete el piloto, la recepción de un cargamento de armas que Raúl necesita para el atraco. Jason, Lucía, Brian y Pete se encuentran descargando las armas cuando aparecen la IAA y la policía, por lo que no tienen más remedio que poner pies en polvorosa.
+
+What you do (41)
+
+The objectives of Brian's and Donnie's jobs. The order is our best guess; the text doesn't number them.
+
+Working for Brian will require some gear from Ammu-Nation. Pick up a longarm at Chuck's Tackle & Shot.
+
+Brian has a job for you and Donnie. You need to meet them in Southwind.Brian tiene un encargo para Donnie y para ti. Reúnete con ellos en Southwind.
+
+Talk to Donnie.Habla con Donnie.
+
+Head out with Donnie and help him with another job for Brian.Sal con Donnie a cumplir otro encargo de Brian.
+
+Help Donnie skim some bricks off a shipment.
+
+Grab a bike and catch up to DonnieCoge una moto y alcanza a Donnie.
+
+Donnie needs your help retrieving some drug packages.
+
+Cal needs your help retrieving some of Donnie's drug packages.
+
+Donnie got a signal from a missing drug drop somewhere in Pelican Valley. Find the package and drop it off safely.
+
+Track down Donnie's lost packages scattered around Pelican Valley.
+
+One of the packages from Donnie's botched delivery is sending a signal near a fishing spot in Hamlet.Uno de los paquetes del reparto fallido de Donnie está emitiendo una señal cerca de un caladero de pesca en Hamlet.
+
+Some partygoers near Wetman Bay posted on Snapmatic. Looks like they found one of Donnie's packages.Unos fiesteros en la zona de la bahía de Wetman han publicado fotos en Snapmatic. Parece que tienen uno de los paquetes de Donnie.
+
+Leave the bag in Donnie's old toolbox for him to collect later.
+
+Leave the bag in Brian's strong box for him to collect later.
+
+Donnie took Brian's plane. Brian asked you to follow Donnie and bring it back.Donnie se ha llevado el avión de Brian. Brian te ha pedido que sigas a Donnie y lo traigas de vuelta.
+
+Brian wants to meet at the marina. Go see what he needs.Brian quiere reunirse contigo en el puerto deportivo. Ve a ver qué necesita.
+
+Brian wants you at the marina. Head over and find out what he needs.
+
+Brian wants something taken care of. Meet up with Cal and find out what it is.Brian quiere que os encarguéis de una cosa. Ve con Cal y averigua de qué se trata.
+
+Work with Cal to recover a car from a police impound lot for Brian.Trabaja con Cal y recupera un coche del depósito de vehículos de la policía en Hamlet para Brian.
+
+Visit The Boutique to collect for Brian.Visita la boutique para cobrar la parte de Brian.
+
+Another one of Brian's tenants owes him rent. Head over to Mandy's to collect.
+
+Check on Mandy to collect Brian's rent.
+
+Brian said to meet him at the Crastenburg Hotel. Sounds like there's some trouble.
+
+Go with Brian and Lori to meet the Kingfishers and end their beef with Donnie.Ve con Brian y Lori a ver a los Kingfishers y arreglar su problema con Donnie.
+
+Brian said to make Donnie's place look like he packed up and left town.Brian quiere que la caravana de Donnie dé a entender que se ha ido de la ciudad.
+
+Clean up Donnie's trailer by removing any evidence of his connection to Brian.Limpia la caravana de Donnie eliminando cualquier prueba que lo conecte con Brian.
+
+Find anything else in Donnie's trailer that you might want to keepBusca algo en la caravana de Donnie que te interese conservar.
+
+Take Cal fishing to help him clear his head after Donnie's death.
+
+Cal couldn't access the encrypted hard drive, but Brian may know someone who can help. He should be in touch soon.
+
+Call BrianLlama a Brian.
+
+Meet Brian and Lori to discuss an introduction to his contact. Someone who might be able to help with your problems.
+
+Get changed at the apartment, then catch up with Brian and Lori at the Effluvia rooftop bar.
+
+Brian's contact wants a car stolen from a chop shop in Salton before he'll agree to meet.
+
+Steal a Schafter V12 from the chop shop for Brian's contact.
+
+Pick up the Schafter and deliver it to Brian's contact, Raul, in Ocean Beach.
+
+Brian's contact, Raul, said he'd be in touch after you completed the last job for him.Raúl, el contacto de Brian, dijo que se pondría en contacto una vez completado su último encargo.
+
+Take Brian's seaplane and pick up his package, then deliver the contents to his buyers.
+
+Raul has called in a favor from Brian. Meet him at Skeeters and collect the hardware.
+
+Brian's old friend, Pete, is supplying hardware for the job. Collect it for Raul.Pete, un viejo amigo de Brian, va a suministrar el material para el trabajo. Recógelo para Raúl.
+
+Brian mentioned that Donnie sank his boat off Corsair Key. Find it and recover the drugs stashed onboard.
+
+Locate Brian's sunken boat and retrieve the drugs stashed on board.Encuentra el barco hundido de Brian y recupera las drogas escondidas a bordo.
+
+Donnie's tips (4)
+
+Objectives that send you after places Donnie told you about, in alphabetical order.
+
+Donnie wants you to hit this camp and take anything valuable.
+
+Follow Donnie's advice and hit the breeding camp again to see what you can find.
+
+Follow Donnie's tip and investigate the fishing shacks.
+
+Follow Donnie's tip and investigate the seedy motel.
+
+The Kingfishers and their hideouts are on Gangs.
+
+Descriptions (3)
+
+Descriptions from the game's text, in alphabetical order. The text doesn't name who or what each one is for.
+
+An old friend of Brian's, and an experienced aviator. Now smuggles contraband into Leonida.
+
+Key Lento pilot who works for Brian alongside Jason, and also handles stolen goods.
+
+Small house on loan from Brian in return for helping with his business.Pequeña casa prestada por Brian a cambio de ayudarlo con su negocio.
+
+Names (23)
+
+Names the game uses for Brian, Donnie, their places and their jobs.
+
+Brian
+
+Brian Heder
+
+DonnieDonnie
+
+Donnie Carter
+
+Brian's Boat Works and MarinaBrian's Boat Works and Marina
+
+Brian's Marina
+
+Donnie's TrailerCaravana de Donnie
+
+Casa De Donnie
+
+Meet BrianReúnete con Brian
+
+Meet Brian & LoriReúnete con Brian y Lori
+
+Join Donnie on a Job
+
+Brian - Salvage Recovery
+
+Brian: Lab Fees
+
+Brian: Pipework
+
+Collect Brian's RentCobra el alquiler de Brian
+
+Clean Up After Donnie
+
+Head to Donnie's Trailer
+
+Donnie Recover Drop
+
+Find Donnie's PackageBusca el paquete de Donnie
+
+Donnie's Lost DrugsLas drogas perdidas de Donnie
+
+Donnie's DropEntrega de Donnie
+
+Donnie's Stash
+
+Donnie's Bag
+
+Drop-offs (9)
+
+Brian's lockups and Donnie's trailer take stolen goods.
+
+Brian's LockupEscondite de Brian
+
+Select Brian's Lockup
+
+Brian's Lockups Discovered
+
+Donnie's Trailer Drop-Off DiscoveredPunto de entrega de la caravana de Donnie descubierto
+
+Donnie's trailer is now a drop-off. View all drop-offs in the Robberies section of the map.Ahora, la caravana de Donnie es un punto de entrega. Puedes ver todos los puntos de entrega en la sección Atracos del mapa.
+
+Stash narcotics behind Donnie's trailer to receive a cash payment from him.
+
+Retrieve items from your vehicle to deliver them to Donnie.Recupera artículos de tu vehículo para entregárselos a Donnie.
+
+You have no items to deliver to Donnie.No tienes artículos para entregar a Donnie.
+
+You received a cash payment from Donnie.
+
+How drop-offs pay is on Robberies and Thefts.
+
+Messages and notes (48)
+
+Text messages and notes with and about Brian and Donnie, in alphabetical order. The text doesn't always say who sends each one.
+
+At Skeeter's. Brian's here.Estoy en Skeeter's. Brian ya está aquí.
+
+BUT dropoff is to me NOT Brian
+
+Been out working with Cal. For Donnie.Estoy fuera trabajando con Cal. Para Donnie.
+
+Brian called. He's in town and wants us to meet Lori and him for dinner. Then we can ask for the intro to his contact. Meet at apartment?Me ha llamado Brian. Está en la ciudad y quiere que vayamos a cenar con él y Lori. Podemos pedirle que nos presente a su contacto. ¿Nos vemos en el apartamento?
+
+Don't worry about it. I told Cal about Donnie. Minus the details.Ni te preocupes. Le conté a Cal lo de Donnie, pero me ahorré los detalles.
+
+Donnie and Cal. They're avoiding me.Donnie y Cal. Me están evitando.
+
+Donnie and those guys waiting.
+
+Donnie pissed on the bar last night again. Talk to him or I'm gonna bar his ass.Donnie volvió a mear en la barra anoche. Habla con él o lo mandaré a tomar por culo.
+
+Donnie's Auto Repair. Looks abandoned.
+
+Dried puke I HOPE. Donnie took the boat out last night and Brian needs it prepped like right nowESPERO que solo sea vómito seco. Donnie se llevó el barco anoche y Brian lo quiere listo pero ya.
+
+Dude, Donnie's in that creepyass camp somewhere. Don't leave him.Colega, Donnie tiene que andar por el campamento ese extraño. No lo dejes ahí.
+
+Fucking Donnie still owes me for drinks the other night and the a-hole's leaving me on readPuto Donnie me debe aún las copas de la otra noche y el cabrón suda de mí
+
+Getting signals for more "packages" in pelican valley. I'll send you the deetz. Maybe drop them off to Brian instead of Donnie too if ya know what I mean.
+
+Gonna stop by yours later work on the project. What you think about a trip to Watson's Bay? I don't collect that boat soon Brian's gonna notice sumthins up.
+
+Good work covering with Brian b4. Were in this 2gether remember that! Left a taste of the profits 4u in yr mailbox. And fck the king fishers. Well be fine.Buen trabajo cubriéndome con Brian antes. Recuerda q estamos juntos en esto! Te he dejado una parte d los beneficios en tu buzón. Que les den x el culo a los kingfishers. Todo saldrá bien.
+
+Got some work with Brian's old pilot buddy, Pete.
+
+Hey big block – you seen Cal and Donnie? Haven't swung by in a minute. Tell Donnie I'm running low over here!Oye armatoste, has visto a Cal y Donnie? Hace un huevo que no coincidimos. Dile a Donnie que me estoy quedando seco!
+
+Hey dude Brian wants you down here hanging off his nutsack.Oye tío Brian quiere que vengas a colgarte de sus pelotas.
+
+Hey so, remember when you first met me and I was driving a Phoenix? Well Cal gave me Brian's old one... its pretty badass too. Just came back to Lento to collect it.
+
+Hey, I'm at Brian's. He's got me on some shit.Eh, estoy donde Brian. Me ha mandado una movida
+
+Hey, hope you ok? Handed off the stuff to Raul's guy Felipe, he says he's got to trash Brian's truck but maybe for the best. Gonna call Raul now. Speak later.
+
+Hey. You remember that boat Donnie sank? It's probably still out there. Might be worth a look see.Eh. Recuerdas la embarcación que hundió Donnie? Creo que sigue por allí. Igual te conviene investigarlo.
+
+I hope Brian appreciates it just as much.
+
+I think you mean Brian's planeEl avión de Brian, dirás
+
+I'm at Donnie's. Already dealt with his car.Estoy en casa de Donnie. Ya me he encargado de su coche.
+
+It's good exercise Brian. For the body and mind!
+
+Jason! Brian said u surfaced again, safe in the city. U had us worried man! Always still work here for u if u need.
+
+Jason! Brian said u surfaced again. U had us worried man! Always still work here for u if u need.Jason! Brian me ha dicho que has reaparecido. Nos tenías preocupados tío! Sigo teniendo trabajo para ti si quieres
+
+Jason! Brian said u surfaced again. U had us worried man! Got some spots for u. These wrecks should be a good place to dig up some nice stuff eh?
+
+Just taking a boat out to test for Brian.
+
+Just wanted to tell you we're good. Donnie's all moved out.Todo ha salido bien. Adiós a Donnie.
+
+Need you to go to Donnie's trailer. Clear out anything that might be incriminating...Necesito que vayas a la caravana de Donnie y te deshagas de cualquier cosa que pueda ser incriminatoria...
+
+Remember we got that dinner with Brian and Lori. I'll be at our place when you're ready.Recuerda que tenemos cena con Brian y Lori. Estaré en casa cuando estés lista.
+
+Some abandoned shop called Donnie's Auto Repair.
+
+We're still meeting Brian and Lori for dinner right? I'll be at the apartment when you're ready.Sigue en pie la cena con Brian y Lori verdad? Estaré en el apartamento cuando estés listo.
+
+What da ass, man?!? Brian said I could count on u!
+
+Whatever you say, Donnie.
+
+Yo I'm at Donnie'sEy, estoy donde Donnie
+
+Yo I'm in Grassrivers tracking a package for Donnie.
+
+Yo I'm in Grassrivers tracking a package for Donnie. Had to deal with some Kingfishers
+
+Yo I'm in Grassrivers tracking a package for Donnie. Pretty sure the Kingfisher's have it...
+
+Yo, Donnie can suck my balls.Donnie me puede comer los huevos.
+
+Yo, you're late. Brian's not loving it.You get it popping with that honey dip last night?
+
+You been to Donnie's trailer yet? If not, go when you can. There's folks starting to ask questions about where he is and I DO NOT want them asking me.
+
+You got my plane?! You better be good to her! Brian wants me to pick her up in the AM.
+
+You helped us more than I can say Brian. I know I owe you a lot.
+
+You'll hear from me soon. Thank you, Brian
+
+x Monday - Pete 2300 Cottonmouth Kfishers x Friday - Pete BIG LOAD 2330 W Watson Bay Fish warehouse x Sunday - Brian 0013 Maroon Key DONT B LATE!! --Domm-- --Dominec-- Fishing boat
+
+Posts (2)
+
+Captain Heder and First Mate Lori, and all the hardworking hands at Brian's Marina want to wish you all very Happy New Year. Can't wait to see you all soon. The old and familiar and the fresh and the new, all out on the water for another year. That's the lifeEl capitán Heder, la primera oficial Lori y todo el personal del puerto deportivo de Brian os desean un feliz Año Nuevo. Estamos deseando veros pronto. Celebremos lo antiguo y lo familiar, lo nuevo y lo original, y naveguemos por los mares todos juntos un año más. Vivamos como nos merecemos
+
+Happy New Year Brian and LoriFeliz Año Nuevo Brian y Lori
+
+Vehicles and weapons (9)
+
+Brian's Caracara 4x4
+
+Brian's Dodo
+
+Donnie's '85 BlistaBlista (1985) de Donnie
+
+Brian's 1922
+
+Well-used custom pistol belonging to Brian. Found in the back of a ventilation business in Hamlet.Pistola personalizada muy usada que pertenece a Brian. Encontrada en la trastienda de un negocio de ventilación en Hamlet.
+
+Donnie's H&L.38H&L del calibre 38 de Donnie
+
+Donnie's trusty revolver, found stashed in the trunk of his car in Key Lento.
+
+Donnie's KnifeCuchillo de Donnie
+
+Sharp multipurpose knife that once belonged to Donnie. Recovered from the Big Pine farm where he met his end.Cuchillo multiusos afilado que pertenecía a Donnie. Recuperado en la granja de Big Pine, donde le llegó su final.
+
+Finding lost packages (6)
+
+Objectives for tracking lost packages by signal, at Thorpe Adventures, Grassrivers, the Wetlands and Pelican Valley. They may be part of Donnie's packages, but the text doesn't name the job. In alphabetical order.
+
+Focus to locate the lost drug packages.
+
+Follow the blip on the compass to locate the package.
+
+Follow the signal to Thorpe Adventures and find the two packages.
+
+Follow the signal to the Grassrivers recreation area and search the area for two packages.Sigue la señal hasta la zona recreativa de Grassrivers y busca dos paquete.
+
+Follow the signal to the burned-out Wetlands houses and search the area for three packages.
+
+Follow the signal to the waterways of Pelican Valley and search the area for two packages.Sigue la señal hasta los canales del valle de Pelican y busca dos paquetes en la zona.
+
+More from the marina (7)
+
+A description that matches Brian, a text about Mandy's rent, and messages calling Jason down to the marina and the boat. The marina texts don't name the sender, so putting them here is our guess. In alphabetical order.
+
+Cmon?! The boat's here where you go?Joder, la embarcación está aquí. Dnd estás?
+
+Dude where'd you go?! You don't think I'm finishing this dirtyass boat do you?!
+
+Hey man, still got work for u on the boat. Come thru
+
+Jason's employer in Key Lento. Runs a marina and traffics stolen goods on the side.
+
+Jason, need you down at the marina.Jason, te necesito en el puerto deportivo.
+
+Mandy's rent just came through. See that? I knew you could charm her, you salty dog!
+
+Need your ass at the Marina. Got some old biddies here that need a driver.Te quiero en el puerto deportivo ya. Hay unas yayas que necesitan chófer.
+
+Package and payment messages (12)
+
+Short messages and notices about packages, deliveries and payments. The text doesn't say who sends them or which job they belong to; putting them with Brian's smuggling jobs is our guess. In alphabetical order.
+
+Got your package. Payment delivered.Tengo tu paquete. Pago enviado.
+
+Hey you got the package I left?
+
+Hey you left a package?? Come get it!Te has dejado un paquete. ¡Vuelve a por él!
+
+Ok got a package going to Peacock Bay.Vale, un paquetito va a la bahía de Peacock.
+
+Package not paid for. Got ugly. Still got stuff.El paquete se ha quedado sin pagar. La cosa se ha puesto fea. Aún tengo el material.
+
+Package received. Payment sent.Paquete recibido. Pago hecho.
+
+Thanks for the package. Dropped your payment off.Gracias por el paquete. Tienes el pago donde ya sabes.
+
+The package was damaged. Return later for another package.
+
+The package was lost. Return later for another package.
+
+Trippy stuff. Payment delivered.
+
+Where'd you go? We gotta get the package outta here!
+
+You got a delivery in Gloriana Key.Tienes una entrega en Cayo Gloriana.
+
+More payment notes (4)
+
+Four more short notes about cash being left; that they come after a delivery, like the payment messages above, is our reading. Who sends them isn't said. In alphabetical order.
+
+Cash for me cash for you. Check the mail.
+
+Left some cash for you. Crazy stuff.
+
+Mm mm that sweet oil. Cash delivered.
+
+Something for a sore throat, huh? Cash left.
+
+Arnold and Lori (5)
+
+An objective about Arnold, the broker who ghosts Brian, and four messages that mention Lori. The text doesn't say who sends the messages; that it's Brian writing to Jason is our reading. Objective first, then the messages in alphabetical order.
+
+Track down Arnold and find out why he's gone quiet.
+
+Dinners at Effluvia, Vice Beach. Rooftop bar. Got quite the ambiance, Lori's been chewing my arm off to go since forever. Think Lucia will enjoy.
+
+Forgot to ask about my snake again. You feeding her? Lori says I can't bring her home just yet so I need you to look after my girl a while longer.Otra vez se me pasó preguntar por la serpiente. ¿Le estás dando de comer o qué? Lori no me deja traerla aún, así que te toca aguantarla un poco más.
+
+Heard the job went well. That Lucia, she's a keeper. Wish I'd met Lori when I was your age. Don't screw it up.
+
+Left you something Lori might likeTe he dejado algo que podría gustarle a Lori
+
+The stash at the house (3)
+
+An objective to sell cocaine stashed in the shed at Jason's house, and two messages about holding on to a stash and a new broker. The text doesn't say who sends the messages; that it's Brian, after Arnold goes quiet, is our guess. In alphabetical order.
+
+Grab the cocaine stashed in the shed at Jason's house and sell it.
+
+Shit went sideways with your supplier. Might wanna talk to that new broker. Still got one of the drops stashed at the house though.
+
+You guys did good. Hang on to the stash. I'll hit you up.Bien hecho. Quedaos con el dinero. Ya hablaremos.
+
+Someone found it first (2)
+
+Two wordings of a text saying someone got to a find first, while the sender tries to "get the signal for the others". It doesn't name the sender; that it's about the package signals above is our reading. In alphabetical order.
+
+Yikes bro!! Of course those swampassed fucks found it first. Be careful. I'm still trying to get the signal for the others. I'll let you know.
+
+Yikes bro. Of course those swampassed fucks found it first. Be careful. I'm still trying to get the signal for the others. I'll let you know.
+
+Collecting the rent (4)
+
+Texts about collecting rent: two wordings of "they didn't have your rent, took some of the product", a "naughty list" naming Mandy, and a thank-you to a "handyman" for fixing a place. The summaries above have Jason taking product instead of rent and doing repairs at Mandy's, so we read these as those jobs; the text doesn't name the senders. In alphabetical order.
+
+Been busy handyman? Thank you for finding the time to fix this place. Already feels so nice in here.
+
+Here's my naughty list: - Mandy is renting near your place. - Then the shop in the art market. They've paid but not enough considering what they're up to. A little easy money for you.
+
+They didn't have your rent. Took some of the product but now that's gone too...
+
+They didn't have your rent. Took some of the product. Hope that works.
+
+Arnold turns up (1)
+
+A text about finding Arnold and letting him retire. It doesn't name the sender; that it's Brian, whose broker Arnold was, is our reading.
+
+Look who I found. Fucking Arnold! Had to forgive the sonofabitch since we're just two old dogs put out to pasture now. Wants me to send you his thanks for letting him retire in peace. Check your account.
+
+The ol U.S. of Don (3)
+
+Three wordings of a text about grabbing "his bag", getting rid of his car and taking his flag down. "U.S. of Don" and the summary above (Brian sends Jason to Donnie's trailer) make us read it as being about Donnie; the text doesn't name him or the sender. In alphabetical order.
+
+Good. Just make sure you grab his bag, pack it with anything that might link us. Get rid of his car. Out of the Keys. Might as well take his flag down too. Sun's come down on the ol U.S. of Don.Bien. Coge su bolsa y mete cualquier cosa que nos pueda relacionar. Y llévate el coche fuera de los cayos. Ah, y deshazte también de la bandera. El sol se ha puesto en los Estados Unidos de Don.
+
+Grab his bag, pack it with anything that might link us and bring it to my lock up. Might as well take his flag down too. Sun's come down on the ol U.S. of Don.
+
+Whered you go? Just make sure you grab his bag, pack it with anything that might link us. Get rid of his car. Out of the Keys. Might as well take his flag down too. Sun's come down on the ol U.S. of Don.
+
+At the Crastenburg in the morning (1)
+
+A text telling you to get some sleep and be at the Crastenburg in the morning. It doesn't name the sender; linking it to the Crastenburg meeting above is our reading.
+
+Actually it's late. Get some sleep. Do what you gotta do. But I better still see you at the Crastenburg in the morning, got it?Es tarde. Duerme un poco. Haz lo que tengas que hacer. Pero más te vale aparecer en el Crastenburg por la mañana, me oyes?
+
+No answer (4)
+
+Texts about calling someone who doesn't pick up, and going to pay him a visit. The text doesn't name anyone; the story above has Arnold ghosting Brian and Jason and Cal tracking him down, so we read these as that. In alphabetical order.
+
+Called. Went to voicemail. Left a message.
+
+I haven't heard shit. Called him a couple times too. I say we go pay him a visit. Let him know we're not the patient type.
+
+Just tried. No answer. Left a message asking for a call back.Lo he intentado. No responde. Le he dejado un mensaje pidiéndole que me llame.
+
+Same. Called a couple times no response. I say we pay the motherfucker a visit.
+
+A toast to Donnie (1)
+
+A reply about toasting Donnie at sunset. The text doesn't name the sender.
+
+Thank you. Yeah he was a renegade Donnie. Gonna toast him at sunset.
+
+Following the signal underwater (1)
+
+One more objective about keeping a signal while you swim. It fits the package searches by signal above; the text doesn't name the job, so the link is our guess.
+
+Swim closer while maintaining the signal
+
+The packages got damaged (2)
+
+Two wordings of a text saying the packages got damaged. They fit "The package was damaged" in the package messages above; the text doesn't say who sends them or which job it is, so the link is our guess. In alphabetical order.
+
+So the packages might be kinda fucked...
+
+Yeah so the packages got a little fucked up ngl...Me temo que he jodido un poco los paquetes...
+
+Retirement's calling (1)
+
+A text about shutting down shop and retiring. Brian announces his retirement from the smuggling game in the story above, so that this is Brian is our guess; the text doesn't name the sender.
+
+Better sooner than later. Shutting down shop soon. Retirement's callin my name.
+
+Too old for the mailbox (1)
+
+A text complaining about coming "to your mailbox each week" and asking when you'll get an account. Brian leaves your cut in your mailbox in the texts above; that it's him is our guess.
+
+When you gonna get a goddamn account? I'm too old to come to your mailbox each week.
+
+Brian forgot about it (1)
+
+A text reassuring that "Brians prob forgot all abot it already". The text doesn't say what Brian forgot or who sends it.
+
+Anyway it's all good. Brians prob forgot all abot it already. Trust me. We gooood.
+
+Chuck's Tackle & Shot (2)
+
+The sign at Chuck's Tackle & Shot and a scene summary of Jason picking up a longarm at his local Ammu-Nation. Both fit the "Pick up a longarm at Chuck's Tackle & Shot" objective above. In alphabetical order.
+
+Chuck's Tackle & Shot Guns & Ammo Tackle & Bait Ammu-NationChuck's Tackle & Shot Armas y munición Equipo de pesca y cebos Ammu-Nation
+
+Jason heads to his local Ammu-Nation to pick up a longarm gun.
+
+Meet you at the marina (3)
+
+Three more short texts about the marina and the boat, like "More from the marina" above: meeting at the marina, at "the OB Marina", and "I'm at the boat". The text doesn't name the senders or say which marina is Brian's, so putting them here is our guess. In alphabetical order.
+
+Fine, I'll meet you at the marina.
+
+I'm at the boat. Wanna "do some fishing?"
+
+Ok, guess I'll see you at the OB Marina.
+
+Bri's old spot (1)
+
+A text joking that "bri" has someone staying in "the old fuk spot". That bri is Brian is our guess; the text doesn't say who sends it or which place it is.
+
+Dammmmnnn bri got u stayn in the old fuk spot?! Lol dnt bring a black lite in there!jodeeeerrr bri te ha mandado al picadero viejo?! XD no lleves luz ultravioleta ahi!
+
+Try not to lose any more of my shit (2)
+
+Two versions of a text giving up on something that was lost: "That's that I guess", try not to lose any more of my shit; the longer one starts "God damn it Jay". With the lost and damaged packages above, that it's from Brian is our guess; the text doesn't name the sender or what was lost. In alphabetical order.
+
+God damn it Jay. That's that I guess. Try not to lose anymore of my shit.
+
+That's that I guess. Try not to lose anymore of my shit.En fin, es lo que hay. Procura no volver a perder mi mierda.
+
+Source
+
+Every line comes from the text in the game files of GTA VI (version 1.0.2.1, Xbox Series), with the Spanish (Spain) text where we could pair it. The summary at the top, the sections, the order of the objectives and the headings are ours. Some posts contain strong language, as in the game.
+
+Spotted a mistake? Tell us on Discord.
+
+More lists
+
+More challengesStunt jumpsDrug labsMore placesMissing personsHome lifeRacesGarages and vehiclesMore unique carsBuckMe bankMemesPetsWellnessMore tipsCryptoFurriesMagazinesNavy ORCAsPranks and challengesBooksJournals and notesWinesComicsBurg IndustriesAhol Sniffs GlueCamila FuentesKirk and Mr MangroveAbandoned placesBeefslapValentinaKilltelligencePreppersMattia and KatPresident RussoDodos Rising1010 muralsFire tower logsHalifaxGiorgioPeeweesTyroneNavarro familyWymanKordellAbeCalRaulRobberiesBoobieDunkFOILEDReal DimezBillyKentonNo FlushersCellericaPapa AudacityRules and quick tipsGangs and gang operationsGyms and fitnessCar thefts and robbery jobsSide activitiesWAiNK app descriptionsFishing guideControls: every buttonCheatsUnique cars and where to find themWildlife field guideTrading cardsNews articlesTV news broadcastsTreasure: doubloons and meteoritesHow to play, in the game's own wordsBars, food and storesArcade perks (zombie survival)ChallengesFood and drinksActivities: races, mini golf, shooting ranges and moreShops and what they sell
+

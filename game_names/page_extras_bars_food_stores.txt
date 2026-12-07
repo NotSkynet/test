@@ -1,0 +1,1581 @@
+PAGE: Bars, food and stores
+Source: https://six.mics.dev/extras/bars-food-stores
+========================================================================
+GTA VI · From the game's own text
+
+Bars, food and stores
+
+287 bars, restaurants, food trucks, cafes, salons, mod shops and stores, each in the game's own short description.
+
+Open the searchable list
+
+Restaurants and food trucks 37
+
+Casual sandwich chain
+
+Serving subs, snacks, and drinks.
+
+Cadena informal de bocadillos que sirve bocadillos, aperitivos y bebidas.
+
+Cheap Asian deli
+
+Serving sandwiches, tea, and soft drinks.
+
+Tienda de comida asiática económica que sirve bocadillos, té y refrescos.
+
+Classic burger chain and a Leonida favorite
+
+With dine-in and drive-thru options.
+
+Cadena clásica de hamburgueserías, una de las más famosas de Leónida; con opción de comer en el restaurante o pasar por el autoservicio.
+
+Classic fast-food chain and a Leonida favorite
+
+With dine-in and drive-thru options.
+
+Cadena clásica de comida rápida, una de las más famosas de Leónida; con opción de comer en el restaurante o pasar por el autoservicio.
+
+Curbside food truck
+
+Serving authentic Mexican food and drinks.
+
+Food truck que sirve auténtica comida y bebidas mexicanas.
+
+Diner specializing in waffles that has seen better days
+
+Serving breakfast and lunch options.
+
+Restaurante especializado en gofres que ha visto días mejores y que sirve opciones de desayuno y almuerzo.
+
+Fast-food chain popular for its Mexican-inspired culinary creations
+
+With dine-in and drive-thru options.
+
+Cadena de comida rápida famosa por sus creaciones culinarias de inspiración mexicana; con opción de comer en el restaurante o pasar por el autoservicio.
+
+Fast-food chain that is south Leonida's first choice for fried chicken
+
+With dine-in and drive-thru options.
+
+Cadena de comida rápida, la favorita de Leónida Sur para comer pollo frito; con opción de comer en el restaurante o pasar por el autoservicio.
+
+Food truck
+
+Serving coffee and snacks at the Grassrivers Visitor Center.
+
+Food truck que sirve café y aperitivos en el centro de visitantes de Grassrivers.
+
+Food truck
+
+Serving burgers and soft drinks at the Thrillbilly Mud Club.
+
+Food truck at the Tisha-Wocka Flea Market
+
+Serving cheap Cuban meals and drinks.
+
+Food truck en el mercadillo Tisha-Wocka que sirve comidas y bebidas cubanas baratas.
+
+Food truck at the Tisha-Wocka Flea Market
+
+Serving Caribbean fusion food and drinks.
+
+Food truck en el mercadillo Tisha-Wocka que sirve comida fusión caribeña y bebidas.
+
+Food truck at Thrillbilly Mud Club
+
+Serving pizza by the slice.
+
+Food truck del club del barro Thrillbilly que sirve porciones de pizza.
+
+Food truck by a rest stop in West Vice-Dale County
+
+Serving coffee, sandwiches, and donuts.
+
+Food truck junto a un área de descanso en el condado de Vice-Dale Oeste que sirve café, sándwiches y rosquillas.
+
+Food truck by Kalaga Reservoir
+
+Serving coffee, snacks, and soft drinks.
+
+Food truck junto al embalse de Kalaga donde sirven café, aperitivos y refrescos.
+
+Food truck in Port Gellhorn
+
+Serving Cajun sandwiches, beer, and soft drinks.
+
+Food truck en Port Gellhorn que sirve bocadillos cajún, cervezas y refrescos.
+
+Food truck near the Downtown marina
+
+Serving classic Cuban staples.
+
+Food truck cerca del puerto deportivo del centro que sirve comida cubana clásica.
+
+Food truck near the Downtown marina
+
+Serving freshly caught seafood.
+
+Food truck on a lot in West Vice-Dale County
+
+Serving burgers, drinks, and shakes.
+
+Gas station deli counter
+
+Serving snacks, coffee, and soft drinks.
+
+Deli de gasolinera que vende aperitivos, café y refrescos.
+
+Neighborhood eatery
+
+Serving authentic Haitian food.
+
+Restaurante de barrio que sirve comida haitiana auténtica.
+
+Organic deli
+
+Serving healthy food and drink options.
+
+Deli ecológico que sirve comida y bebida saludables.
+
+Pizza parlor
+
+Serving slices, snacks, and drinks to go.
+
+Pizzería que vende porciones, aperitivos y bebidas para llevar.
+
+Popular fast-food chain
+
+Serving no-frills burgers and fries. This location offers counter service only.
+
+Refreshment tent at the Thrillbilly Mud Club
+
+Serving drinks and burgers.
+
+Tienda de refrescos del club del barro Thrillbilly que sirve bebidas y hamburguesas.
+
+Seafood truck in Hamlet
+
+Serving sandwiches and drinks.
+
+Food truck de marisco en Hamlet que sirve bocadillos y bebidas.
+
+Seafood truck in Watson Bay
+
+Serving sandwiches and drinks.
+
+Food truck de marisco en Watson Bay que sirve bocadillos y bebidas.
+
+Small seafood restaurant
+
+Serving sandwiches and drinks.
+
+Pequeño restaurante de marisco que sirve bocadillos y bebidas.
+
+Small, casual restaurant
+
+Serving Pan-Asian meals and drinks.
+
+Restaurante pequeño e informal que sirve comidas y bebidas panasiáticas.
+
+Small, casual restaurant
+
+Serving Japanese meals and drinks.
+
+Restaurante pequeño e informal que sirve comidas y bebidas japonesas.
+
+South Leonida's favorite fast food chain for Latin-Caribbean inspired dishes
+
+With dine-in and drive-thru options.
+
+La cadena de comida rápida favorita de Leónida Sur para platos de inspiración latinocaribeña. Se puede comer en el local o pasar por el autoservicio.
+
+South Leonida's favorite fast food chain for Latin-Caribbean inspired dishes. This location offers dine-in only
+
+La cadena de comida rápida favorita de Leónida Sur para platos de inspiración latinocaribeña. Solo se puede comer en el local.
+
+Specialty roadside deli
+
+Serving gator meat delicacies, good for a quick bite to eat.
+
+Upmarket waterside deli
+
+Serving snacks, coffee, and soft drinks.
+
+Deli de buena calidad junto al río que vende aperitivos, café y refrescos.
+
+Western inspired fast-food chain
+
+Specializing in stacked sandwiches, with dine-in and drive-thru options.
+
+Cadena clásica inspirada en el lejano Oeste y especializada en suculentos sándwiches; con opción de comer en el restaurante o pasar por el autoservicio.
+
+Western inspired fast-food chain
+
+Specializing in stacked sandwiches. This location offers counter service only.
+
+Cadena clásica inspirada en el lejano Oeste y especializada en suculentos sándwiches. Aquí solo sirven en el mostrador.
+
+Wild West-themed fast food outlet
+
+Serving burgers, beer, and soft drinks.
+
+Restaurante de comida rápida de temática del lejano Oeste que sirve hamburguesas, cervezas y refrescos.
+
+Mod shops and garages 5
+
+Garage
+
+Offering repairs and resprays to lower recognition They also buy and register untracked vehicles.
+
+Sin problema
+
+Mod shop
+
+Specializing in classic American motorcycles, offering repairs, upgrades, and custom cosmetics.
+
+Taller especializado en motos estadounidenses clásicas. Ofrece reparaciones, mejoras y productos estéticos personalizados.
+
+Mod shop
+
+Offering a range of custom parts and old-school cosmetics.
+
+Taller que ofrece una gran variedad de piezas personalizadas y productos estéticos clásicos.
+
+Mod shop
+
+Offering a range of custom parts and retro cosmetics.
+
+Taller que ofrece una gran variedad de piezas personalizadas y productos estéticos retro.
+
+Mod shop
+
+Offering a range of custom parts and track-racing cosmetics.
+
+Taller que ofrece una gran variedad de piezas personalizadas y productos estéticos para la pista de carreras.
+
+Salons, barbers and tattoos 11
+
+Beauty salon
+
+Offering simple everyday styles.
+
+Salón de belleza que ofrece estilos sencillos para el día a día.
+
+Micro beauty salon
+
+Specializing in braids and waves.
+
+Salón de microbelleza especializado en trenzas y extensiones.
+
+Popular beauty salon
+
+Offering the best in day-to-night styling.
+
+Popular salón de belleza que ofrece los mejores estilos tanto para el día como para la noche.
+
+Stockyard's take on the beauty salon
+
+With Snapmaticable styles and cocktails.
+
+La versión de Stockyard de un salón de belleza, con estilos pensados para Snapmatic y cócteles.
+
+Tattoo parlor
+
+Offering classic and signature designs from resident artists.
+
+Estudio de tatuajes que ofrece diseños clásicos y exclusivos de los artistas residentes.
+
+Tattoo parlor known for clean, classic designs, also
+
+Offering facial jewelry.
+
+Estudio de tatuajes conocido por sus impecables diseños clásicos. También ofrece joyería facial.
+
+Tattoo parlor known for expressive designs resembling fine art, also
+
+Offering facial jewelry.
+
+Estudio de tatuajes conocido por sus diseños expresivos con acabado artístico. También ofrece joyería facial.
+
+Tattoo parlor known for simple, black linework and shapes, also
+
+Offering facial jewelry.
+
+Estudio de tatuajes conocido por las formas y líneas sencillas en negro. También ofrece joyería facial.
+
+Tattoo parlor known for stylized text, also
+
+Offering facial jewelry.
+
+Estudio de tatuajes conocido por sus textos estilizados. También ofrece joyería facial.
+
+Tattoo parlor known for their light and shading work, also
+
+Offering facial jewelry.
+
+Estudio de tatuajes conocido por su trabajo en blanco y negro con sombreado. También ofrece joyería facial.
+
+The local favorite, a relaxed barbershop
+
+Offering classic styles.
+
+Una barbería tranquila que ofrece cortes clásicos; es la favorita de los lugareños.
+
+Bars and clubs 55
+
+Alleyway bar in Downtown
+
+Serving beer, cocktails, and other drinks.
+
+Bar en un callejón del centro que sirve cerveza, cócteles y otras bebidas.
+
+Bar at Delights
+
+Serving beer, cocktails, and other drinks.
+
+Bar del Delights que sirve cerveza, cócteles y otras bebidas.
+
+Bar at NINE1NINE
+
+Serving champagne, cocktails, and other drinks.
+
+Bar del NINE1NINE que sirve champán, cócteles y otras bebidas.
+
+Bar at the Doigt d'Or
+
+Serving champagne, cocktails, and other drinks.
+
+Bar del Doigt d'Or que sirve champán, cócteles y otras bebidas.
+
+Bar at the Grand Majestic Aparthotel
+
+Serving champagne, cocktails, and other drinks.
+
+Bar at the Jack of Hearts
+
+Serving beer, cocktails, and other drinks.
+
+Bar del Jack of Hearts que sirve cerveza, cócteles y otras bebidas.
+
+Bar at the Status Auto Imports showcase
+
+Serving champagne and mimosas.
+
+Bar en la exposición de Status Auto Imports que sirve champán y mimosas.
+
+Bar at The Vault
+
+Serving champagne, cocktails, and other drinks.
+
+Bar de The Vault que sirve champán, cócteles y otras bebidas.
+
+Bar in the Hotel Sapphire lobby
+
+Serving champagne, wine, and other drinks.
+
+Bar en el vestíbulo del hotel Sapphire que sirve champán, vino y otras bebidas.
+
+Bar on the beach
+
+Serving beer, cocktails, and other drinks.
+
+Bar de playa que sirve cerveza, cócteles y otras bebidas.
+
+Chilled-out rooftop bar at the top of the south tower of the Peacock Bay condos
+
+With views of the city skyline.
+
+Bar relajado en lo alto de la torre sur de los condos Bahía de Peacock con vistas a la ciudad.
+
+Dive bar on a run-down street corner
+
+Serving beer, wine, and other drinks.
+
+DIY bar built into a private residence in Ambrosia
+
+Serving cocktails, beer, and other drinks.
+
+Bar casero instalado en una residencia privada de Ambrosía en el que se sirven cócteles, cerveza y otras bebidas.
+
+Exclusive rooftop bar
+
+Serving beer, cocktails, and other drinks.
+
+Bar de azotea exclusivo que sirve cerveza, cócteles y otras bebidas.
+
+Exclusive rooftop bar at The High Life Hotel
+
+With views of the city skyline.
+
+Bar exclusivo en la azotea del hotel The High Life con vistas a la ciudad.
+
+Fashionable bar at the Sahara Arena
+
+Serving beer, cocktails, and other drinks.
+
+Bar de moda del Sahara Arena que sirve cerveza, cócteles y otras bebidas.
+
+High-end poolside bar at Lampedusa
+
+Serving beer, cocktails, and other drinks.
+
+Lujoso bar de la piscina del Lampedusa que sirve cerveza, cócteles y otras bebidas.
+
+Oceanside bar at the Fin & Farm restaurant
+
+Serving beer, cocktails, and other drinks.
+
+Bar costero del restaurante Fin & Farm que sirve cerveza, cócteles y otras bebidas.
+
+Outdoor bar at Leonida Point
+
+Serving beer, wine, and other drinks.
+
+Bar al aire libre junto a Leonida Point que sirve cerveza, vino y otras bebidas.
+
+Outdoor bar at Tallaloko Lakeside Resort
+
+Serving cocktails, wine, and other drinks.
+
+Bar al aire libre del Resort Tallaloko Lakeside que sirve cócteles, vino y otras bebidas.
+
+Outdoor bar at The Hog House
+
+Serving beer, cocktails, and other drinks.
+
+Bar al aire libre de The Hog House que sirve cerveza, cócteles y otras bebidas.
+
+Outdoor bar at Thrillbilly Mud Club
+
+Serving beer, soda, and other drinks.
+
+Bar al aire libre del club del barro Thrillbilly que sirve cerveza, refrescos y otras bebidas.
+
+Outdoor bar by the Conch King restaurant
+
+Serving beer, cocktails, and other drinks.
+
+Bar al aire libre junto al restaurante Conch King que sirve cerveza, cócteles y otras bebidas.
+
+Patriotic tiki bar at Chuck Hapley's Fishing Marina and Resort
+
+Serving beer, cocktails, and other drinks.
+
+Bar tiki patriota del Chuck Hapley's Fishing Marina and Resort que sirve cerveza, cócteles y otras bebidas.
+
+Poolside bar at Ocean West apartments
+
+Serving beer, cocktails, and other drinks.
+
+Bar de la piscina de los apartamentos Ocean West que sirve cerveza, cócteles y otras bebidas.
+
+Poolside bar at Paradise RV Park
+
+Serving cocktails, beer, and other drinks.
+
+Bar de la piscina del parque de caravanas Paradise que sirve cócteles, cerveza y otras bebidas.
+
+Poolside bar at Rico Huxley Hotels
+
+Serving beer, cocktails, and other drinks.
+
+Bar de la piscina del hotel Rico Huxley que sirve cerveza, cócteles y otras bebidas.
+
+Poolside bar at the Beach Rose Apartments
+
+Serving beer, cocktails, and other drinks.
+
+Bar de la piscina de los apartamentos Beach Rose que sirve cerveza, cócteles y otras bebidas.
+
+Poolside bar at the Clarissa hotel
+
+With views of the bay, serving beer, cocktails, and other drinks.
+
+Bar junto a la piscina del hotel The Clarissa con vistas a la bahía que sirve cerveza, cócteles y otras bebidas.
+
+Poolside bar at the Golden Sands
+
+Serving beer, cocktails, and other drinks.
+
+Poolside bar at the Hotel Sapphire
+
+Serving beer, cocktails, and other drinks.
+
+Poolside bar at The Shores hotel
+
+Serving beer, cocktails, and other drinks.
+
+Bar de la piscina del hotel The Shores que sirve cerveza, cócteles y otras bebidas.
+
+Poolside bar at the Sky Veranda Motel
+
+Serving beer, cocktails, and other drinks.
+
+Bar de la piscina del motel Sky Veranda que sirve cerveza, cócteles y otras bebidas.
+
+Poolside bar at The Sumerian hotel
+
+Serving beer, cocktails, and other drinks.
+
+Popular local hotspot and beachside bar
+
+With live music, a jukebox, an arcade machine, and pool tables.
+
+Bar junto a la playa y punto de encuentro local muy popular, con música en vivo, gramola, una máquina recreativa y mesas de billar.
+
+Quayside bar
+
+Serving beer, cocktails, and other drinks.
+
+Bar en el muelle que sirve cerveza, cócteles y otras bebidas.
+
+Relaxed beach club along the boardwalk
+
+Serving beer, cocktails, and other drinks.
+
+Club de playa informal situado en el paseo marítimo que sirve cerveza, cócteles y otras bebidas.
+
+Relaxed outdoor bar and patio at the Albany Hotel
+
+Serving beer, cocktails, and other drinks.
+
+Bar y patio informal al aire libre del hotel Albany que sirve cerveza, cócteles y otras bebidas.
+
+Relaxed rooftop bar at Arcadia Towers
+
+Serving beer, cocktails, and other drinks.
+
+Bar informal de la azotea de las torres Arcadia que sirve cerveza, cócteles y otras bebidas.
+
+Relaxed rooftop bar at the top of the north tower of the Peacock Bay condos
+
+With views of the city skyline.
+
+Bar informal en lo alto de la torre norte de los condos Bahía de Peacock con vistas a la ciudad.
+
+Roadside biker bar
+
+Serving beer, hard liquor, and other drinks.
+
+Bar de carretera para moteros que sirve cerveza, alcohol fuerte y otras bebidas.
+
+Rooftop bar at Rico Huxley Hotels
+
+Serving beer, cocktails, and other drinks.
+
+Bar de la azotea del hotel Rico Huxley que sirve cerveza, cócteles y otras bebidas.
+
+Rooftop bar at Tequesta Tides Hotel
+
+Serving cocktails, beer, and other drinks.
+
+Bar de la azotea del hotel Tequesta Tides que sirve cócteles, cerveza y otras bebidas.
+
+Rooftop bar at the High Tide Hotel
+
+With ocean views.
+
+Rooftop bar at Vice Rowing Club
+
+Serving cocktails, beer, and other drinks.
+
+Bar de la azotea del Vice Rowing Club que sirve cócteles, cerveza y otras bebidas.
+
+Self-serve bar
+
+With complimentary champagne for hotel guests and visitors.
+
+Bar de autoservicio con champán gratuito para huéspedes del hotel y visitantes.
+
+Self-serve bar
+
+With complimentary champagne for residents and visitors.
+
+Bar de autoservicio con champán gratuito para residentes y visitantes.
+
+Self-serve bar
+
+With complimentary champagne for club members and visitors.
+
+Bar de autoservicio con champán gratuito para socios del club y visitantes.
+
+Small bar in the Y Hotel lobby
+
+Serving champagne, wine, and gourmet food to go.
+
+Bar pequeño en el vestíbulo del Hotel Y que sirve champán, vino y comida gourmet para llevar.
+
+Small outdoor bar at the Key Lento Marina
+
+Serving beer, cocktails, and other drinks.
+
+Bar pequeño al aire libre en el puerto deportivo de Cayo Lento; sirve cerveza, cócteles y otras bebidas.
+
+Small outdoor bar near the Wonder Whale
+
+Serving beer, cocktails, and other drinks.
+
+Bar pequeño al aire libre cerca del Wonder Whale que sirve cerveza, cócteles y otras bebidas.
+
+Small tiki bar
+
+With plenty of privacy, serving cocktails, beer, and other drinks.
+
+Pequeño bar tiki con mucha privacidad que sirve cócteles, cerveza y otras bebidas.
+
+Sophisticated rooftop bar and restaurant at the Urban Edge tower
+
+With views of the city skyline.
+
+Bar sofisticado en la azotea y restaurante de la torre Urban Edge con vistas a la ciudad.
+
+Sophisticated rooftop bar at Harrison Harbor
+
+With views of the city skyline.
+
+Bar sofisticado en una azotea del puerto de Harrison con vistas a la ciudad.
+
+Sophisticated rooftop bar at The Emerald hotel
+
+Serving beer, cocktails, and other drinks.
+
+Bar sofisticado en la azotea del hotel The Emerald que sirve cerveza, cócteles y otras bebidas.
+
+Cafes, bakeries and desserts 21
+
+Bakery chain
+
+Serving fresh coffee, baked goods, and sandwiches.
+
+Cadena de panaderías que sirve café recién hecho, productos horneados y bocadillos.
+
+Cafe counter at the Urban Edge Tower
+
+Serving coffee and baked goods.
+
+Cafetería en la torre Urban Edge que sirve café y productos horneados.
+
+Classic American dessert shop
+
+Serving ice cream, shakes, and drinks to go.
+
+Tienda clásica de postres estadounidenses que sirve helados, batidos y bebidas para llevar.
+
+Clean-living deli and cafe
+
+Serving healthy food and drink options.
+
+Deli y cafetería que sirve comida y bebidas saludables.
+
+Coffee shop chain
+
+Serving fresh coffee, baked goods, and sandwiches.
+
+Cadena de cafeterías que sirve café recién hecho, productos horneados y sándwiches.
+
+Coffee shop chain
+
+Serving specialty coffee and baked goods.
+
+Cadena de cafeterías que sirve café de especialidad y productos horneados.
+
+Coffee stand among the Beacon Lane Market stalls
+
+Serving specialty coffee and baked goods.
+
+Puesto de café que se encuentra entre los puestos del mercado de Beacon Lane y que sirve café de especialidad y productos horneados.
+
+Counter-service quayside cafe
+
+Serving snacks and soft drinks.
+
+Cafetería con servicio en barra en el muelle que vende aperitivos y refrescos.
+
+Dessert stall
+
+Serving ice cream and milkshakes to go.
+
+Puesto de postres que sirve helados y batidos para llevar.
+
+Gator-themed cafe
+
+Serving snacks, coffee, and soft drinks.
+
+Cafetería con temática de caimanes que vende aperitivos, café y refrescos.
+
+Italian cafe
+
+Serving specialty coffee and baked goods.
+
+Cafetería italiana que sirve café de especialidad y productos horneados.
+
+Popular dessert chain
+
+Serving ice cream, shakes, and donuts to go.
+
+Famosa cadena de postres que sirve helados, batidos y rosquillas para llevar.
+
+Small cafe
+
+Serving fresh coffee and baked goods.
+
+Cafetería pequeña que sirve café recién hecho y productos horneados.
+
+Small cafe
+
+Serving drinks, baked goods, and sandwiches.
+
+Small coffee shop
+
+Serving fresh coffee and baked goods.
+
+Cafetería pequeña que sirve café recién hecho y productos horneados.
+
+Small coffee shop
+
+Serving fresh coffee, baked goods, and sandwiches.
+
+Cafetería pequeña que sirve café recién hecho, productos horneados y bocadillos.
+
+Small dessert counter
+
+Selling ice cream, shakes, and donuts to go.
+
+Pequeño mostrador de postres que vende helados, batidos y rosquillas para llevar.
+
+Stylish coffee shop chain
+
+Serving specialty coffee and baked goods.
+
+Cadena de cafeterías elegantes que sirve café de especialidad y productos horneados.
+
+Trendy cafe
+
+Serving sandwiches, snacks, and drinks.
+
+Cafetería de moda que sirve sándwiches, aperitivos y bebidas.
+
+Trendy coffee shop
+
+Serving specialty coffee and baked goods.
+
+Cafetería de moda que sirve café de especialidad y productos horneados.
+
+Trendy coffee shop chain
+
+Serving fresh coffee and baked goods.
+
+Cadena de cafeterías de moda que sirve café recién hecho y productos horneados.
+
+Stores and stalls 63
+
+Beachside stall
+
+Selling cold drinks and smokes.
+
+Puesto junto a la playa que sirve bebidas frías y cigarrillos.
+
+Bodega
+
+Selling snacks, drinks, and smokes.
+
+Tienda de ultramarinos que vende aperitivos, bebidas y tabaco.
+
+Clothing and lifestyle store
+
+Selling everyday attire, footwear, and accessories.
+
+Tienda de moda y estilo que vende prendas, calzado y accesorios para el día a día.
+
+Clothing store
+
+Specializing in denim, selling everyday attire, footwear, and accessories.
+
+Tienda de ropa especializada en moda vaquera que vende prendas, calzado y accesorios para el día a día.
+
+Clothing store
+
+Selling streetwear, footwear, and accessories.
+
+Tienda de ropa que vende moda urbana, calzado y accesorios.
+
+Colorful souvenir store in an artist village
+
+Selling accessories and summer wear.
+
+Convenience store
+
+Selling snacks, drinks, and smokes.
+
+Minisúper que vende aperitivos, bebidas y tabaco.
+
+Convenience store at a gas station
+
+Selling snacks, drinks, and smokes.
+
+Minisúper de una gasolinera que vende aperitivos, bebidas y tabaco.
+
+Convenience store in Vice Civic Center
+
+Selling snacks, drinks, and smokes.
+
+Minisúper del centro cívico Vice que vende aperitivos, bebidas y tabaco.
+
+Corner bodega
+
+Selling snacks, drinks, and smokes.
+
+Tienda de ultramarinos de la esquina que vende aperitivos, bebidas y tabaco.
+
+Corner bodega
+
+Selling snacks, drinks, and warm tacos to go.
+
+Tienda de ultramarinos de la esquina que vende aperitivos, bebidas y tacos calientes para llevar.
+
+Corner store
+
+Selling snacks, drinks, and smokes.
+
+Tienda de la esquina que vende aperitivos, bebidas y tabaco.
+
+Drink stall
+
+Serving Slushsquatch frozen beverages.
+
+Puesto que sirve bebidas congeladas Slushsquatch.
+
+Electronics shop
+
+Selling headphones, earbuds, and phone cases.
+
+Tienda de electrónica que vende auriculares, auriculares de botón y fundas para el móvil.
+
+Fashion retailer
+
+Selling high-end clothes, footwear, and accessories.
+
+Cadena de moda que vende ropa, calzado y accesorios de alta gama.
+
+Fashion retailer
+
+Selling vibrant clubwear, footwear, and accessories.
+
+Cadena de moda que vende ropa, calzado y accesorios llamativos para salir de fiesta.
+
+High-end clothing store
+
+Selling casual wear and swimwear.
+
+Tienda de ropa de alta gama que vende ropa informal y trajes de baño.
+
+High-end shoe store
+
+Specializing in dress shoes, boots, and sandals.
+
+Zapatería de alta gama especializada en zapatos de vestir, botas y sandalias.
+
+Kiosk at Stockyard Walls
+
+Serving fresh fruits and juices.
+
+Quiosco de Stockyard Walls que sirve fruta fresca y zumos.
+
+Kiosk at the Tisha-Wocka Flea Market
+
+Serving cheap Mexican meals and drinks.
+
+Quiosco en el mercadillo Tisha-Wocka que sirve comidas y bebidas mexicanas baratas.
+
+Kiosk at the Tisha-Wocka Flea Market
+
+Serving authentic Cuban meals and drinks.
+
+Quiosco en el mercadillo Tisha-Wocka que sirve comidas y bebidas cubanas auténticas.
+
+Large convenience store attached to a wholesaler
+
+Selling snacks, drinks, and smokes.
+
+Minisúper grande vinculado a un mayorista que vende aperitivos, bebidas y tabaco.
+
+Large pawn shop
+
+With traded-in jewelry. Also buys collectibles, like cards, doubloons, and meteorites.
+
+Gran casa de empeños con joyas de segunda mano. También compra artículos coleccionables, como cartas, doblones, y meteoritos.
+
+Large souvenir store
+
+Selling accessories and summer wear.
+
+Tienda grande de souvenirs que vende accesorios y moda veraniega.
+
+Large, high-end jewelry store
+
+With luxury pieces for wealthy clientele.
+
+Gran joyería de alta gama que vende piezas de lujo para clientes adinerados.
+
+Large, low-end jewelry store
+
+With a range of merchandise.
+
+Gran joyería asequible con una amplia gama de productos.
+
+Liquor store
+
+Selling beer, snacks, and smokes.
+
+Licorería que vende cerveza, aperitivos y tabaco.
+
+Low-end shoe store
+
+Selling sandals, sneakers, and accessories.
+
+Zapatería de gama baja que vende sandalias, zapatillas y accesorios.
+
+Low-end souvenir store
+
+Selling accessories and summer wear.
+
+Merch stall
+
+Selling souvenir Hollow Earth clothes and accessories.
+
+Puesto de merchandising que vende ropa y accesorios de recuerdo de Tierra hueca.
+
+Merch stall
+
+With Mud Club branded clothes and accessories.
+
+Puesto de merchandising con prendas y accesorios del club del barro.
+
+Nautical-themed souvenir store
+
+Selling accessories and summer wear.
+
+Tienda de souvenirs de temática náutica que vende accesorios y moda veraniega.
+
+Neighborhood bodega
+
+Selling snacks, drinks, and smokes.
+
+Tienda de ultramarinos de barrio que vende aperitivos, bebidas y tabaco.
+
+Neighborhood clothing store
+
+Selling streetwear and accessories.
+
+Tienda de ropa de barrio que vende moda urbana y accesorios.
+
+Neighborhood convenience store
+
+Selling snacks, drinks, and smokes.
+
+Minisúper de barrio que vende aperitivos, bebidas y tabaco.
+
+Neighborhood smoke shop
+
+Selling tobacco and vape products.
+
+Estanco de barrio que vende productos de tabaco y vapeo.
+
+Neighborhood souvenir store
+
+Selling accessories, summer wear, and Cuban apparel.
+
+New age souvenir store in an artist village
+
+Selling accessories and summer wear.
+
+Tienda de souvenirs new age en una comunidad de artistas que vende accesorios y moda veraniega.
+
+Outdoor accessories kiosk
+
+Specializing in sunglasses.
+
+Quiosco de accesorios al aire especializado en gafas de sol.
+
+Outdoor clothing stall
+
+Selling sunglasses.
+
+Puesto de ropa al aire libre que vende gafas de sol.
+
+Outdoor market stall
+
+Selling lemonade and fruit juices.
+
+Puesto de mercado al aire libre que vende zumos y limonada.
+
+Outdoor market stall
+
+Selling wine by the glass.
+
+Puesto de mercado al aire libre que vende copas de vino.
+
+Outdoor souvenir kiosk
+
+Selling sunglasses.
+
+Quiosco de souvenirs al aire libre que vende gafas de sol.
+
+Outdoor sports stall
+
+Selling sunglasses.
+
+Puesto deportivo al aire libre que vende gafas de sol.
+
+Produce stall near Port Gellhorn
+
+Selling fruit, soft drinks, and smoothies.
+
+Puesto de productos agrícolas cerca de Port Gellhorn que vende frutas, refrescos y batidos.
+
+Quirky roadside souvenir store
+
+Selling accessories and summer wear.
+
+Refreshment stall
+
+Selling snacks and drinks to go.
+
+Puesto de refrigerios que vende aperitivos y bebidas para llevar.
+
+Roadside convenience store
+
+Selling snacks, drinks, and smokes.
+
+Minisúper de carretera que vende aperitivos, bebidas y tabaco.
+
+Roadside farm shop
+
+Selling snacks, drinks, and smokes.
+
+Tienda de una granja junto a la carretera que vende aperitivos, bebidas y cigarrillos.
+
+Roadside souvenir store
+
+Selling accessories and summer wear.
+
+Tienda de souvenirs de carretera que vende accesorios y moda veraniega.
+
+Rustic convenience store at a gas station
+
+Selling snacks, drinks, and smokes.
+
+Shoe store
+
+Selling discount sneakers, boots, and sandals.
+
+Zapatería que vende sandalias, botas y zapatillas con descuento.
+
+Shoe store
+
+Specializing in sneakers and accessories.
+
+Zapatería especializada en zapatillas y accesorios.
+
+Small pawn shop
+
+With traded-in jewelry. Also buys collectibles, like cards, doubloons, and meteorites.
+
+Pequeña casa de empeños que comercia con joyería. También compra artículos coleccionables, como cartas, doblones y meteoritos.
+
+Small, high-end jewelry store
+
+With luxury pieces for wealthy clientele.
+
+Pequeña joyería de alta gama que vende piezas de lujo para clientes adinerados.
+
+Small, low-end jewelry store
+
+With a range of merchandise.
+
+Pequeña joyería asequible con una amplia gama de productos.
+
+Souvenir store in a mall
+
+Selling accessories and summer wear.
+
+Puesto de souvenirs en un centro comercial que vende accesorios y moda veraniega.
+
+Stall at Tisha-Wocka Flea Market
+
+Selling a few basics like Zombix and smokes.
+
+Puesto en el mercadillo Tisha-Wocka que vende productos básicos, como Zombix y tabaco.
+
+Stall at Tisha-Wocka Flea Market
+
+Selling snacks and smokes.
+
+Supermarket
+
+Selling snacks, drinks, and smokes.
+
+Supermercado que vende aperitivos, bebidas y tabaco.
+
+Touristy roadside store in North Kelly County
+
+Selling snacks and drinks.
+
+Tienda turística de carretera en el condado de Kelly Norte que vende aperitivos y bebidas.
+
+Touristy souvenir store
+
+Selling accessories and summer wear.
+
+Tienda turística de souvenirs que vende accesorios y moda veraniega.
+
+Vintage store
+
+Selling clothing, footwear, and accessories at a bargain.
+
+Tienda vintage que vende ropa, calzado y accesorios a precios de ganga.
+
+Food trucks 23
+
+Beachside food truck
+
+Popular for its ice cream and shakes.
+
+Food truck at Hummingbird Park
+
+Popular for its all-vegan menu.
+
+Food truck del parque Hummingbird famoso por su menú vegano.
+
+Food truck at the Decor District Creative Market
+
+Serving healthy food and drink options.
+
+Food truck at the Streetyard market
+
+Serving milkshakes and other desserts.
+
+Food truck at the Streetyard market
+
+Serving pizza by the slice.
+
+Food truck at the Streetyard market
+
+Serving seafood, beer, and soft drinks.
+
+Food truck at the Tisha-Wocka Flea Market
+
+Serving soul food and drinks.
+
+Food truck by Tortoise Lake
+
+Serving fresh coffee, baked goods, and sandwiches.
+
+Food truck by Tortoise Lake
+
+Serving healthy food and drink options.
+
+Food truck by a gas station in Southside
+
+Serving burgers, drinks, and shakes.
+
+Food truck by the Downtown marina
+
+Serving thick and juicy hot dogs.
+
+Food truck in Hamlet
+
+Serving Southern classics and drinks to go.
+
+Food truck near Lake Leonida
+
+Serving classic Cuban staples.
+
+Food truck near the Downtown marina
+
+Popular for its flame-grilled burgers.
+
+Food truck cerca del puerto deportivo del centro, famoso por sus hamburguesas a la parrilla.
+
+Food truck near the Downtown marina
+
+Serving pizza by the slice.
+
+Food truck
+
+Serving burgers, hot dogs, and drinks at the Grassrivers Visitor Center.
+
+Food truck
+
+Serving coffee and pastries while you're visiting the corn maze.
+
+Food truck que sirve café y bollería durante tus visitas al laberinto de maíz.
+
+Food truck
+
+Serving soul food and drinks, when you need a meal on the go.
+
+Gator-themed food truck
+
+Serving burgers, hot dogs, and drinks at the Marshland Animal Park.
+
+Roadside food truck near Port Gellhorn
+
+Serving hotdogs and soft drinks.
+
+Roadside food truck
+
+Serving burgers and beer in Port Gellhorn.
+
+Seaside food truck in Gellhorn
+
+Serving burgers and soft drinks.
+
+Specialty food truck
+
+Serving gator meat snacks and drinks at the Marshland Animal Park.
+
+Hotel, pool and rooftop bars 32
+
+Bar at Vice Seven Condominiums
+
+Serving champagne, cocktails, and other drinks.
+
+Bar at the Eden Grove hotel
+
+Serving wine and cocktails.
+
+Chic bar at the Ocean Bay Apartment complex
+
+Serving beer, cocktails, and other drinks.
+
+Chic rooftop bar at the Calique hotel
+
+Serving poolside drinks.
+
+Chic rooftop bar at the Hamilton Hotel
+
+Serving beer, cocktails, and other drinks.
+
+Courtyard bar at the Tequesta East apartments
+
+Serving beer, cocktails, and other drinks.
+
+Cozy rooftop bar at the Calique hotel
+
+Serving poolside drinks.
+
+Elegant rooftop bar at La Villette
+
+Serving beer, cocktails, and other drinks.
+
+Elegant rooftop bar at the Janus club
+
+Serving beer, cocktails, and other drinks.
+
+Exclusive poolside bar at the Neo Paloma Apartments
+
+Serving beer, cocktails, and other drinks.
+
+Fashionable rooftop bar at Ocean View Hotel
+
+Serving cocktails and other drinks.
+
+High-end poolside bar at La Villette hotel
+
+Serving beer, cocktails, and other drinks.
+
+Outdoor sports bar at the Sailor's Rest Condominiums
+
+Serving beer, cocktails, and other drinks.
+
+Poolside bar and party spot at Ocean View Hotel
+
+Serving beer, frozen cocktails, and other drinks.
+
+Poolside bar at Básica Living
+
+Serving beer, cocktails, and other drinks.
+
+Poolside bar at La Villette
+
+Serving beer, cocktails, and other drinks.
+
+Poolside bar at Lucciano's restaurant in Ocean Beach.
+
+Bar de la piscina del restaurante Lucciano's, en Ocean Beach.
+
+Poolside bar at The Clarissa Hotel
+
+Serving beer, cocktails, and other drinks.
+
+Poolside bar at The Fitz-Gerald
+
+Serving beer, cocktails, and other drinks.
+
+Poolside bar at The Pier Hotel
+
+With direct access to the beach.
+
+Poolside bar at the Akio Hotel
+
+Serving beer, cocktails, and other drinks.
+
+Poolside bar at the Albany Hotel
+
+Serving beer, cocktails, and other drinks.
+
+Poolside bar at the Brandy Carmine Hotel
+
+Serving beer, cocktails, and other drinks.
+
+Poolside bar at the Crastenburg Hotel
+
+Serving beer, cocktails, and other drinks.
+
+Poolside bar at the Doigt d'Or hotel
+
+Serving beer, cocktails, and other drinks.
+
+Poolside bar at the Glamis Hotel
+
+Serving beer, cocktails, and other drinks.
+
+Poolside bar at the Hotel Valetta
+
+Serving beer, cocktails, and other drinks.
+
+Poolside bar at the La Costa Resort
+
+Serving beer, cocktails, and other drinks.
+
+Poolside bar at the Y Hotel
+
+Serving beer, cocktails, and other drinks.
+
+Poolside restaurant at the High Tide Hotel
+
+Serving beer, cocktails, and other drinks.
+
+Rooftop bar at the Sumerian
+
+Serving beer, cocktails, and other drinks.
+
+Sophisticated rooftop bar
+
+With ocean views at the High Tide Hotel.
+
+More bars and restaurants 30
+
+Bakery stand along the Beacon Lane Market stalls
+
+Good for a quick bite to eat.
+
+Bar at The Sumerian
+
+Serving champagne, cocktails, and other drinks.
+
+Bar at VYB
+
+Serving champagne, cocktails, and other drinks.
+
+Bar at the Tisha-Wocka Flea Market
+
+Serving cheap beer, frozen cocktails, and other drinks.
+
+Beach club
+
+With an outdoor bar serving champagne, wine, and other drinks.
+
+Beachside bar in Vice Beach
+
+Serving Tamarro Spritz.
+
+Casual restaurant
+
+Serving authentic Cuban meals and drinks.
+
+Colorful outdoor bar in Stockyard
+
+Known for its muraled courtyard and cocktails.
+
+Colorido bar al aire libre en Stockyard conocido por su patio con mural y sus cócteles.
+
+Colorful outdoor bar
+
+Known for its tiled courtyard, architecture, and cocktails.
+
+Colorful seafood restaurant
+
+Serving sandwiches and drinks.
+
+Corner restaurant
+
+Serving authentic Cuban meals and drinks.
+
+Dive bar and grill in Little Cuba
+
+Serving cheap burgers and beer.
+
+Dive bar serving beer and fast food, good for a quick drink or bite.
+
+Elegant outdoor bar
+
+Serving beer, cocktails, and other drinks.
+
+Fast, casual Mexican restaurant
+
+Good for a cheap bite to eat.
+
+Restaurante mexicano informal y rápido; perfecto para comer algo sin gastar mucho.
+
+Nightclub
+
+Located in the heart of the Doigt D'or, VYB is notorious for its unrivaled hip-hop parties, attracting rap artists and celebrities alike, hosted by Royce Jones.
+
+Outdoor bar at Paradise Wines Vineyard
+
+Serving some of the finest wines in Leonida.
+
+Outdoor bar at The Fitz-Gerald
+
+Serving beer, cocktails, and other drinks.
+
+Outdoor bar at the Rusty Anchor
+
+Serving beer, cocktails, and other drinks.
+
+Outdoor bar in Little Cuba
+
+Popular with locals and known for its cocktails.
+
+Outdoor bar
+
+With an ocean view, serving beer, cocktails, and other drinks.
+
+Outdoor bar
+
+With ocean views, serving cocktails, beer, and other drinks.
+
+Promotional bar at a Status Auto Imports showcase
+
+Exclusively serving Tamarro Spritz.
+
+Quayside outdoor bar
+
+Serving beer, cocktails, and other drinks.
+
+Relaxed bar at Bounty Plaza mall
+
+Serving beer, wine, and other drinks.
+
+Roadside Mexican restaurant
+
+Good for a cheap bite to eat.
+
+Restaurante mexicano de carretera; perfecto para comer algo sin gastar mucho.
+
+Simple trackside bar at Ambrosia Raceway Park
+
+Serving beer, soda, and other drinks.
+
+Small Mexican restaurant
+
+Good for a cheap bite to eat.
+
+Small bar at the Vice Civic Center
+
+Serving beer, frozen cocktails, and other drinks.
+
+Tropical-themed bar at Bounty Plaza mall
+
+Serving beer, cocktails, and other drinks.
+
+More mod shops 10
+
+The text gives these mod shops a description but no name.
+
+Mod shop known for its custom rims and interiors, focusing on classic and antique sedans.
+
+Mod shop known for its custom rims and interiors. Part of the Ultimate Edition.
+
+Taller conocido por sus llantas personalizadas e interiores. Parte de la Ultimate Edition.
+
+Mod shop known for its custom wraps and liveries.
+
+Mod shop known for its custom, hand-painted liveries. Part of the Ultimate Edition.
+
+Taller conocido por sus cubiertas pintadas a mano. Parte de la Ultimate Edition.
+
+Mod shop offering a range of custom bike parts and all-terrain cosmetics.
+
+Mod shop offering a range of custom bike parts and track-racing cosmetics.
+
+Mod shop offering a range of custom parts and American muscle cosmetics.
+
+Mod shop offering a range of custom parts and all-terrain cosmetics.
+
+Mod shop offering a range of custom parts and high-end cosmetics.
+
+Mod shop offering a range of custom parts and street-racing cosmetics.
+
+Cousin Carlos pizza 2
+
+Not counted in the title. Two wordings of a text suggesting a pizza from Cousin Carlos, which won't deliver to the sender any more because they live right behind it. Cousin Carlos isn't in the list above, and the text doesn't say where it is. In alphabetical order.
+
+Bro we gotta hang soon. Swing by the pad. Maybe grab a pizza from Cousin Carlos. They won't deliver to me anymore because I live right behind themA ver si quedamos no? Te viene a mi casay nos pillamos unas pizzas de Cousin Carlo's. Ya no me la traen a casa porque vivo justo detrás
+
+Let's just hang at my pad next time. Maybe grab a pizza from Cousin Carlos. They won't deliver to me anymore because I live right behind themLa próxima vez quedamos en mi casa. Nos pillamos unas pizzas de Cousin Carlo's. Ya no me las traen a casa porque vivo justo detrás
+
+Pollo Diablo 2
+
+Two lines about Pollo Diablo, one of the fast-food chains named in the Faminol article on the News articles page: a craving and a joke about "delicious plastic". The text doesn't say where they appear. Not counted in the 287 in the title. In alphabetical order.
+
+Kinda craving some Pollo Diablo. You down?Tengo antojazo de pollo diablo. Te apuntas?
+
+Pollo Diablo makes some delicious plastic.En Pollo Diablo hacen un plástico que está increíble.
+
+Two more spots 2
+
+A sign for The Steel Drop (beer, grill and live music) and a text saying a shop is at the market behind the Wonder Whale, where there's a small bar above. The text doesn't say which shop. Not counted in the 287 in the title. In alphabetical order.
+
+Shop's at the market behind Wonder Whale
+
+THE STEEL DROP Ice Cold Beer & Grill | Live Music & Entertainment
+
+A Hotbox order from Whacker's 1
+
+A delivery text from the Hotbox app: Whacker's has your "Full Pounder" combo on the way, with options to send the driver back or penalize them. Not counted in the 287 in the title.
+
+Hotbox Get ready for a Pounding! Whacker's has your order #7509. "The Full Pounder' combo should be with you shortly. Want to make a last-minute change to your order? Reply 180 to this message to have the driver turn right around, pick up any additional items and make the journey all over again! Feeling frugal? We get it — not everyone has the change to tip their driver. However if it's because you felt you were provided poor service, reply PENALIZE to this message. Hungry for a discount? We've noticed that you haven't Hotbox'd in a while! Get $9.99 off your next order over $232 at Whacker's by using the code ZJ732MRK8Q-F4TC2NT
+
+Jacob's Tavern and a nightclub 2
+
+A text suggesting Jacob's Tavern in Millport (a news article above mentions it too), and a description of a nightclub that's "Vice City's nexus for underground electronic music". The text doesn't name the club. Not counted in the 287 in the title. In alphabetical order.
+
+Middle of fucking nowhere. There's a bar kinda near me in Millport, Jacob's Tavern, you wanna meet there?En mitad de la puta nada. Hay un bar por aquí en Millport, la taberna de Jacob. ¿Quedamos allí?
+
+Vice City's nexus for underground electronic music. Nightclub that inspires all-day and all-night raves to the sounds of acclaimed world-class DJs.
+
+Full of plastic 1
+
+A text teasing someone for eating "corporate produced meat" that's "all full of plastic". It matches the joke in "Pollo Diablo makes some delicious plastic" above; the text doesn't name the restaurant. Not counted in the 287 in the title.
+
+Can't believe you ate that corporate produced meat though. You know it's all full of plastic, right?Aunque no me creo que te hayas zampado esa carne producida por una gran empresa. Está llena de plásticos, ¿lo sabes?
+
+The drive-thru window 1
+
+An objective to collect an order at the drive-thru window. Some burger and fast-food chains above have drive-thru options; the text doesn't say which one. Not counted in the 287 in the title.
+
+Go to the drive-thru window to collect your order
+
+Source
+
+Names and descriptions come from the text in the game files of GTA VI (version 1.0.2.1, Xbox Series), with the Spanish (Spain) text where the game has it. Groups are ours, made from the wording. The last four groups were added from a second pass over the game's text.
+
+Spotted a mistake? Tell us on Discord.
+
+More lists
+
+More challengesStunt jumpsDrug labsMore placesMissing personsHome lifeRacesGarages and vehiclesMore unique carsBuckMe bankMemesPetsWellnessMore tipsCryptoFurriesMagazinesNavy ORCAsPranks and challengesBooksJournals and notesWinesComicsBurg IndustriesAhol Sniffs GlueCamila FuentesKirk and Mr MangroveAbandoned placesBeefslapValentinaKilltelligencePreppersMattia and KatPresident RussoDodos Rising1010 muralsFire tower logsHalifaxGiorgioPeeweesTyroneNavarro familyWymanKordellAbeCalRaulBrian and DonnieBoobieDunkFOILEDReal DimezBillyKentonNo FlushersCellericaPapa AudacityRules and quick tipsGangs and gang operationsGyms and fitnessCar thefts and robbery jobsSide activitiesWAiNK app descriptionsFishing guideControls: every buttonCheatsUnique cars and where to find themWildlife field guideTrading cardsNews articlesTV news broadcastsTreasure: doubloons and meteoritesHow to play, in the game's own wordsRobbery targets and gang hideoutsArcade perks (zombie survival)ChallengesFood and drinksActivities: races, mini golf, shooting ranges and moreShops and what they sell
+

@@ -1,0 +1,935 @@
+PAGE: Unique cars and where to find them
+Source: https://six.mics.dev/extras/unique-cars
+========================================================================
+GTA VI · From the game's own text
+
+Unique cars and where to find them
+
+136 one-off vehicles the game describes, each with its look and the place it is found. Vehicle names link to the vehicle's page when we have one. When the description is one of the game's unique vehicle presets, the card also shows that vehicle's own name (linked to its paint job and parts) and its preset id.
+
+Open the searchable list
+
+The full list (136)
+
+Brimstone Golfer
+
+'32 Vapid Golfer · preset id 0x534C361A
+
+a garage in Leaf Links
+
+Heavily customized '32 Vapid Golfer resembling a miniature hot rod. Discovered in a garage in Leaf Links.
+
+'50 Albany Hermes
+
+a shipping container on Draper Island
+
+'50 Albany Hermes with custom flame decals. Discovered in a shipping container on Draper Island.
+
+'55 Vapid Stanier
+
+One-off '55 Vapid Stanier with a custom paint job. Vintage Vice City Pack reward.
+
+'56 Vapid Slamvan
+
+Aging '56 Vapid Slamvan, once used for deliveries by Grady's General Store in Moreau.
+
+'59 Albany Devanity
+
+Custom '59 Albany Devanity, carefully maintained by widow Butter Collins at her farmhouse in North Leonard County.
+
+'65 Albany Buccaneer
+
+an M7 weed operation near Millport
+
+Stylish lowrider kept at an M7 weed operation near Millport. Built from a '65 Albany Buccaneer.
+
+'65 Dundreary Chino
+
+a Little Cuba boatyard by the Guardia Brothers
+
+'65 Dundreary Chino with a modern muscle overhaul. Kept at a Little Cuba boatyard by the Guardia Brothers.
+
+Anarchist Dominator
+
+'65 Dundreary Chino
+Custom '65 Dundreary Chino owned by elderly vigilante Sal. Gifted in return for helping out with his war against the Kolts.
+
+'65 Vapid Dominator · preset id 0xB28A4ECB
+a Balsero parking garage
+
+'65 Vapid Dominator with modern upgrades and a matte finish. Discovered in a Balsero parking garage.
+
+Beer Nuts Yosemite
+
+'67 Declasse Yosemite · preset id 0x36E73A73
+
+a house in Port Gellhorn
+
+Distinctive '67 Declasse Yosemite with swinging truck nuts. Parked outside a house in Port Gellhorn.
+
+Apocalypse Stallion
+
+'68 Classique Stallion · preset id 0x2A62BCD3
+
+a garage near Mount Kalaga
+
+'68 Classique Stallion modded for the roughest demolition races. Discovered in a garage near Mount Kalaga.
+
+Bullion Gauntlet
+
+'69 Bravado Gauntlet Custom · preset id 0xE95C6021
+
+a cargo container in Millport
+
+'69 Bravado Gauntlet Custom, augmented with modern upgrades. Discovered in a cargo container in Millport.
+
+DriveShaft Gauntlet
+
+'69 Bravado Gauntlet Custom · preset id 0xFABA755B
+
+the home of Sid Thompson in Grayson
+
+Severely rusted '69 Bravado Gauntlet Custom. A family heirloom discovered at the home of Sid Thompson in Grayson.
+
+Finns Reclaimer
+
+'70 Vapid Ganado
+'70 Vapid Ganado promoting an abandoned juice bar in Gellhorn.
+
+'70 Vapid Reclaimer · preset id 0xAE2F6D34
+the side of the road in Millport
+
+'70 Vapid Reclaimer promoting Finns Diner, parked by the side of the road in Millport.
+
+Survivor Riata
+
+'70 Vapid Riata · preset id 0x4A48C34C
+
+other vehicles
+
+Custom '70 Vapid Riata. Put together by Wyman at his scrapyard, using parts recovered from other vehicles. Ultimate Edition reward.
+
+'72 Declasse Picador
+
+an old trainyard in North Mariana County
+
+Hot rod built out of a '72 Declasse Picador, with custom flame decals and mods. Found at an old trainyard in North Mariana County.
+
+Flipside Enduro
+
+'72 Dinka Enduro · preset id 0x0BD5F6B7
+
+a shipping container near Mount Kalaga
+
+'72 Dinka Enduro with a unique retro design. Found in a shipping container near Mount Kalaga.
+
+Sandblasted Cliffhanger
+
+'72 Schyster Deviant
+'72 Schyster Deviant, gifted by Wyman in return for helping with his restorations. Ultimate Edition reward.
+
+'72 Western Cliffhanger · preset id 0xC55A915D
+a shipping container in Breakwater Quarry
+
+'72 Western Cliffhanger, modded for speed with a brushed metal finish. Found in a shipping container in Breakwater Quarry.
+
+'73 BF Injection
+
+Thrillbilly Mud Club
+
+'73 BF Injection modified for extra speed and traction. Discovered at Thrillbilly Mud Club.
+
+Love Fist Youga
+
+'74 Bravado Youga · preset id 0x1CBC0434
+
+a hangar at VCIA
+
+'74 Bravado Youga depicting a long-running Scottish heavy metal band. Found in a hangar at VCIA.
+
+King of Swing Youga
+
+'74 Bravado Youga · preset id 0x65EF5216
+
+an RV park in Watson Bay
+
+'74 Bravado Youga sprayed in bright floral patterns. Found at an RV park in Watson Bay.
+
+'74 Bravado Youga
+
+Mount Kalaga National Park
+
+'74 Bravado Youga with a mind-bending custom paint job, found abandoned in Mount Kalaga National Park.
+
+'74 Declasse Vamos
+
+an abandoned shed in Bonanza
+
+Rusted '74 Declasse Vamos once owned by outlaws Martha and Lyle. Found in an abandoned shed in Bonanza.
+
+'77 Albany Manana
+
+a Hamlet junkyard by M7
+
+Luxurious lowrider converted from a '77 Albany Manana and kept at a Hamlet junkyard by M7.
+
+Beer Buggy Bandito
+
+'77 BF Bandito · preset id 0x10C74479
+
+a home at Wild Hog Point
+
+'77 BF Bandito sponsored by Patriot Beer. Found outside a home at Wild Hog Point.
+
+Blood Moon Bandito
+
+'77 BF Bandito · preset id 0xE1FF54EC
+
+Boone Speedway
+
+'77 BF Bandito, customized for superior off-roading. Discovered at Boone Speedway.
+
+Muckspreader Bandito
+
+'77 BF Bandito · preset id 0xABDC7B7B
+
+a container in a Hamlet junkyard
+
+Heavily customized '77 BF Bandito with massive rear tires and extra thrust. Found in a container in a Hamlet junkyard.
+
+'77 Imponte Phoenix
+
+an illegal chop shop in Salton
+
+'77 Imponte Phoenix found at an illegal chop shop in Salton. Comes with a custom design and supercharger.
+
+Soaring Phoenix
+
+'77 Imponte Phoenix · preset id 0xD50F585E
+
+a Watson Bay garage
+
+'77 Imponte Phoenix, modified with a large supercharger and a custom finish. Discovered in a Watson Bay garage.
+
+DriveShaft Journey
+
+'78 Osprey Journey · preset id 0x312775E1
+
+the residence of Antigone Robertson in Watson Bay
+
+Unique '78 Osprey Journey with a lot of miles on the clock. Found at the residence of Antigone Robertson in Watson Bay.
+
+Erotic Journey
+
+'78 Osprey Journey · preset id 0x38DB3490
+
+an RV park in Watson Bay
+
+Well-used '78 Osprey Journey showing signs of sexual adventure. Found at an RV park in Watson Bay.
+
+'79 Bravado Youga XL
+
+'79 Bravado Youga XL with a metal-inspired design, owned by some Satanists in Port Gellhorn.
+
+'79 Bravado Youga XL
+
+Colorful, hand-painted '79 Bravado Youga XL belonging to a party house near Gellhorn Raceway.
+
+'79 Bravado Youga XL
+
+a party house near Gellhorn Raceway
+
+Custom '79 Bravado Youga XL, spray-painted with fantasy artwork. Discovered outside a party house near Gellhorn Raceway.
+
+'79 Bravado Youga XL
+
+a boat repair business in Key Lento
+
+Spray-painted '79 Bravado Youga XL depicting a galleon at sea. Found at a boat repair business in Key Lento.
+
+Blue Silk Walton
+
+'81 Declasse Walton
+'81 Declasse Walton used as an advertisement by a fruit stand in Port Gellhorn.
+
+'81 Declasse Walton · preset id 0xC5C83D4D
+a Rockridge parking lot
+
+Donk made from an '81 Declasse Walton with a pearlescent finish and gold trim, discovered in a Rockridge parking lot.
+
+'82 Canis Crawler
+
+the garage at her residence in Moreau
+
+Custom '82 Canis Crawler owned by podcaster Nancy Buchanan. Found in the garage at her residence in Moreau.
+
+Flamingo Bobcat
+
+'84 Declasse Bobcat XL · preset id 0xC4513279
+
+a ranger station in Belpoint
+
+'84 Declasse Bobcat XL loaded with lawn flamingos. Found parked at a ranger station in Belpoint.
+
+Trash Rebel
+
+'84 Karin Rebel · preset id 0x5C1E5464
+
+a trailer in Ambrosia
+
+'84 Karin Rebel reinforced to withstand more punishment, discovered by a trailer in Ambrosia.
+
+Cheshire Rebel
+
+'84 Karin Rebel · preset id 0x8A5430CF
+
+a garage near Port Gellhorn
+
+'84 Karin Rebel with a distinctive DIY paint job, found in a garage near Port Gellhorn. Customized specifically for demolition events.
+
+Monster Futo
+
+'84 Karin Rebel
+Vandalized '84 Karin Rebel belonging to a Port Gellhorn newlywed who failed to respect his vows.
+
+'85 Karin Futo · preset id 0xC7833A34
+a shipping container in Port Gellhorn
+
+Heavily modded '85 Karin Futo with thick tires and extra lights. Found in a shipping container in Port Gellhorn.
+
+Flower Child Woodland
+
+'85 Schyster Woodland · preset id 0xF8B13F4B
+
+a psychic's parlor in Key Lento
+
+'85 Schyster Woodland covered in hippy designs and bumper stickers. Parked by a psychic's parlor in Key Lento.
+
+Mud Crasher Rancher
+
+'86 Declasse Rancher
+'86 Declasse Rancher converted to advertise a tourist attraction in Manifest Canyon.
+
+'86 Declasse Rancher · preset id 0xFFF5C79A
+a Port Gellhorn lockup
+
+Modified '86 Declasse Rancher with a patriotic design, discovered in a Port Gellhorn lockup.
+
+'86 Declasse Rancher
+
+a barn near Kalaga Reservoir
+
+Unique '86 Declasse Rancher with a trippy paint job, discovered in a barn near Kalaga Reservoir.
+
+Buttermilk Comet Retro
+
+'88 Pfister Comet · preset id 0x56CEFBB3
+
+a mansion on the Capri coast
+
+'88 Pfister Comet, customized with a flamboyant gold and cream design. Found at a mansion on the Capri coast.
+
+'90 Annis Elegy
+
+a shipping container in Capri
+
+Custom '90 Annis Elegy with a unique design, recovered from a shipping container in Capri.
+
+Thirsty Grouse
+
+'92 Willard Grouse · preset id 0x25047C34
+
+a gas station in Moreau
+
+'92 Willard Grouse given a new lease of life in demolition derbies. Found modified and reinforced at a gas station in Moreau.
+
+Peppermint Stanier
+
+'98 Vapid Stanier · preset id 0x2ED87C6A
+
+a store in La Perle
+
+Donk built out of a '98 Vapid Stanier, with XL wheels and a pearlescent finish. Found outside a store in La Perle.
+
+Will O' The Wisp Airboat
+
+Airgator Airboat 09 · preset id 0x099B081E
+
+a dock in Buckskin Swamp
+
+Customized Airgator Airboat 09 with eye-catching flame decals. Found at a dock in Buckskin Swamp.
+
+Big Game Airboat
+
+Airgator Airboat 09 · preset id 0x21DE78C4
+
+the waters outside Swampy Sal's
+
+Patriotic Airgator Airboat 09 loaded with alligator carcasses. Found in the waters outside Swampy Sal's
+
+Freddie's Dubsta
+
+Benefactor Dubsta · preset id 0x0DDAC988
+
+Freddie's bunker in readiness for the collapse of society
+
+Custom Benefactor Dubsta, stashed in Freddie's bunker in readiness for the collapse of society.
+
+Gilded Dubsta
+
+Benefactor Dubsta · preset id 0x80255E69
+
+a wealthy residence on Starfish Island
+
+Heavily customized Benefactor Dubsta with a rich gold finish. Found at a wealthy residence on Starfish Island.
+
+Red Queen Dubsta
+
+Benefactor Dubsta · preset id 0x82271314
+
+a garage at a large property in Leaf Links
+
+Opulent Benefactor Dubsta with a head-turning red and gold design. Found in a garage at a large property in Leaf Links.
+
+Benefactor Schafter S
+
+an old building in Little Cuba by the Guardia Brothers
+
+One-off Benefactor Schafter S with racing mods, kept at an old building in Little Cuba by the Guardia Brothers.
+
+DriveShaft Banshee
+
+Bravado Banshee · preset id 0xFEF736ED
+
+a junkyard in Hamlet
+
+Unusual Bravado Banshee, lifted and reinforced for dirt track racing by an Emma Gary. Discovered in a junkyard in Hamlet.
+
+Alpha Bison
+
+Bravado Bison 1800 · preset id 0xD0A2E0E5
+
+a highway patrol station in Moreau
+
+Extra-rugged Bravado Bison 1800, modified for extreme cross-country pursuits. Found at a highway patrol station in Moreau.
+
+Allegiance Dorado
+
+Bravado Dorado · preset id 0x037446BA
+
+a car wash in Ambrosia
+
+Custom Bravado Dorado with a unique roof livery, discovered at a car wash in Ambrosia.
+
+Bravado Gauntlet Hellfire
+
+an Ambrosia garage by the Final Chapter
+
+Modded Bravado Gauntlet Hellfire with a custom livery, kept at an Ambrosia garage by the Final Chapter.
+
+Princess Jubilee
+
+Buckingham Jubilee · preset id 0x1F2C2272
+
+a wealthy home in Rialto Islands
+
+Luxurious Buckingham Jubilee, lifted and modified with thicker tires. Found at a wealthy home in Rialto Islands.
+
+Love Fist Shamal
+
+Buckingham Maverick
+Buckingham Maverick with a one-off livery, awarded for completing under the bridge stunts.
+
+Buckingham Shamal · preset id 0x712B218C
+a hangar at VCIA
+
+Buckingham Shamal covered in branding for legendary rockers Love Fist. Discovered in a hangar at VCIA.
+
+Atlantic Volatus
+
+Buckingham Shamal
+Buckingham Shamal owned by Cecilia, leader of the Cellerica organization. Tasteful and elegant.
+
+Buckingham Volatus · preset id 0x770C2153
+a VCIA hangar
+
+One-of-a-kind Buckingham Volatus with a distinctive ocean camo finish, found in a VCIA hangar.
+
+Gold Scarab Windsor
+
+Buckingham Windsor Drop · preset id 0xA8AFBECF
+
+a large property in Waning Sands
+
+Buckingham Windsor Drop specially modded with gold accents. Discovered at a large property in Waning Sands.
+
+GILF Windsor
+
+Buckingham Windsor Drop · preset id 0xB7C942F8
+
+a luxury residence in Capri
+
+Buckingham Windsor Drop with a custom paint job. Discovered outside a luxury residence in Capri.
+
+Buckingham Windsor Drop
+
+the Sound4Sound recording studio
+
+Unique donk built from a Buckingham Windsor Drop, with a pearlescent finish. Found at the Sound4Sound recording studio.
+
+DIY Chavos
+
+Dinka Chavos XS · preset id 0xEB5090FA
+
+an apartment building in La Perle
+
+One-off Dinka Chavos XS with a DIY paint job. Parked outside an apartment building in La Perle.
+
+Donk Verus
+
+Dinka Verus · preset id 0xC83E9FC3
+
+a shipping container in Rockridge
+
+Attention-grabbing Dinka Verus, lifted with XL wheels. Discovered in a shipping container in Rockridge.
+
+Pink Sunset Baller
+
+Emperor Sultan
+Custom Emperor Sultan. Gifted by Moses Watkins in return for helping out with his auto business.
+
+Gallivanter Baller · preset id 0x314067EA
+a suburban garage in Belville
+
+Gleaming Gallivanter Baller with a custom rose gold finish. Discovered in a suburban garage in Belville.
+
+Big Shot Baller-STD
+
+Gallivanter Baller ST-D · preset id 0x0E48C701
+
+a luxury apartment building in Washington Beach
+
+Gallivanter Baller ST-D with XL gold wheels. Found by a luxury apartment building in Washington Beach.
+
+Granforma Zorrusso
+
+a luxury residence in Peacock Estates
+
+One-of-a-kind Granforma Zorrusso modified to racing specifications, found at a luxury residence in Peacock Estates.
+
+Invetero Coquette
+
+the aftermath of a Key Lento house party
+
+Invetero Coquette found in the aftermath of a Key Lento house party. Comes with a unique custom finish.
+
+Enforcer Coquette
+
+Invetero Coquette · preset id 0x230ECC8D
+
+the police HQ in Capri
+
+Promotional Invetero Coquette, found on display outside the police HQ in Capri.
+
+Silver Bullet Mallard
+
+Lapwing Mallard · preset id 0xC7F161B9
+
+a hangar at Wild Hog Point
+
+Custom Lapwing Mallard with a gleaming silver finish. Found in a hangar at Wild Hog Point.
+
+Kyle's Mallard
+
+Lapwing Mallard · preset id 0x3CB4BA66
+
+his farm in Frogswater
+
+Lapwing Mallard used by Kyle McKittrick for dusting his crops. Found at his farm in Frogswater.
+
+Blazing Mallard
+
+Lapwing Mallard · preset id 0x7B889598
+
+an airport in Bobcat Key
+
+One-of-a-kind Lapwing Mallard with custom flame decals, found at an airport in Bobcat Key.
+
+Pussycat Mammatus
+
+Lapwing Mammatus · preset id 0xB1315F87
+
+a hangar in Grassrivers
+
+Head-turning Lapwing Mammatus with a custom design and plush interior. Found in a hangar in Grassrivers.
+
+Lowrider Boomazoom
+
+Maibatsu Boomazoom · preset id 0x0ECD7E0D
+
+Dwindle Wood
+
+Custom Maibatsu Boomazoom somewhat resembling a lowrider. Found parked at Dwindle Wood.
+
+Spec Ops Boomazoom
+
+Maibatsu Boomazoom
+Custom Maibatsu Boomazoom, lifted and modified with large tires and an eye-catching paint job.
+
+Maibatsu Boomazoom · preset id 0x79CBF7C9
+a hiking trail in Manifest Canyon
+
+Maibatsu Boomazoom modified for jungle warfare. Discovered by a hiking trail in Manifest Canyon.
+
+Celebration Caddy
+
+Maibatsu Caddy · preset id 0x3F82B740
+
+a garage at Mount Hailes Country Club
+
+Hard-to-miss Maibatsu Caddy festooned with large balloons. Found in a garage at Mount Hailes Country Club.
+
+Lowrider Caddy
+
+Maibatsu Caddy · preset id 0xC46ACF92
+
+a home in Dwindle Wood
+
+Maibatsu Caddy resembling a lowrider, with a custom finish and swangaz. Found outside a home in Dwindle Wood.
+
+Glamor Caddy
+
+Maibatsu Caddy · preset id 0x735EC08D
+
+Mount Hailes Country Club
+
+One-off Maibatsu Caddy with a flashy gold finish. Discovered at Mount Hailes Country Club.
+
+Camo Caddy
+
+Maibatsu Caddy · preset id 0x6D2F22DC
+
+a hut in Buckskin Swamp
+
+Unique Maibatsu Caddy with a jungle camo finish, decorated with American flags. Found by a hut in Buckskin Swamp.
+
+Maibatsu Manchez
+
+a bridge near Grayson
+
+Custom Maibatsu Manchez covered in activist stickers. Seemingly abandoned on a bridge near Grayson.
+
+Party Girl Penumbra
+
+Maibatsu Penumbra · preset id 0xF47383D1
+
+a hotel parking lot in Capri
+
+Maibatsu Penumbra with hot pink accents and underglow. Found in a hotel parking lot in Capri.
+
+Blue Drake Penumbra
+
+Maibatsu Penumbra · preset id 0xA1613B42
+
+Ambrosia Raceway
+
+Track-ready Maibatsu Penumbra with a custom finish, discovered at Ambrosia Raceway.
+
+Maibatsu Sanchez
+
+Waning Sands
+
+Custom Maibatsu Sanchez modded for performance. Formerly belonged to a murder victim found in Waning Sands.
+
+Hung Carbon RS
+
+Maibatsu Sanchez
+Maibatsu Sanchez provided by Billy for use in a high-speed robbery, with a custom livery and mods.
+
+Maibatsu Sanchez
+
+Unique Maibatsu Sanchez, gifted by Berserker for completing stunt jumps and advertising their brand.
+
+Nagasaki Carbon RS · preset id 0xC60D5F39
+a biker bar in Belville
+
+Vandalized Nagasaki Carbon RS. Found hanging from a tree near a biker bar in Belville.
+
+Tormentor Street Blazer
+
+Nagasaki SFB 1000
+Unique Nagasaki SFB 1000 used to rescue Dre'Quan and KD from Cash City. Comes with custom mods and an iridescent finish.
+
+Nagasaki Street Blazer · preset id 0xF6A84189
+an old fishing shack in Bonanza
+
+Custom Nagasaki Street Blazer with a hellish livery, found in an old fishing shack in Bonanza.
+
+Azalea Street Blazer
+
+Nagasaki Street Blazer · preset id 0x8C15816F
+
+a house in Watson Bay
+
+Unique Nagasaki Street Blazer with a one-off finish, found parked outside a house in Watson Bay.
+
+Rudolph Tao
+
+Nagasaki Tao · preset id 0xAA87C1C9
+
+a house in Key Lento
+
+Uniquely modified Nagasaki Tao, full of festive cheer. Found outside a house in Key Lento.
+
+Ocelot Jugular
+
+a wealthy residence in Belville
+
+Race-ready Ocelot Jugular found at a wealthy residence in Belville.
+
+Valiant Tempesta
+
+Pegassi Tempesta · preset id 0x1A685B97
+
+a VCPD recruitment drive in Vice Beach
+
+Unique Pegassi Tempesta, found at a VCPD recruitment drive in Vice Beach.
+
+Lustrous Toros
+
+Pegassi Toros · preset id 0x1E5F29DD
+
+a residence in Rialto Islands
+
+Luxury Pegassi Toros discovered at a residence in Rialto Islands. Unmistakable, thanks to its golden finish.
+
+Pegassi Toros
+
+a house in La Perle by San4San
+
+Pegassi Toros with a donk conversion and a custom finish, kept at a house in La Perle by San4San.
+
+Pegassi Vitello
+
+a similarly-decorated home in Capri
+
+Paint-sprayed Pegassi Vitello discovered outside a similarly-decorated home in Capri.
+
+Pink Licorice Astron
+
+Pfister Astron · preset id 0xC6B07AF5
+
+a garage at a house in Belville
+
+Pfister Astron with hot pink accents. Discovered in a garage at a house in Belville.
+
+Pfister Comet S2
+
+a motel in Salton
+
+Striking Pfister Comet S2 belonging to a real estate agent. Found outside a motel in Salton.
+
+Pfister Growler
+
+a Rockridge lockup as a gift for Vanessa
+
+One-off Pfister Growler left in a Rockridge lockup as a gift for Vanessa, the previous occupant of the Bayside apartment.
+
+Bubblegum Growler
+
+Pfister Growler · preset id 0x2F6C8B92
+
+a garage at wealthy residence on Rialto Islands
+
+Pfister Growler with a hot pink makeover. Parked in a garage at wealthy residence on Rialto Islands.
+
+Hornet Growler
+
+Pfister Growler · preset id 0x37B4D614
+
+a parking garage in Ocean Beach
+
+Sleek Pfister Growler, modded for racing. Discovered in a parking garage in Ocean Beach.
+
+Emilio's Lectro
+
+Principe Lectro · preset id 0x6E42F79B
+
+Emilio's Auto Center in Rockridge
+
+Bespoke Principe Lectro with a custom livery and racing mods, discovered at Emilio's Auto Center in Rockridge.
+
+Royal Ruby Emerus
+
+Progen Emerus · preset id 0x4E34A0D5
+
+the home of a drug lord on Rialto Islands
+
+Custom Progen Emerus with a unique blood-red design. Found parked at the home of a drug lord on Rialto Islands.
+
+Black Widow Emerus
+
+Progen Emerus · preset id 0x632F5612
+
+a shipping container in Port Vice City
+
+Race-spec Progen Emerus found in a shipping container in Port Vice City, modded to bolster its performance.
+
+Henshaw Rhode
+
+Rugger Rhode · preset id 0x7E7C4236
+
+Lake Leonida
+
+One-off Rugger Rhode endorsing Erin Henshaw for mayor of Ambrosia. Found at Lake Leonida.
+
+Street Art Squalo
+
+Shitzu Squalo · preset id 0xC9FF270B
+
+a Key Lento residence
+
+Custom Shitzu Squalo with a unique, graffiti-inspired finish. Parked outside a Key Lento residence.
+
+Shitzu Squalo
+
+Shitzu Squalo with a unique tropical finish. Ultimate Edition reward.
+
+Truffade Thrax
+
+his luxury residence on Starfish Island
+
+Custom Truffade Thrax belonging to Andrew Node, found at his luxury residence on Starfish Island.
+
+Millionaire BMX
+
+Tuff BMX · preset id 0xEC6DD54A
+
+a payday loans store in Little Cuba
+
+Tuff BMX with a unique gold paint job. Found behind a payday loans store in Little Cuba.
+
+Old Glory Caracara
+
+Vapid Caracara 4x4 · preset id 0x1E4E69FA
+
+Allied Crystal in Ambrosia
+
+One-of-a-kind Vapid Caracara 4x4 with a vivid stars and stripes finish. Parked at Allied Crystal in Ambrosia.
+
+Vapid Caracara 4x4
+
+a garage in Port Gellhorn by Kolt & Associates
+
+Rugged Vapid Caracara 4x4 with a star-spangled finish. Kept at a garage in Port Gellhorn by Kolt & Associates.
+
+Jackals Caracara
+
+Vapid Caracara 4x4 · preset id 0x0816BAF4
+
+their hometown stadium
+
+Vapid Caracara 4x4 with a unique livery advertising the Capri City Jackals. Found in their hometown stadium.
+
+Darkling Dominator
+
+Vapid Dominator · preset id 0xF55DB7A2
+
+Gellhorn International Raceway
+
+Vapid Dominator found at Gellhorn International Raceway. Customized for track racing with an iridescent finish.
+
+Venomous Marshall
+
+Vapid Marshall
+Fearsome Vapid Marshall, used for cross-country racing by Port Gellhorn Resident Benny Copperfield.
+
+Vapid Marshall · preset id 0xC1C2B33A
+a barn in Mount Kalaga National Park
+
+One-off Vapid Marshall with a vibrant custom livery, discovered in a barn in Mount Kalaga National Park.
+
+Vapid Marshall
+
+Vapid Marshall promoting Patriot Beer at Thrillbilly Mud Club.
+
+Vapid Sandking XT
+
+a large factory in North Mariana County
+
+Heavily reinforced Vapid Sandking XT with a custom finish, discovered in a large factory in North Mariana County.
+
+Peacock Sovereign
+
+Western Sovereign 107 · preset id 0xBA8C8E0E
+
+a convenience store back room in Grassrivers
+
+Iridescent Western Sovereign 107 with XL exhausts, discovered in a convenience store back room in Grassrivers.
+
+Blood Fever Sovereign
+
+Western Sovereign 107
+Stylish Western Sovereign 107, lovingly customized by Gellhorn resident Hunter Bradley.
+
+Western Sovereign 107 · preset id 0xB8530947
+a garage in La Perle
+
+Western Sovereign 107 augmented with hot rod mods and a bespoke livery. Found in a garage in La Perle.
+
+Western Zombie Bobber
+
+a rural factory near Belville
+
+Western Zombie Bobber owned by a Final Chapter enforcer. Discovered at a rural factory near Belville.
+
+Glitterbomb APOC
+
+Übermacht APOC · preset id 0xFD0D78A2
+
+a suburban residence in Belville
+
+Unique Übermacht APOC with a sparkling custom finish, found at a suburban residence in Belville.
+
+Bareback Cypher
+
+Übermacht Cypher · preset id 0x3F707695
+
+a garage in Crosstown
+
+Unique Übermacht Cypher modded for street racing with an exposed engine. Discovered in a garage in Crosstown.
+
+Burning Cypher
+
+Übermacht Cypher · preset id 0x9129D639
+
+a shipping container in Port Gellhorn
+
+Übermacht Cypher found in a shipping container in Port Gellhorn. Comes with custom track-racing mods and a distinctive livery.
+
+Booty FCR 1000
+
+Übermacht FCR 1000 · preset id 0x018CB956
+
+a lockup at VCIA
+
+Übermacht FCR 1000 with an unusual gold frame and extra-thick tires. Discovered in a lockup at VCIA.
+
+Dogfight FCR
+
+Übermacht FCR 1000 · preset id 0x7EC36336
+
+a flight school by VCIA
+
+Übermacht FCR 1000, modified with a classic aviation vibe. Found at a flight school by VCIA.
+
+Source
+
+Names and descriptions come from the text in the game files of GTA VI (version 1.0.2.1, Xbox Series), with the Spanish (Spain) text where the game has it. Groups are ours, made from the wording.
+
+Spotted a mistake? Tell us on Discord.
+
+More lists
+
+More challengesStunt jumpsDrug labsMore placesMissing personsHome lifeRacesGarages and vehiclesMore unique carsBuckMe bankMemesPetsWellnessMore tipsCryptoFurriesMagazinesNavy ORCAsPranks and challengesBooksJournals and notesWinesComicsBurg IndustriesAhol Sniffs GlueCamila FuentesKirk and Mr MangroveAbandoned placesBeefslapValentinaKilltelligencePreppersMattia and KatPresident RussoDodos Rising1010 muralsFire tower logsHalifaxGiorgioPeeweesTyroneNavarro familyWymanKordellAbeCalRaulBrian and DonnieBoobieDunkFOILEDReal DimezBillyKentonNo FlushersCellericaPapa AudacityRules and quick tipsGangs and gang operationsGyms and fitnessCar thefts and robbery jobsSide activitiesWAiNK app descriptionsFishing guideControls: every buttonCheatsWildlife field guideTrading cardsNews articlesTV news broadcastsTreasure: doubloons and meteoritesHow to play, in the game's own wordsRobbery targets and gang hideoutsBars, food and storesArcade perks (zombie survival)ChallengesFood and drinksActivities: races, mini golf, shooting ranges and moreShops and what they sell
+

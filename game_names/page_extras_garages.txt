@@ -1,0 +1,667 @@
+PAGE: Garages and vehicles
+Source: https://six.mics.dev/extras/garages
+========================================================================
+GTA VI · From the game's own text
+
+Garages and vehicles
+
+Jason and Lucia can each have a personal vehicle, and garages bought with the Vice City Real Estate app give them parking spots for more. Here is what GTA VI's text says about storing vehicles, the impound, rentals, the trunk and stash bags.
+
+Personal vehicles (14)
+
+Help and notices on Jason's and Lucia's own vehicles. The order is our best guess; the text doesn't number them.
+
+A personal vehicle is your legally registered ride. Jason and Lucia can each have a vehicle of their own. Personal vehicles can always be recovered if lost or destroyed. The trunk of a personal vehicle allows you to manage your loadout, change your outfit, and store and transport items like stash bags Tip: The location of your personal vehicle is always marked on the map and can be found in the Personal section.
+
+A personal vehicle is your legally registered ride. Jason and Lucia can each have a vehicle of their own. Personal vehicles can always be recovered if lost or destroyed. The trunk of a personal vehicle allows you to manage your loadout, change your outfit, and store and transport items like stash bags Tip: The location of your personal vehicle is always marked on the map via the Pause menu and can be found in the Personal section.Un vehículo personal es tu vehículo registrado de forma legal. Jason y Lucía pueden tener su propio vehículo. Los vehículos personales pueden recuperarse si se pierden o se destruyen. El maletero de tu vehículo personal te permite gestionar el arsenal, cambiarte de indumentaria y guardar y transportar objetos como bolsas de alijo. Consejo: En el mapa del menú de pausa siempre aparecerá marcada la ubicación de tu vehículo personal y podrás encontrarlo en la sección Personal.
+
+Jason and Lucia now have their own personal vehicles
+
+Jason's current personal vehicleVehículo personal actual de Jason.
+
+Lucia's current personal vehicle
+
+Active vehicle currently in use by Jason
+
+Active vehicle currently in use by LuciaLucía está usando el vehículo activo.
+
+Setting a new main vehicle will replace your current one.
+
+Some businesses and contacts will register an unowned vehicle as your personal vehicle for a fee. Once unlocked, Pay 'n' Sprays will register vehicles for a fee. However, if it has a standard tracker or advanced tracker they may not be able to register it as yours until additional services are available. Jason and Lucia each have their own personal vehicle, but can register other vehicles if they have enough garage space Tip: Buy garages to unlock more storage for registered vehicles. If you run out of space you'll need to sell a vehicle to make room.
+
+Register a vehicle at a Pay 'n' Spray
+
+The last unowned vehicle you drove will be marked on the map Unowned vehicles can't be recovered if lost or destroyed. Items will be removed from the trunk if you get wasted or busted. You may come across standout vehicles as you explore Leonida. These vehicles have unique parts that can be lost if removed at a mod shop. Tip: When breaking into a trunk, hold to clear it out and to stash your own items.
+
+You do not own this vehicle. Stored items are not recovered if this vehicle is lost or destroyed.
+
+If your personal vehicle is nearby, you can hold and release to ask your partner to drive. Jump in the passenger seat and set a destination to where you want to go. While they're driving, you can hold and release again to ask your partner to speed up, slow down, or split up and take the vehicle with them. Tip: In heated pursuits, having your partner drive can allow more freedom to find ways to fend off the cops.
+
+If your personal vehicle is nearby, you can hold to ask your partner to drive. Jump in the passenger seat and set a destination to where you want to go. While they're driving, you can hold again to ask your partner to speed up, slow down, or split up and take the vehicle with them. Tip: In heated pursuits, having your partner drive can allow more freedom to find ways to fend off the cops.
+
+Garages and parking spots (24)
+
+Buying garages and storing vehicles in them, at home or in a parking space. The order is our best guess; the text doesn't number them.
+
+Garages can be purchased with the Vice City Real Estate app Each garage comes with a limited number of parking spots to store your extra vehicles. Tip: Unowned vehicles can be parked in your garage to be kept safe, but can still be permanently lost or destroyed when taken out.
+
+Garage purchased. You can use it to safely store vehicles.
+
+Your garage can store an extra vehicle. Use the Vice City Real Estate app to purchase more properties.Puedes guardar un vehículo adicional en tu garaje. Usa la aplicación de Vice City Real Estate para adquirir más propiedades.
+
+Your new property also comes with a vehicle. It will return there if abandoned or destroyed.
+
+All parking spots in this garage have an assigned vehicle.
+
+Sell a stored vehicle to free up space.
+
+Secure storage for your ride. Vehicles parked here will be safe until you take them out.Un lugar seguro donde guardar tus vehículos. Los vehículos que aparques aquí estarán a salvo hasta que los saques.
+
+Vehicles parked here will be safe until you take them out again.
+
+Park unregistered vehicles in a garage or at the apartment to temporarily store them.Aparca un vehículo que no esté registrado en tu garaje o en tu apartamento para guardarlo temporalmente.
+
+Park unregistered vehicles in a garage or at the motel to temporarily store them.
+
+Park unregistered vehicles in a garage or at the penthouse to temporarily store them.Aparca un vehículo no registrado en un garaje o en tu apartamento para guardarlo temporalmente.
+
+Park a vehicle at the Starlet Motel to temporarily store it.
+
+Park a vehicle in this area to save it.Aparca un vehículo en esta zona para guardarlo.
+
+Park within the space and exit the vehicle to temporarily store it.Aparca en la plaza y sal del vehículo para guardarlo temporalmente.
+
+Remove a parked vehicle from the area to store this one.
+
+Your vehicle won't be stored if it's left outside the parking space
+
+Unowned vehicles parked at Jason's house won't be saved.
+
+Unowned vehicles, weapons, or items that weren't stored during your last session were lost.Has perdido los vehículos, armas o artículos no adquiridos y que no guardaste durante tu última sesión.
+
+A stored vehicle needs to be repaired
+
+A stored vehicle was impounded
+
+Garage storage is unavailable. Your vehicle was destroyed and needs to be repaired.
+
+Garage storage is unavailable. Your vehicle was impounded and needs to be recovered.
+
+Your destroyed vehicle has now been assigned to this garage. Manage your vehicles on the Scooter Bros appEl vehículo destruido ha sido asignado a este taller. Gestiona tus vehículos en la aplicación Scooter Bros.
+
+Your impounded vehicle has now been assigned to this garage. Manage your vehicles on the Scooter Bros app
+
+The impound (15)
+
+When the cops take your vehicle, and the impound lots. The order is our best guess; the text doesn't number them.
+
+Check the Personal section for impounded vehiclesConsulta la sección Personal para localizar los vehículos incautados.
+
+Jason's vehicle was recognized by the cops and impounded. Check the map to locate it.
+
+Jason's vehicle was recognized by the cops and impounded. Check the map via the Pause menu to locate it.
+
+Lucia's vehicle was recognized by the cops and impounded. Check the Pause menu map to locate it.
+
+Lucia's vehicle was recognized by the cops and impounded. Check the map to locate it.
+
+Lucia's vehicle was identified by the cops and impounded. You should go pick it up.
+
+Your vehicle was identified by the cops and impounded You can try to steal it back from the lot.
+
+Your vehicle was impounded You can try to steal it back from the impound lot.Te han incautado el vehículo. Puedes intentar recuperarlo robándolo del depósito de vehículos.
+
+Impounded Stash Bag Value Lost
+
+Impounded Stash Bag Value Recovered
+
+Impounded Stash Bags RecoveredBolsas de alijo incautadas recuperadas
+
+Requesting an impounded vehicle will use up your remaining daily credits.
+
+Leonard County Sheriff Impound
+
+Leonida Highway Patrol Impound
+
+Lot used by the police to store impounded vehicles awaiting recovery.
+
+Delivery and towing (27)
+
+Getting a vehicle delivered with the Scooter Bros app, or towed by Joey. The order is our best guess; the text doesn't number them.
+
+Your personal vehicles can be delivered using the Scooter Bros app. Open the app on your cell phone to request delivery.
+
+Requesting a vehicle with heat will use up your remaining daily credits.Solicitar un vehículo con alerta agotará tus créditos diarios restantes.
+
+Vehicle delivery is unavailable at this time.
+
+Vehicle delivery is unavailable mid-flight.
+
+Vehicle delivery is unavailable to this location.
+
+Vehicle delivery is unavailable while someone else is driving.
+
+Vehicle delivery is unavailable while vehicle is in a heat area.
+
+Vehicle delivery is unavailable while wanted.No puedes solicitar una entrega si te busca la policía.
+
+Sorry, we couldn't deliver your vehicle. Please try again later.Lo sentimos, no hemos podido entregar tu vehículo. Vuelve a intentarlo más tarde.
+
+Free Scooter Bros Premium upgrade
+
+Get your vehicle towed for repairs by calling Joey from your Contacts
+
+Call Joey from your Contacts or check the engine to tow and repair your vehicle.
+
+You're out of gas. Call Joey from your Contacts to request a tow and fuel up your vehicle.
+
+You're out of gas. Use the Scooter Bros app to repair your vehicle and add some fuel.Te has quedado sin gasolina. Usa la aplicación Scooter Bros para reparar tu vehículo y repostar.
+
+Your vehicle is out of power. Use the Scooter Bros app to get it charged and repaired.Tu vehículo se ha quedado sin batería. Usa la aplicación Scooter Bros para cargarlo y repararlo.
+
+Leave the water and recover your vehicle by calling Joey.Sal del agua y llama a Joey para recuperar el vehículo.
+
+Leave the water and recover your vehicle with the Scooter Bros app.
+
+Vehicle towing is currently unavailable.
+
+Vehicle towing is unavailable at this location.
+
+Vehicle towing is unavailable while vehicle is in a heat area.
+
+Vehicle towing is unavailable while wanted.No se puede remolcar el vehículo si te busca la policía.
+
+You'll need to head to a nearby mod shop to request a tow.
+
+Your vehicle can't be towed for repair. Assign a new one.
+
+Vehicle must be repaired first
+
+Your vehicle will be recovered and available again at your docks soon.
+
+Your vehicle will be recovered and available again at your hangar soon.
+
+Your vehicle will be recovered and available again at your helipad soon.
+
+Rented vehicles (13)
+
+Rental help and places, then the texts sent when a rental is found or impounded. The text doesn't say who sends them. The order is our best guess; the text doesn't number them.
+
+Rented vehicles have limited services, and can't be registered, sold, or recovered.Los vehículos de alquiler ofrecen servicios limitados y no puedes registrarlos, venderlos o recuperarlos.
+
+No rental vehicles are available right now. Try again later.En este momento no hay vehículos de alquiler disponibles. Vuelve a intentarlo más tarde.
+
+You don't have enough money to rent this vehicle.No tienes suficiente dinero para alquilar este vehículo.
+
+Status Auto Rentals (Stockyard)Alquiler de coches Status (Stockyard)
+
+Rent a selection of off-road vehicles.
+
+Rent a selection of supercars.
+
+Texts about the rental
+
+FYI we found the rental. That's... gonna take some time to fix up, but we'll get right on it.Hemos encontrado tu vehículo de alquiler. Tardaremos... un buen rato en repararlo, pero nos pondremos a ello enseguida.
+
+FYI your rental vehicle got impounded. We made a few calls and got it back home safe.Por cierto, su vehículo de alquiler acabó incautado. Después de unas cuantas llamadas, ya lo hemos recuperado.
+
+Hey there! FYI we've recovered your rental vehicle. It'll be back out front shortly if you'd like to rent it again.
+
+Just so you know, we picked up the rental. Don't worry about it. There's a reason we have the best insurance in the city!
+
+Our recovery team found your rental vehicle at the impound. Don't worry, I won't ask what happened.
+
+So we found your rental vehicle at the impound. Figured you might want to rent it again some time, so we went ahead and returned it to the hotel.Resulta que encontramos su vehículo de alquiler en el depósito. Pensamos que quizá querría volverlo a alquilar en algún momento, así que lo hemos llevado de vuelta al hotel.
+
+We found your rental vehicle. Looks like it needs some TLC! We'll take care of it.
+
+The trunk (10)
+
+What you can keep in a trunk, and checking other trunks for valuables. The order is our best guess; the text doesn't number them.
+
+Stow bags and items in any vehicle trunk, including your personal vehicle for easy transport.Almacena bolsas y artículos en cualquier maletero, incluyendo el de tu vehículo personal, para transportarlos fácilmente.
+
+Longarm weapons can be stored and retrieved from your trunk
+
+Longarms get moved to your trunk after you die in a populated area.Las armas largas se trasladan a tu maletero tras fallecer en una zona poblada.
+
+Recover owned longarms and manage your loadout from your trunk or at an Ammu-Nation weapon locker
+
+Openly carrying weapons can be dangerous in Leonida. Manage them at any weapon locker and your vehicle's trunk
+
+Put on stored outfits in the loadout section of your trunk
+
+Lucia's clothes may be lost if not held onto or kept in your trunk
+
+Lucia's clothes were moved to your trunk and can be picked up anytime.
+
+Change your clothes if the cops can recognize your outfit. It's a good idea to travel with a spare set of clothes in the trunk of your personal vehicle just in case. Tip: You can steal clothing from some stores while wanted to quickly change your outfit.
+
+Focus to check a vehicle's security and if there's anything valuable in the trunk.
+
+Stash bags and pick-ups (18)
+
+Stash bags in the trunk, what happens to them when you die, and having stolen goods picked up. The order is our best guess; the text doesn't number them.
+
+When you collect valuables from a robbery, they'll go into your stash bag. Stow stash bags in the trunk of your vehicle before heading to a drop-off for easier transport. You can check the value and contents of a stash bag in your loadout Tip: If you accidentally die or lose your bag in a less populated area, it may be recoverable. Check the map via the Pause menu to see if it's still there.
+
+When you collect valuables from a robbery, they'll go into your stash bag. Stow stash bags in the trunk of your vehicle before heading to a drop-off for easy transport. You can check the value and contents of a stash bag in your loadout Tip: If you accidentally die or lose your bag in a less populated area, it may be recoverable. Check the map to see if it's still there.
+
+Any stash bags you were carrying have been stored in your trunkLas bolsas de alijo que llevabas se han guardado en tu maletero.
+
+The stash bag you were carrying was lost as you had no personal vehicle to store it in.La bolsa de alijo que llevabas se ha perdido, ya que no tenías un vehículo personal para guardarla.
+
+The stash bag you were carrying was lost as your personal vehicle didn't have a trunk.
+
+The stash bag you were carrying was stored in your trunk
+
+Stash bags you're carrying or any in your trunk may be lost if you don't escape the cops after hitting a location.
+
+Sell your stash bags at a drop-off to avoid losing them and free up trunk space.
+
+Your stash bags can be recovered since you died in a rural area.Puedes recuperar tus bolsas de alijo, ya que has muerto en una zona rural.
+
+Your stash bags were lost since you died in a populated area.
+
+Your stash bags were lost since you died in a populated area. Longarms were moved to the weapon locker
+
+Your stash bags were lost since you died in a populated area. Longarms were moved to your trunk
+
+Call the Vape & Smoke Shop from the Contacts app to arrange a stash bag pick-up.
+
+Stolen goods can now be left at your garage for pick-up, but the buyer will take a larger cut.
+
+Pick-up messages
+
+Sup, Yasmani gave me your numbers. I'm Nico, from the shop. I can arrange pickups from your garage. Just drop me a msg.
+
+Don't forget, if u find any good stuff u can drop it off at my place. Just throw it in the trunk of that car outside and I'll take care of the restTe recuerdo que, si encuentras mercancía de calidad, puedes llevarla a mi casa. Métela en el maletero del coche que hay fuera, y yo me encargo del resto
+
+Idk if she told u, but if u ever wanna come by and drop off some goodies for me to sell, u can throw em in the trunk of that car I got parked outsideNo sé si te ha puesto al corriente, pero si quieres venir a soltar la mercancía para q yo le dé salida, puedes meterla en el maletero del coche q tengo aparcado fuera
+
+Yo u good? Haven't used the drop offs in a while. Just drop stuff in the trunk at the right spot and we'll take care of the rest.
+
+Drop-offs and fences are on Robberies and Thefts.
+
+Plates and wraps (6)
+
+Unlock notices and shop text for plates, wraps and liveries. The order is our best guess; the text doesn't number them.
+
+You've unlocked new plates for selected vehicles, available at any bike or car mod shop.
+
+You've unlocked new plates for selected vehicles, available at any car mod shop
+
+You've unlocked a new wrap for selected vehicles at Wasteland Off-RoadHas desbloqueado un nuevo vinilo para vehículos seleccionados en Wasteland Off-Road.
+
+Vice Vinyl offers exclusive wraps and liveries
+
+This will remove any livery, wrap, and stickers from the vehicle.
+
+The player loots a license plate changer
+
+GTA+ and Ultimate Edition vehicles (13)
+
+The garages and vehicles that come with GTA+, the Ultimate Edition and the Vintage Vice City Pack. The order is our best guess; the text doesn't number them.
+
+Collect your GTA+ exclusive Annis Venturas BLVD Elegy from your new Caledonia Boulevard Garage.
+
+The Annis Venturas BLVD Elegy and Caledonia Boulevard Garage are now yours as part of GTA+.El Annis Elegy de Venturas BLVD y el garaje de Caledonia Boulevard ya son tuyos gracias a GTA+.
+
+GTA+ content is now available. Head to your new garage to collect your vehicle anytime.
+
+One-of-a-kind '90 Annis Elegy, customized for street racing with a striking livery. Special GTA+ reward.
+
+Special GTA+ reward not discovered.
+
+Collect your Ultimate Edition '67 Vapid Dominator Buggy from your new Paradise Garage.Recoge tu Vapid Dominator Buggy (1967) de la Ultimate Edition aparcado en tu nuevo garaje Paradise.
+
+Collect your Ultimate Edition '95 Grotti Cheetah from Parking Level B1 at the Pegassi Residences.Recoge tu Grotti Cheetah (1995) de la Ultimate Edition aparcado en la planta B1 del aparcamiento de Pegassi Residences.
+
+The Ultimate Edition '95 Grotti Cheetah is now available at Pegassi Residences
+
+Antique 1960s sports car assembled from a kit. Aerodynamic, and sits low to the ground. Ultimate Edition reward.Deportivo antiguo de los 60 montado a partir de un kit. Un vehículo bajo y aerodinámico. Recompensa de la Ultimate Edition.
+
+Ultimate Edition reward not discovered.
+
+Ultimate Edition weapons are now available. Pick them up from your trunk or at an Ammu-Nation weapon locker.Las armas de la Ultimate Edition ya están disponibles. Recógelas de tu maletero o de un armero de Ammu-Nation.
+
+The '55 Stanier and Shore Court garage are now yours. New outfits are also in your wardrobe.
+
+The '55 Vapid Stanier and Shore Court Garage are now yours as part of the Vintage Vice City Pack.
+
+Messages (18)
+
+Texts about garages, the impound and trunks, grouped by topic. The text doesn't always say who sends each one. The order is our best guess; the text doesn't number them.
+
+Hey, just thinking of things that might make your lives easier, I have a garage on Ocean Beach you can use. Looks A LOT better if its full. Had someone move in your old vehicles too. Hope that's ok! Address is Ocean Beach Garage in Thompson CourtPensando en cosas que podrían haceros la vida más fácil, tengo un taller en Ocean Beach que podéis usar. Tiene mucha mejor pinta cuando está lleno. Que alguien os lleve vuestros antiguos vehículos hasta allí. ¡Espero que os guste! Buscad Taller de Ocean Beach en Thompson Court
+
+U might wanna clean that Ocean Beach garage.
+
+How'd you get a garage? Finally find a sugar mama on Pester?
+
+This is our Washington Beach garage.Este es nuestro taller de Washington Beach.
+
+Before I forget. If you ever need to stash a ride, got a garage north of my place you can use.Antes de que se me olvide: si alguna vez tenéis que ocultar un vehículo, podéis usar un garaje que tengo al norte de mi casa.
+
+Yeah, dude, it's all yours! There's a garage behind the kayak place on Sunbelt you can keep it in if you want. Couldn't find any high school weed dealers to sell it to, and I figured why not give it to the pro fisherman. It's a car for someone who knows how to work a rod.Es tuyo, tío! Si quieres, puede usar un garaje q hay detrás del sitio ese de kayaks, en Sunbelt. No he encontrado a ningún camello de hierba de instituto q me lo compre, así que mejor se lo doy al puto crack de la pesca. El carro es para alguien q use bien la caña.
+
+Felipes old garage. Used to store our vehicles in there.Antes era de Felipe. Lo usábamos para guardar nuestros vehículos.
+
+LA VIEJA WAITING FOR YOU. SHE'S NEVER LOOKED BETTER. GARAGE CODE: 120113
+
+Check the garage. Left u something.
+
+At the impound. Keeping you out of it broEn el depósito. Te cubro las espaldas
+
+Happens. If it don't turn up after a while, check the impound. Wouldn't be surprised if it ends up there at some point.
+
+Police impound, if I had to guess. Try looking there.
+
+Don't worry about it. Come over and I'll send someone to tow it in.No te preocupes, vente y yo mando a alguien a recogerlo.
+
+Yeah sure. Come over and I'll send someone to tow it in.Sí, claro. Pásate por aquí, y mando una grúa a recogerlo.
+
+Check the trunk when you get a minute.Abre el maletero cuando puedas.
+
+Left something for you in the trunk.
+
+Left you a little care package in the trunk.
+
+More stuff in the trunk for you.
+
+Vintage Vice City Pack (6)
+
+Labels and notices for the Vintage Vice City Pack, whose '55 Vapid Stanier is collected near the Ocean View Hotel. In alphabetical order.
+
+Collect your Vintage Vice City Pack exclusive '55 Vapid Stanier near Ocean View hotel.
+
+Free with Vintage Vice City Pack
+
+Part of Vintage Vice City Pack
+
+Vintage Vice City Pack content is now available. Head to Ocean View Hotel to collect exclusive items anytime.
+
+Vintage Vice City Pack items available
+
+Vintage Vice City Pack reward not discovered.Recompensa del pack Vintage Vice City no descubierta.
+
+Delivery fees (7)
+
+Lines about what vehicle delivery and towing cost. We think they belong to the Scooter Bros app, which the help text above says uses daily credits, but these lines don't name it. In alphabetical order.
+
+One-time fee to unlock 3 free deliveries a day.Pago único para desbloquear 3 entregas gratuitas al día.
+
+One-time fee to unlock 5 free deliveries a day.
+
+base rate, plus for delivery distance.
+
+base rate, plus for repairs and delivery distance.Tarifa base de, más por reparaciones y distancia de entrega.
+
+base rate, plus for repairs.
+
+base rate, plus for retrieval and delivery distance.
+
+base rate, plus for retrieval.Tarifa base de, más por recuperación.
+
+Pegassi Towers (4)
+
+Notices about Pegassi Towers, its garage and helipad, and a drone at Pegassi Residences. The text doesn't say how you get in. In alphabetical order.
+
+A drone is now available to use at Pegassi Residences
+
+Explore Pegassi Towers to find new areas and things to do.Explora las torres Pegassi para encontrar nuevas zonas y cosas que hacer.
+
+The elevator is now accessible to go to the garage, helipad, and other floors in Pegassi Towers.
+
+Vehicles at Pegassi Towers can't be stolen.
+
+Boats and marinas (3)
+
+Help text about storing a boat at a marina you own and about steering and anchoring. In alphabetical order.
+
+Dock your boat at your owned marina to store it.
+
+Double tap while driving to leave the wheel but maintain course. You can also anchor the boat from the vehicle menu
+
+Your boat must be docked to store it safely.
+
+More Pay 'n' Spray text (8)
+
+Objectives, help text and a location label about Pay 'n' Spray, plus a text vouching for you there. The text doesn't name the sender. In alphabetical order.
+
+(Optional) Sell to a Pay 'n' Spray instead
+
+Go to the nearest Pay 'n' SprayVe al Pay 'n' Spray más cercano.
+
+Hey. Yeah I wondered what happened over there. Sure, I can vouch for you, put you in touch with people. Just go to a pay 'n' spray.
+
+Pay 'n' Spray - Washington Beach
+
+Pay 'n' Sprays don't offer services for this vehicle.
+
+Pay 'n' Sprays won't service any vehicles stolen close by.Los Pay 'n' Spray no ofrecen servicios para vehículos robados en sus proximidades.
+
+The cops are on the lookout for your vehicle. Visiting a Pay 'n' Spray could help.
+
+This Pay 'n' Spray is closed while it handles the recently sold vehicle.
+
+Vehicle trackers (2)
+
+Help text about the standard and advanced trackers fitted to some vehicles. In alphabetical order.
+
+High-end vehicles are often fitted with advanced trackers that notify the cops if the vehicle is stolen. An advanced tracker will transmit the vehicle's location to the cops unless moving at high speed. If a vehicle has a tracker, it can't be modified until it's registered as yours. Once available, you can take it to a Pay 'n' Spray to register or sell it. Tip: Scan a vehicle with WAiNK to check if it has a tracker, or press while driving to check the vehicle stats on the HUD.
+
+Some vehicles are fitted with standard trackers If a vehicle has a tracker, it can't be modified until it's registered as yours. Once available, you can take vehicles with these trackers to a Pay 'n' Spray to register as your own, or sell for cash. Tip: Scan a vehicle with WAiNK to check if it has a tracker, or press while driving to check the vehicle stats on the HUD.
+
+Car wash (2)
+
+A car wash description and the message when you can't pay. In alphabetical order.
+
+Drive-thru car wash that offers a quick in-and-out service.
+
+You don't have enough funds to use the car wash.No tienes suficientes fondos para usar el autolavado.
+
+Nico's pickups (7)
+
+Nico, from Yasmani's shop, offers to pick things up from your garage. These are texts to him and offers of a pickup. Only two name him: that the offers are his is our reading. In alphabetical order.
+
+Damn yall dont want me to send nobody out for a pickup? Im just tryna save yall a trip. But ay... do ya thing. Yall got my #
+
+Dont forget I can send somebody out to yall for a pickup if yall want. Just hml
+
+Hey Nico, I left smth in Hamlet.
+
+Hey bro, you know I can take care of the deliveries right? I can do drop offs and pickups where is more convenient to u. Just call me and I'll take care of it.
+
+I'm good to go for a pick up if you need one.
+
+Just finished with some processing, got some time for a pick up if you need.
+
+Sup Nico, I used the drop off in Hamlet.Q pasa Nico, usé el punto de entrega en Hamlet.
+
+Mod shop text (11)
+
+Upgrade and option descriptions from the mod shop, help text about specialty garages, and two descriptions of styles of modded car. In alphabetical order.
+
+A classic tropical color tint.Un tono de color tropical clásico.
+
+Adjust the torque and top speed. Pair with transmission upgrades to optimize performance.
+
+All-time classics, uniquely modded and customized for the 21st century.
+
+Change the speed of gear shifts. Pair with full engine upgrades to optimize performance.Ajusta la velocidad de los cambios de marcha. Combínalo con mejoras de motor al completo para optimizar el rendimiento.
+
+Flamboyant hi-rise cars, heavily modded with enlarged wheels.Pintorescos coches clásicos con el chasis elevado, ruedas ampliadas y hasta los topes de modificaciones.
+
+Fully upgraded 6-speed gearbox. Greatly affected by full engine upgrades.
+
+Reduced gear shift delay with increased final drive speed. Greatly affected by full engine upgrades.
+
+Reduced gear shift delay. Greatly affected by full engine upgrades.Se ha reducido la demora en el cambio de marchas gracias a las mejoras completas del motor.
+
+Specialty garages will be marked while in a compatible vehicle, to access exclusive cosmetic and bodywork mods.
+
+The orientation of the wheels.
+
+Visit to get specialized mods for your new vehicle.
+
+Fuel and charging (6)
+
+Help text about fuel, gas stations and charging electric vehicles. In alphabetical order.
+
+Charge your electric vehicles back to full power.Recarga tus vehículos eléctricos.
+
+Fill up on fuel or quickly service your vehicle.Echa combustible o repara rápidamente tu vehículo.
+
+Gas station where you can fill up on fuel if you're running low.Una gasolinera para repostar si te estás quedando sin combustible.
+
+Keep an eye on your vehicle's fuel level as you drive. A warning will appear on the HUD if it gets too low. Fuel high Fuel low Fuel empty Tip: Fill up at a gas station If you're driving an electric vehicle, recharge at an electric charging station
+
+To buy fuel, park closer to the pump.
+
+You don't have enough money to buy fuel.
+
+More vehicle service texts (7)
+
+Lines about collecting a car, booking a ride and a Premium upgrade with daily credits. The text doesn't name the service in the Premium lines; that it's Scooter Bros Premium (which the game's help text says gives free services each day) is our reading. In alphabetical order.
+
+Collect your '55 Vapid Stanier
+
+Collect your Venturas BLVD Elegy
+
+I remember you telling me you used to drive a Phoenix right? I hope so cause... fuck it just go to Joey's and collect your surprise.Me dijiste que tuviste un Phoenix verdad? Espero que si porque... vete a ver a Joey que tienes una sorpresa.
+
+Recover your ride or register a new one to use in Vice City.
+
+Sorry, but we had to cancel your ride. We apologize for the inconvenience.Hemos tenido que cancelar el viaje. Sentimos las molestias.
+
+Upgrade to Premium and unlock 3 daily credits to use on any of our services, free of charge.
+
+Upgrade to Premium and unlock 5 daily credits to use on any of our services, free of charge.Mejora a prémium y desbloquea 5 créditos diarios para usar en cualquiera de nuestros servicios sin coste adicional.
+
+Two upgrade descriptions (2)
+
+Short descriptions of a speed boost and a repair. The text doesn't name the item or upgrade each one describes. In alphabetical order.
+
+Give your vehicle a momentary speed boost.Aplica un acelerón temporal a tu vehículo.
+
+Repairs engine and collision damage.
+
+Your stash: help text (3)
+
+Help texts about keeping cash in your stash and getting it back. The text doesn't say whether this stash is the same as the stash bags above. In alphabetical order.
+
+Put extra cash in your stash to keep it safe if you're arrested or killed.
+
+Your stash is recoverable. Check the map to locate it.Puedes recuperar tu alijo. Consulta el mapa para localizarlo.
+
+Your stash was lost and can't be recovered. Sell your stash to avoid losing it.Tu alijo se ha perdido y no lo puedes recuperar. Vende tu alijo para evitar perderlo.
+
+Repairs (2)
+
+Two lines about repairs: one says something of Jason's will be repaired and returned to his house, one is a heading about repair and maintenance costs. That the first is a vehicle is our reading. In alphabetical order.
+
+Jason's will be repaired and returned to his house soon.
+
+Vehicle Repair and Maintenance Costs
+
+Yo Nico (2)
+
+Two texts to a Nico, one about stopping by Belville and one about a ride in the Decor District. The only Nico we know of is the one from Yasmani's shop above, so putting them here is our reading. In alphabetical order.
+
+Yo Nico, I just stopped by Belville.Ey Nico, he hecho una paradita en Belville.
+
+Yo Nico, check that ride in Decor District.
+
+Recently sold vehicle (1)
+
+A short label, "Handling recently sold vehicle", matching the Pay 'n' Spray line above about being closed while it handles a recently sold vehicle.
+
+Handling recently sold vehicleGestionando vehículo vendido recientemente
+
+Left in the car (5)
+
+Short texts about something left in a car, or a car left at your place. Like the trunk texts above, the text doesn't say who sends them or what was left. Deviant, Impaler and Phoenix are vehicle names in the game. In alphabetical order.
+
+Dropped something off in the car.
+
+Got some things for you in the car.
+
+Hey bro. Left your jacket in the Deviant.Oye, tú, que te has dejado la chaqueta en el Deviant.
+
+Left a little something in the Impaler.Te espera un regalito en el Impaler.
+
+Left the Phoenix at your placeTe he dejado el Phoenix en casa.
+
+Out of credits (1)
+
+The notice for running out of daily credits, next to the vehicle delivery texts above.
+
+You have run out of credits for today.
+
+Standout vehicle notice (1)
+
+The notice shown when you find a standout vehicle, next to the help text about them above.
+
+You've found a standout vehicle. Some of its parts may be unique and can't be reapplied if modified.
+
+Something in the car (1)
+
+One more text like the "something in the trunk" messages above. The text doesn't say who sends it.
+
+Have something in the car for you.Regalito en el coche.
+
+The jacket in the Deviant, again (1)
+
+A variant of "Left your jacket in the Deviant" above, this time as a question. The text doesn't say who sends it.
+
+Hey I think you left your jacket in the Deviant?
+
+Souping up a ride (2)
+
+Two texts about working on someone's car: one owes Jason a beer for "suppin up my ride", one asks when he's coming to help. That it's mod work like the mod shop text above is our guess; the text doesn't name the sender. In alphabetical order.
+
+I still owe u for suppin up my ride lemme buy u a beer
+
+yooo jason! I told u I was serious man when u coming thru to help me with my ride?eyyy jason! t dije q iba en serio tio cuando t pasaras xa ayudarme cn el buga?
+
+To the Pay 'n' Spray, then Palmetto (1)
+
+A text telling you to take a car to the Pay 'n' Spray at Payton's Scrap Yard, then to a garage "behind the aircon place" on Palmetto. It fits the Pay 'n' Spray text above; the sender isn't named.
+
+The hell was that? You better not be joy ridin. Take the car to the Pay n Spray in Payton's Scrap Yard then drop it off in my garage behind the aircon place. On Palmetto. Text me when you're done.Qué coño ha pasado? Espero que no estés dándote un garbeo. Lleva el coche al Pay 'n' Spray que hay en el desguace de Payton, y luego apárcalo en mi taller. Está detrás del local de aire acondicionado, en Palmetto. Escríbeme cuando termines.
+
+A livery unlock notice (1)
+
+A notice like the plate and wrap unlocks above, cut off before the shop name: "You have unlocked a livery for purchase at". The game fills in the rest.
+
+You have unlocked a livery for purchase atHas desbloqueado una cubierta que podrás comprar en.
+
+The car needs some work (3)
+
+Three texts saying a car needs work before a meeting, and that you'll hear when it's ready to collect. Two are wordings of the same text. The text doesn't say which car or who sends them. In alphabetical order.
+
+So bad news. The car needs some work.
+
+Sorry, got cut off there. Anyway, the car needs some work.
+
+Very good. Now the car needs to be fixed up before our meeting. You'll hear from me when its ready for collection.
+
+Just stopped by (2)
+
+Two more texts like "Yo Nico, I just stopped by Belville" above, one for Watson Bay and one for Gloriana Key. Neither names Nico or the sender, so putting them with him is our guess. In alphabetical order.
+
+Hey, I just stopped by Watson Bay.Ey, acabo de pasarme por Watson Bay.
+
+I just stopped by Gloriana Key.
+
+Source
+
+Every line comes from the text in the game files of GTA VI (version 1.0.2.1, Xbox Series), with the Spanish (Spain) text where we could pair it. The summary at the top, the sections, the order of the objectives and the headings are ours. Some posts contain strong language, as in the game.
+
+Spotted a mistake? Tell us on Discord.
+
+More lists
+
+More challengesStunt jumpsDrug labsMore placesMissing personsHome lifeRacesRobberiesMore unique carsBuckMe bankMemesPetsWellnessMore tipsCryptoFurriesMagazinesNavy ORCAsPranks and challengesBooksJournals and notesWinesComicsBurg IndustriesAhol Sniffs GlueCamila FuentesKirk and Mr MangroveAbandoned placesBeefslapValentinaKilltelligencePreppersMattia and KatPresident RussoDodos Rising1010 muralsFire tower logsHalifaxGiorgioPeeweesTyroneNavarro familyWymanKordellAbeCalRaulBrian and DonnieBoobieDunkFOILEDReal DimezBillyKentonNo FlushersCellericaPapa AudacityRules and quick tipsGangs and gang operationsGyms and fitnessCar thefts and robbery jobsSide activitiesWAiNK app descriptionsFishing guideControls: every buttonCheatsUnique cars and where to find themWildlife field guideTrading cardsNews articlesTV news broadcastsTreasure: doubloons and meteoritesHow to play, in the game's own wordsBars, food and storesArcade perks (zombie survival)ChallengesFood and drinksActivities: races, mini golf, shooting ranges and moreShops and what they sell
+

@@ -1,0 +1,5673 @@
+PAGE: Cutscenes
+Source: https://six.mics.dev/cutscenes
+========================================================================
+GTA VI · Built from the game files
+
+Cutscenes
+
+All 583 cinematic scenes in GTA VI's story files, about 6:42:47 in all: 462 of them belong to 89 story missions, the rest to side activities and other moments. Each one with its cast, vehicles, number of cameras and length, and the videos shown in it (phone screens, text messages). The subtitles are on each mission's page.
+
+Everyonelucia (409)jason (406)raul (43)andrea (35)drequan (31)calthompson (28)nate (27)karim (26)mattia (23)giorgio_gallo (23)baelux (22)roxyrashad (22)dardan (21)brian (18)franciscodelgado (18)nicole (17)kordellgrant (17)vinny_capsik (14)miacaminos (13)zz_male_182cm (12)loriheder (12)andres (12)donnie (11)raina (11)kat (10)kevin_kueh (10)crm_dog_malinoisbelgian_m_00 (10)andy (9)vicki (9)billy (9)boobieike (9)video_cameraman (9)tommy (8)kenton (8)halifax (8)yagojimenez (8)cts_papa_audacity (8)583 scenes
+
+Prologue
+
+Story mission · 6 scenes · about 3:45 · subtitles on the mission page
+
+Intro int_prolo_int
+
+Intro · 4 cameras · 12 subtitle lines
+
+Cast (4): intprolocustom1, intprolocustom2, lucia, yolanda
+
+Props: 7
+
+Videos: int_prolo_int_phone
+
+Cafe flashback int_prolo_mcs1_cafe_flashback
+
+Mid-mission cutscene 1 · about 1:00 · 20 cameras
+
+Cast (7): intprolocustom1, intprolocustom2, intprolocustom3, intprolocustom4, intprolomanager, intprolowaitress, lucia
+
+Vehicles: grouse
+
+Props: 21
+
+Interview one int_prolo_mcs2_interview_one
+
+Mid-mission cutscene 2 · about 1:09 · 14 cameras · 35 subtitle lines
+
+Cast (2): lucia, stefanie
+
+Vehicles: buffalo6, grouse
+
+Props: 16
+
+Interview int_prolo_mcs4_interview
+
+Mid-mission cutscene 4 · about 0:39 · 17 cameras · 32 subtitle lines
+
+Cast (2): lucia, stefanie
+
+Vehicles: buffalo, feroci
+
+Props: 7
+
+Robbery fail int_prolo_mcs6_robbery_fail
+
+Mid-mission cutscene 6 · about 0:13 · 4 cameras · 5 subtitle lines
+
+Cast (4): lucia, prolo_boyfriend, prolo_girlfriend, prolo_scammer
+
+Props: 3
+
+Outro int_prolo_ext
+
+Outro · about 0:44 · 20 cameras · 45 subtitle lines
+
+Cast (14): intprolocop1, intprolocop2, intprolocop3, intprolocopf1, intprolocopf2, intprolocustom1, intprolocustom2, intproloelderly1, intprolomanager, intproloparamedic1, intprolowaitress, lucia, stefanie, tommy
+
+Vehicles: ambulance, buffalo6
+
+Props: 13
+
+Gone Fishing
+
+Story mission · 7 scenes · about 4:19 · subtitles on the mission page
+
+Intro int_chase_int
+
+Intro · 40 cameras · 49 subtitle lines
+
+Cast (13): calthompson, crm_dog_carolina_m_00, crr_alligator_american_m_00, crr_iguana_green_m_00, donnie, jason, zz_female_162cm, zz_female_167cm, zz_female_172cm, zz_male_172cm, zz_male_177cm, zz_male_182cm, zz_male_187cm
+
+Vehicles: bobcatxl, dodo, dominator7, lurepredator, mammatus, rancher
+
+Props: 21
+
+Plane land int_chase_mcs1_plane_land
+
+Mid-mission cutscene 1 · 19 cameras · 77 subtitle lines
+
+Cast (5): boatworker2, brian, calthompson, donnie, jason
+
+Vehicles: dodo
+
+Props: 12
+
+Friend drop off int_chase_mcs2_friend_drop_off
+
+Mid-mission cutscene 2 · 6 cameras · 9 subtitle lines
+
+Cast (2): calthompson, jason
+
+Vehicles: ganado
+
+Disembark int_chase_mcs7_disembark
+
+Mid-mission cutscene 7 · about 0:27 · 10 cameras · 10 subtitle lines
+
+Cast (2): calthompson, jason
+
+Vehicles: dodo, lurepredator
+
+Props: 1
+
+Midflight banter int_chase_mcs8_midflight_banter
+
+Mid-mission cutscene 8 · about 0:29 · 9 cameras · 15 subtitle lines
+
+Cast (2): donnie, jason
+
+Vehicles: dodo
+
+Props: 1
+
+Outro int_chase_ext
+
+Outro · about 0:07 · 1 camera
+
+Cast (6): boatinmate1, boatinmate2, boatinmate3, boatinmate4, boatinmate5, lucia
+
+Props: 1
+
+Rs1 int_chase_ext_rs1
+
+Outro · about 3:16 · 53 cameras · 67 subtitle lines
+
+Cast (9): boatinmate1, boatinmate2, boatinmate3, boatinmate4, boatinmate5, brian, crm_raccoon_northern_m_00, jason, lucia
+
+Vehicles: caracara4x4
+
+Props: 30
+
+Unwanted Attention
+
+Story mission · 1 scene · about 0:35 · subtitles on the mission page
+
+Arrive impound com_kbos_colat_mcs1_arrive_impound
+
+Mid-mission cutscene 1 · about 0:35 · 6 cameras
+
+Cast (3): calthompson, jason, preci_deputy
+
+Vehicles: bison900, stanierg2
+
+Props: 1
+
+Hey Arnold!
+
+Story mission · 3 scenes · about 2:25 · subtitles on the mission page
+
+Radar com_kbos_radr_mcs1_radar
+
+Mid-mission cutscene 1 · about 0:25 · 23 cameras · 33 subtitle lines
+
+Cast (6): arnold_rubio, brian, calthompson, com_radar_passenger1, com_radar_passenger2, jason
+
+Vehicles: caracara4x4, kamacho
+
+Props: 4
+
+Broker com_kbos_radr_mcs2_broker
+
+Mid-mission cutscene 2 · about 0:12 · 4 cameras · 4 subtitle lines
+
+Cast (4): arnold_rubio, brian, calthompson, jason
+
+Vehicles: caracara4x4, kamacho
+
+Outro com_kbos_radr_ext
+
+Outro · about 1:49 · 35 cameras · 55 subtitle lines
+
+Cast (6): brian, calthompson, crm_dog_bulldogfrench_m_00, jason, kenton, loriheder*
+
+Vehicles: caracara4x4, ganado
+
+Props: 20
+
+Feng Shui
+
+Story mission · 2 scenes · about 2:12 · subtitles on the mission page
+
+Timelapse com_sfh_mvfn_mcs1_timelapse
+
+Mid-mission cutscene 1 · about 1:49 · 45 cameras · 48 subtitle lines
+
+Cast (3): calthompson, crr_snake_corn_m_00, jason
+
+Props: 36
+
+Change game com_sfh_mvfn_mcs2_change_game
+
+Mid-mission cutscene 2 · about 0:23 · 3 cameras · 11 subtitle lines
+
+Cast (2): calthompson, jason
+
+Props: 5
+
+Coming Home
+
+Story mission · 15 scenes · about 10:19 · subtitles on the mission page
+
+Pickup int_priso_mcs1_pickup
+
+Mid-mission cutscene 1 · 8 cameras · 11 subtitle lines
+
+Cast (3): jason, lucia, priso_guard1
+
+Props: 4
+
+Outside drinks int_priso_mcs3_outside_drinks
+
+Mid-mission cutscene 3 · about 0:15 · 54 cameras · 68 subtitle lines
+
+Cast (3): jason, lucia, lucia_oldguy1
+
+Props: 11
+
+Videos: txt_int_priso_mcs3_outside_drinks_01
+
+Drinking montage int_priso_mcs4_drinking_montage
+
+Mid-mission cutscene 4 · about 0:28 · 32 cameras · 68 subtitle lines
+
+Cast (8): calthompson, dardan, donnie, dorean, jason, kat, lucia, mattia
+
+Props: 12
+
+Contact converse int_priso_mcs5_contact_converse
+
+Mid-mission cutscene 5 · about 2:09 · 28 cameras · 69 subtitle lines
+
+Cast (6): crr_iguana_green_m_02, jason, kat, lucia, mattia, rhonda
+
+Props: 2
+
+Pool interrupted int_priso_mcs12_pool_interrupted
+
+Mid-mission cutscene 12 · about 0:40 · 11 cameras · 20 subtitle lines
+
+Cast (14): jason, kat, lucia, mattia, priso_aviator1, priso_aviator2, priso_aviator3, priso_aviator4, priso_spectator1, priso_spectator2, priso_spectator3, priso_spectator4, priso_spectator5, priso_spectator6
+
+Props: 20
+
+Pool interrupted leadin int_priso_mcs12_pool_interrupted_leadin
+
+Mid-mission cutscene 12 · about 0:11 · 12 cameras
+
+Cast (3): jason, mattia, priso_aviator1
+
+Props: 10
+
+Old friend arrives at bar int_priso_mcs17_old_friend_arrives_at_bar
+
+Mid-mission cutscene 17 · about 0:40 · 18 cameras · 24 subtitle lines
+
+Cast (3): andy, jason, lucia
+
+Props: 3
+
+Drug pilot interlude 1 int_priso_mcs18_drug_pilot_interlude_1
+
+Mid-mission cutscene 18 · about 0:02 · 14 cameras
+
+Cast (2): donnie, jason
+
+Props: 9
+
+Friend finds player int_priso_mcs19_friend_finds_player
+
+Mid-mission cutscene 19 · about 0:05 · 2 cameras · 3 subtitle lines
+
+Cast (4): jason, kat, lucia, mattia
+
+Drug pilot interlude 2 int_priso_mcs20_drug_pilot_interlude_2
+
+Mid-mission cutscene 20 · about 0:15 · 13 cameras · 2 subtitle lines
+
+Cast (3): calthompson, donnie, jason
+
+Props: 4
+
+Prison establisher int_priso_mcs21_prison_establisher
+
+Mid-mission cutscene 21 · about 0:12 · 5 cameras
+
+Cast (1): jason
+
+Vehicles: ganado
+
+Buddy grabs player int_priso_mcs22_buddy_grabs_player
+
+Mid-mission cutscene 22 · about 0:03 · 1 camera · 1 subtitle lines
+
+Cast (1): lucia
+
+Fbk1 prison call int_priso_fbk1_prison_call
+
+Cutscene · about 2:08 · 17 cameras
+
+Cast (3): calthompson, jason, lucia
+
+Vehicles: shasa
+
+Props: 7
+
+Outro int_priso_ext
+
+Outro · about 0:03 · 2 cameras
+
+Cast (2): jason, lucia
+
+Rs1 int_priso_ext_rs1
+
+Outro · about 3:08 · 37 cameras · 73 subtitle lines
+
+Cast (2): jason, lucia
+
+Props: 10
+
+Buck Me
+
+Story mission · 2 scenes · about 2:03 · subtitles on the mission page
+
+Bank meeting int_bank_mcs1_bank_meeting
+
+Mid-mission cutscene 1 · about 1:38 · 37 cameras · 68 subtitle lines
+
+Cast (3): intbank_manager, jason, lucia
+
+Props: 9
+
+Outro int_bank_ext
+
+Outro · about 0:25 · 5 cameras
+
+Cast (2): jason, lucia
+
+Props: 2
+
+Down to Earth
+
+Story mission · 7 scenes · about 2:37 · subtitles on the mission page
+
+Cleaning boat timelapse com_kbos_plndate_mcs1_cleaning_boat_timelapse
+
+Mid-mission cutscene 1 · about 0:11 · 3 cameras · 5 subtitle lines
+
+Cast (2): calthompson, jason
+
+Props: 5
+
+Partner going with com_kbos_plndate_mcs2_partner_going_with
+
+Mid-mission cutscene 2 · about 0:36 · 14 cameras · 23 subtitle lines
+
+Cast (4): brian, calthompson, jason, lucia
+
+Props: 7
+
+Reposition plane com_kbos_plndate_mcs4_reposition_plane
+
+Mid-mission cutscene 4 · about 0:22 · 6 cameras · 8 subtitle lines
+
+Cast (4): com_plndate_fisherman1, com_plndate_fisherman2, jason, lucia
+
+Vehicles: cretacean, dodo
+
+Props: 2
+
+Confrontation com_kbos_plndate_mcs5_confrontation
+
+Mid-mission cutscene 5 · about 0:22 · 11 cameras · 14 subtitle lines
+
+Cast (6): com_plndate_fisherman1, com_plndate_fisherman2, com_plndate_fisherman4, com_plndate_fisherman5, jason, lucia
+
+Vehicles: cretacean, dodo
+
+Props: 5
+
+Landing and pack bricks com_kbos_plndate_mcs8_landing_and_pack_bricks
+
+Mid-mission cutscene 8 · about 0:20 · 4 cameras · 10 subtitle lines
+
+Cast (3): com_plndte_pofficer, jason, lucia
+
+Vehicles: dodo, lowline
+
+Props: 6
+
+Help partner with officer com_kbos_plndate_mcs9_help_partner_with_officer
+
+Mid-mission cutscene 9 · about 0:33 · 21 cameras · 41 subtitle lines
+
+Cast (3): com_plndte_pofficer, jason, lucia
+
+Vehicles: lowline
+
+Props: 9
+
+Outro com_kbos_plndate_ext
+
+Outro · about 0:13 · 2 cameras
+
+Cast (1): jason
+
+Vehicles: dodo
+
+Props: 2
+
+Clear Skies
+
+Story mission · 3 scenes · about 3:11 · subtitles on the mission page
+
+Intro int_plnsh_int
+
+Intro · about 2:06 · 39 cameras · 63 subtitle lines
+
+Cast (6): aussie, brian, crm_dog_carolina_m_00, donnie, jason, plnsh_bartenderm1
+
+Vehicles: dodo
+
+Props: 4
+
+Player hold off incoming gang int_plnsh_mcs1_player_hold_off_incoming_gang
+
+Mid-mission cutscene 1 · about 0:12 · 6 cameras · 8 subtitle lines
+
+Cast (2): donnie, jason
+
+Vehicles: dodo
+
+Props: 2
+
+Outro int_plnsh_ext
+
+Outro · about 0:53 · 27 cameras · 27 subtitle lines
+
+Cast (2): donnie, jason
+
+Vehicles: blista2, dodo
+
+Props: 1
+
+Day Release
+
+Story mission · 12 scenes · about 4:55 · subtitles on the mission page
+
+Intro bil_fun_int
+
+Intro · about 0:54 · 30 cameras · 50 subtitle lines
+
+Cast (7): burim, fun_barpatron1, fun_barpatron2, fun_bartender, jason, lucia, mattia
+
+Vehicles: clarion, ragno
+
+Props: 13
+
+In boat phone react 01 bil_fun_mcs1_in_boat_phone_react_01
+
+Mid-mission cutscene 1 · about 0:09 · 2 cameras · 4 subtitle lines
+
+Cast (3): jason, lucia, mattia
+
+Vehicles: clarion
+
+Props: 2
+
+Yacht arrive bil_fun_mcs3_yacht_arrive
+
+Mid-mission cutscene 3 · about 0:28 · 21 cameras · 25 subtitle lines
+
+Cast (7): alex, fun_boatdriver, jason, kat, lucia, mattia, zz_female_162cm
+
+Vehicles: clarion, seashark
+
+Props: 10
+
+Jet ski champagne bil_fun_mcs4_jet_ski_champagne
+
+Mid-mission cutscene 4 · about 0:12 · 26 cameras · 19 subtitle lines
+
+Cast (6): alex, fun_partywoman1, jason, kat, lucia, mattia
+
+Vehicles: seashark
+
+Props: 4
+
+Yacht celebration bil_fun_mcs5_yacht_celebration
+
+Mid-mission cutscene 5 · 18 cameras · 18 subtitle lines
+
+Cast (10): alex, fun_partywoman1, fun_yachtgirl1, fun_yachtparty1, fun_yachtparty2, fun_yachtparty4, jason, kat, lucia, mattia
+
+Props: 13
+
+Drinking to car chase rs1 bil_fun_mcs6_drinking_to_car_chase_rs1
+
+Mid-mission cutscene 6 · about 0:31 · 8 cameras · 8 subtitle lines
+
+Cast (6): fabi, fun_yachtparty2, fun_yachtparty4, jason, lucia, mattia
+
+Vehicles: furia, zorrusso
+
+Props: 6
+
+Dance floor sparklers bil_fun_mcs8_dance_floor_sparklers
+
+Mid-mission cutscene 8 · about 0:06 · 2 cameras
+
+Cast (10): fabi, fun_club1, fun_clubcrowd2, fun_clubcrowd3, fun_promogirl1, fun_promogirl2, fun_promogirl3, jason, lucia, mattia
+
+Props: 9
+
+Hotel pool jump bil_fun_mcs10_hotel_pool_jump
+
+Mid-mission cutscene 10 · about 0:02 · 9 cameras · 13 subtitle lines
+
+Cast (9): crm_monkey_capuchinwhiteheaded_m_00, crm_tiger_bengal_m_00, fun_partygoer1, fun_partygoer2, fun_partygoer3, fun_partyman2, jason, lucia, mattia
+
+Props: 13
+
+Arrive at club bil_fun_mcs12_arrive_at_club
+
+Mid-mission cutscene 12 · about 0:14 · 2 cameras · 1 subtitle lines
+
+Cast (4): fabi, jason, lucia, mattia
+
+Vehicles: furia, zorrusso
+
+Substance pickup bil_fun_mcs17_substance_pickup
+
+Mid-mission cutscene 17 · about 0:50 · 12 cameras · 9 subtitle lines
+
+Cast (5): fabi, fun_dealer1, jason, lucia, mattia
+
+Vehicles: furia, zorrusso
+
+Props: 3
+
+Videos: txt_bil_fun_mcs17_substance_pickup
+
+Club montage bil_fun_mcs18_club_montage
+
+Mid-mission cutscene 18 · about 0:26 · 12 cameras · 2 subtitle lines
+
+Cast (16): fabi, fun_bouncer1, fun_club1, fun_clubcrowd1, fun_clubcrowd2, fun_clubcrowd3, fun_clubcrowd4, fun_clubcrowd5, fun_clubcrowd6, fun_giddygirl1, fun_giddygirl2, fun_intruder1, fun_intruder2, jason, lucia, mattia
+
+Props: 9
+
+Rs1 bil_fun_ext_rs1
+
+Outro · about 1:02 · 25 cameras · 37 subtitle lines
+
+Cast (6): burim, fun_bartender, fun_waiter1, jason, lucia, mattia
+
+Vehicles: clarion
+
+Props: 16
+
+Swamped
+
+Story mission · 8 scenes · about 2:13 · subtitles on the mission page
+
+Intro int_air_int
+
+Intro · about 0:08 · 13 cameras · 45 subtitle lines
+
+Cast (3): brian, jason, loriheder*
+
+Vehicles: caracara4x4
+
+Props: 6
+
+Boss wife snipe int_air_mcs1_boss_wife_snipe
+
+Mid-mission cutscene 1 · about 0:04 · 14 cameras · 7 subtitle lines
+
+Cast (11): air_kingfisher1, air_kingfisher13, air_kingfisher14, air_kingfisher2, air_kingfisher3, brian, crm_pig_yorkshireamerican_m_00, donnie, doug, jason, loriheder*
+
+Props: 4
+
+Car drives away int_air_mcs2_car_drives_away
+
+Mid-mission cutscene 2 · about 0:31 · 5 cameras · 7 subtitle lines
+
+Cast (3): brian, jason, loriheder*
+
+Vehicles: caracara4x4
+
+Props: 2
+
+Boss wife captured int_air_mcs3_boss_wife_captured
+
+Mid-mission cutscene 3 · about 0:10 · 6 cameras · 7 subtitle lines
+
+Cast (4): brian, doug, jason, loriheder*
+
+Vehicles: airgator, seasparrow
+
+Props: 2
+
+Gang airboat at compound int_air_mcs4_gang_airboat_at_compound
+
+Mid-mission cutscene 4 · about 0:15 · 9 cameras · 10 subtitle lines
+
+Cast (6): air_kingfisher15, air_kingfisher16, brian, doug, jason, loriheder*
+
+Vehicles: airgator, seasparrow
+
+Props: 4
+
+Heli damaged start boat chase int_air_mcs5_heli_damaged_start_boat_chase
+
+Mid-mission cutscene 5 · about 0:22 · 11 cameras · 13 subtitle lines
+
+Cast (5): air_kingfisher17, brian, doug, jason, loriheder*
+
+Vehicles: airgator, rebel, seasparrow
+
+Props: 3
+
+Lose boss wife int_air_mcs6_lose_boss_wife
+
+Mid-mission cutscene 6 · about 0:09 · 3 cameras · 2 subtitle lines
+
+Cast (2): doug, loriheder*
+
+Vehicles: airgator
+
+Props: 1
+
+Rs1 int_air_ext_rs1
+
+Outro · about 0:35 · 27 cameras · 58 subtitle lines
+
+Cast (4): brian, jason, loriheder*, lucia
+
+Vehicles: airgator, seasparrow
+
+Props: 12
+
+Videos: txt_int_air_ext_rs1
+
+Recalibration
+
+Story mission · 4 scenes · about 2:20 · subtitles on the mission page
+
+Intro ho_par_keyco_int
+
+Intro · about 1:06 · 24 cameras · 32 subtitle lines
+
+Cast (2): jason, lucia
+
+Props: 8
+
+Funeral ho_par_keyco_mcs1_funeral
+
+Mid-mission cutscene 1 · about 0:37 · 21 cameras · 31 subtitle lines
+
+Cast (4): calthompson, crb_gull_herringamerican_m_00, jason, lucia
+
+Vehicles: lurepredator
+
+Props: 4
+
+Timelapse ho_par_keyco_mcs3_timelapse
+
+Mid-mission cutscene 3 · about 0:16 · 14 cameras · 24 subtitle lines
+
+Cast (2): jason, lucia
+
+Vehicles: rentalbus
+
+Props: 4
+
+Follow to driveway ho_par_keyco_mcs4_follow_to_driveway
+
+Mid-mission cutscene 4 · about 0:21 · 6 cameras · 12 subtitle lines
+
+Cast (2): jason, lucia
+
+Tourist Trap
+
+Story mission · 6 scenes · about 4:54 · subtitles on the mission page
+
+Intro bil_pick_int
+
+Intro · about 0:41 · 46 cameras · 51 subtitle lines
+
+Cast (4): jason, kat, lucia, mattia
+
+Vehicles: aleutian, banshee, bogan, boxville, bus2, caracara4x4, cavalcade3, coquette, deviant, journey +5
+
+Props: 25
+
+Videos: txt_bil_pick_int
+
+Dirty cops rs1 bil_pick_mcs1_dirty_cops_rs1
+
+Mid-mission cutscene 1 · about 2:52 · 33 cameras · 65 subtitle lines
+
+Cast (8): captainaldomendez, jason, lucia, officer_gutierrez, officercastro, pick_dirtycop1, pickcopf01, sergeantpetegalecki
+
+Props: 13
+
+Shot in vehicle bil_pick_mcs2_shot_in_vehicle
+
+Mid-mission cutscene 2 · about 0:05 · 1 camera
+
+Cast (3): calthompson, jason, lucia
+
+Vehicles: bison900
+
+Props: 2
+
+Law apprehend player bil_pick_mcs3_law_apprehend_player
+
+Mid-mission cutscene 3 · about 0:13 · 21 cameras · 1 subtitle lines
+
+Cast (6): jason, lucia, pick_lockerucop1, pick_lockerucop2, pick_lockerucop7, pick_lockerucop8
+
+Props: 3
+
+Outro bil_pick_ext
+
+Outro · about 1:02 · 13 cameras · 49 subtitle lines
+
+Cast (3): calthompson, jason, lucia
+
+Vehicles: bison900, bombora
+
+Props: 4
+
+Leadin bil_pick_ext_leadin
+
+Outro · about 0:02 · 1 camera
+
+Cast (1): calthompson
+
+Props: 2
+
+Home Sweet Home
+
+Story mission · 2 scenes · about 1:00 · subtitles on the mission page
+
+Clean up at sink bil_house_mcs1_clean_up_at_sink
+
+Mid-mission cutscene 1 · about 0:02 · 1 camera
+
+Cast (1): lucia
+
+Vehicles: parkland
+
+Props: 4
+
+Outro bil_house_ext
+
+Outro · about 0:58 · 12 cameras · 21 subtitle lines
+
+Cast (5): andy, calthompson, house_goon3, house_goon4, lucia
+
+Vehicles: grouse, maverick, parkland
+
+Props: 8
+
+Discharge Time
+
+Story mission · 9 scenes · about 3:15 · subtitles on the mission page
+
+Find buddy bil_wheel_mcs1_find_buddy
+
+Mid-mission cutscene 1 · about 0:39 · 16 cameras · 31 subtitle lines
+
+Cast (2): jason, lucia
+
+Vehicles: wheelchair
+
+Props: 13
+
+Elevator passout bil_wheel_mcs2_elevator_passout
+
+Mid-mission cutscene 2 · about 0:12 · 1 camera · 5 subtitle lines
+
+Cast (2): jason, lucia
+
+Vehicles: wheelchair
+
+Props: 3
+
+Start drag bil_wheel_mcs3_start_drag
+
+Mid-mission cutscene 3 · about 0:12 · 4 cameras · 4 subtitle lines
+
+Cast (2): jason, lucia
+
+Props: 5
+
+Wheelchair after dragging bil_wheel_mcs4_wheelchair_after_dragging
+
+Mid-mission cutscene 4 · about 0:07 · 4 cameras · 3 subtitle lines
+
+Cast (2): jason, lucia
+
+Props: 2
+
+Grab wheelchair bil_wheel_mcs5_grab_wheelchair
+
+Mid-mission cutscene 5 · about 0:08 · 1 camera · 3 subtitle lines
+
+Cast (2): jason, lucia
+
+Vehicles: wheelchair
+
+Props: 3
+
+Ambulance bay bil_wheel_mcs6_ambulance_bay
+
+Mid-mission cutscene 6 · about 0:49 · 6 cameras · 18 subtitle lines
+
+Cast (2): jason, lucia
+
+Vehicles: wheelchair
+
+Props: 4
+
+Ambulance escape bil_wheel_mcs7_ambulance_escape
+
+Mid-mission cutscene 7 · about 0:39 · 14 cameras · 18 subtitle lines
+
+Cast (3): jason, lucia, wheel_cop1
+
+Vehicles: ambulance, buffalo, wheelchair
+
+Props: 12
+
+Chase outro bil_wheel_mcs8_chase_outro
+
+Mid-mission cutscene 8 · about 0:15 · 7 cameras · 9 subtitle lines
+
+Cast (2): jason, lucia
+
+Vehicles: ambulance
+
+Props: 2
+
+Enemy kill buddy bil_wheel_mcs9_enemy_kill_buddy
+
+Mid-mission cutscene 9 · about 0:15 · 4 cameras · 1 subtitle lines
+
+Cast (2): jason, wheel_bilgang26
+
+Vehicles: wheelchair
+
+Props: 10
+
+What's in the Bag?
+
+Story mission · 3 scenes · about 3:22 · subtitles on the mission page
+
+Intro mtl_wake_int
+
+Intro · about 0:22 · 3 cameras
+
+Cast (2): jason, lucia
+
+Props: 5
+
+Rs1 mtl_wake_int_rs1
+
+Intro · about 1:51 · 24 cameras · 38 subtitle lines
+
+Cast (3): jason, linda, lucia
+
+Props: 17
+
+Outro mtl_wake_ext
+
+Outro · about 1:09 · 13 cameras · 24 subtitle lines
+
+Cast (2): jason, lucia
+
+Props: 11
+
+Car Service
+
+Story mission · 1 scene · about 0:31 · subtitles on the mission page
+
+Outro cti_rob_driveprep_ext
+
+Outro · about 0:31 · 16 cameras
+
+Cast (3): cti_driveprep_mechanic1, lucia, randy_kozlov
+
+Vehicles: schafter3, vitello
+
+Props: 17
+
+Girls' Trip
+
+Story mission · 3 scenes · about 3:18 · subtitles on the mission page
+
+Club owner mtl_drive_mcs0_club_owner
+
+Mid-mission cutscene 0 · about 1:23 · 31 cameras · 32 subtitle lines
+
+Cast (4): drive_dancer2, frankie_delight, lucia, vicki
+
+Props: 4
+
+Chase end mtl_drive_mcs1_chase_end
+
+Mid-mission cutscene 1 · about 0:24 · 9 cameras · 16 subtitle lines
+
+Cast (10): drive_shootingf1, drive_shootingm1, drive_shootingm2, drive_shootingm3, drive_shootingm4, drive_shootingm5, drive_shootingm6, dunk, lucia, vicki
+
+Vehicles: bobcatxl
+
+Props: 1
+
+Rs1 mtl_drive_ext_rs1
+
+Outro · about 1:31 · 23 cameras · 41 subtitle lines
+
+Cast (3): dunk, lucia, vicki
+
+Vehicles: dominatorclassic, stanierg2
+
+Props: 6
+
+Moses
+
+Story mission · 1 scene · about 1:45 · subtitles on the mission page
+
+Meet rs1 com_mech_intr_mcs1_meet_rs1
+
+Mid-mission cutscene 1 · about 1:45 · 20 cameras · 30 subtitle lines
+
+Cast (3): crm_cat_shorthairamerican_m_00, lucia, mo_watkins
+
+Props: 5
+
+Slam Dunk
+
+Story mission · 3 scenes · about 1:51 · subtitles on the mission page
+
+Abduct pharmacist mtl_pain_mcs1_abduct_pharmacist
+
+Mid-mission cutscene 1 · about 0:41 · 19 cameras · 43 subtitle lines
+
+Cast (5): crm_dog_terrieryorkshire_m_00, drbill, dunk, lucia, pain_cashier
+
+Vehicles: willard
+
+Props: 6
+
+Outro mtl_pain_ext
+
+Outro · about 0:33 · 20 cameras
+
+Cast (2): dunk, lucia
+
+Props: 5
+
+Ext2 mtl_pain_ext2
+
+Outro (ext2) · about 0:36 · 2 cameras · 44 subtitle lines
+
+Cast (2): jason, lucia
+
+Props: 4
+
+Breakfast Run
+
+Story mission · 10 scenes · about 3:25 · subtitles on the mission page
+
+Intro mtl_mont_int
+
+Intro · about 0:36 · 40 cameras · 39 subtitle lines
+
+Cast (3): jason, lucia, vicki
+
+Props: 35
+
+Arrive at diner mtl_mont_mcs1_arrive_at_diner
+
+Mid-mission cutscene 1 · about 0:56 · 13 cameras · 35 subtitle lines
+
+Cast (3): jason, lucia, mont_civilian3
+
+Vehicles: hellion
+
+Props: 7
+
+Start spree mtl_mont_mcs2_start_spree
+
+Mid-mission cutscene 2 · about 0:38 · 20 cameras · 19 subtitle lines
+
+Cast (3): jason, lucia, mont_driver1
+
+Vehicles: aleutian, caracara4x4, contender, dominator7, dorado, dubsta, greta, hellion, lowline, montagne +5
+
+Props: 5
+
+Spree transit mtl_mont_mcs3_spree_transit
+
+Mid-mission cutscene 3 · about 0:12 · 13 cameras · 12 subtitle lines
+
+Cast (4): jason, lucia, mont_clerk1, mont_ttrashcustomer1
+
+Vehicles: tulip
+
+Props: 7
+
+Switch robbery mtl_mont_mcs4_switch_robbery
+
+Mid-mission cutscene 4 · about 0:05 · 15 cameras · 7 subtitle lines
+
+Cast (3): jason, lucia, mont_tstopclerk2
+
+Vehicles: baller2, buffalo, reclaimer, tulip
+
+Props: 9
+
+Paint job mtl_mont_mcs5_paint_job
+
+Mid-mission cutscene 5 · about 0:28 · 8 cameras · 13 subtitle lines
+
+Cast (6): jason, lucia, mo_watkins, mont_civilian2, mont_clerk4, mont_sgunclerk1
+
+Vehicles: granger, tulip
+
+Props: 10
+
+Store walk mtl_mont_mcs6_store_walk
+
+Mid-mission cutscene 6 · about 0:02 · 12 cameras · 2 subtitle lines
+
+Cast (3): jason, lucia, mont_gasowner
+
+Props: 6
+
+Cash out mtl_mont_mcs7_cash_out
+
+Mid-mission cutscene 7 · about 0:15 · 9 cameras · 6 subtitle lines
+
+Cast (6): jason, lucia, mont_clerk6, mont_clerk7, mont_clerk8, mont_clerk9
+
+Vehicles: tulip
+
+Props: 6
+
+Last escape mtl_mont_mcs8_last_escape
+
+Mid-mission cutscene 8 · about 0:02 · 4 cameras · 2 subtitle lines
+
+Cast (2): jason, lucia
+
+Vehicles: tulip
+
+Rs1 mtl_mont_ext_rs1
+
+Outro · about 0:13 · 39 cameras · 47 subtitle lines
+
+Cast (3): jason, lucia, vicki
+
+Vehicles: tulip
+
+Props: 13
+
+Coffee Break
+
+Story mission · 1 scene · about 0:06 · subtitles on the mission page
+
+Planning ho_par_frint_mcs1_planning
+
+Mid-mission cutscene 1 · about 0:06 · 18 cameras · 44 subtitle lines
+
+Cast (2): jason, lucia
+
+Props: 9
+
+Afternoon Delight
+
+Story mission · 6 scenes · about 3:23 · subtitles on the mission page
+
+Backstage mtl_cont_mcs1_backstage
+
+Mid-mission cutscene 1 · about 0:44 · 19 cameras · 36 subtitle lines
+
+Cast (4): cont_stripper1, cont_stripper2, frankie_delight, jason
+
+Props: 10
+
+Solo dance mtl_cont_mcs2_solo_dance
+
+Mid-mission cutscene 2 · about 0:56 · 30 cameras
+
+Cast (13): cont_bachelorette, cont_bachparty4, cont_clubgoer1, cont_clubgoer2, cont_clubgoer25, cont_clubgoer3, cont_clubgoer4, cont_clubgoer5, cont_clubgoer6, cont_stripper1, cont_stripper2, frankie_delight, jason
+
+Props: 7
+
+Show end mtl_cont_mcs3_show_end
+
+Mid-mission cutscene 3 · about 0:41 · 50 cameras · 4 subtitle lines
+
+Cast (20): cont_bachelorette, cont_bachparty1, cont_bachparty2, cont_bachparty4, cont_bachparty7, cont_clubgoer1, cont_clubgoer11, cont_clubgoer12, cont_clubgoer13, cont_clubgoer15, cont_clubgoer16, cont_clubgoer2, cont_clubgoer21, cont_clubgoer22, cont_clubgoer3, cont_clubgoer5, cont_stripper1, cont_stripper2, jason, vicki
+
+Props: 9
+
+Robbery start mtl_cont_mcs5_robbery_start
+
+Mid-mission cutscene 5 · about 0:12 · 2 cameras · 4 subtitle lines
+
+Cast (2): frankie_delight, jason
+
+Props: 1
+
+Outro mtl_cont_ext
+
+Outro · 8 cameras
+
+Cast (2): jason, lucia
+
+Vehicles: tulip
+
+Props: 2
+
+Ext2 mtl_cont_ext2
+
+Outro (ext2) · about 0:50 · 7 cameras · 21 subtitle lines
+
+Cast (3): jason, lucia, vicki
+
+Props: 3
+
+Thrillbillies
+
+Story mission · 4 scenes · about 1:42 · subtitles on the mission page
+
+Arrive at mud park mtl_mud_mcs1_arrive_at_mud_park
+
+Mid-mission cutscene 1 · about 0:02 · 9 cameras · 60 subtitle lines
+
+Cast (5): billy, jason, lucia, sparky, wyman
+
+Vehicles: bfinjection4, dominatorbuggy, marshall, reclaimerclassic, sanchez, trailerwyman
+
+Props: 1
+
+Greet gang mtl_mud_mcs2_greet_gang
+
+Mid-mission cutscene 2 · about 1:04 · 2 cameras
+
+Cast (9): billy, cts_brittney, cts_ej, cts_ian, cts_ricky, cts_sam, jason, lucia, wyman
+
+Vehicles: cliffhanger, manchez, sanchez
+
+Props: 4
+
+Race lineup mtl_mud_mcs3_race_lineup
+
+Mid-mission cutscene 3 · about 0:23 · 4 cameras · 2 subtitle lines
+
+Cast (3): billy, jason, lucia
+
+Vehicles: sanchez
+
+Ride into park mtl_mud_mcs5_ride_into_park
+
+Mid-mission cutscene 5 · about 0:12 · 12 cameras
+
+Cast (3): jason, lucia, wyman
+
+Vehicles: dominatorbuggy, reclaimerclassic, trailerwyman
+
+Props: 2
+
+Twist Wrist, Smash, Grab
+
+Story mission · 1 scene · about 0:37 · subtitles on the mission page
+
+Outro csc_drt_cnvy_ext
+
+Outro · about 0:37 · 7 cameras · 20 subtitle lines
+
+Cast (6): billy, cts_brittney, cts_ian, cts_ricky, jason, lucia
+
+Vehicles: cliffhanger, manchez, sanchez
+
+Props: 4
+
+Checking Out
+
+Story mission · 2 scenes · about 0:48 · subtitles on the mission page
+
+Intro bil_motel_int
+
+Intro · about 0:32 · 42 cameras · 49 subtitle lines
+
+Cast (13): chester, danny, jason, linda, lucia, motel_bilgang1, motel_bilgang2, motel_bilgang3, motel_bilgang4, motel_bilgang5, motel_bilgang6, shanese, vicki
+
+Props: 23
+
+Videos: txt_bil_motel_int_jason, txt_bil_motel_int_lucia
+
+Switch car bil_motel_mcs2_switch_car
+
+Mid-mission cutscene 2 · about 0:16 · 14 cameras · 8 subtitle lines
+
+Cast (2): jason, lucia
+
+Vehicles: contender, lasso, mesa, montagnexl, parkland, sentinelclassic2
+
+Props: 4
+
+Welcome to Vice City
+
+Story mission · 3 scenes · about 1:58 · subtitles on the mission page
+
+Reach location clb_meet_mcs0_reach_location
+
+Mid-mission cutscene 0 · 5 cameras
+
+Cast (2): jason, lucia
+
+Vehicles: sentinelclassic2
+
+Get keys clb_meet_mcs1_get_keys
+
+Mid-mission cutscene 1 · about 1:41 · 17 cameras · 50 subtitle lines
+
+Cast (10): boobieike, dre_ped1, dre_ped2, dre_ticket, drequan, dylan, jason, lucia, meet_poledancer1, meet_security1
+
+Props: 8
+
+Outro clb_meet_ext
+
+Outro · about 0:17 · 24 cameras · 50 subtitle lines
+
+Cast (3): jason, lucia, yolanda
+
+Props: 12
+
+Dealer's Choice
+
+Story mission · 4 scenes · about 4:16 · subtitles on the mission page
+
+Meet artists clb_deal_mcs0_meet_artists
+
+Mid-mission cutscene 0 · about 1:13 · 16 cameras · 30 subtitle lines
+
+Cast (5): baelux, drequan, jason, roxyrashad, wax
+
+Props: 16
+
+Managers office clb_deal_mcs1_managers_office
+
+Mid-mission cutscene 1 · about 2:08 · 32 cameras · 68 subtitle lines
+
+Cast (3): boobieike, drequan, jason
+
+Vehicles: dubsta
+
+Props: 12
+
+Meet dealer clb_deal_mcs2_meet_dealer
+
+Mid-mission cutscene 2 · about 0:55 · 15 cameras · 30 subtitle lines
+
+Cast (9): deal_foutside1, deal_insideguard1, deal_minside1, deal_moutside1, deal_moutside2, dook, drequan, jason, tyronerusso
+
+Props: 11
+
+Outro clb_deal_ext
+
+Outro · 34 cameras · 51 subtitle lines
+
+Cast (3): calthompson, jason, lucia
+
+Props: 14
+
+Meet the Heders
+
+Story mission · 4 scenes · about 3:51 · subtitles on the mission page
+
+Intro rob_veh_int
+
+Intro · about 0:48 · 16 cameras · 27 subtitle lines
+
+Cast (2): jason, lucia
+
+Props: 11
+
+Dock disguise rob_veh_mcs1_dock_disguise
+
+Mid-mission cutscene 1 · about 0:48 · 9 cameras · 16 subtitle lines
+
+Cast (1): lucia
+
+Vehicles: speedo
+
+Props: 2
+
+Chase starts rob_veh_mcs2_chase_starts
+
+Mid-mission cutscene 2 · about 0:27 · 8 cameras · 14 subtitle lines
+
+Cast (6): lucia, veh_coastguard1, veh_dockworker1, veh_gbboss1, veh_gbmember1, veh_gbmember2
+
+Vehicles: packer, trailers
+
+Props: 6
+
+Rs1 rob_veh_ext_rs1
+
+Outro · about 1:48 · 20 cameras · 8 subtitle lines
+
+Cast (1): lucia
+
+Vehicles: tempesta
+
+Props: 9
+
+Videos: rob_veh_ext_rs1_p1_a, rob_veh_ext_rs1_p1_b
+
+ANT_SRCH
+
+Story mission · 3 scenes · about 3:36 · subtitles on the mission page
+
+Intro ant_srch_int
+
+Intro · about 0:25 · 16 cameras
+
+Cast (3): evelyn, jason, lucia
+
+Vehicles: willard
+
+Props: 2
+
+Escape store ant_srch_mcs1_escape_store
+
+Mid-mission cutscene 1 · about 0:59 · 21 cameras
+
+Cast (3): evelyn, jason, lucia
+
+Props: 15
+
+Outro ant_srch_ext
+
+Outro · about 2:12 · 31 cameras
+
+Cast (4): annabelle, halifax, jason, lucia
+
+Props: 9
+
+Dubious Provenance
+
+Story mission · 4 scenes · about 2:40 · subtitles on the mission page
+
+Rs1 ant_chase_int_rs1
+
+Intro · about 0:19 · 16 cameras · 16 subtitle lines
+
+Cast (4): halifax, jason, lucia, maryam_ansari
+
+Vehicles: seashark, speeder700gt
+
+Props: 8
+
+Int0 ant_chase_int0
+
+Intro (int0) · about 0:09 · 2 cameras · 35 subtitle lines
+
+Cast (3): halifax, jason, lucia
+
+Awning jump ant_chase_mcs1_awning_jump
+
+Mid-mission cutscene 1 · about 0:30 · 10 cameras · 12 subtitle lines
+
+Cast (6): antchase_restaurantped1, antchase_tableped1, antchase_tableped2, antchase_waiter1, halifax, lucia
+
+Vehicles: cruiser, crusher, mb210
+
+Props: 12
+
+Outro ant_chase_ext
+
+Outro · about 1:42 · 35 cameras · 40 subtitle lines
+
+Cast (21): antchase_pierped1, antchase_pierped10, antchase_pierped11, antchase_pierped12, antchase_pierped13, antchase_pierped14, antchase_pierped15, antchase_pierped16, antchase_pierped17, antchase_pierped18, antchase_pierped2, antchase_pierped3, antchase_pierped4, antchase_pierped5, antchase_pierped6, antchase_pierped7, antchase_pierped8, antchase_pierped9, halifax, jason, lucia
+
+Vehicles: feroci, hustler, mobilityscooter
+
+Props: 12
+
+Mami Knows Best
+
+Story mission · 4 scenes · about 6:27 · subtitles on the mission page
+
+Intro csc_mom_flip_int
+
+Intro · about 2:25 · 37 cameras · 69 subtitle lines
+
+Cast (3): cscmom_waiter1, lucia, miacaminos
+
+Vehicles: akane
+
+Props: 7
+
+Gangthreat csc_mom_flip_mcs1_gangthreat
+
+Mid-mission cutscene 1 · about 2:46 · 38 cameras · 55 subtitle lines
+
+Cast (8): cts_mom_m7member1, cts_mom_m7member2, cts_msevn_m7member3, cts_msevn_m7member4, cts_msevn_m7member5, cts_viper, lucia, miacaminos
+
+Vehicles: stanierg2
+
+Props: 6
+
+Transition to tidy garden csc_mom_flip_mcs2_transition_to_tidy_garden
+
+Mid-mission cutscene 2 · about 0:08 · 5 cameras
+
+Cast (1): lucia
+
+Props: 10
+
+Outro csc_mom_flip_ext
+
+Outro · about 1:08 · 16 cameras · 26 subtitle lines
+
+Cast (4): ctsmomcustomer1, ctsmomcustomer2, lucia, miacaminos
+
+Vehicles: akane
+
+Props: 3
+
+South Leonida Real Estate
+
+Story mission · 4 scenes · about 3:27 · subtitles on the mission page
+
+Capturednegotiation csc_mom_msevn_mcs1_capturednegotiation
+
+Mid-mission cutscene 1 · about 0:17 · 12 cameras · 10 subtitle lines
+
+Cast (11): crm_dog_rottweiler_m_00, cts_bones, cts_mom_m7member1, cts_msevn_m7member3, cts_msevn_m7member4, cts_msevn_m7member5, cts_skinny, cts_terro, cts_viper, lucia, miacaminos
+
+Vehicles: akane, manana
+
+Props: 19
+
+Sales pitch csc_mom_msevn_mcs2_sales_pitch
+
+Mid-mission cutscene 2 · about 0:15 · 2 cameras
+
+Cast (4): cts_bones, cts_terro, lucia, miacaminos
+
+Props: 2
+
+Coup csc_mom_msevn_mcs3_coup
+
+Mid-mission cutscene 3 · about 1:11 · 39 cameras · 57 subtitle lines
+
+Cast (8): cts_bones, cts_mom_m7member1, cts_mom_m7member2, cts_skinny, cts_terro, cts_viper, lucia, miacaminos
+
+Props: 4
+
+Outro csc_mom_msevn_ext
+
+Outro · about 1:44 · 21 cameras · 62 subtitle lines
+
+Cast (8): cts_msevn_m7member11, cts_msevn_m7member6, cts_msevn_m7member7, cts_msevn_m7member8, cts_msevn_m7member9, cts_terro, lucia, miacaminos
+
+Vehicles: meritlx
+
+Props: 12
+
+Tyrone
+
+Story mission · 1 scene · about 2:30 · subtitles on the mission page
+
+Meet com_deal_intr_mcs1_meet
+
+Mid-mission cutscene 1 · about 2:30 · 30 cameras · 62 subtitle lines
+
+Cast (4): com_dealint_hairdresser1, dook, jason, tyronerusso
+
+Props: 7
+
+Top Billing
+
+Story mission · 3 scenes · about 5:19 · subtitles on the mission page
+
+Intro clb_scuff_int
+
+Intro · about 3:35 · 52 cameras · 91 subtitle lines
+
+Cast (10): baelux, boobieike, bush, drequan, dwnply, jason, levihoffberg*, lucia, pooch, roxyrashad
+
+Props: 15
+
+Wait at bar clb_scuff_mcs1_wait_at_bar
+
+Mid-mission cutscene 1 · about 1:13 · 21 cameras · 22 subtitle lines
+
+Cast (4): jason, lucia, scuff_bartender, zz_male_182cm
+
+Props: 6
+
+Outro clb_scuff_ext
+
+Outro · about 0:30 · 14 cameras · 14 subtitle lines
+
+Cast (13): baelux, drequan, jason, lucia, roxyrashad, scuff_crowd18, scuff_crowd19, scuff_crowd20, scuff_crowd21, scuff_crowd22, scuff_crowd23, scuff_crowd24, scuff_crowd25
+
+Vehicles: animus, schafters
+
+Props: 6
+
+Boobie Time
+
+Story mission · 3 scenes · about 5:21 · subtitles on the mission page
+
+Intro com_cbo_cbint_int
+
+Intro · about 0:49 · 15 cameras
+
+Cast (6): boobieike, com_cbint_bouncer1, com_cbint_dancer1, com_cbint_vip1, drequan, jason
+
+Props: 3
+
+Meet com_cbo_cbint_mcs1_meet
+
+Mid-mission cutscene 1 · about 1:57 · 29 cameras · 48 subtitle lines
+
+Cast (8): big_mike, boobieike, com_cbint_pttymember1, com_cbint_pttymember2, com_cbint_pttymember3, jason, little_sam, zz_male_187cm
+
+Vehicles: emperor, seashark
+
+Props: 10
+
+Outro com_cbo_cbint_ext
+
+Outro · about 2:35 · 35 cameras
+
+Cast (4): boobieike, com_cbint_worker1, jason, yasmani_cabrera
+
+Props: 14
+
+First Impressions
+
+Story mission · 3 scenes · about 0:28 · subtitles on the mission page
+
+Intro rob_drive_int
+
+Intro · 19 cameras · 32 subtitle lines
+
+Cast (3): jason, lucia, raul
+
+Vehicles: buffalo6, lowline, schafter3
+
+Props: 3
+
+Alley switch rob_drive_mcs1_alley_switch
+
+Mid-mission cutscene 1 · about 0:28 · 14 cameras · 17 subtitle lines
+
+Cast (3): jason, lucia, raul
+
+Vehicles: animus, lowline, schafter3
+
+Props: 1
+
+Outro rob_drive_ext
+
+Outro · 19 cameras · 34 subtitle lines
+
+Cast (4): andrea, jason, lucia, raul
+
+Vehicles: burrito, ragno
+
+Props: 4
+
+Caught Slipping
+
+Story mission · 3 scenes · about 1:28 · subtitles on the mission page
+
+Intro bil_red_int
+
+Intro · about 0:08 · 19 cameras · 18 subtitle lines
+
+Cast (4): jason, lucia, red_intruder1, red_intruder2
+
+Props: 10
+
+At apartment bil_red_mcs1_at_apartment
+
+Mid-mission cutscene 1 · about 0:09 · 2 cameras · 34 subtitle lines
+
+Cast (2): jason, lucia
+
+Props: 3
+
+Outro bil_red_ext
+
+Outro · about 1:11 · 21 cameras · 19 subtitle lines
+
+Cast (2): jason, lucia
+
+Props: 13
+
+Crosstown Traffic
+
+Story mission · 7 scenes · about 2:37 · subtitles on the mission page
+
+Rob boat int rob_boat_int
+
+Intro · about 0:25 · 41 cameras · 83 subtitle lines
+
+Cast (10): jason, karim, lucia, raul, rbchase_dealer1, rbchase_leader1, rbchase_security1, rbchase_security2, rbchase_server1, rbchase_suvdriver2
+
+Vehicles: baller2, dinghy, enduro, nepa, speeder700gt
+
+Props: 21
+
+Rob boat mcs1 miss metro rob_boat_mcs1_miss_metro
+
+Mid-mission cutscene 1 · about 0:11 · 8 cameras · 7 subtitle lines
+
+Cast (12): jason, lucia, rbchase_dealer1, rbchase_metro1, rbchase_metro2, rbchase_metro3, rbchase_metro4, rbchase_metro5, rbchase_metro6, rbchase_metro7, rbchase_metro8, rbchase_metro9
+
+Vehicles: metromule
+
+Props: 1
+
+Rob boat mcs2 stash house confrontation rob_boat_mcs2_stash_house_confrontation
+
+Mid-mission cutscene 2 · about 0:45 · 6 cameras · 19 subtitle lines
+
+Cast (5): jason, lucia, rbchase_dealer1, rbchase_leader1, rbchase_security1
+
+Vehicles: baller2, metromule, speeder700gt
+
+Props: 3
+
+Rob boat mcs3 backup arrives rob_boat_mcs3_backup_arrives
+
+Mid-mission cutscene 3 · about 0:19 · 7 cameras · 10 subtitle lines
+
+Cast (11): jason, lucia, rbchase_dealer1, rbchase_gbmember1, rbchase_gbmember2, rbchase_gbmember3, rbchase_passengerf1, rbchase_passengerf3, rbchase_passengerm1, rbchase_passengerm2, rbchase_passengerm3
+
+Vehicles: metromule, speeder700gt
+
+Props: 1
+
+Rob boat mcs4 metro stops rob_boat_mcs4_metro_stops
+
+Mid-mission cutscene 4 · about 0:14 · 6 cameras · 2 subtitle lines
+
+Cast (5): jason, lucia, rbchase_gbmember4, rbchase_gbmember5, rbchase_gbmember6
+
+Vehicles: metromule, speeder700gt
+
+Props: 2
+
+Rob boat mcs5 climb into boat rob_boat_mcs5_climb_into_boat
+
+Mid-mission cutscene 5 · about 0:02 · 2 cameras · 5 subtitle lines
+
+Cast (2): jason, lucia
+
+Vehicles: speeder700gt
+
+Rob boat ext rs1 rob_boat_ext_rs1
+
+Outro · about 0:42 · 21 cameras · 36 subtitle lines
+
+Cast (4): jason, karim, lucia, raul
+
+Vehicles: flatdeck, speeder700gt
+
+Props: 10
+
+Credit Check
+
+Story mission · 2 scenes · about 1:03 · subtitles on the mission page
+
+Intro rob_bank_int
+
+Intro · about 0:43 · 36 cameras · 54 subtitle lines
+
+Cast (6): andrea, felipe, jason, karim, lucia, raul
+
+Vehicles: zion2
+
+Props: 17
+
+Outro rob_bank_ext
+
+Outro · about 0:19 · 30 cameras · 42 subtitle lines
+
+Cast (4): jason, lucia, rob_bank_bodyguard1, valentina
+
+Props: 14
+
+Videos: txt_rob_bank_ext_raul
+
+Delivery Day
+
+Story mission · 2 scenes · about 1:27 · subtitles on the mission page
+
+Intro com_show_trailer_int
+
+Intro · about 0:42 · 10 cameras
+
+Cast (3): jason, lucia, randy_kozlov
+
+Props: 6
+
+Outro com_show_trailer_ext
+
+Outro · about 0:45 · 15 cameras
+
+Cast (4): jason, lucia, randy_kozlov, show_goon1
+
+Vehicles: mambagt, thrax
+
+Props: 2
+
+Sinfrontera National Bank
+
+Story mission · 1 scene · about 0:21 · subtitles on the mission page
+
+Rs1 ban_setup_int_rs1
+
+Intro · about 0:21 · 7 cameras · 3 subtitle lines
+
+Cast (2): jason, lucia
+
+Props: 5
+
+Security Expert
+
+Story mission · 2 scenes · about 3:13 · subtitles on the mission page
+
+Player meets safe cracker house ban_rescu_mcs2_player_meets_safe_cracker_house
+
+Mid-mission cutscene 2 · about 0:17 · 27 cameras · 35 subtitle lines
+
+Cast (3): jason, lucia, nicole
+
+Props: 5
+
+Outro ban_rescu_ext
+
+Outro · about 2:56 · 52 cameras · 74 subtitle lines
+
+Cast (7): andrea, felipe, jason, karim, lucia, nicole, raul
+
+Props: 9
+
+Ride or Die
+
+Story mission · 5 scenes · about 2:02 · subtitles on the mission page
+
+Buddy shows video clb_steal_mcs1_buddy_shows_video
+
+Mid-mission cutscene 1 · about 0:16 · 8 cameras · 37 subtitle lines
+
+Cast (2): drequan, jason
+
+Props: 4
+
+Videos: clb_steal_mcs1_buddy_shows_video_tmi_phone
+
+Buddy shows video bnk1 clb_steal_mcs1_buddy_shows_video_bnk1
+
+Mid-mission cutscene 1 · about 0:57 · 13 cameras
+
+Cast (20): bush, dwnply, isabella, lavaughn, levihoffberg*, pooch, steal_cashcity1, steal_cashcity2, steal_cashcity3, steal_cashcity4, steal_civm1, steal_civm2, steal_civm4, steal_fanf1, steal_fanf2, steal_fanm1, steal_fanm2, steal_fanm3, steal_security1, vypertec
+
+Props: 9
+
+Arrive at store clb_steal_mcs2_arrive_at_store
+
+Mid-mission cutscene 2 · about 0:08 · 2 cameras
+
+Cast (2): drequan, jason
+
+Start chase clb_steal_mcs3_start_chase
+
+Mid-mission cutscene 3 · about 0:04 · 2 cameras · 2 subtitle lines
+
+Cast (8): bush, club_cashcity1, club_cashcity2, dwnply, jason, lavaughn, levihoffberg*, pooch
+
+Props: 7
+
+Outro clb_steal_ext
+
+Outro · about 0:37 · 6 cameras · 11 subtitle lines
+
+Cast (6): drequan, jason, steal_gangster1, steal_gangster1gf, steal_partygirl1, steal_partygirl2
+
+Vehicles: baller2, schutzen
+
+Props: 2
+
+Company Property
+
+Story mission · 4 scenes · about 2:04 · subtitles on the mission page
+
+Smuggler greeting ban_explo_mcs1_smuggler_greeting
+
+Mid-mission cutscene 1 · about 0:07 · 9 cameras · 19 subtitle lines
+
+Cast (4): brian, jason, lucia, pete
+
+Vehicles: 216cstreamer, caracara4x4
+
+Props: 3
+
+Airfield raid ban_explo_mcs2_airfield_raid
+
+Mid-mission cutscene 2 · about 0:53 · 10 cameras · 24 subtitle lines
+
+Cast (6): brian, crb_crow_american_m_00, crb_sparrow_house_m_00, jason, lucia, pete
+
+Vehicles: 216cstreamer, caracara4x4, montagne
+
+Props: 6
+
+Outro ban_explo_ext
+
+Outro · about 1:03 · 32 cameras · 53 subtitle lines
+
+Cast (2): felipe, lucia
+
+Vehicles: caracara4x4
+
+Props: 6
+
+Ext0 ban_explo_ext0
+
+Outro (ext0) · 14 cameras · 17 subtitle lines
+
+Cast (2): jason, pete
+
+Vehicles: mammatus
+
+The Missing Link
+
+Story mission · 9 scenes · about 3:19 · subtitles on the mission page
+
+Intro ban_carte_int
+
+Intro · about 1:01 · 15 cameras · 20 subtitle lines
+
+Cast (3): andrea, bcarte_barkeep, lucia
+
+Props: 8
+
+Confront gang contact ban_carte_mcs1_confront_gang_contact
+
+Mid-mission cutscene 1 · about 0:47 · 10 cameras · 16 subtitle lines
+
+Cast (3): andrea, lucia, monty
+
+Props: 7
+
+Gang contact start fight ban_carte_mcs2_gang_contact_start_fight
+
+Mid-mission cutscene 2 · about 0:28 · 11 cameras · 14 subtitle lines
+
+Cast (3): andrea, lucia, monty
+
+Props: 6
+
+Gang backup ban_carte_mcs3_gang_backup
+
+Mid-mission cutscene 3 · about 0:19 · 5 cameras · 9 subtitle lines
+
+Cast (4): andrea, bcarte_pncmember2, lucia, monty
+
+Props: 6
+
+Get guns ban_carte_mcs4_get_guns
+
+Mid-mission cutscene 4 · about 0:06 · 1 camera · 2 subtitle lines
+
+Cast (3): andrea, lucia, monty
+
+Props: 6
+
+Put on bling ban_carte_mcs5_put_on_bling
+
+Mid-mission cutscene 5 · about 0:07 · 1 camera · 3 subtitle lines
+
+Cast (3): andrea, lucia, monty
+
+Props: 3
+
+Lure gang contact ban_carte_mcs6_lure_gang_contact
+
+Mid-mission cutscene 6 · about 0:09 · 3 cameras · 3 subtitle lines
+
+Cast (3): andrea, lucia, monty
+
+Props: 9
+
+Player enters excavator ban_carte_mcs7_player_enters_excavator
+
+Mid-mission cutscene 7 · about 0:04 · 4 cameras · 4 subtitle lines
+
+Cast (4): crr_alligator_american_m_01, jason, monty, raul
+
+Vehicles: digger
+
+Props: 2
+
+Player prepares excavator ban_carte_mcs8_player_prepares_excavator
+
+Mid-mission cutscene 8 · about 0:19 · 6 cameras · 5 subtitle lines
+
+Cast (3): jason, karim, raul
+
+Vehicles: digger
+
+Props: 7
+
+Safe Word
+
+Story mission · 5 scenes · about 4:44 · subtitles on the mission page
+
+Intro ban_safe_int
+
+Intro · about 1:26 · 45 cameras · 74 subtitle lines
+
+Cast (6): andrea, jason, karim, lucia, nicole, raul
+
+Props: 8
+
+Attach to safe ban_safe_mcs1_attach_to_safe
+
+Mid-mission cutscene 1 · about 0:23 · 10 cameras · 5 subtitle lines
+
+Cast (5): bsafe_owner1, bsafe_security1, bsafe_security2, jason, lucia
+
+Vehicles: bison3800
+
+Props: 13
+
+Player change clothes ban_safe_mcs2_player_change_clothes
+
+Mid-mission cutscene 2 · about 0:28 · 3 cameras · 11 subtitle lines
+
+Cast (6): bsafe_assistant, bsafe_director, bsafe_makeupartist, bsafe_owner1, bsafe_talentm1, jason
+
+Props: 8
+
+Post brawl ban_safe_mcs4_post_brawl
+
+Mid-mission cutscene 4 · about 0:34 · 9 cameras · 23 subtitle lines
+
+Cast (10): bsafe_assistant, bsafe_cameraguy1, bsafe_cameraguy2, bsafe_director, bsafe_owner1, bsafe_soundguy, bsafe_talentf1, bsafe_talentf2, bsafe_talentm1, jason
+
+Props: 7
+
+Outro ban_safe_ext
+
+Outro · about 1:51 · 51 cameras · 68 subtitle lines
+
+Cast (4): felipe, jason, lucia, nicole
+
+Vehicles: benson, bison3800
+
+Props: 20
+
+Cooties
+
+Story mission · 10 scenes · about 3:29 · subtitles on the mission page
+
+Intro clb_video_int
+
+Intro · about 1:18 · 42 cameras · 51 subtitle lines
+
+Cast (29): baelux, drequan, intro_stylist, jason, lucia, roxyrashad, video_cameraman, video_champagneman, video_crowd_f06, video_crowd_f07, video_crowd_f08, video_crowd_f09, video_crowd_f10, video_crowd_f11, video_crowd_f12, video_crowd_m12, video_crowd_m13, video_crowd_m14, video_crowd_m15, video_crowd_m16, video_crowd_m17, video_dimez_friend4, video_dimezfriend1, video_dimezfriend2, video_dimezfriend3, video_director, video_fan1, video_fan2, video_fan3
+
+Vehicles: aleutian, buffalo, chavosxs, dzy200, futo, penumbra, schutzen
+
+Props: 13
+
+Dance to car drift clb_video_mcs1_dance_to_car_drift
+
+Mid-mission cutscene 1 · about 0:14 · 7 cameras
+
+Cast (11): baelux, lucia, roxyrashad, video_cameraman, video_dimez_friend4, video_dimezfriend1, video_dimezfriend2, video_dimezfriend3, video_fan1, video_fan2, video_fan3
+
+Vehicles: penumbra, schutzen
+
+Props: 3
+
+Drift to group dance clb_video_mcs2_drift_to_group_dance
+
+Mid-mission cutscene 2 · about 0:07 · 1 camera
+
+Cast (11): baelux, lucia, roxyrashad, video_cameraman, video_dimez_friend4, video_dimezfriend1, video_dimezfriend2, video_dimezfriend3, video_fan1, video_fan2, video_fan3
+
+Vehicles: schutzen
+
+Props: 5
+
+Group dance to race clb_video_mcs3_group_dance_to_race
+
+Mid-mission cutscene 3 · about 0:14 · 4 cameras
+
+Cast (4): baelux, lucia, roxyrashad, video_dimez_friend4
+
+Vehicles: schutzen
+
+Props: 1
+
+Race to rude fan clb_video_mcs4_race_to_rude_fan
+
+Mid-mission cutscene 4 · about 0:02 · 2 cameras · 2 subtitle lines
+
+Cast (10): baelux, lucia, roxyrashad, video_cameraman, video_fan5, video_fan6, video_fan7, video_rudefan, video_rudefriend_01, video_rudefriend_02
+
+Vehicles: schutzen
+
+Props: 4
+
+Rude fan to smash clb_video_mcs5_rude_fan_to_smash
+
+Mid-mission cutscene 5 · about 0:04 · 4 cameras · 13 subtitle lines
+
+Cast (10): baelux, lucia, roxyrashad, video_cameraman, video_fan5, video_fan6, video_fan7, video_rudefan, video_rudefriend_01, video_rudefriend_02
+
+Vehicles: polmav, schutzen
+
+Props: 2
+
+Give player bat clb_video_mcs6_give_player_bat
+
+Mid-mission cutscene 6 · about 0:09 · 3 cameras · 4 subtitle lines
+
+Cast (4): baelux, lucia, roxyrashad, video_cameraman
+
+Vehicles: schutzen
+
+Props: 3
+
+Smash to graffiti clb_video_mcs7_smash_to_graffiti
+
+Mid-mission cutscene 7 · about 0:09 · 4 cameras · 4 subtitle lines
+
+Cast (4): baelux, lucia, roxyrashad, video_cameraman
+
+Vehicles: schutzen
+
+Props: 4
+
+Goons arrive clb_video_mcs8_goons_arrive
+
+Mid-mission cutscene 8 · about 0:14 · 4 cameras · 6 subtitle lines
+
+Cast (7): baelux, lucia, roxyrashad, video_cameraman, video_ccmember1, video_ccmember3, video_ccmember4
+
+Vehicles: buffalo6, schutzen
+
+Props: 4
+
+Outro clb_video_ext
+
+Outro · about 0:58 · 30 cameras · 41 subtitle lines
+
+Cast (11): baelux, dwnply, lavaughn, lucia, pooch, roxyrashad, steal_cashcity1, steal_cashcity2, steal_cashcity3, video_taxidriver, video_towtruck1
+
+Vehicles: chavosxs, schutzen, towtruck
+
+Props: 3
+
+Bricked Up
+
+Story mission · 4 scenes · about 5:26 · subtitles on the mission page
+
+Intro clb_tower_int
+
+Intro · about 1:51 · 39 cameras · 74 subtitle lines
+
+Cast (3): boobieike, jason, lucia
+
+Props: 15
+
+Deal clb_tower_mcs1_deal
+
+Mid-mission cutscene 1 · about 2:03 · 56 cameras · 64 subtitle lines
+
+Cast (14): able, jason, lucia, raymond, towerdirtycop1, towerdirtycop2, towerdirtycop3, towers4sdoorman, towers4senforcer1, towers4senforcer2, towers4sworker1, towers4sworker2, towers4sworker3, towers4sworker4
+
+Props: 24
+
+Elevator clb_tower_mcs2_elevator
+
+Mid-mission cutscene 2 · about 0:33 · 12 cameras · 17 subtitle lines
+
+Cast (7): captainaldomendez, jason, lucia, towerdirtycop8, towerdirtycop9, towers4sfighter, towers4sfighter2
+
+Props: 4
+
+Outro clb_tower_ext
+
+Outro · about 0:58 · 26 cameras · 56 subtitle lines
+
+Cast (6): boobiedriver, boobieike, crm_dog_maltese_m_00, jason, lucia, tower_bblwoman
+
+Vehicles: emperor
+
+Props: 6
+
+The Cartel Heist
+
+Story mission · 16 scenes · about 8:21 · subtitles on the mission page
+
+Intro ban_final_int
+
+Intro · about 2:24 · 53 cameras · 80 subtitle lines
+
+Cast (7): andrea, felipe, jason, karim, lucia, nicole, raul
+
+Vehicles: schafter3, stockade
+
+Props: 18
+
+Videos: ban_final_int_karim
+
+Tower explosion ban_final_mcs1_tower_explosion
+
+Mid-mission cutscene 1 · about 0:08 · 4 cameras · 1 subtitle lines
+
+Cast (9): bfinal_civilian1, bfinal_civilian3, bfinal_civilian4, bfinal_civilian5, bfinal_civilian6, bfinal_civilian9, jason, lucia, nicole
+
+Vehicles: schafter3, stanier
+
+Props: 3
+
+Start bank robbery ban_final_mcs2_start_bank_robbery
+
+Mid-mission cutscene 2 · about 0:31 · 15 cameras · 16 subtitle lines
+
+Cast (9): bfinal_security1, bfinal_security2, bfinalcustomer1, bfinalteller1, bfinalteller2, bfinalteller3, bfinalteller4, jason, lucia
+
+Props: 8
+
+Enter bank intro ban_final_mcs3_enter_bank_intro
+
+Mid-mission cutscene 3 · about 0:18 · 7 cameras · 3 subtitle lines
+
+Cast (3): jason, lucia, nicole
+
+Vehicles: stanier
+
+Props: 1
+
+Loot vault complete ban_final_mcs4_loot_vault_complete
+
+Mid-mission cutscene 4 · about 0:21 · 14 cameras · 16 subtitle lines
+
+Cast (7): andrea, jason, lucia, nicole, raul, zz_male_172cm, zz_male_182cm
+
+Vehicles: stockade
+
+Props: 13
+
+Player jumps onto bus rs1 ban_final_mcs5_player_jumps_onto_bus_rs1
+
+Mid-mission cutscene 5 · about 0:02 · 5 cameras · 9 subtitle lines
+
+Cast (6): andrea, jason, karim, lucia, nicole, raul
+
+Vehicles: brigade, bus2_dmg
+
+Props: 3
+
+Loot vault success ban_final_mcs6_loot_vault_success
+
+Mid-mission cutscene 6 · about 0:21 · 4 cameras · 9 subtitle lines
+
+Cast (6): andrea, felipe, jason, lucia, nicole, raul
+
+Vehicles: stockade
+
+Props: 8
+
+Bus arrives ban_final_mcs7_bus_arrives
+
+Mid-mission cutscene 7 · about 0:18 · 8 cameras · 12 subtitle lines
+
+Cast (6): andrea, jason, karim, lucia, nicole, raul
+
+Vehicles: bus2, riot
+
+Props: 5
+
+Crew on bus player stays ban_final_mcs8_crew_on_bus_player_stays
+
+Mid-mission cutscene 8 · about 0:28 · 10 cameras · 17 subtitle lines
+
+Cast (8): andrea, bfinal_extpolice4, bfinal_truckpolice1, jason, karim, lucia, nicole, raul
+
+Vehicles: bus2, riot
+
+Props: 4
+
+Bus loses its rear ban_final_mcs9_bus_loses_its_rear
+
+Mid-mission cutscene 9 · about 0:15 · 15 cameras · 8 subtitle lines
+
+Cast (4): andrea, karim, lucia, raul
+
+Vehicles: buffalo, bus2, bus2_dmg, montagne, riot
+
+Props: 8
+
+False hope ban_final_mcs11_false_hope
+
+Mid-mission cutscene 11 · about 0:17 · 11 cameras · 13 subtitle lines
+
+Cast (9): andrea, bfinal_extpolice2, bfinal_extpolice3, bfinal_extpolice4, jason, karim, lucia, nicole, raul
+
+Vehicles: brigade, bus2_dmg, granger, riot
+
+Props: 4
+
+Escape bank success ban_final_mcs12_escape_bank_success
+
+Mid-mission cutscene 12 · about 0:41 · 16 cameras · 13 subtitle lines
+
+Cast (6): andrea, felipe, jason, lucia, nicole, raul
+
+Vehicles: stanierg2, stockade
+
+Props: 4
+
+Discover safe cracker shot ban_final_mcs13_discover_safe_cracker_shot
+
+Mid-mission cutscene 13 · about 0:12 · 4 cameras · 8 subtitle lines
+
+Cast (6): andrea, jason, karim, lucia, nicole, raul
+
+Vehicles: benson, bus2, montagne, stanierg2
+
+Props: 4
+
+Swat crash entrance ban_final_mcs14_swat_crash_entrance
+
+Mid-mission cutscene 14 · about 0:17 · 7 cameras · 5 subtitle lines
+
+Cast (5): andrea, bfinal_noose2, lucia, nicole, raul
+
+Vehicles: riot
+
+Props: 4
+
+Outro ban_final_ext
+
+Outro · about 0:25 · 24 cameras
+
+Cast (16): andrea, bfinal_crowdf1, bfinal_crowdf2, bfinal_crowdm1, bfinal_crowdm2, bfinal_extpolice1, bfinal_extpolice2, bfinal_extpolice3, bfinal_extpolice4, bfinal_police5, bfinal_police6, jason, karim, lucia, nicole, raul
+
+Vehicles: buffalo, bus2_dmg, granger
+
+Props: 14
+
+Rs1 ban_final_ext2_rs1
+
+Outro (ext2) · about 1:24 · 15 cameras · 56 subtitle lines
+
+Cast (2): jason, lucia
+
+Props: 10
+
+Ocean Beach
+
+Story mission · 4 scenes · about 1:01 · subtitles on the mission page
+
+Int0 mny_hotel_int0
+
+Intro (int0) · about 0:20 · 26 cameras · 26 subtitle lines
+
+Cast (2): jason, lucia
+
+Props: 7
+
+Hotel arrival mny_hotel_mcs1_hotel_arrival
+
+Mid-mission cutscene 1 · about 0:23 · 7 cameras · 8 subtitle lines
+
+Cast (4): jason, lucia, mny_hotel_staffm2, mnyhotel_valetm1
+
+Vehicles: sentinelclassic2
+
+Props: 1
+
+Meet contact mny_hotel_mcs2_meet_contact
+
+Mid-mission cutscene 2 · about 0:18 · 19 cameras · 32 subtitle lines
+
+Cast (4): jason, lucia, valentina, y_hotel_concierge
+
+Props: 3
+
+Outro mny_hotel_ext
+
+Outro · 18 cameras · 26 subtitle lines
+
+Cast (2): jason, lucia
+
+Props: 9
+
+Another Life
+
+Story mission · 2 scenes · about 2:59 · subtitles on the mission page
+
+Intro sfh_taxi_int
+
+Intro · about 0:36 · 4 cameras · 6 subtitle lines
+
+Cast (2): jason, lucia
+
+Props: 5
+
+Outro sfh_taxi_ext
+
+Outro · about 2:23 · 41 cameras · 43 subtitle lines
+
+Cast (11): jason, lucia, sfh_taxi_artbasel1, sfh_taxi_artbasel2, sfh_taxi_drunk1, sfh_taxi_lawyer, sfh_taxi_passenger1, sfh_taxi_passenger2, sfh_taxi_passenger3, sfh_taxi_passenger4, tommy
+
+Vehicles: grouse
+
+Props: 7
+
+Company Cars
+
+Story mission · 3 scenes · about 0:59 · subtitles on the mission page
+
+Dealership drop off mny_car_mcs0_dealership_drop_off
+
+Mid-mission cutscene 0 · about 0:17 · 9 cameras
+
+Cast (2): jason, lucia
+
+Vehicles: cavalcade3
+
+Props: 2
+
+Start chase mny_car_mcs1_start_chase
+
+Mid-mission cutscene 1 · about 0:21 · 12 cameras · 8 subtitle lines
+
+Cast (2): jason, lucia
+
+Vehicles: carbonizzare
+
+Outro mny_car_ext
+
+Outro · about 0:21 · 13 cameras · 54 subtitle lines
+
+Cast (3): jason, lucia, mcar_valet1
+
+Vehicles: carbonizzare
+
+Lawyer Up
+
+Story mission · 1 scene · about 2:32 · subtitles on the mission page
+
+Intro csc_dig_data_int
+
+Intro · about 2:32 · 34 cameras · 78 subtitle lines
+
+Cast (4): abe_gonzalez, cts_data_reception1, jason, lucia
+
+Vehicles: metromule
+
+Props: 9
+
+Party Hard
+
+Story mission · 5 scenes · about 5:02 · subtitles on the mission page
+
+Intro mny_party_int
+
+Intro · about 1:01 · 55 cameras · 108 subtitle lines
+
+Cast (18): andres, elonzo, jason, lucia, party_attendant1, party_caterer1, party_caterer2, party_caterermgr1, party_driver1, party_driver2, party_exassist1, party_guestf2, party_security2, party_staff2, petranavarro, rolo, valentina, valentina_driver*
+
+Vehicles: airtug, baller8, bison, boxville, hauler, jubilee, minivan, montagne, ripley, shamal +3
+
+Props: 30
+
+Ceo speech mny_party_mcs1_ceo_speech
+
+Mid-mission cutscene 1 · about 1:18 · 29 cameras · 25 subtitle lines
+
+Cast (34): andres, cesarnavarro, elonzo, gustavoherrera, jason, lucia, party_constructboss, party_constructen3, party_constructen4, party_crowdf10, party_crowdf2, party_crowdf3, party_crowdf4, party_crowdf5, party_crowdf6, party_crowdf7, party_crowdf8, party_crowdf9, party_crowdm3, party_crowdm4, party_crowdm5, party_crowdm6, party_crowdm7, party_crowdm8, party_elonzogoon1, party_elonzogoon2, party_exec2, party_guestf2, party_guestf4, party_security1, party_security2, party_security3, party_shortboss, petranavarro
+
+Props: 18
+
+Elevator idea mny_party_mcs2_elevator_idea
+
+Mid-mission cutscene 2 · about 0:20 · 11 cameras · 9 subtitle lines
+
+Cast (11): bianca_celestino, cs_party_exassist, florencio, jason, lucia, party_constructen1, party_constructen2, party_constructen3, party_constructen8, party_crowdf10, party_elonzogoon2
+
+Props: 6
+
+Videos: txt_mny_party_mcs2_elevator_idea_01
+
+Office arrival mny_party_mcs3_office_arrival
+
+Mid-mission cutscene 3 · about 0:31 · 6 cameras · 13 subtitle lines
+
+Cast (6): andres, elonzo, jason, party_pncmember1, party_pncmember2, party_pncmember3
+
+Props: 9
+
+Outro mny_party_ext
+
+Outro · about 1:53 · 48 cameras · 73 subtitle lines
+
+Cast (25): andres, bianca_celestino, cesarnavarro, florencio, gustavoherrera, jason, lucia, mny_partyf1, mny_partym1, party_barpatron1, party_bartender1, party_cameraman1, party_cop1, party_couturef1, party_exec1, party_paparazzi1, party_paparazzi2, party_paparazzi3, party_paramedic1, party_paramedic2, party_paramedic3, party_reporter1, petranavarro, rolo, valentina
+
+Vehicles: ambulance, maverick, shifter
+
+Props: 21
+
+Heavy Lifting
+
+Story mission · 5 scenes · about 5:16 · subtitles on the mission page
+
+Intro air_tail_int
+
+Intro · about 1:17 · 48 cameras · 82 subtitle lines
+
+Cast (4): jason, karim, lucia, raul
+
+Vehicles: speeder700gt
+
+Props: 10
+
+Videos: air_tail_int
+
+Int0 air_tail_int0
+
+Intro (int0) · about 0:31 · 12 cameras · 11 subtitle lines
+
+Cast (2): jason, lucia
+
+Props: 9
+
+Arrive at gym air_tail_mcs1_arrive_at_gym
+
+Mid-mission cutscene 1 · about 0:23 · 5 cameras · 9 subtitle lines
+
+Cast (3): jason, lucia, raul
+
+Vehicles: speeder700gt
+
+Props: 2
+
+Go to restaurant air_tail_mcs2_go_to_restaurant
+
+Mid-mission cutscene 2 · about 0:12 · 3 cameras
+
+Cast (5): franciscodelgado*, jason, kordellgrant*, nate, raina
+
+Vehicles: mesa, vectre
+
+Outro air_tail_ext
+
+Outro · about 2:53 · 36 cameras · 74 subtitle lines
+
+Cast (7): franciscodelgado*, jason, kordellgrant*, lucia, nate, raina, raul
+
+Vehicles: jet, mammatus, nimbus, shamal
+
+Props: 11
+
+Photo/Shoot
+
+Story mission · 3 scenes · about 2:01 · subtitles on the mission page
+
+Start photoshoot clb_heli_mcs1_start_photoshoot
+
+Mid-mission cutscene 1 · about 1:14 · 17 cameras · 36 subtitle lines
+
+Cast (5): baelux, drequan, jason, lucia, roxyrashad
+
+Vehicles: maverick
+
+Props: 6
+
+Regroup clb_heli_mcs2_regroup
+
+Mid-mission cutscene 2 · about 0:32 · 7 cameras · 13 subtitle lines
+
+Cast (4): baelux, jason, lucia, roxyrashad
+
+Vehicles: maverick
+
+Props: 1
+
+Outro clb_heli_ext
+
+Outro · about 0:14 · 24 cameras · 46 subtitle lines
+
+Cast (6): baelux, drequan, jason, kd_promoter, lucia, roxyrashad
+
+Vehicles: dubsta
+
+Props: 2
+
+Making Gainz
+
+Story mission · 14 scenes · about 4:47 · subtitles on the mission page
+
+Intro air_train_int
+
+Intro · about 1:52 · 29 cameras · 58 subtitle lines
+
+Cast (3): andrea, lucia, raul
+
+Props: 12
+
+Videos: air_train_int_phone, air_train_int_phone_01, air_train_int_phone_02, air_train_int_slide
+
+First day air_train_mcs1_first_day
+
+Mid-mission cutscene 1 · about 0:20 · 13 cameras
+
+Cast (3): lucia, nate, train_gymf02
+
+Props: 11
+
+Squats to thrusts air_train_mcs2_squats_to_thrusts
+
+Mid-mission cutscene 2 · about 0:03 · 5 cameras
+
+Cast (2): jason, lucia
+
+Props: 9
+
+Situps to deadlifts air_train_mcs3_situps_to_deadlifts
+
+Mid-mission cutscene 3 · about 0:05 · 3 cameras
+
+Cast (2): jason, lucia
+
+Props: 4
+
+Deadlift to benchpress air_train_mcs4_deadlift_to_benchpress
+
+Mid-mission cutscene 4 · about 0:04 · 8 cameras
+
+Cast (2): lucia, nate
+
+Props: 1
+
+Smoothie beach pullups air_train_mcs5_smoothie_beach_pullups
+
+Mid-mission cutscene 5 · about 0:16 · 8 cameras
+
+Cast (3): jason, lucia, nate
+
+Props: 17
+
+Super set air_train_mcs6_super_set
+
+Mid-mission cutscene 6 · about 0:04 · 4 cameras
+
+Cast (2): lucia, nate
+
+Props: 6
+
+Door air_train_mcs7_door
+
+Mid-mission cutscene 7 · about 0:08 · 4 cameras
+
+Cast (3): franciscodelgado*, lucia, nate
+
+Props: 2
+
+Weird air_train_mcs9_weird
+
+Mid-mission cutscene 9 · about 0:09 · 8 cameras
+
+Cast (2): lucia, nate
+
+Props: 2
+
+Club work air_train_mcs11_club_work
+
+Mid-mission cutscene 11 · about 0:08 · 2 cameras
+
+Cast (5): atrain_businessman1, atrain_businessman2, atrain_shopcashier1, drequan, jason
+
+Props: 4
+
+Interactions air_train_mcs12_interactions
+
+Mid-mission cutscene 12 · about 0:10 · 15 cameras
+
+Cast (2): lucia, nate
+
+Props: 12
+
+Posing air_train_mcs13_posing
+
+Mid-mission cutscene 13 · about 0:02 · 5 cameras
+
+Cast (2): jason, lucia
+
+Props: 1
+
+Outro air_train_ext
+
+Outro · about 0:26 · 15 cameras
+
+Cast (5): franciscodelgado*, kordellgrant*, lucia, nate, raina
+
+Props: 9
+
+Ext2 air_train_ext2
+
+Outro (ext2) · about 1:02 · 36 cameras · 92 subtitle lines
+
+Cast (3): jason, lucia, raul
+
+Props: 8
+
+Videos: txt_air_train_ext2_lucia
+
+Watch It
+
+Story mission · 2 scenes · about 0:50 · subtitles on the mission page
+
+Exit store clb_promo_mcs1_exit_store
+
+Mid-mission cutscene 1 · about 0:08 · 3 cameras
+
+Cast (2): drequan, jason
+
+Props: 2
+
+Outro clb_promo_ext
+
+Outro · about 0:42 · 27 cameras · 56 subtitle lines
+
+Cast (8): drequan, jason, kd_promoter, promo_briana, promo_cass, promo_theo, royce, zz_male_182cm
+
+Vehicles: stanierg2
+
+Props: 10
+
+Cash Injections
+
+Story mission · 1 scene · about 1:36 · subtitles on the mission page
+
+Outro air_beach_ext
+
+Outro · about 1:36 · 18 cameras · 39 subtitle lines
+
+Cast (3): abeach_worker, lucia, nate
+
+Props: 17
+
+Dirty Work
+
+Story mission · 4 scenes · about 5:21 · subtitles on the mission page
+
+Intro air_gang_int
+
+Intro · about 1:17 · 21 cameras · 31 subtitle lines
+
+Cast (4): andrea, jason, karim, lucia
+
+Vehicles: stanierg2
+
+Props: 11
+
+Videos: air_gang_int
+
+In position air_gang_mcs1_in_position
+
+Mid-mission cutscene 1 · about 1:13 · 35 cameras · 28 subtitle lines
+
+Cast (3): jason, lucia, raina
+
+Vehicles: mesa
+
+Props: 8
+
+Leave room air_gang_mcs2_leave_room
+
+Mid-mission cutscene 2 · about 0:26 · 9 cameras · 13 subtitle lines
+
+Cast (2): jason, raina
+
+Props: 10
+
+Outro air_gang_ext
+
+Outro · about 2:24 · 33 cameras · 46 subtitle lines
+
+Cast (6): agang_bikinigirl1, agang_bikinigirl2, franciscodelgado*, kordellgrant*, lucia, nate
+
+Props: 4
+
+Too Much Baggage
+
+Story mission · 2 scenes · about 2:19 · subtitles on the mission page
+
+Arrive at airport air_scope_mcs1_arrive_at_airport
+
+Mid-mission cutscene 1 · about 1:14 · 15 cameras · 34 subtitle lines
+
+Cast (3): andrea, jason, omar_dawoud
+
+Vehicles: blast
+
+Props: 5
+
+Outro air_scope_ext
+
+Outro · about 1:05 · 18 cameras · 11 subtitle lines
+
+Cast (7): ascope_bagstaff1, ascope_bagstaff2, ascope_bagstaff3, ascope_bagstaff4, ascope_worker1, jason, omar_dawoud
+
+Vehicles: airtug, jet, trailerbaggage2
+
+Props: 13
+
+Adventures in Babysitting
+
+Story mission · 5 scenes · about 4:04 · subtitles on the mission page
+
+Intro mny_escrt_int
+
+Intro · about 1:46 · 39 cameras · 15 subtitle lines
+
+Cast (6): andres, emelda, escrt_security1, escrt_security2, jason, rafanavarro*
+
+Vehicles: jubilee
+
+Props: 13
+
+Videos: mny_escrt_int_strm_01
+
+Club arrival mny_escrt_mcs0_club_arrival
+
+Mid-mission cutscene 0 · about 0:12 · 1 camera
+
+Cast (2): andres, jason
+
+Vehicles: jubilee
+
+Shootout starts mny_escrt_mcs1_shootout_starts
+
+Mid-mission cutscene 1 · about 0:43 · 16 cameras · 30 subtitle lines
+
+Cast (17): andres, escrt_barman, escrt_drunk1, escrt_enemy1, escrt_enemy2, escrt_enemy3, escrt_partyf1, escrt_partyf2, escrt_partyf3, escrt_partyf4, escrt_partyf5, escrt_partyf7, escrt_partyf9, escrt_partym1, escrt_partym3, escrt_partym4, jason
+
+Props: 14
+
+Celeb arrives mny_escrt_mcs3_celeb_arrives
+
+Mid-mission cutscene 3 · about 0:12 · 2 cameras · 5 subtitle lines
+
+Cast (1): donatello
+
+Props: 1
+
+Outro mny_escrt_ext
+
+Outro · about 1:11 · 55 cameras · 17 subtitle lines
+
+Cast (16): andres, cesarnavarro, emelda, escrt_cop1, escrt_cop2, escrt_cop3, escrt_cop4, escrt_cop5, escrt_pilot, escrt_security1, escrt_security2, escrt_security3, escrt_security4, gustavoherrera, jason, petranavarro
+
+Vehicles: buffalo, supervolito, tailgater2
+
+Props: 10
+
+Fresh Evidence
+
+Story mission · 2 scenes · about 1:03 · subtitles on the mission page
+
+Stake out clb_evi_mcs1_stake_out
+
+Mid-mission cutscene 1 · about 1:00 · 11 cameras · 17 subtitle lines
+
+Cast (2): drequan, jason
+
+Vehicles: cavalcade3, toros
+
+Props: 10
+
+Outro clb_evi_ext
+
+Outro · about 0:02 · 17 cameras · 30 subtitle lines
+
+Cast (3): drequan, jason, promo_briana
+
+Props: 12
+
+Power Play
+
+Story mission · 5 scenes · about 5:11 · subtitles on the mission page
+
+Intro air_truck_int
+
+Intro · about 1:09 · 11 cameras · 15 subtitle lines
+
+Cast (5): franciscodelgado*, jason, kordellgrant*, lucia, nate
+
+Vehicles: burrito
+
+Props: 7
+
+Pile up air_truck_mcs1_pile_up
+
+Mid-mission cutscene 1 · about 0:20 · 12 cameras · 5 subtitle lines
+
+Cast (4): franciscodelgado*, kordellgrant*, lucia, nate
+
+Vehicles: bison, blista2, boxville, burrito, cavalcade3, iota, moocher, packer, trailers, willard
+
+Props: 1
+
+Cop arrival air_truck_mcs2_cop_arrival
+
+Mid-mission cutscene 2 · about 0:22 · 4 cameras · 2 subtitle lines
+
+Cast (4): franciscodelgado*, kordellgrant*, lucia, nate
+
+Vehicles: montagne
+
+Truck arrival air_truck_mcs3_truck_arrival
+
+Mid-mission cutscene 3 · about 0:18 · 19 cameras · 1 subtitle lines
+
+Cast (7): atruck_officer1, atruck_officer2, atruck_xtruckdriver1, franciscodelgado*, kordellgrant*, lucia, nate
+
+Vehicles: buffalo, bulldozer, stockade, towtruck
+
+Props: 6
+
+Outro air_truck_ext
+
+Outro · about 3:02 · 64 cameras · 96 subtitle lines
+
+Cast (10): andrea, atruck_xlounge_f01, crm_dog_carolina_m_00, franciscodelgado*, jason, karim, kordellgrant*, lucia, nate, raul
+
+Vehicles: buffalo6, coquette4, gauntlet5, greta, maverick, montagne, reblagts
+
+Props: 31
+
+Child's Play
+
+Story mission · 5 scenes · about 7:49 · subtitles on the mission page
+
+Intro mny_kidnp_int
+
+Intro · about 4:02 · 48 cameras · 96 subtitle lines
+
+Cast (8): andres, cesarnavarro, gustavoherrera, jason, kidnp_lobbyguard, kidnp_security2, lucia, petranavarro
+
+Vehicles: jubilee
+
+Props: 14
+
+Exit room mny_kidnp_mcs1_exit_room
+
+Mid-mission cutscene 1 · about 0:24 · 5 cameras · 9 subtitle lines
+
+Cast (2): lucia, rafanavarro*
+
+Props: 1
+
+Security reveal mny_kidnp_mcs2_security_reveal
+
+Mid-mission cutscene 2 · about 0:11 · 15 cameras · 16 subtitle lines
+
+Cast (5): andres, gustavoherrera, jason, lucia, rafanavarro*
+
+Vehicles: jubilee, mesa
+
+Props: 1
+
+Child safe mny_kidnp_mcs3_child_safe
+
+Mid-mission cutscene 3 · about 0:02 · 15 cameras · 27 subtitle lines
+
+Cast (5): andres, gustavoherrera, jason, lucia, rafanavarro*
+
+Vehicles: freight, freightgrain, mesa
+
+Outro mny_kidnp_ext
+
+Outro · about 3:10 · 42 cameras · 94 subtitle lines
+
+Cast (6): andres, gustavoherrera, jason, lucia, petranavarro, rafanavarro*
+
+Vehicles: buffalo, jubilee, lowline
+
+Props: 14
+
+Headliners
+
+Story mission · 11 scenes · about 7:33 · subtitles on the mission page
+
+Office scene clb_party_mcs1_office_scene
+
+Mid-mission cutscene 1 · about 0:37 · 15 cameras · 26 subtitle lines
+
+Cast (6): baelux, cparty_warmupdj, drequan, jason, lucia, roxyrashad
+
+Props: 17
+
+To club management clb_party_mcs2_to_club_management
+
+Mid-mission cutscene 2 · about 0:12 · 52 cameras · 32 subtitle lines
+
+Cast (44): cparty_actorfriend1, cparty_actorfriend2, cparty_actorfriend3, cparty_gangsterfriend1, cparty_gangsterfriend2, cparty_gangsterfriend3, cparty_jimmyfriend1, cparty_jimmyfriend2, cparty_jimmyfriend3, cparty_maleekfriend2, cparty_maleekfriend3, cparty_maleekfriend4, cparty_marco, cparty_promoterfriend1, cparty_promoterfriend2, cparty_promoterfriend3, cparty_promoterfriend4, cparty_security1, cparty_security2, cparty_techfriend1, cparty_techfriend2, cparty_techguy, cpartyx_bartenderf1, cpartyx_clubgoerf1, cpartyx_clubgoerf2, cpartyx_clubgoerf3, cpartyx_clubgoerm1, cpartyx_clubgoerm2, cpartyx_clubgoerm3, cpartyx_clubgoerm4, cpartyx_clubgoerm5, cpartyx_clubgoerm6, cpartyx_warmupdj1, cpartyx_warmupdj2, don_assistant, donatello, drequan, jason, jimmy_de_santa, kd_promoter, lucia, maleek_rivers, promo_briana, royce
+
+Vehicles: zorrusso
+
+Props: 19
+
+Setup vips clb_party_mcs3_setup_vips
+
+Mid-mission cutscene 3 · about 1:34 · 35 cameras · 24 subtitle lines
+
+Cast (32): cparty_actorfriend1, cparty_actorfriend2, cparty_actorfriend3, cparty_dimezdj, cparty_dimezdjmanager, cparty_gangsterfriend1, cparty_gangsterfriend2, cparty_gangsterfriend3, cparty_girlfan1, cparty_girlfan2, cparty_guyfan1, cparty_jimmyfriend1, cparty_jimmyfriend2, cparty_jimmyfriend3, cparty_marco, cparty_photo1, cparty_promoterfriend1, cparty_promoterfriend2, cparty_promoterfriend3, cparty_promoterfriend4, cparty_techfriend1, cparty_techfriend2, cparty_techguy, cparty_warmupdj, don_assistant, donatello, drequan, jason, jimmy_de_santa, kd_promoter, lucia, promo_briana
+
+Props: 13
+
+Switch to entrance clb_party_mcs4_switch_to_entrance
+
+Mid-mission cutscene 4 · about 0:02 · 1 camera · 1 subtitle lines
+
+Cast (3): cparty_bouncer3, cparty_flashyguy, jason
+
+Props: 1
+
+Club takeover clb_party_mcs5_club_takeover
+
+Mid-mission cutscene 5 · about 0:40 · 21 cameras · 22 subtitle lines
+
+Cast (41): baelux, bush, cparty_cashcity1, cparty_cashcity2, cparty_crowd1, cparty_crowd10, cparty_crowd11, cparty_crowd14, cparty_crowd15, cparty_crowd18, cparty_crowd2, cparty_crowd24, cparty_crowd25, cparty_crowd26, cparty_crowd27, cparty_crowd28, cparty_crowd29, cparty_crowd3, cparty_crowd30, cparty_crowd31, cparty_crowd32, cparty_crowd9, cparty_dimezdj, cparty_maleekfriend1, cparty_maleekfriend2, cparty_maleekfriend4, cparty_maleekfriend5, cparty_maleekfriend6, cparty_vipcrowd1, cparty_vipcrowd2, cparty_vipcrowd3, cparty_warmupdj, drequan, dwnply, fun_yacht_newfriend, jason, lavaughn, lucia, maleek_rivers, pooch, roxyrashad
+
+Props: 22
+
+Start fight clb_party_mcs6_start_fight
+
+Mid-mission cutscene 6 · about 0:17 · 4 cameras · 7 subtitle lines
+
+Cast (11): bush, cparty_club_goer1, cparty_club_goer3, cparty_club_goer4, cparty_club_goer5, cparty_club_goer6, cparty_club_goer7, cparty_club_goer8, cparty_club_goer_2, drequan, jason
+
+Props: 5
+
+Stop fight clb_party_mcs7_stop_fight
+
+Mid-mission cutscene 7 · about 0:16 · 5 cameras · 49 subtitle lines
+
+Cast (7): bush, cparty_cashcity1, cparty_dimezdj, cparty_warmupdj, drequan, jason, lucia
+
+Props: 4
+
+Surprise green room clb_party_mcs8_surprise_green_room
+
+Mid-mission cutscene 8 · about 1:27 · 34 cameras
+
+Cast (5): baelux, cparty_celeb, dwnply, lucia, roxyrashad
+
+Props: 4
+
+Security remove rapper clb_party_mcs9_security_remove_rapper
+
+Mid-mission cutscene 9 · about 1:16 · 71 cameras · 57 subtitle lines
+
+Cast (18): baelux, cparty_celeb, cparty_crowd10, cparty_dimezdj, cparty_dimezdjmanager, cparty_girlfan1, cparty_girlfan2, cparty_photo1, cparty_security1, cparty_vipcrowd4, cparty_vipcrowd5, cparty_warmupdj, drequan, dwnply, jason, lucia, roxyrashad, royce
+
+Props: 16
+
+End performance clb_party_mcs10_end_performance
+
+Mid-mission cutscene 10 · about 0:26 · 5 cameras · 9 subtitle lines
+
+Cast (3): drequan, jason, lucia
+
+Outro clb_party_ext
+
+Outro · about 0:46 · 28 cameras · 60 subtitle lines
+
+Cast (14): cparty_dimezdj, cparty_dimezdjmanager, cparty_girlfan2, cparty_guyfan1, cparty_photo1, cparty_vipcrowd4, cparty_warmupdj, drequan, jason, lucia, promo_briana, promo_cass, promo_theo, royce
+
+Props: 18
+
+Close Surveillance
+
+Story mission · 2 scenes · about 2:33 · subtitles on the mission page
+
+Intro air_drone_int
+
+Intro · about 0:47 · 8 cameras · 21 subtitle lines
+
+Cast (2): jason, karim
+
+Vehicles: dzy80, youga2
+
+Props: 3
+
+Outro air_drone_ext
+
+Outro · about 1:45 · 22 cameras · 37 subtitle lines
+
+Cast (4): jason, karim, lucia, raul
+
+Vehicles: coquette2, youga2
+
+Props: 3
+
+Videos: air_drone_ext_bnk1_01, air_drone_ext_bnk1_02
+
+Delivery Method
+
+Story mission · 1 scene · about 1:23 · subtitles on the mission page
+
+Intro air_hack_int
+
+Intro · about 1:23 · 14 cameras · 32 subtitle lines
+
+Cast (3): andrea, jason, raul
+
+Vehicles: erode
+
+Props: 8
+
+Team Building
+
+Story mission · 1 scene · about 1:57 · subtitles on the mission page
+
+Outro air_recru_ext
+
+Outro · about 1:57 · 32 cameras · 56 subtitle lines
+
+Cast (4): franciscodelgado*, kordellgrant*, lucia, raul
+
+Props: 6
+
+Fully Catered
+
+Story mission · 2 scenes · about 3:09 · subtitles on the mission page
+
+Deliver truck air_cater_mcs1_deliver_truck
+
+Mid-mission cutscene 1 · about 1:54 · 26 cameras · 49 subtitle lines
+
+Cast (5): andrea, jason, karim, lucia, raul
+
+Vehicles: mb210, youga2
+
+Props: 9
+
+Outro air_cater_ext
+
+Outro · about 1:15 · 26 cameras · 54 subtitle lines
+
+Cast (3): jason, lucia, raul
+
+Props: 9
+
+VCIA Takedown
+
+Story mission · 15 scenes · about 10:21 · subtitles on the mission page
+
+Intro air_final_int
+
+Intro · about 0:58 · 46 cameras · 72 subtitle lines
+
+Cast (25): afinal_airped1, afinal_airsecurity2, afinal_airsecurity3, afinal_airsecurity4, afinal_goon1, afinal_goon2, afinal_goon3, afinal_goon4, afinal_goon5, afinal_passenger12, afinal_passenger2, afinal_passenger3, afinal_passenger5, afinal_passenger7, afinal_passenger8, afinal_xgoon1, andrea, franciscodelgado*, jason, karim, kordellgrant*, lucia, nate, raina, raul
+
+Vehicles: intruder, jet, riot, shamal, shifter
+
+Props: 22
+
+Swap outfit rs1 air_final_mcs1_swap_outfit_rs1
+
+Mid-mission cutscene 1 · about 0:07 · 7 cameras · 12 subtitle lines
+
+Cast (2): lucia, nate
+
+Props: 11
+
+Crate handover air_final_mcs2_crate_handover
+
+Mid-mission cutscene 2 · about 0:58 · 16 cameras · 21 subtitle lines
+
+Cast (6): afinal_foreman, afinal_groundcrew1, afinal_vaultmanager, lucia, nate, raul
+
+Vehicles: airtug, forklift, traileruld2
+
+Props: 10
+
+Baggage conveyor belt air_final_mcs3_baggage_conveyor_belt
+
+Mid-mission cutscene 3 · about 0:33 · 4 cameras · 8 subtitle lines
+
+Cast (5): franciscodelgado*, kordellgrant*, lucia, nate, raina
+
+Props: 6
+
+Arrive at baggage area rs1 air_final_mcs4_arrive_at_baggage_area_rs1
+
+Mid-mission cutscene 4 · about 0:33 · 7 cameras
+
+Cast (4): franciscodelgado*, lucia, nate, raul
+
+Vehicles: airtug, ripley, trailerbaggage2, traileruld2
+
+Props: 6
+
+Plane standoff air_final_mcs5_plane_standoff
+
+Mid-mission cutscene 5 · about 1:55 · 57 cameras · 61 subtitle lines
+
+Cast (23): afinal_airsecurity13, afinal_airsecurity14, afinal_airsecurity15, afinal_airsecurity16, afinal_airsecurity17, afinal_civilian1, afinal_civilian2, afinal_girl2, afinal_girl3, afinal_goon1, afinal_goon2, afinal_goon3, afinal_passenger10, afinal_staffmember1, afinal_xpolice1, afinal_xpolice2, andrea, jason, karim, kordellgrant*, lucia, nate, raul
+
+Vehicles: airtug, bus2, buzzard, jet, mb210, montagne, shifter, stanierg2, trailerbaggage2
+
+Props: 13
+
+Plane fight start air_final_mcs6_plane_fight_start
+
+Mid-mission cutscene 6 · about 0:19 · 2 cameras · 9 subtitle lines
+
+Cast (2): lucia, raina
+
+Vehicles: jet
+
+Props: 1
+
+Car crash switch air_final_mcs7_car_crash_switch
+
+Mid-mission cutscene 7 · about 0:13 · 4 cameras
+
+Cast (4): jason, lucia, raina, zz_male_182cm
+
+Vehicles: animus, burrito, jet, mb210, reblagts, reclaimer
+
+Props: 1
+
+Plane boss death air_final_mcs8_plane_boss_death
+
+Mid-mission cutscene 8 · 2 cameras · 1 subtitle lines
+
+Cast (1): kordellgrant*
+
+Vehicles: jet
+
+Watch cctv air_final_mcs9_watch_cctv
+
+Mid-mission cutscene 9 · about 0:21 · 7 cameras · 8 subtitle lines
+
+Cast (13): afinal_airped17, afinal_airsecurity3, afinal_security4, afinal_security6, afinal_security7, afinal_vaultmanager, franciscodelgado*, jason, karim, kordellgrant*, lucia, nate, raina
+
+Props: 13
+
+Van regroup air_final_mcs10_van_regroup
+
+Mid-mission cutscene 10 · about 0:42 · 34 cameras · 37 subtitle lines
+
+Cast (9): andrea, franciscodelgado*, jason, kordellgrant*, lucia, nate, omar_dawoud, raina, raul
+
+Vehicles: airtug, riot, shifter, trailerbaggage2
+
+Props: 10
+
+Videos: air_final_mcs10_van_regroup_voice_altering
+
+Leave baggage area air_final_mcs11_leave_baggage_area
+
+Mid-mission cutscene 11 · about 0:16 · 8 cameras · 4 subtitle lines
+
+Cast (6): andrea, franciscodelgado*, jason, lucia, nate, raul
+
+Vehicles: airtug, shifter, trailerbaggage2
+
+Props: 6
+
+Truck drive off air_final_mcs12_truck_drive_off
+
+Mid-mission cutscene 12 · about 0:31 · 11 cameras · 14 subtitle lines
+
+Cast (6): andrea, franciscodelgado*, jason, karim, lucia, omar_dawoud
+
+Vehicles: jet, mb210, reclaimer
+
+Props: 4
+
+To roof air_final_mcs14_to_roof
+
+Mid-mission cutscene 14 · 1 camera
+
+Cast (1): jason
+
+Props: 2
+
+Outro air_final_ext
+
+Outro · about 2:55 · 36 cameras · 80 subtitle lines
+
+Cast (33): afinal_boatpedm01, afinal_boatpedm02, afinal_boatpedm03, afinal_fisherman, afinal_girl1, afinal_girl2, afinal_girl3, afinal_guy1, afinal_guy2, afinal_guy4, afinal_guy5, afinal_guy6, afinal_guy7, afinal_passenger1, afinal_passenger10, afinal_passenger12, afinal_passenger2, afinal_passenger3, afinal_passenger4, afinal_passenger5, afinal_passenger6, afinal_passenger7, afinal_passenger8, afinal_passenger9, afinal_rescuer1, afinal_rescuer2, afinal_sugardaddy, afinal_survivor, afinal_waitress1, crb_gull_herringamerican_m_00, jason, lucia, raul
+
+Vehicles: calder, hemming, jet, lurepredator, rhode, skivvy
+
+Props: 15
+
+Sunset
+
+Story mission · 4 scenes · about 2:25 · subtitles on the mission page
+
+Intro rob_death_int
+
+Intro · about 0:31 · 25 cameras · 25 subtitle lines
+
+Cast (3): death_receptionist, jason, lucia
+
+Props: 3
+
+Discover robber rob_death_mcs1_discover_robber
+
+Mid-mission cutscene 1 · about 1:40 · 21 cameras · 54 subtitle lines
+
+Cast (3): jason, lucia, raul
+
+Props: 5
+
+Jam throttle rob_death_mcs2_jam_throttle
+
+Mid-mission cutscene 2 · 16 cameras · 21 subtitle lines
+
+Cast (2): jason, lucia
+
+Vehicles: flatdeck, pontoon, rhode, yakuruna
+
+Rs1 rob_death_ext_rs1
+
+Outro · about 0:14 · 7 cameras · 4 subtitle lines
+
+Cast (2): jason, lucia
+
+Vehicles: flatdeck, pontoon, rhode, yakuruna
+
+Props: 2
+
+Starting From Zero
+
+Story mission · 7 scenes · about 8:32 · subtitles on the mission page
+
+Intro bil_confr_int
+
+Intro · about 2:24 · 49 cameras · 104 subtitle lines
+
+Cast (3): crb_gull_herringamerican_m_00, jason, lucia
+
+Vehicles: pontoon
+
+Props: 7
+
+Videos: bil_confr_int_cs_lucia_jason_accountsfrozen
+
+Recover drive bil_confr_mcs1_recover_drive
+
+Mid-mission cutscene 1 · about 1:26 · 20 cameras · 20 subtitle lines
+
+Cast (3): andrea, jason, lucia
+
+Props: 2
+
+Videos: txt_bil_confr_mcs1_recover_drive
+
+Recover statue bil_confr_mcs2_recover_statue
+
+Mid-mission cutscene 2 · about 1:12 · 11 cameras · 24 subtitle lines
+
+Cast (2): jason, lucia
+
+Props: 6
+
+Admire view rs1 bil_confr_mcs3_admire_view_rs1
+
+Mid-mission cutscene 3 · about 2:24 · 23 cameras · 49 subtitle lines
+
+Cast (4): dardan, giorgio_gallo, jason, lucia
+
+Props: 4
+
+Go to bed bil_confr_mcs4_go_to_bed
+
+Mid-mission cutscene 4 · about 1:06 · 27 cameras · 32 subtitle lines
+
+Cast (4): dardan, giorgio_gallo, jason, lucia
+
+Props: 9
+
+Confrontation bil_confr_mcs5_confrontation
+
+Mid-mission cutscene 5 · about 0:01 · 16 cameras · 20 subtitle lines
+
+Cast (9): bledar, confr_lady01, confr_lady02, confr_man01, dardan, erjon, giorgio_gallo, jason, lucia
+
+Vehicles: maverick
+
+Props: 15
+
+Taken to penthouse bil_confr_mcs6_taken_to_penthouse
+
+Mid-mission cutscene 6 · 7 cameras · 17 subtitle lines
+
+Cast (7): bledar, dardan, erjon, giorgio_gallo, jasir, jason, lucia
+
+Props: 5
+
+Bird in the Hand
+
+Story mission · 6 scenes · about 5:59 · subtitles on the mission page
+
+To office coa_helis_mcs1_to_office
+
+Mid-mission cutscene 1 · about 1:26 · 25 cameras · 50 subtitle lines
+
+Cast (6): giorgio_gallo, jason, kevin_kueh, liz_jackson, lucia, vinny_capsik
+
+Vehicles: maverick
+
+Props: 4
+
+Videos: coa_helis_mcs1_to_office_phone
+
+Coast brief coa_helis_mcs2_coast_brief
+
+Mid-mission cutscene 2 · about 0:50 · 19 cameras · 28 subtitle lines
+
+Cast (4): giorgio_gallo, jason, lucia, vinny_capsik
+
+Vehicles: maverick
+
+Props: 1
+
+Go to boat coa_helis_mcs3_go_to_boat
+
+Mid-mission cutscene 3 · about 0:53 · 15 cameras · 20 subtitle lines
+
+Cast (4): giorgio_gallo, jason, lucia, vinny_capsik
+
+Vehicles: maverick
+
+Props: 5
+
+Enter water coa_helis_mcs4_enter_water
+
+Mid-mission cutscene 4 · about 0:20 · 9 cameras · 10 subtitle lines
+
+Cast (4): jason, kevin_kueh, lucia, vinny_capsik
+
+Vehicles: dinghy
+
+Props: 1
+
+Enter hangar coa_helis_mcs5_enter_hangar
+
+Mid-mission cutscene 5 · about 0:46 · 22 cameras · 2 subtitle lines
+
+Cast (4): jason, kevin_kueh, lucia, vinny_capsik
+
+Vehicles: cargobob, valkyrie
+
+Props: 5
+
+Outro coa_helis_ext
+
+Outro · about 1:43 · 22 cameras · 24 subtitle lines
+
+Cast (7): dardan, erjon, jason, kevin_kueh, liz_jackson, lucia, vinny_capsik
+
+Vehicles: cargobob, montagne, valkyrie
+
+Props: 11
+
+Taking Liberties
+
+Story mission · 1 scene · about 2:36 · subtitles on the mission page
+
+Outro bil_boss_ext
+
+Outro · about 2:36 · 45 cameras · 63 subtitle lines
+
+Cast (4): giorgio_gallo, hitman, jason, lucia
+
+Props: 5
+
+VC Baby
+
+Story mission · 2 scenes · about 2:37 · subtitles on the mission page
+
+Balcony jump bil_preg_mcs1_balcony_jump
+
+Mid-mission cutscene 1 · about 0:57 · 13 cameras
+
+Cast (4): dardan, giorgio_gallo, mattia, vinny_capsik
+
+Props: 2
+
+Outro bil_preg_ext
+
+Outro · about 1:41 · 22 cameras · 28 subtitle lines
+
+Cast (9): bledar, dardan, jasir, jason, kat, mattia, preg_doctor, preg_nurse1, preg_nurse2
+
+Vehicles: reblagts
+
+Props: 9
+
+Doggie Bag
+
+Story mission · 2 scenes · about 2:53 · subtitles on the mission page
+
+Intro coa_dog_int
+
+Intro · about 1:48 · 17 cameras · 42 subtitle lines
+
+Cast (3): jason, lucia, vinny_capsik
+
+Vehicles: burrito
+
+Props: 5
+
+Outro coa_dog_ext
+
+Outro · about 1:05 · 15 cameras · 22 subtitle lines
+
+Cast (6): crm_dog_malinoisbelgian_m_00, dardan, giorgio_gallo, jason, lucia, vinny_capsik
+
+Vehicles: maverick
+
+Props: 4
+
+Videos: coa_dog_ext_phonecall
+
+COA_SHIP
+
+Story mission · 4 scenes · about 2:28 · subtitles on the mission page
+
+Intro coa_ship_int
+
+Intro · about 1:22 · 39 cameras · 57 subtitle lines
+
+Cast (8): crm_dog_malinoisbelgian_m_00, dardan, giorgio_gallo, jason, kevin_kueh, liz_jackson, lucia, vinny_capsik
+
+Vehicles: clarion
+
+Props: 23
+
+At cargo ship coa_ship_mcs1_at_cargo_ship
+
+Mid-mission cutscene 1 · about 0:07 · 4 cameras · 2 subtitle lines
+
+Cast (3): crm_dog_malinoisbelgian_m_00, jason, kevin_kueh
+
+Vehicles: cargobob
+
+Props: 1
+
+Get onto ship coa_ship_mcs2_get_onto_ship
+
+Mid-mission cutscene 2 · about 0:19 · 5 cameras · 4 subtitle lines
+
+Cast (4): crm_dog_malinoisbelgian_m_00, jason, ship_goon1, ship_goon2
+
+Vehicles: cargobob
+
+Props: 3
+
+Outro coa_ship_ext
+
+Outro · about 0:39 · 8 cameras · 10 subtitle lines
+
+Cast (6): crm_dog_malinoisbelgian_m_00, jason, kevin_kueh, liz_jackson, lucia, vinny_capsik
+
+Vehicles: bison3800, cargobob, coastguard
+
+Props: 4
+
+Protective Custody
+
+Story mission · 12 scenes · about 12:01 · subtitles on the mission page
+
+Intro bil_preci_int
+
+Intro · about 3:17 · 100 cameras · 87 subtitle lines
+
+Cast (4): abe_gonzalez, cts_data_reception1, jason, lucia
+
+Props: 20
+
+Mid bil_preci_int_mid
+
+Intro · 30 cameras
+
+Cast (2): jason, lucia
+
+Props: 6
+
+Return bil_preci_int_return
+
+Intro · about 0:15 · 11 cameras · 16 subtitle lines
+
+Cast (4): jason, lucia, zz_female_167cm, zz_male_182cm
+
+Vehicles: eboost, metromule
+
+Props: 6
+
+Return to penthouse bil_preci_mcs0_return_to_penthouse
+
+Mid-mission cutscene 0 · about 1:41 · 17 cameras · 32 subtitle lines
+
+Cast (12): bledar, dardan, erjon, giorgio_gallo, jason, lucia, preci_goon1, preci_goon2, preci_goon3, preci_goon4, preci_goon5, preci_goon6
+
+Props: 15
+
+Billionaire returns bil_preci_mcs1_billionaire_returns
+
+Mid-mission cutscene 1 · about 1:37 · 22 cameras · 40 subtitle lines
+
+Cast (4): dardan, giorgio_gallo, jason, lucia
+
+Props: 4
+
+Bil makes call bil_preci_mcs2_bil_makes_call
+
+Mid-mission cutscene 2 · about 0:27 · 23 cameras · 17 subtitle lines
+
+Cast (15): dardan, giorgio_gallo, jason, lucia, preci_gallery_swat1, preci_gallery_swat10, preci_gallery_swat11, preci_gallery_swat2, preci_gallery_swat3, preci_gallery_swat4, preci_gallery_swat5, preci_gallery_swat6, preci_gallery_swat7, preci_gallery_swat8, preci_gallery_swat9
+
+Vehicles: reblagts, riot
+
+Props: 8
+
+Player arrest bil_preci_mcs3_player_arrest
+
+Mid-mission cutscene 3 · about 0:14 · 3 cameras · 10 subtitle lines
+
+Cast (5): giorgio_gallo, lucia, preci_attorney, preci_guard1, preci_guard4
+
+Props: 7
+
+Plead bil_preci_mcs4_plead
+
+Mid-mission cutscene 4 · about 0:58 · 37 cameras · 44 subtitle lines
+
+Cast (4): captainaldomendez, jason, lucia, preci_deputy
+
+Vehicles: brigade
+
+Props: 4
+
+Rpg hits bil_preci_mcs5_rpg_hits
+
+Mid-mission cutscene 5 · about 0:31 · 10 cameras · 15 subtitle lines
+
+Cast (2): jason, preci_deputy
+
+Props: 8
+
+Enter warehouse bil_preci_mcs6_enter_warehouse
+
+Mid-mission cutscene 6 · about 0:49 · 10 cameras · 25 subtitle lines
+
+Cast (5): captainaldomendez, jason, preci_deputy, preci_swat1, preci_swat2
+
+Props: 7
+
+Approach precinct bil_preci_mcs7_approach_precinct
+
+Mid-mission cutscene 7 · about 0:24 · 7 cameras · 4 subtitle lines
+
+Cast (2): lucia, preci_swat1
+
+Vehicles: buffalo6, sanchez, tailgater2
+
+Call lawyer bil_preci_mcs8_call_lawyer
+
+Mid-mission cutscene 8 · about 1:49 · 9 cameras · 41 subtitle lines
+
+Cast (5): lucia, preci_businessman1, preci_passerbym1, preci_passerbym2, preci_vagrant1
+
+Vehicles: alvinov1, buffalo6, montagne
+
+Props: 3
+
+The End of the Road
+
+Story mission · 89 scenes · about 29:30 · subtitles on the mission page
+
+Establisher bil_pent_mcs1_establisher
+
+Mid-mission cutscene 1 · about 0:26 · 9 cameras · 5 subtitle lines
+
+Cast (3): giorgio_gallo, jason, lucia
+
+Vehicles: buzzard, seasparrow
+
+Props: 2
+
+Confront bil_pent_mcs2_confront
+
+Mid-mission cutscene 2 · about 0:49 · 20 cameras · 6 subtitle lines
+
+Cast (3): dardan, giorgio_gallo, jason
+
+Vehicles: valkyrie
+
+Props: 8
+
+Heli jump bil_pent_mcs3_heli_jump
+
+Mid-mission cutscene 3 · about 0:23 · 18 cameras · 5 subtitle lines
+
+Cast (3): dardan, giorgio_gallo, lucia
+
+Vehicles: buzzard, seasparrow, valkyrie
+
+Props: 3
+
+Crane collapse bil_pent_mcs4_crane_collapse
+
+Mid-mission cutscene 4 · about 0:12 · 7 cameras · 7 subtitle lines
+
+Cast (4): dardan, giorgio_gallo, jason, lucia
+
+Vehicles: valkyrie
+
+Props: 7
+
+Enter car bil_pent_mcs6_enter_car
+
+Mid-mission cutscene 6 · about 0:30 · 16 cameras · 7 subtitle lines
+
+Cast (2): jason, lucia
+
+Vehicles: valkyrie, zorrusso
+
+Props: 3
+
+Car crash bil_pent_mcs7_car_crash
+
+Mid-mission cutscene 7 · about 0:53 · 25 cameras · 20 subtitle lines
+
+Cast (4): dardan, giorgio_gallo, jason, lucia
+
+Vehicles: valkyrie, zorrusso
+
+Props: 5
+
+High escape bil_pent_mcs8_high_escape
+
+Mid-mission cutscene 8 · about 0:46 · 25 cameras · 6 subtitle lines
+
+Cast (19): jason, lucia, pent_bystander10, pent_bystander11, pent_bystander13, pent_bystander15, pent_bystander16, pent_bystander17, pent_bystander18, pent_bystander6, pent_constructcop1, pent_constructcop10, pent_constructcop11, pent_constructcop13, pent_constructcop5, pent_constructcop6, pent_constructcop7, pent_constructcop8, pent_constructcop9
+
+Vehicles: manana
+
+Props: 9
+
+High warn bil_pent_mcs9_high_warn
+
+Mid-mission cutscene 9 · about 0:35 · 15 cameras · 10 subtitle lines
+
+Cast (14): cal_brother_in_law, cal_sister, calthompson, crb_parakeet_monk_m_00, jason, lucia, pent_bridgecop2, pent_bridgecop6, pent_bridgecop7, pent_bridgecop8, pent_detective, swat_cop_1, swat_cop_2, swat_cop_3
+
+Vehicles: lowline, manana
+
+Props: 4
+
+High stop bil_pent_mcs10_high_stop
+
+Mid-mission cutscene 10 · about 1:53 · 79 cameras
+
+Cast (14): jason, lucia, pent_bridgecop1, pent_bridgecop2, pent_bridgecop3, pent_bridgecop4, pent_bridgecop5, pent_bridgecop6, pent_bridgecop7, pent_bridgecop8, pent_xbridgecop1, pent_xbridgecop2, pent_xbridgecop3, pent_xbridgecop4
+
+Vehicles: lowline, manana, polmav
+
+Props: 5
+
+High good consequence bil_pent_mcs11_high_good_consequence
+
+Mid-mission cutscene 11 · about 0:21 · 6 cameras
+
+Cast (10): jason, lucia, pent_bridgecop1, pent_bridgecop2, pent_bridgecop3, pent_bridgecop4, pent_bridgecop5, pent_bridgecop6, pent_bridgecop7, pent_bridgecop8
+
+Vehicles: manana
+
+Props: 4
+
+High bad consequence bil_pent_mcs12_high_bad_consequence
+
+Mid-mission cutscene 12 · about 0:56 · 9 cameras
+
+Cast (9): jason, lucia, pent_bridgecop10, pent_bridgecop11, pent_bridgecop12, pent_bridgecop13, pent_bridgecop15, pent_bridgecop16, pent_bridgecop9
+
+Vehicles: buffalo6, manana, polmav, rhode
+
+Props: 5
+
+Low good bil_pent_mcs14_low_good
+
+Mid-mission cutscene 14 · about 1:15 · 21 cameras
+
+Cast (11): jason, lucia, pent_constructcop1, pent_constructcop11, pent_constructcop2, pent_constructcop4, pent_constructcop5, pent_constructcop6, pent_constructcop7, pent_constructcop8, pent_constructcop9
+
+Props: 10
+
+Low bad bil_pent_mcs15_low_bad
+
+Mid-mission cutscene 15 · about 0:43 · 20 cameras
+
+Cast (10): jason, lucia, pent_constructcop2, pent_constructcop3, pent_constructcop4, pent_constructcop5, pent_constructcop6, pent_constructcop7, pent_constructcop8, pent_constructcop9
+
+Props: 4
+
+Taken deal bil_pent_mcs17_taken_deal
+
+Mid-mission cutscene 17 · about 2:03 · 65 cameras
+
+Cast (15): captainaldomendez, jason, lucia, pent_constructcop1, pent_constructcop10, pent_constructcop11, pent_constructcop12, pent_constructcop13, pent_constructcop3, pent_constructcop5, pent_constructcop7, pent_constructcop8, pent_constructcop9, pent_dirtycop1, pent_police1
+
+Vehicles: granger
+
+Props: 7
+
+Prepare jump bil_pent_mcs18_prepare_jump
+
+Mid-mission cutscene 18 · about 0:16 · 13 cameras · 5 subtitle lines
+
+Cast (4): dardan, giorgio_gallo, jason, lucia
+
+Vehicles: valkyrie, zorrusso
+
+Deal bil_pent_mcs19_deal
+
+Mid-mission cutscene 19 · about 0:04 · 1 camera
+
+Cast (4): lucia, pent_fixer, pent_officer1, preci_attorney
+
+Props: 6
+
+Pre black screen bil_pent_mcs19_pre_black_screen
+
+Mid-mission cutscene 19 · about 0:14 · 4 cameras
+
+Props: 1
+
+Intake bil_pent_mcs20_intake
+
+Mid-mission cutscene 20 · about 0:05 · 8 cameras
+
+Cast (3): jason, pent_prison_guard1, pent_prison_guard2
+
+Props: 4
+
+Pre black screen bil_pent_mcs20_pre_black_screen
+
+Mid-mission cutscene 20 · about 0:06 · 2 cameras
+
+Props: 1
+
+Leaving bil_pent_mcs21_leaving
+
+Mid-mission cutscene 21 · about 0:08 · 3 cameras
+
+Cast (1): lucia
+
+Vehicles: grouse
+
+Props: 2
+
+Pre black screen bil_pent_mcs21_pre_black_screen
+
+Mid-mission cutscene 21 · about 0:06 · 6 cameras
+
+Props: 1
+
+New cell bil_pent_mcs22_new_cell
+
+Mid-mission cutscene 22 · about 0:08 · 1 camera
+
+Cast (3): jason, pent_prison_guard1, pent_prisoner_1
+
+Props: 4
+
+Pre black screen bil_pent_mcs22_pre_black_screen
+
+Mid-mission cutscene 22 · about 0:04 · 1 camera
+
+Props: 1
+
+Arrives bil_pent_mcs23_arrives
+
+Mid-mission cutscene 23 · about 0:17 · 6 cameras
+
+Cast (2): lucia, miacaminos
+
+Vehicles: akane, grouse
+
+Pre black screen bil_pent_mcs23_pre_black_screen
+
+Mid-mission cutscene 23 · about 0:06 · 8 cameras
+
+Props: 1
+
+Cafeteria bil_pent_mcs24_cafeteria
+
+Mid-mission cutscene 24 · about 0:08 · 6 cameras
+
+Cast (22): jason, pent_prison_canteen1, pent_prison_canteen2, pent_prisoner_10, pent_prisoner_12, pent_prisoner_13, pent_prisoner_14, pent_prisoner_15, pent_prisoner_16, pent_prisoner_17, pent_prisoner_18, pent_prisoner_19, pent_prisoner_2, pent_prisoner_20, pent_prisoner_22, pent_prisoner_23, pent_prisoner_24, pent_prisoner_4, pent_prisoner_5, pent_prisoner_7, pent_prisoner_8, pent_prisoner_9
+
+Props: 6
+
+Pre black screen bil_pent_mcs24_pre_black_screen
+
+Mid-mission cutscene 24 · about 0:08 · 2 cameras
+
+Props: 1
+
+Aunt greet bil_pent_mcs25_aunt_greet
+
+Mid-mission cutscene 25 · about 0:13 · 7 cameras
+
+Cast (8): diego, lucia, miacaminos, pent_daughter, pent_twin1, pent_twin2, tia_lorena, tommy_toddler
+
+Props: 3
+
+Pre black screen bil_pent_mcs25_pre_black_screen
+
+Mid-mission cutscene 25 · about 0:13 · 9 cameras
+
+Props: 1
+
+Benches bil_pent_mcs26_benches
+
+Mid-mission cutscene 26 · about 0:04 · 2 cameras
+
+Cast (12): jason, pent_prisoner_10, pent_prisoner_12, pent_prisoner_14, pent_prisoner_2, pent_prisoner_3, pent_prisoner_4, pent_prisoner_5, pent_prisoner_6, pent_prisoner_7, pent_prisoner_8, pent_prisoner_9
+
+Props: 1
+
+Pre black screen bil_pent_mcs26_pre_black_screen
+
+Mid-mission cutscene 26 · about 0:04 · 2 cameras
+
+Props: 1
+
+Aunt yard bil_pent_mcs27_aunt_yard
+
+Mid-mission cutscene 27 · about 0:23 · 13 cameras
+
+Cast (8): diego, lucia, miacaminos, pent_daughter, pent_twin1, pent_twin2, tia_lorena, tommy_toddler
+
+Props: 4
+
+Pre black screen bil_pent_mcs27_pre_black_screen
+
+Mid-mission cutscene 27 · about 0:15 · 8 cameras
+
+Props: 1
+
+New home bil_pent_mcs28_new_home
+
+Mid-mission cutscene 28 · about 0:10 · 4 cameras
+
+Cast (3): crm_dog_boxer_m_00, lucia, tommy_toddler
+
+Props: 3
+
+Pre black screen bil_pent_mcs28_pre_black_screen
+
+Mid-mission cutscene 28 · about 0:06 · 1 camera
+
+Props: 1
+
+Pre black screen bil_pent_mcs29_pre_black_screen
+
+Mid-mission cutscene 29 · about 0:06 · 4 cameras
+
+Props: 1
+
+Working bil_pent_mcs29_working
+
+Mid-mission cutscene 29 · about 0:07 · 3 cameras
+
+Cast (6): lucia, pent_customer1, pent_customer2, pent_customer5, zz_female_167cm, zz_male_182cm
+
+Props: 5
+
+Home reads bil_pent_mcs30_home_reads
+
+Mid-mission cutscene 30 · about 0:12 · 4 cameras
+
+Cast (3): lucia, miacaminos, tommy_toddler
+
+Props: 3
+
+Pre black screen bil_pent_mcs30_pre_black_screen
+
+Mid-mission cutscene 30 · 2 cameras
+
+Props: 1
+
+Diner funds bil_pent_mcs32_diner_funds
+
+Mid-mission cutscene 32 · about 0:12 · 2 cameras
+
+Cast (1): lucia
+
+Props: 3
+
+Videos: txt_bil_pent_mcs32_diner_funds_jason_alive_01, txt_bil_pent_mcs32_diner_funds_jason_dead_01
+
+Pre black screen bil_pent_mcs32_pre_black_screen
+
+Mid-mission cutscene 32 · 1 camera
+
+Props: 1
+
+Meeting suite bil_pent_mcs34_meeting_suite
+
+Mid-mission cutscene 34 · about 0:10 · 2 cameras
+
+Cast (8): abe_gonzalez, lucia, pent_bodyguard1, pent_bodyguard2, pent_bodyguard3, pent_suit1, pent_suit2, pent_suit3
+
+Props: 6
+
+Pre black screen bil_pent_mcs34_pre_black_screen
+
+Mid-mission cutscene 34 · about 0:07 · 1 camera
+
+Props: 1
+
+Meeting debrief bil_pent_mcs35_meeting_debrief
+
+Mid-mission cutscene 35 · about 0:21 · 2 cameras
+
+Cast (3): abe_gonzalez, lucia, zz_male_182cm
+
+Vehicles: baller2
+
+Props: 3
+
+Motel bil_pent_mcs36_motel
+
+Mid-mission cutscene 36 · about 0:10 · 4 cameras
+
+Cast (1): lucia
+
+Props: 5
+
+Videos: bil_pent_mcs36_motel_phone, txt_bil_pent_mcs36_motel_jason_alive_01
+
+Pre black screen bil_pent_mcs36_pre_black_screen
+
+Mid-mission cutscene 36 · about 0:04 · 1 camera
+
+Props: 1
+
+Cell reading bil_pent_mcs37_cell_reading
+
+Mid-mission cutscene 37 · about 0:17 · 6 cameras
+
+Cast (2): jason, pent_mail_guy
+
+Props: 8
+
+Pre black screen bil_pent_mcs37_pre_black_screen
+
+Mid-mission cutscene 37 · about 0:16 · 1 camera
+
+Props: 1
+
+Driving bil_pent_mcs38_driving
+
+Mid-mission cutscene 38 · about 0:04 · 1 camera
+
+Cast (1): lucia
+
+Vehicles: ganado
+
+Release bil_pent_mcs39_release
+
+Mid-mission cutscene 39 · about 0:31 · 7 cameras
+
+Cast (4): jason, lucia, tommy, zz_male_182cm
+
+Vehicles: ganado, stanier
+
+Props: 1
+
+Drive off bil_pent_mcs41_drive_off
+
+Mid-mission cutscene 41 · about 0:08 · 4 cameras
+
+Cast (3): jason, lucia, tommy
+
+Vehicles: ganado
+
+Pre black screen bil_pent_mcs41_pre_black_screen
+
+Mid-mission cutscene 41 · about 0:06 · 2 cameras
+
+Props: 1
+
+Pre black screen bil_pent_mcs42_pre_black_screen
+
+Mid-mission cutscene 42 · about 0:24 · 5 cameras
+
+Props: 1
+
+Visit bil_pent_mcs42_visit
+
+Mid-mission cutscene 42 · about 0:25 · 17 cameras
+
+Cast (7): jason, lucia, pent_prison_guard2, pent_prisoner_10, pent_prisoner_2, pent_prisoner_4, tommy
+
+Props: 2
+
+Home funds bil_pent_mcs43_home_funds
+
+Mid-mission cutscene 43 · about 0:14 · 2 cameras
+
+Cast (1): lucia
+
+Props: 3
+
+Videos: txt_bil_pent_mcs43_home_funds_jason_alive_01, txt_bil_pent_mcs43_home_funds_jason_alive_02
+
+Pre black screen bil_pent_mcs43_pre_black_screen
+
+Mid-mission cutscene 43 · about 0:06 · 1 camera
+
+Props: 1
+
+Fancy home bil_pent_mcs44_fancy_home
+
+Mid-mission cutscene 44 · about 0:17 · 10 cameras
+
+Cast (8): diego, lucia, miacaminos, pent_daughter, pent_twin1, pent_twin2, tia_lorena, tommy
+
+Vehicles: tiptruck
+
+Props: 10
+
+Pre black screen bil_pent_mcs44_pre_black_screen
+
+Mid-mission cutscene 44 · about 0:10 · 9 cameras
+
+Props: 1
+
+Overwatch bil_pent_mcs45_overwatch
+
+Mid-mission cutscene 45 · about 0:14 · 7 cameras
+
+Cast (10): crm_dog_malinoisbelgian_m_00, diego, jason, lucia, miacaminos, pent_daughter, pent_twin1, pent_twin2, tia_lorena, tommy
+
+Vehicles: alvinov1, tulip
+
+Props: 4
+
+Pre black screen bil_pent_mcs45_pre_black_screen
+
+Mid-mission cutscene 45 · about 0:08 · 3 cameras
+
+Props: 1
+
+Home bag bil_pent_mcs46_home_bag
+
+Mid-mission cutscene 46 · about 0:28 · 8 cameras
+
+Cast (3): crm_dog_malinoisbelgian_m_00, jason, lucia
+
+Vehicles: tulip
+
+Props: 4
+
+Pre black screen bil_pent_mcs46_pre_black_screen
+
+Mid-mission cutscene 46 · about 0:20 · 3 cameras
+
+Props: 1
+
+Highway bil_pent_mcs48_highway
+
+Mid-mission cutscene 48 · about 0:11 · 6 cameras
+
+Cast (3): crm_dog_malinoisbelgian_m_00, jason, lucia
+
+Vehicles: alvinov1, tulip
+
+Props: 1
+
+Pre black screen bil_pent_mcs48_pre_black_screen
+
+Mid-mission cutscene 48 · about 0:35 · 5 cameras
+
+Props: 1
+
+Alone bil_pent_mcs49_alone
+
+Mid-mission cutscene 49 · about 0:18 · 3 cameras
+
+Cast (1): lucia
+
+Vehicles: grouse
+
+Props: 4
+
+Pre black screen bil_pent_mcs49_pre_black_screen
+
+Mid-mission cutscene 49 · about 0:13 · 1 camera
+
+Props: 1
+
+Aunt gift bil_pent_mcs50_aunt_gift
+
+Mid-mission cutscene 50 · about 0:13 · 5 cameras
+
+Cast (2): abe_gonzalez, tia_lorena
+
+Props: 2
+
+Pre black screen bil_pent_mcs50_pre_black_screen
+
+Mid-mission cutscene 50 · about 0:08 · 5 cameras
+
+Props: 1
+
+Aunt sign bil_pent_mcs51_aunt_sign
+
+Mid-mission cutscene 51 · about 0:08 · 3 cameras
+
+Cast (3): abe_gonzalez, tia_lorena, tommy
+
+Props: 4
+
+Pre black screen bil_pent_mcs51_pre_black_screen
+
+Mid-mission cutscene 51 · about 0:08 · 5 cameras
+
+Props: 1
+
+Friend fish bil_pent_mcs52_friend_fish
+
+Mid-mission cutscene 52 · about 0:08 · 2 cameras
+
+Cast (1): calthompson
+
+Vehicles: lurepredator
+
+Props: 2
+
+Pre black screen bil_pent_mcs52_pre_black_screen
+
+Mid-mission cutscene 52 · about 0:18 · 3 cameras
+
+Props: 1
+
+Friend bar bil_pent_mcs53_friend_bar
+
+Mid-mission cutscene 53 · 2 cameras
+
+Cast (3): calthompson, zz_female_172cm, zz_male_187cm
+
+Props: 2
+
+Pre black screen bil_pent_mcs53_pre_black_screen
+
+Mid-mission cutscene 53 · about 0:06 · 1 camera
+
+Props: 1
+
+Boss cruise bil_pent_mcs54_boss_cruise
+
+Mid-mission cutscene 54 · about 0:02 · 3 cameras
+
+Cast (4): brian, loriheder*, zz_female_162cm, zz_male_172cm
+
+Props: 5
+
+Pre black screen bil_pent_mcs54_pre_black_screen
+
+Mid-mission cutscene 54 · about 0:08 · 4 cameras
+
+Props: 1
+
+Pre black screen bil_pent_mcs55_pre_black_screen
+
+Mid-mission cutscene 55 · about 0:07 · 4 cameras
+
+Props: 1
+
+Touring bil_pent_mcs55_touring
+
+Mid-mission cutscene 55 · about 0:14 · 6 cameras
+
+Cast (7): baelux, drequan, pent_crew1, pent_crew2, pent_crew3, roxyrashad, zz_male_182cm
+
+Props: 3
+
+Contact beach bil_pent_mcs56_contact_beach
+
+Mid-mission cutscene 56 · about 0:09 · 2 cameras
+
+Cast (3): kat, kats_son, mattia
+
+Props: 7
+
+Pre black screen bil_pent_mcs56_pre_black_screen
+
+Mid-mission cutscene 56 · about 0:09 · 4 cameras
+
+Props: 1
+
+Pre black screen bil_pent_mcs57_pre_black_screen
+
+Mid-mission cutscene 57 · about 0:51 · 2 cameras
+
+Props: 1
+
+Swamp bil_pent_mcs57_swamp
+
+Mid-mission cutscene 57 · about 0:07 · 3 cameras
+
+Cast (2): crb_egret_great_m_00, crr_alligator_american_m_00
+
+Friend files bil_pent_mcs58_friend_files
+
+Mid-mission cutscene 58 · about 0:27 · 7 cameras · 8 subtitle lines
+
+Cast (1): calthompson
+
+Props: 4
+
+Drifter bil_pent_mcs59_drifter
+
+Mid-mission cutscene 59 · about 0:25 · 4 cameras
+
+Cast (1): lucia
+
+Vehicles: grouse
+
+Props: 1
+
+Pre black screen bil_pent_mcs59_pre_black_screen
+
+Mid-mission cutscene 59 · about 0:31 · 2 cameras
+
+Props: 1
+
+Int1a bil_pent_int1a
+
+Cutscene · about 0:36 · 14 cameras
+
+Cast (7): calthompson, crb_pelican_browneastern_m_00, jason, loriheder*, lucia, zz_female_162cm, zz_male_187cm
+
+Vehicles: erode
+
+Props: 9
+
+Int1b bil_pent_int1b
+
+Cutscene · about 1:07 · 22 cameras
+
+Cast (5): brian, calthompson, jason, loriheder*, lucia
+
+Vehicles: seasparrow
+
+Props: 2
+
+Int2a bil_pent_int2a
+
+Cutscene · about 1:13 · 14 cameras
+
+Cast (5): captainaldomendez, jason, lucia, pent_police1, pent_police2
+
+Vehicles: buzzard
+
+Props: 8
+
+Int2b bil_pent_int2b
+
+Cutscene · about 0:19 · 3 cameras
+
+Cast (5): captainaldomendez, jason, lucia, pent_police1, pent_police2
+
+Vehicles: buzzard
+
+Props: 5
+
+ANT_RECOV
+
+Story mission · 1 scene · about 0:30 · subtitles on the mission page
+
+Intro ant_recov_int
+
+Intro · about 0:30 · 21 cameras · 32 subtitle lines
+
+Cast (3): evelyn, jason, lucia
+
+Props: 10
+
+Dubious Provenance
+
+Story mission · 1 scene · about 2:19 · subtitles on the mission page
+
+Intro ant_intro_int
+
+Intro · about 2:19 · 78 cameras · 96 subtitle lines
+
+Cast (4): evelyn, halifax, jason, lucia
+
+Props: 20
+
+Operation Savage Glory
+
+Story mission · 1 scene · about 3:24 · subtitles on the mission page
+
+Intro bil_law_int
+
+Intro · about 3:24 · 55 cameras · 73 subtitle lines
+
+Cast (4): abe_gonzalez, cts_data_reception1, jason, lucia
+
+Props: 10
+
+Island Dreams
+
+Story mission · 4 scenes · about 3:34 · subtitles on the mission page
+
+Intro csc_trh_chart_int
+
+Intro · about 0:37 · 16 cameras · 42 subtitle lines
+
+Cast (5): chart_bachelor, chart_bestman, chart_friend, jason, kenton
+
+Vehicles: seaenchantress
+
+Props: 16
+
+Rivals arrive rs1 csc_trh_chart_mcs1_rivals_arrive_rs1
+
+Mid-mission cutscene 1 · about 2:23 · 35 cameras · 62 subtitle lines
+
+Cast (7): cameron, chart_bachelor, chart_bestman, chart_friend, jason, kenton, todd_bancroft
+
+Vehicles: fortune, seaenchantress
+
+Props: 12
+
+Outro csc_trh_chart_ext
+
+Outro · about 0:11 · 2 cameras
+
+Cast (5): chart_bachelor, chart_bestman, chart_friend, jason, kenton
+
+Vehicles: seaenchantress
+
+Props: 6
+
+Rs1 csc_trh_chart_ext_rs1
+
+Outro · about 0:23 · 14 cameras · 21 subtitle lines
+
+Cast (5): chart_bachelor, chart_bestman, chart_friend, jason, kenton
+
+Vehicles: seaenchantress, stanierg2
+
+Props: 3
+
+Play Nurse
+
+Story mission · 1 scene · about 0:00 · subtitles on the mission page
+
+Intro mtl_check_int
+
+Intro · 24 cameras · 41 subtitle lines
+
+Cast (2): jason, lucia
+
+Props: 11
+
+COM_SFH_FLTPK
+
+Story mission · 1 scene · about 1:45 · subtitles on the mission page
+
+Outro com_sfh_fltpk_ext
+
+Outro · about 1:45 · 31 cameras
+
+Cast (2): jason, lucia
+
+Props: 36
+
+ANT_GIVE
+
+Story mission · 1 scene · about 0:43 · subtitles on the mission page
+
+Intro ant_give_int
+
+Intro · about 0:43 · 8 cameras · 15 subtitle lines
+
+Cast (3): halifax, jason, lucia
+
+Props: 1
+
+Hidden Charges
+
+Story mission · 2 scenes · about 3:15 · subtitles on the mission page
+
+Intro ban_pkbmb_int
+
+Intro · about 2:23 · 52 cameras · 76 subtitle lines
+
+Cast (4): jason, karim, lucia, raul
+
+Props: 20
+
+Outro ban_pkbmb_ext
+
+Outro · about 0:51 · 36 cameras · 42 subtitle lines
+
+Cast (3): jason, karim, lucia
+
+Vehicles: shifter
+
+Props: 3
+
+ANT
+
+1 scene · about 1:26 · not linked to a story mission (code ANT)
+
+Save ext ant_save_ext
+
+Outro · about 1:26 · 29 cameras
+
+Cast (4): evelyn, halifax, jason, lucia
+
+Props: 6
+
+CI
+
+1 scene · about 0:03 · not linked to a story mission (code CI)
+
+Up fridrink ext ci_up_fridrink_ext
+
+Outro · about 0:03 · 5 cameras
+
+Cast (2): calthompson, jason
+
+Props: 1
+
+CLB
+
+1 scene · about 1:36 · not linked to a story mission (code CLB)
+
+Catch int clb_catch_int
+
+Intro · about 1:36 · 20 cameras
+
+Cast (3): drequan, jason, lucia
+
+Props: 13
+
+Videos: clb_catch_int_dre_phone
+
+COA_RAID
+
+6 scenes · about 5:58 · not linked to a story mission (code COA_RAID)
+
+Ext1 coa_raid_ext1
+
+Cutscene · about 3:31 · 72 cameras · 59 subtitle lines
+
+Cast (7): crm_dog_malinoisbelgian_m_00, dardan, giorgio_gallo, hitman, jason, kevin_kueh, lucia
+
+Vehicles: bison3800, burrito, cargobob
+
+Props: 19
+
+Ext2 coa_raid_ext2
+
+Outro (ext2) · about 0:51 · 24 cameras · 35 subtitle lines
+
+Cast (3): giorgio_gallo, jason, lucia
+
+Props: 4
+
+Exit tunnel coa_raid_mcs1_exit_tunnel
+
+Mid-mission cutscene 1 · about 0:19 · 7 cameras · 4 subtitle lines
+
+Cast (3): liz_jackson, lucia, vinny_capsik
+
+Props: 1
+
+Heli arrive coa_raid_mcs3_heli_arrive
+
+Mid-mission cutscene 3 · about 0:18 · 3 cameras · 8 subtitle lines
+
+Cast (3): crm_dog_malinoisbelgian_m_00, jason, kevin_kueh
+
+Vehicles: cargobob
+
+Props: 3
+
+Open shutter coa_raid_mcs4_open_shutter
+
+Mid-mission cutscene 4 · about 0:19 · 8 cameras · 6 subtitle lines
+
+Cast (7): bledar, dardan, erjon, jasir, liz_jackson, lucia, vinny_capsik
+
+Vehicles: bison3800
+
+Props: 7
+
+Airlift product coa_raid_mcs5_airlift_product
+
+Mid-mission cutscene 5 · about 0:39 · 46 cameras · 23 subtitle lines
+
+Cast (9): bledar, dardan, erjon, jasir, jason, kevin_kueh, liz_jackson, lucia, vinny_capsik
+
+Vehicles: bison1800, bison3800, buffalo6, cargobob
+
+Props: 13
+
+COLLEHUNT
+
+3 scenes · about 2:23 · not linked to a story mission (code COLLEHUNT)
+
+Tutorial intro collehunt_mcs1_tutorial_intro
+
+Cutscene · about 0:25 · 17 cameras
+
+Cast (2): cs_bret_vogel, jason
+
+Props: 6
+
+Tutorial outro collehunt_mcs2_tutorial_outro
+
+Cutscene · about 0:54 · 9 cameras
+
+Cast (3): crm_deer_whitetailed_f_00, cs_bret_vogel, jason
+
+Vehicles: bison1800
+
+Props: 6
+
+Strand outro collehunt_mcs3_strand_outro
+
+Cutscene · about 1:04 · 13 cameras
+
+Cast (2): cs_bret_vogel, jason
+
+Vehicles: rebel
+
+Props: 3
+
+COLLEWPC
+
+1 scene · about 0:37 · not linked to a story mission (code COLLEWPC)
+
+Final vehicle collewpc_mcs1_final_vehicle
+
+Cutscene · about 0:37 · 12 cameras
+
+Cast (3): jason, lucia, wyman
+
+Vehicles: deviant
+
+Props: 2
+
+COM
+
+4 scenes · about 2:21 · not linked to a story mission (code COM)
+
+Deal cook ext com_deal_cook_ext
+
+Outro · about 0:24 · 5 cameras
+
+Cast (3): dook, jason, tyronerusso
+
+Vehicles: jubilee
+
+Deal cook int com_deal_cook_int
+
+Intro · about 0:38 · 4 cameras
+
+Cast (3): dook, jason, tyronerusso
+
+Vehicles: jubilee
+
+Props: 3
+
+Deal cook mcs1 exit tunnel com_deal_cook_mcs1_exit_tunnel
+
+Mid-mission cutscene 1 · about 0:16 · 9 cameras
+
+Cast (3): jason, rocky_chavez, tyronerusso
+
+Up mlspm mcs1 manager confront com_up_mlspm_mcs1_manager_confront
+
+Mid-mission cutscene 1 · about 1:02 · 22 cameras
+
+Cast (2): linda, lucia
+
+Props: 4
+
+CSC
+
+3 scenes · about 4:20 · not linked to a story mission (code CSC)
+
+Srs intro mcs2 post race chat csc_srs_intro_mcs2_post_race_chat
+
+Mid-mission cutscene 2 · about 1:34 · 37 cameras · 60 subtitle lines
+
+Cast (5): ctsracegbdriver1, ctsracegbpassenger1, jason, lucia, yagojimenez
+
+Vehicles: elegy, jugular
+
+Srs race mcs1 pre race chat csc_srs_race_mcs1_pre_race_chat
+
+Mid-mission cutscene 1 · about 0:12 · 14 cameras · 9 subtitle lines
+
+Cast (5): acr_sr_manuel, ctsracegbpassenger1, jason, lucia, yagojimenez
+
+Vehicles: elegy
+
+Trh rival int csc_trh_rival_int
+
+Intro · about 2:33 · 38 cameras · 59 subtitle lines
+
+Cast (4): cameron, jason, kenton, todd_bancroft
+
+Vehicles: reclaimer
+
+Props: 16
+
+CSC_DRT_FINAL
+
+3 scenes · about 1:07 · not linked to a story mission (code CSC_DRT_FINAL)
+
+Intro csc_drt_final_int
+
+Intro · about 0:46 · 27 cameras · 55 subtitle lines
+
+Cast (8): billy, cts_brittney, cts_ian, cts_ricky, cts_sam, jason, lucia, wyman
+
+Vehicles: cliffhanger, impaler5, manchez, reclaimerclassic, sanchez
+
+Props: 16
+
+First aid csc_drt_final_mcs1_first_aid
+
+Mid-mission cutscene 1 · about 0:06 · 10 cameras · 11 subtitle lines
+
+Cast (6): billy, cts_drtfnl_fcmember5, cts_drtfnl_fcmember6, cts_sam, jason, lucia
+
+Vehicles: impaler5, nightblade2, zombieb
+
+Props: 11
+
+Outro csc_drt_final_ext
+
+Outro · about 0:15 · 15 cameras · 32 subtitle lines
+
+Cast (3): billy, jason, lucia
+
+Vehicles: cliffhanger, feroci
+
+Props: 5
+
+Mall Rats
+
+2 scenes · about 2:18 · not linked to a story mission (code CSC_DRT_MALL)
+
+Exiting mall csc_drt_mall_mcs1_exiting_mall
+
+Mid-mission cutscene 1 · 3 cameras · 2 subtitle lines
+
+Cast (4): billy, cts_sam, jason, lucia
+
+Vehicles: animus, buffalo6, feroci, mule, sanchez
+
+Props: 2
+
+Outro csc_drt_mall_ext
+
+Outro · about 2:18 · 42 cameras · 64 subtitle lines
+
+Cast (4): billy, cts_ian, jason, lucia
+
+Vehicles: bogan, buffalo, sanchez, taco, tailgater2
+
+Props: 9
+
+Dodo, Rise!
+
+5 scenes · about 6:06 · not linked to a story mission (code CSC_ECO_FINAL)
+
+Intro csc_eco_final_int
+
+Intro · about 0:26 · 14 cameras · 16 subtitle lines
+
+Cast (3): cts_ecofnl_contact, jason, lucia
+
+Props: 5
+
+Egg hatch csc_eco_final_mcs1_egg_hatch
+
+Mid-mission cutscene 1 · about 2:27 · 58 cameras · 48 subtitle lines
+
+Cast (4): crb_dodo_generic_f_00, cts_jeff, jason, lucia
+
+Vehicles: dominatorclassic, moocher
+
+Props: 8
+
+Videos: txt_csc_eco_final_mcs1_egg_hatch, txt_csc_eco_final_mcs1_egg_hatch_jason, txt_csc_eco_final_mcs1_egg_hatch_lucia
+
+Meet vet csc_eco_final_mcs2_meet_vet
+
+Mid-mission cutscene 2 · about 1:24 · 38 cameras · 62 subtitle lines
+
+Cast (4): crb_dodo_generic_f_01, cts_ecofnl_vet1, jason, lucia
+
+Props: 13
+
+Tower ambush csc_eco_final_mcs3_tower_ambush
+
+Mid-mission cutscene 3 · about 0:21 · 19 cameras · 21 subtitle lines
+
+Cast (8): crb_dodo_generic_f_02, cts_ecofnl_mutagent1, cts_ecofnl_mutagent2, cts_ecofnl_mutagent4, cts_ecofnl_mutagent5, cts_ecofnl_mutagent6, jason, lucia
+
+Vehicles: cliffhanger, landstalker2
+
+Props: 3
+
+Outro csc_eco_final_ext
+
+Outro · about 1:28 · 24 cameras · 36 subtitle lines
+
+Cast (6): crb_dodo_generic_f_02, cts_ecofnl_assistant1, cts_ecofnl_assistant2, cts_yvonne, jason, lucia
+
+Props: 1
+
+Twin Flames
+
+3 scenes · about 1:36 · not linked to a story mission (code CSC_ECO_FRACK)
+
+Intro csc_eco_frack_int
+
+Intro · about 0:12 · 15 cameras · 25 subtitle lines
+
+Cast (4): cts_steve, cts_tyler, jason, lucia
+
+Vehicles: guardiantx2
+
+Props: 4
+
+Twin flame csc_eco_frack_mcs1_twin_flame
+
+Mid-mission cutscene 1 · about 0:22 · 20 cameras · 17 subtitle lines
+
+Cast (4): cts_steve, cts_tyler, jason, lucia
+
+Outro csc_eco_frack_ext
+
+Outro · about 1:01 · 18 cameras · 18 subtitle lines
+
+Cast (6): cts_frack_medic1, cts_frack_worker1, cts_frack_worker2, cts_steve, jason, lucia
+
+Vehicles: ambulance
+
+Props: 5
+
+CSC_ECO_MONK
+
+2 scenes · about 3:38 · not linked to a story mission (code CSC_ECO_MONK)
+
+Intro csc_eco_monk_int
+
+Intro · about 1:48 · 23 cameras · 53 subtitle lines
+
+Cast (4): cts_jeremy, cts_noah, jason, lucia
+
+Vehicles: hemming
+
+Props: 1
+
+Outro csc_eco_monk_ext
+
+Outro · about 1:49 · 26 cameras · 60 subtitle lines
+
+Cast (5): crm_chimpanzee_western_m_00, cts_jeremy, cts_noah, jason, lucia
+
+Vehicles: forklift, hemming
+
+Props: 1
+
+CSC_ECO_WHALE
+
+2 scenes · about 1:25 · not linked to a story mission (code CSC_ECO_WHALE)
+
+Intro csc_eco_whale_int
+
+Intro · about 1:07 · 21 cameras · 40 subtitle lines
+
+Cast (4): cts_aqrm_protest1, cts_rosebud, jason, lucia
+
+Vehicles: speedo
+
+Props: 3
+
+Outro csc_eco_whale_ext
+
+Outro · about 0:19 · 26 cameras · 32 subtitle lines
+
+Cast (5): crm_whale_orca_m_01, cts_aqrm_protest1, cts_rosebud, jason, lucia
+
+Vehicles: mb210, polmav
+
+Props: 3
+
+PEACH!
+
+4 scenes · about 5:17 · not linked to a story mission (code CSC_MLM_INITI)
+
+Cleansing csc_mlm_initi_mcs1_cleansing
+
+Mid-mission cutscene 1 · about 3:32 · 69 cameras · 64 subtitle lines
+
+Cast (9): andy, cts_bailey, cts_cellerica_cassie, cts_cellerica_jenna, cts_cellerica_lauren, cts_cellerica_megan, cts_cellerica_natalie, cts_mlm_tender1, lucia
+
+Props: 7
+
+Vehicle reveal csc_mlm_initi_mcs2_vehicle_reveal
+
+Mid-mission cutscene 2 · about 0:15 · 2 cameras · 2 subtitle lines
+
+Cast (2): andy, lucia
+
+Vehicles: caddy
+
+Sitonbenchtimepass csc_mlm_initi_mcs3_sitonbenchtimepass
+
+Mid-mission cutscene 3 · 2 cameras · 6 subtitle lines
+
+Cast (2): andy, lucia
+
+Props: 2
+
+Outro csc_mlm_initi_ext
+
+Outro · about 1:29 · 16 cameras · 37 subtitle lines
+
+Cast (3): andy, cts_felixtheten, lucia
+
+Vehicles: caddy
+
+Props: 5
+
+Puff Puff Pass
+
+4 scenes · about 4:27 · not linked to a story mission (code CSC_MLM_WRHS)
+
+Friend hostage csc_mlm_wrhs_mcs1_friend_hostage
+
+Mid-mission cutscene 1 · about 1:26 · 23 cameras
+
+Cast (2): andy, lucia
+
+Props: 4
+
+Friend hostage leadin csc_mlm_wrhs_mcs1_friend_hostage_leadin
+
+Mid-mission cutscene 1 · about 0:05 · 2 cameras
+
+Cast (2): cts_felixtheten, lucia
+
+Props: 1
+
+Ceo reveal csc_mlm_wrhs_mcs2_ceo_reveal
+
+Mid-mission cutscene 2 · about 0:43 · 11 cameras · 19 subtitle lines
+
+Cast (3): andy, cts_cecilia_richardson_real, lucia
+
+Props: 7
+
+Videos: csc_mlm_wrhs_mcs2_ceo_reveal_face
+
+Outro csc_mlm_wrhs_ext
+
+Outro · about 2:12 · 27 cameras · 39 subtitle lines
+
+Cast (5): andy, cts_bailey, cts_cecilia_richardson_real, cts_felixtheten, lucia
+
+Props: 9
+
+CSC_SRS_BYBST
+
+3 scenes · about 2:13 · not linked to a story mission (code CSC_SRS_BYBST)
+
+Intro csc_srs_bybst_int
+
+Intro · about 0:44 · 7 cameras · 21 subtitle lines
+
+Cast (2): jason, yagojimenez
+
+Vehicles: elegy
+
+Props: 3
+
+Drug deal csc_srs_bybst_mcs1_drug_deal
+
+Mid-mission cutscene 1 · about 1:30 · 22 cameras · 44 subtitle lines
+
+Cast (4): acr_sr_manuel, cts_bybst_gbdealer1, jason, yagojimenez
+
+Props: 18
+
+Outro csc_srs_bybst_ext
+
+Outro · 10 cameras · 15 subtitle lines
+
+Cast (2): jason, yagojimenez
+
+Vehicles: jugular
+
+Props: 2
+
+Bumper to Bumper
+
+3 scenes · about 2:39 · not linked to a story mission (code CSC_SRS_ROPES)
+
+Intro csc_srs_ropes_int
+
+Intro · about 1:44 · 24 cameras · 46 subtitle lines
+
+Cast (3): cts_ropes_cashier, jason, yagojimenez
+
+Vehicles: elegy
+
+Props: 2
+
+Modshop exit csc_srs_ropes_mcs1_modshop_exit
+
+Mid-mission cutscene 1 · about 0:41 · 6 cameras · 20 subtitle lines
+
+Cast (2): jason, yagojimenez
+
+Vehicles: elegy
+
+Props: 4
+
+Outro csc_srs_ropes_ext
+
+Outro · about 0:14 · 29 cameras · 44 subtitle lines
+
+Cast (2): jason, yagojimenez
+
+Vehicles: elegy
+
+Props: 3
+
+The Unknown Stuntman
+
+1 scene · about 2:20 · not linked to a story mission (code CSC_STU_INTRO)
+
+Intro csc_stu_intro_int
+
+Intro · about 2:20 · 18 cameras · 45 subtitle lines
+
+Cast (11): cts_papa_audacity, cts_stu_assistant1, cts_stu_assistant2, cts_stu_bystander1, cts_stu_bystander2, cts_stu_bystander3, cts_stu_bystander4, cts_stu_bystander5, cts_stu_bystander6, jason, lucia
+
+Vehicles: pulsebike
+
+Props: 10
+
+Videos: csc_stu_intro_int_promo_auda_pitch
+
+The AudaCity
+
+3 scenes · about 3:34 · not linked to a story mission (code CSC_STU_PARTY)
+
+Stunt reveal csc_stu_party_mcs1_stunt_reveal
+
+Mid-mission cutscene 1 · about 1:46 · 34 cameras · 50 subtitle lines
+
+Cast (19): cts_papa_audacity, cts_stu_assistant1, cts_stu_crewf1, cts_stu_crewf2, cts_stu_crewm1, cts_stu_crewm2, cts_stu_crowdf1, cts_stu_crowdf2, cts_stu_crowdm1, cts_stu_crowdm2, cts_stu_crowdm3, cts_stu_crowdm4, cts_stu_crowdm5, cts_stu_crowdm6, cts_stu_crowdm7, cts_stu_crowdm8, cts_stu_emcee, jason, lucia
+
+Vehicles: crane, supervolito
+
+Props: 9
+
+Pre stunt csc_stu_party_mcs2_pre_stunt
+
+Mid-mission cutscene 2 · about 1:16 · 28 cameras · 39 subtitle lines
+
+Cast (3): cts_papa_audacity, jason, lucia
+
+Vehicles: pulsebike
+
+Props: 4
+
+Rug pull reaction csc_stu_party_mcs3_rug_pull_reaction
+
+Mid-mission cutscene 3 · about 0:32 · 50 cameras · 15 subtitle lines
+
+Cast (30): cts_percy, cts_stu_assistant1, cts_stu_assistant2, cts_stu_crowdm1, cts_stu_crowdm3, cts_stu_crowdm4, cts_stu_crowdm5, cts_stu_crowdm6, cts_stu_crowdm7, cts_stu_crowdm8, cts_stu_dealergoon1, cts_stu_dealergoon2, cts_stu_party1, cts_stu_party17, cts_stu_party18, cts_stu_party19, cts_stu_party20, cts_stu_party21, cts_stu_party23, cts_stu_party24, cts_stu_party25, cts_stu_party26, cts_stu_party27, cts_stu_party3, cts_stu_party4, cts_stu_party5, cts_stu_party8, jason, lucia, zz_male_182cm
+
+Vehicles: pulsebike
+
+Props: 3
+
+Catching a Whale
+
+2 scenes · about 2:39 · not linked to a story mission (code CSC_STU_PLANE)
+
+Intro csc_stu_plane_int
+
+Intro · about 0:42 · 10 cameras · 20 subtitle lines
+
+Cast (3): cts_papa_audacity, jason, lucia
+
+Vehicles: duster
+
+Props: 5
+
+Outro csc_stu_plane_ext
+
+Outro · about 1:56 · 26 cameras · 52 subtitle lines
+
+Cast (7): cts_percy, cts_stu_dealergoon1, cts_stu_dealergoon2, cts_stu_yachtguest1, cts_stu_yachtguest2, jason, lucia
+
+Vehicles: yakuruna
+
+Props: 12
+
+Quit Your Job, Sell Your House
+
+4 scenes · about 4:50 · not linked to a story mission (code CSC_STU_STADM)
+
+Intro csc_stu_stadm_int
+
+Intro · about 1:59 · 51 cameras · 71 subtitle lines
+
+Cast (5): cts_mr_andrews, cts_papa_audacity, cts_stadm_staff1, jason, lucia
+
+Vehicles: maverick
+
+Props: 15
+
+Arrive to jump csc_stu_stadm_mcs0_arrive_to_jump
+
+Mid-mission cutscene 0 · about 0:58 · 15 cameras · 18 subtitle lines
+
+Cast (3): cts_papa_audacity, jason, lucia
+
+Vehicles: maverick
+
+Landing csc_stu_stadm_mcs1_landing
+
+Mid-mission cutscene 1 · about 0:15 · 3 cameras · 6 subtitle lines
+
+Cast (9): cts_leif, cts_papa_audacity, cts_stadm_celebassist1, cts_stadm_crew1, cts_stadm_crew2, cts_stadm_crew3, cts_stadm_interviewer, cts_stadm_security1, lucia
+
+Props: 6
+
+Outro csc_stu_stadm_ext
+
+Outro · about 1:38 · 17 cameras · 26 subtitle lines
+
+Cast (2): cts_papa_audacity, lucia
+
+Vehicles: sandking_4dr
+
+Props: 2
+
+Videos: csc_stu_stadm_ext_snpmtc
+
+CSC_TRH_PLANE
+
+5 scenes · about 3:29 · not linked to a story mission (code CSC_TRH_PLANE)
+
+Intro csc_trh_plane_int
+
+Intro · about 1:21 · 14 cameras · 29 subtitle lines
+
+Cast (3): cameron, jason, todd_bancroft
+
+Vehicles: seaenchantress
+
+Props: 5
+
+Trip to ship csc_trh_plane_mcs1_trip_to_ship
+
+Mid-mission cutscene 1 · about 0:14 · 3 cameras
+
+Cast (3): cameron, jason, todd_bancroft
+
+Vehicles: seaenchantress
+
+Board ship csc_trh_plane_mcs2_board_ship
+
+Mid-mission cutscene 2 · about 0:59 · 17 cameras · 23 subtitle lines
+
+Cast (5): cameron, cts_trhpln_pncmember2, jason, todd_bancroft, zz_male_182cm
+
+Vehicles: pontoon, seaenchantress
+
+Props: 1
+
+Ship explosion csc_trh_plane_mcs3_ship_explosion
+
+Mid-mission cutscene 3 · about 0:12 · 2 cameras
+
+Cast (1): cts_trhpln_pncdinghy
+
+Vehicles: dinghy
+
+Props: 3
+
+Outro csc_trh_plane_ext
+
+Outro · about 0:42 · 6 cameras · 14 subtitle lines
+
+Cast (2): jason, kenton
+
+Props: 2
+
+CSS
+
+10 scenes · about 7:05 · not linked to a story mission (code CSS)
+
+Miscl mcs1 rag css_miscl_mcs1_rag
+
+Mid-mission cutscene 1 · about 1:13 · 42 cameras · 56 subtitle lines
+
+Cast (3): css_misst_killer, jason, lucia
+
+Props: 9
+
+Miscl mcs2 chair css_miscl_mcs2_chair
+
+Mid-mission cutscene 2 · about 1:28 · 11 cameras · 34 subtitle lines
+
+Cast (3): css_misst_killer, jason, lucia
+
+Props: 2
+
+Miscl mcs3 resolution css_miscl_mcs3_resolution
+
+Mid-mission cutscene 3 · about 0:51 · 7 cameras · 16 subtitle lines
+
+Cast (2): jason, lucia
+
+Props: 1
+
+Miscl mcs4 player death css_miscl_mcs4_player_death
+
+Mid-mission cutscene 4 · about 0:19 · 12 cameras · 8 subtitle lines
+
+Cast (3): css_misst_killer, jason, lucia
+
+Rmbdp mcs1 kidnap player css_rmbdp_mcs1_kidnap_player
+
+Mid-mission cutscene 1 · about 1:20 · 19 cameras · 30 subtitle lines
+
+Cast (9): css_rmbdp_cop1, css_rmbdp_cop2, css_rmbdp_drummer1, css_rmbdp_execucop1, css_rmbdp_guardcop1, css_rmbdp_statue1, ie_dcsha_victimts0, jason, lucia
+
+Vehicles: landstalker2
+
+Props: 5
+
+Ufoaes mcs1 flashback start css_ufoaes_mcs1_flashback_start
+
+Mid-mission cutscene 1 · about 0:18 · 10 cameras
+
+Cast (2): jason, lucia
+
+Vehicles: meritlx
+
+Props: 6
+
+Ufoaes mcs2 wake up success css_ufoaes_mcs2_wake_up_success
+
+Mid-mission cutscene 2 · about 0:49 · 14 cameras · 32 subtitle lines
+
+Cast (2): jason, lucia
+
+Props: 5
+
+Ufoaes mcs3 wake up failure css_ufoaes_mcs3_wake_up_failure
+
+Mid-mission cutscene 3 · 8 cameras · 22 subtitle lines
+
+Cast (2): jason, lucia
+
+Props: 5
+
+Ufoaes mcs4 wake up failure alone css_ufoaes_mcs4_wake_up_failure_alone
+
+Mid-mission cutscene 4 · about 0:14 · 4 cameras · 4 subtitle lines
+
+Cast (2): jason, lucia
+
+Props: 5
+
+Ufoara mcs1 alien wake up css_ufoara_mcs1_alien_wake_up
+
+Mid-mission cutscene 1 · about 0:34 · 17 cameras · 9 subtitle lines
+
+Cast (3): css_ufoara_alien1, jason, lucia
+
+Props: 3
+
+CSS_FARMTR
+
+1 scene · about 0:46 · not linked to a story mission (code CSS_FARMTR)
+
+Monster reveal css_farmtr_mcs1_monster_reveal
+
+Mid-mission cutscene 1 · about 0:46 · 22 cameras · 36 subtitle lines
+
+Cast (3): css_farmm_kyle, jason, lucia
+
+Props: 2
+
+Advanced Skunk Apeonomics
+
+3 scenes · about 0:43 · not linked to a story mission (code CSS_MMGHH)
+
+Helicopter css_mmghh_mcs1_helicopter
+
+Mid-mission cutscene 1 · about 0:17 · 9 cameras · 17 subtitle lines
+
+Cast (4): css_mmg_kirk, css_mmghh_pilot1, jason, lucia
+
+Vehicles: buzzard, contender
+
+Props: 3
+
+Reveal css_mmghh_mcs2_reveal
+
+Mid-mission cutscene 2 · about 0:26 · 18 cameras · 6 subtitle lines
+
+Cast (4): cra_frog_bullcssmmghh_m_00, css_mmg_mrmangrove, jason, lucia
+
+Props: 1
+
+Fly land css_mmghh_mcs3_fly_land
+
+Mid-mission cutscene 3 · 2 cameras · 22 subtitle lines
+
+Cast (2): css_mmg_kirk, css_mmghh_pilot1
+
+Vehicles: buzzard
+
+CSS_MMGMP
+
+1 scene · about 0:40 · not linked to a story mission (code CSS_MMGMP)
+
+Meet css_mmgmp_mcs1_meet
+
+Mid-mission cutscene 1 · about 0:40 · 13 cameras · 28 subtitle lines
+
+Cast (3): css_mmg_kirk, jason, lucia
+
+Vehicles: contender
+
+Props: 4
+
+The Final Flush
+
+1 scene · about 0:12 · not linked to a story mission (code CSS_SKYMR)
+
+Plan css_skymr_mcs1_plan
+
+Mid-mission cutscene 1 · about 0:12 · 37 cameras · 79 subtitle lines
+
+Cast (4): css_skymr_drmerle, css_skymr_foodworker1, jason, lucia
+
+Props: 12
+
+CSS_SURCRD
+
+2 scenes · about 4:36 · not linked to a story mission (code CSS_SURCRD)
+
+Reveal css_surcrd_mcs1_reveal
+
+Mid-mission cutscene 1 · about 1:51 · 32 cameras · 56 subtitle lines
+
+Cast (8): css_surco_entouragef1, css_surco_entouragef2, css_surco_entouragef3, css_surco_entouragem1, css_surco_entouragem2, css_surco_freddie, jason, lucia
+
+Vehicles: patriot3
+
+Props: 4
+
+Stay montage css_surcrd_mcs2_stay_montage
+
+Mid-mission cutscene 2 · about 2:45 · 89 cameras · 37 subtitle lines
+
+Cast (3): css_surco_freddie, jason, lucia
+
+Props: 63
+
+FBK
+
+26 scenes · about 1:50 · not linked to a story mission (code FBK)
+
+Stry000 intro bar intimacy fbk_stry000_intro_bar_intimacy
+
+Cutscene · 1 camera
+
+Cast (2): jason, lucia
+
+Props: 1
+
+Stry000 intro beach hotel overhead fbk_stry000_intro_beach_hotel_overhead
+
+Cutscene · 1 camera
+
+Cast (1): crb_gull_herringamerican_m_00
+
+Stry000 intro black screen fbk_stry000_intro_black_screen
+
+Cutscene · 11 cameras
+
+Props: 1
+
+Stry000 intro boobie inside joh fbk_stry000_intro_boobie_inside_joh
+
+Cutscene · 1 camera
+
+Cast (3): boobieike, drequan, fbkintro_boobie_joh_f2
+
+Stry000 intro ch2 sunset vista fbk_stry000_intro_ch2_sunset_vista
+
+Cutscene · 1 camera
+
+Stry000 intro city art vista fbk_stry000_intro_city_art_vista
+
+Cutscene · 1 camera
+
+Stry000 intro delights interior fbk_stry000_intro_delights_interior
+
+Cutscene · 1 camera
+
+Cast (1): fbkintro_xdelights_m1
+
+Stry000 intro diving into ocean fbk_stry000_intro_diving_into_ocean
+
+Cutscene · 1 camera
+
+Cast (6): chart_bachelor, chart_bestman, crf_jellyfish_moon_m_00, crf_ray_mantaoceanicgiant_m_00, crm_dolphin_bottlenosecommon_m_00, crr_turtle_seagreen_m_00
+
+Stry000 intro donnie cockpit fbk_stry000_intro_donnie_cockpit
+
+Cutscene · 1 camera
+
+Cast (1): donnie
+
+Vehicles: dodo
+
+Stry000 intro donnie dodo fbk_stry000_intro_donnie_dodo
+
+Cutscene · 1 camera
+
+Vehicles: dodo
+
+Stry000 intro dre outside joh fbk_stry000_intro_dre_outside_joh
+
+Cutscene · 1 camera
+
+Cast (1): drequan
+
+Vehicles: chino, dubsta
+
+Stry000 intro dunks trailer fbk_stry000_intro_dunks_trailer
+
+Cutscene · 1 camera
+
+Cast (2): crb_crow_american_m_00, dunk
+
+Props: 2
+
+Stry000 intro kenton on boat fbk_stry000_intro_kenton_on_boat
+
+Cutscene · 1 camera
+
+Cast (4): chart_bachelor, chart_bestman, chart_friend, kenton
+
+Vehicles: seaenchantress
+
+Stry000 intro lighthouse vista fbk_stry000_intro_lighthouse_vista
+
+Cutscene · 1 camera
+
+Vehicles: bombora, dibnah, flatdeck, rhode
+
+Stry000 intro mattia ride along fbk_stry000_intro_mattia_ride_along
+
+Cutscene · 1 camera
+
+Cast (1): mattia
+
+Vehicles: furia
+
+Stry000 intro mattia ride into cam fbk_stry000_intro_mattia_ride_into_cam
+
+Cutscene · 1 camera
+
+Cast (1): mattia
+
+Vehicles: furia
+
+Stry000 intro nate by pool fbk_stry000_intro_nate_by_pool
+
+Cutscene · 1 camera
+
+Cast (1): nate
+
+Props: 1
+
+Stry000 intro port gellhorn vista fbk_stry000_intro_port_gellhorn_vista
+
+Cutscene · 1 camera
+
+Vehicles: futo
+
+Stry000 intro raul at dock fbk_stry000_intro_raul_at_dock
+
+Cutscene · 1 camera
+
+Cast (2): kordellgrant*, raul
+
+Props: 3
+
+Stry000 intro real dimez party fbk_stry000_intro_real_dimez_party
+
+Cutscene · 1 camera
+
+Cast (10): baelux, roxyrashad, video_cameraman, video_dimez_friend4, video_dimezfriend1, video_dimezfriend2, video_dimezfriend3, video_fan1, video_fan2, video_fan3
+
+Props: 1
+
+Stry000 intro sunset walk fbk_stry000_intro_sunset_walk
+
+Cutscene · 1 camera
+
+Cast (2): jason, lucia
+
+Stry000 intro valentina at y fbk_stry000_intro_valentina_at_y
+
+Cutscene · 1 camera
+
+Cast (4): fbkintro_xvalentina_f1, fbkintro_xvalentina_m1, fbkintro_xvalentina_m2, valentina
+
+Stry000 intro vc vista fbk_stry000_intro_vc_vista
+
+Cutscene · 1 camera
+
+Vehicles: jet, maverick
+
+Stry000 intro vicki pouring shots fbk_stry000_intro_vicki_pouring_shots
+
+Cutscene · 1 camera
+
+Cast (2): fbkintro_xbar_customer_m1, vicki
+
+Props: 2
+
+Stry000 mcs1 they meet fbk_stry000_mcs1_they_meet
+
+Mid-mission cutscene 1 · about 0:56 · 34 cameras · 57 subtitle lines
+
+Cast (4): fbk_officer1, fbk_officer2, jason, lucia
+
+Vehicles: buffalo, greta
+
+Props: 5
+
+Stry000 mcs3 early days fbk_stry000_mcs3_early_days
+
+Mid-mission cutscene 3 · about 0:54 · 6 cameras · 24 subtitle lines
+
+Cast (2): jason, lucia
+
+Props: 16
+
+HO_PAR_HOLPO
+
+1 scene · about 0:32 · not linked to a story mission (code HO_PAR_HOLPO)
+
+Go to pool ho_par_holpo_mcs1_go_to_pool
+
+Mid-mission cutscene 1 · about 0:32 · 5 cameras · 12 subtitle lines
+
+Cast (3): jason, lucia, y_hotel_concierge
+
+Props: 4
+
+Couples Tattoo
+
+2 scenes · about 0:53 · not linked to a story mission (code HO_PAR_TATTOO)
+
+Player tattoos partner ho_par_tattoo_mcs1_player_tattoos_partner
+
+Mid-mission cutscene 1 · about 0:41 · 30 cameras · 56 subtitle lines
+
+Cast (3): ho_tattoo_clerk, jason, lucia
+
+Props: 3
+
+Show tattoos ho_par_tattoo_mcs2_show_tattoos
+
+Mid-mission cutscene 2 · about 0:12 · 5 cameras · 5 subtitle lines
+
+Cast (2): jason, lucia
+
+Props: 3
+
+IE_FMHE
+
+1 scene · about 0:10 · not linked to a story mission (code IE_FMHE)
+
+Help hang ie_fmhe_mcs1_help_hang
+
+Mid-mission cutscene 1 · about 0:10 · 21 cameras · 9 subtitle lines
+
+Cast (5): ie_fmhe_husband, ie_fmhe_spectator, ie_fmhe_wife, jason, lucia
+
+Props: 6
+
+IE_LGTOW
+
+1 scene · about 2:16 · not linked to a story mission (code IE_LGTOW)
+
+Lifeguard intro ie_lgtow_mcs1_lifeguard_intro
+
+Mid-mission cutscene 1 · about 2:16 · 52 cameras · 82 subtitle lines
+
+Cast (3): ie_lgtow_manny, jason, lucia
+
+Vehicles: yakuruna
+
+Props: 5
+
+IE_RNCOW
+
+1 scene · about 0:30 · not linked to a story mission (code IE_RNCOW)
+
+Load cow in trailer ie_rncow_mcs1_load_cow_in_trailer
+
+Mid-mission cutscene 1 · about 0:30 · 7 cameras · 14 subtitle lines
+
+Cast (4): crm_cattle_holstein_f_00, ie_rncow_farmer, jason, lucia
+
+Vehicles: bison1800, trailerlivestock
+
+Props: 2
+
+MTL
+
+1 scene · about 0:00 · not linked to a story mission (code MTL)
+
+Give int mtl_give_int
+
+Intro · 2 cameras
+
+Cast (2): jason, lucia
+
+Props: 7
+
+PRF
+
+2 scenes · about 0:23 · not linked to a story mission (code PRF)
+
+Johdj01 ext prf_johdj01_ext
+
+Outro · about 0:11 · 4 cameras · 4 subtitle lines
+
+Cast (1): dj_bodega
+
+Props: 7
+
+Johdj01 int prf_johdj01_int
+
+Intro · about 0:12 · 4 cameras
+
+Cast (2): dj_bodega, genjohdj_01
+
+Props: 4
+
+SWO
+
+1 scene · about 0:47 · not linked to a story mission (code SWO)
+
+Abaho mcs1 scoping swo_abaho_mcs1_scoping
+
+Mid-mission cutscene 1 · about 0:47 · 9 cameras · 11 subtitle lines
+
+Cast (2): jason, lucia
+
+WSC
+
+1 scene · about 0:29 · not linked to a story mission (code WSC)
+
+Hotsec mcs1 interaction wsc_hotsec_mcs1_interaction
+
+Mid-mission cutscene 1 · about 0:29 · 9 cameras · 56 subtitle lines
+
+Cast (3): jason, lucia, y_hotel_concierge
+
+Props: 1
+
+What is exact and what is ours
+
+From the game files, exact: the scene names, the names of the cast (the game's own handles, like lucia or raul), vehicles and props in each scene, the camera count and the length of each part.
+
+Ours: the readable scene titles (made from the scene name), the order of the scenes inside a mission (our reading of the names: intro, mid-mission scenes, outro), the lengths, which add up the main parts and so are approximate, and the links from a cast name to a character, marked * where they are made by name only.
+
+Videos: 41 videos from the story files are listed under the scene whose name their own game name starts with (for example int_prolo_int_phone under int_prolo_int). Open one to watch it on the Movies page.
+
+Not linked to a mission: scenes whose name does not match a story mission's code are listed under their own code.
+
+Source
+
+The cinematic clip dictionaries and scene files in the story archive of GTA VI (version 1.0.2.1, Xbox Series), read with our own tools. Mission titles are the game's own.
+
+Spotted a mistake? Tell us on Discord.
+

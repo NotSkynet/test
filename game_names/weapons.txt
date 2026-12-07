@@ -1,0 +1,1803 @@
+WEAPONS (1,788)
+Source: https://six.mics.dev/weapons
+========================================================================
+
+## Weapons (130)
+AdB FRA (w_ar_adb_01) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_mid) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+Duke 556 (w_ar_duke_01) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_mid) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Kozlov Assault Rifle (w_ar_kozlov_01)
+Kozlov Assault Rifle (w_ar_kozlov_01_mid)
+Vom Feuer VF-G1 (w_ar_vomfeuer_01) - Modern modular assault rifle produced by Vom Feuer. Professional and effective. Caliber: 5.56×45mm.
+Vom Feuer VF-G1 (w_ar_vomfeuer_01_mid) - Modern modular assault rifle produced by Vom Feuer. Professional and effective. Caliber: 5.56×45mm.
+Flash Grenade (w_ex_flashbang_01) - Non-lethal explosive that briefly blinds enemies.
+Flash Grenade (w_ex_flashbang_01_mid) - Non-lethal explosive that briefly blinds enemies.
+Frag Grenade (w_ex_grenade_01) - Detonates after a short delay when thrown.
+Frag Grenade (w_ex_grenade_01_mid) - Detonates after a short delay when thrown.
+Molotov (w_ex_molotov_01) - Ignites on impact. Good for sowing chaos.
+Molotov (w_ex_molotov_01_mid) - Ignites on impact. Good for sowing chaos.
+Remote (Explosive) (w_ex_remote_01)
+Remote (Explosive) (w_ex_remote_01_mid)
+Deever Tech GLR40 (w_lr_deever_01) - Rotary-fire grenade launcher made by Deever Tech. A quick way to neutralize multiple targets. Caliber: 40mm Grenade.
+Deever Tech GLR40 (w_lr_deever_01_mid) - Rotary-fire grenade launcher made by Deever Tech. A quick way to neutralize multiple targets. Caliber: 40mm Grenade.
+Flare Gun Launcher (w_lr_flaregun_01)
+Flare Gun Launcher (w_lr_flaregun_01_mid)
+Hauners Launcher (w_lr_hauners_01)
+Hauners Launcher (w_lr_hauners_01_mid)
+Hauners Launcher (w_lr_hauners_02)
+Hauners Launcher (w_lr_hauners_02_mid)
+Speargun Launcher (w_lr_speargun)
+Speargun Launcher (w_lr_speargun_mid)
+Baseball Bat (Melee) (w_me_baseballbat_01)
+Baseball Bat (Melee) (w_me_baseballbat_01_mid)
+Baseball Bat (Melee) (w_me_baseballbat_02)
+Baseball Bat (Melee) (w_me_baseballbat_02_mid)
+Baton (Melee) (w_me_baton_01)
+Baton (Melee) (w_me_baton_01_mid)
+Golf (Melee) · Driver (w_me_golf_driver_01)
+Golf (Melee) · Driver (w_me_golf_driver_01_mid)
+Golf (Melee) · Iron (w_me_golf_iron_01)
+Golf (Melee) · Iron (w_me_golf_iron_01_mid)
+Golf (Melee) · Putter (w_me_golf_putter_01)
+Golf (Melee) · Putter (w_me_golf_putter_01_mid)
+Golf (Melee) · Putter (w_me_golf_putter_02)
+Golf (Melee) · Putter (w_me_golf_putter_02_mid)
+Golf (Melee) · Wedge (w_me_golf_wedge_01)
+Golf (Melee) · Wedge (w_me_golf_wedge_01_mid)
+Knife (Melee) (w_me_knife_01)
+Knife (Melee) (w_me_knife_01_mid)
+Knife (Melee) (w_me_knife_02)
+Knife (Melee) (w_me_knife_02_mid)
+Knife (Melee) (w_me_knife_03)
+Knife (Melee) (w_me_knife_03_mid)
+Knife (Melee) (w_me_knife_04)
+Knife (Melee) (w_me_knife_04_mid)
+Knife (Melee) (w_me_knife_05)
+Knife (Melee) (w_me_knife_05_mid)
+Knife (Melee) (w_me_knife_06)
+Knife (Melee) (w_me_knife_06_mid)
+Knife (Melee) (w_me_knife_07)
+Knife (Melee) (w_me_knife_07_mid)
+Brass Knuckles (w_me_knuckle_01) - Discreet, and adds extra power to your punch.
+Brass Knuckles (w_me_knuckle_01_mid) - Discreet, and adds extra power to your punch.
+Machete (w_me_machete_01) - Long blade with a sharp edge and plenty of weight.
+Machete (w_me_machete_01_mid) - Long blade with a sharp edge and plenty of weight.
+Pool Cue (w_me_poolcue_01) - Long cue with good reach.
+Pool Cue (w_me_poolcue_01_mid) - Long cue with good reach.
+AdB M350 (w_mg_adb_01) - Light machine gun manufactured by AdB. Wipes out clustered targets in seconds. Caliber: 5.56×45mm.
+AdB M350 (w_mg_adb_01_mid) - Light machine gun manufactured by AdB. Wipes out clustered targets in seconds. Caliber: 5.56×45mm.
+Goodwin LMG 6 (w_mg_goodwin_01) - Powerful light machine gun produced by Goodwin. Capable of sustained destruction. Caliber: 7.62×51mm.
+Goodwin LMG 6 (w_mg_goodwin_01_mid) - Powerful light machine gun produced by Goodwin. Capable of sustained destruction. Caliber: 7.62×51mm.
+Duke 1922 (w_pi_duke_01) - Timeless American classic with extra stopping power, manufactured by Duke. Caliber: .45 Cal.
+Duke 1922 (w_pi_duke_01_mid) - Timeless American classic with extra stopping power, manufactured by Duke. Caliber: .45 Cal.
+Fairview Kalinga .50 (w_pi_fairview_01) - Heavy pistol manufactured by Fairview. Punches well above its weight. Caliber: .50 Magnum.
+Fairview Kalinga .50 (w_pi_fairview_01_mid) - Heavy pistol manufactured by Fairview. Punches well above its weight. Caliber: .50 Magnum.
+Girardi Pistol (w_pi_girardi_01)
+Girardi Pistol (w_pi_girardi_01_mid)
+Klose Pistol (w_pi_klose_01)
+Klose Pistol (w_pi_klose_01_mid)
+Schlamm DRX (w_pi_schlamm_01) - Flashy modern pistol manufactured by Schlamm. Ready for anything. Caliber: 9mm.
+Schlamm DRX (w_pi_schlamm_01_mid) - Flashy modern pistol manufactured by Schlamm. Ready for anything. Caliber: 9mm.
+Scorpio Nipper .38 (w_pi_scorpio_01) - Compact, discreet pistol produced by Scorpio. Easily concealed until needed. Caliber: .380 Cal.
+Scorpio Nipper .38 (w_pi_scorpio_01_mid) - Compact, discreet pistol produced by Scorpio. Easily concealed until needed. Caliber: .380 Cal.
+Shocker Pistol (w_pi_shocker)
+Shocker Pistol (w_pi_shocker_mid)
+Duke Mustang .357 (w_rv_duke_01) - Duke revolver with added kick. Great for a one-shot kill. Caliber: .357 Magnum.
+Duke Mustang .357 (w_rv_duke_01_mid) - Duke revolver with added kick. Great for a one-shot kill. Caliber: .357 Magnum.
+Hawk Little Revolver (w_rv_hawklittle_01)
+Hawk Little Revolver (w_rv_hawklittle_01_mid)
+Hawk Little Revolver (w_rv_hawklittle_02)
+Hawk Little Revolver (w_rv_hawklittle_02_mid)
+Scorpio Akulus (w_rv_scorpio_01) - Heavy revolver with stopping power to spare. Manufactured by Scorpio. Caliber: .44 Magnum.
+Scorpio Akulus (w_rv_scorpio_01_mid) - Heavy revolver with stopping power to spare. Manufactured by Scorpio. Caliber: .44 Magnum.
+Wortham WCR1 (w_rv_wortham_01) - Small, snubnose revolver manufactured by Wortham. Easy to conceal. Caliber: .38 Special.
+Wortham WCR1 (w_rv_wortham_01_mid) - Small, snubnose revolver manufactured by Wortham. Easy to conceal. Caliber: .38 Special.
+Fortune Shotgun (w_sg_fortune_01)
+Fortune Shotgun (w_sg_fortune_01_mid)
+Girardi Shotgun (w_sg_girardi_01)
+Girardi Shotgun (w_sg_girardi_01_mid)
+Goodwin Comshot 12 (w_sg_goodwin_01) - Sturdy semi-automatic shotgun manufactured by Goodwin. Great for clearing a building. Caliber: 12-Gauge.
+Goodwin Comshot 12 (w_sg_goodwin_01_mid) - Sturdy semi-automatic shotgun manufactured by Goodwin. Great for clearing a building. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01_mid) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Mason Keen Shotgun (w_sg_masonkeen_01)
+Mason Keen Shotgun (w_sg_masonkeen_01_mid)
+Shrewsbury Shotgun (w_sg_shrewsbury_01)
+Shrewsbury Shotgun (w_sg_shrewsbury_01_mid)
+AdB PD-90 (w_smg_adb_01) - Compact, robust SMG manufactured by AdB. Ideal for personal defense. Caliber: 5.7×28mm.
+AdB PD-90 (w_smg_adb_01_mid) - Compact, robust SMG manufactured by AdB. Ideal for personal defense. Caliber: 5.7×28mm.
+BZI Vatra (w_smg_bzi_01) - Renowned full-auto SMG produced by BZI. Caliber: 9mm.
+BZI Vatra (w_smg_bzi_01_mid) - Renowned full-auto SMG produced by BZI. Caliber: 9mm.
+Deever Tech DSG (w_smg_deever_01) - Burst fire SMG produced by Deever Tech. Ideal for precision engagements. Caliber: 9mm.
+Deever Tech DSG (w_smg_deever_01_mid) - Burst fire SMG produced by Deever Tech. Ideal for precision engagements. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01_mid) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Vom Feuer SMG (w_smg_vomfeuer_01)
+Vom Feuer SMG (w_smg_vomfeuer_01_mid)
+Wortham W-10 (w_smg_wortham_01) - Lightweight SMG manufactured by Wortham. Quick to draw, quicker to shoot. Caliber: 9mm.
+Wortham W-10 (w_smg_wortham_01_mid) - Lightweight SMG manufactured by Wortham. Quick to draw, quicker to shoot. Caliber: 9mm.
+Zhang Wu Type 9 (w_smg_zhangwu_01) - Machine pistol mass-produced by Zhang Wu. Small but deadly, especially at close range. Caliber: 9mm.
+Zhang Wu Type 9 (w_smg_zhangwu_01_mid) - Machine pistol mass-produced by Zhang Wu. Small but deadly, especially at close range. Caliber: 9mm.
+Fairview Sniper Rifle (w_sr_fairview_01)
+Fairview Sniper Rifle (w_sr_fairview_01_mid)
+Fairview Sniper Rifle (w_sr_fairview_02)
+Fairview Sniper Rifle (w_sr_fairview_02_mid)
+Fortune & Son Laird 350 (w_sr_fortune_01) - Sniper rifle trusted by hunters everywhere, produced by Fortune & Son. Caliber: 6.5mm.
+Fortune & Son Laird 350 (w_sr_fortune_01_mid) - Sniper rifle trusted by hunters everywhere, produced by Fortune & Son. Caliber: 6.5mm.
+Shrewsbury Sniper Rifle (w_sr_shrewsbury_01)
+Shrewsbury Sniper Rifle (w_sr_shrewsbury_01_mid)
+Hawk & Little Mediator (w_tr_hawklittle_01) - Modern 9mm carbine from Hawk & Little. Excels in multiple roles. Caliber: 9mm.
+Hawk & Little Mediator (w_tr_hawklittle_01_mid) - Modern 9mm carbine from Hawk & Little. Excels in multiple roles. Caliber: 9mm.
+Wortham Rifle (w_tr_wortham_01)
+Wortham Rifle (w_tr_wortham_01_mid)
+Wortham Rifle (w_tr_wortham_02)
+Wortham Rifle (w_tr_wortham_02_mid)
+
+## Weapon parts (1,258)
+AdB FRA (w_ar_adb_01_barrel_01) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_barrel_01_mid) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_barrel_02) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_barrel_02_mid) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_barrel_03) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_barrel_03_mid) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_bolt_01) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_bolt_01_mid) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_dustcover_01) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_dustcover_01_mid) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_dustcover_02) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_dustcover_02_mid) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_follower_01_mid) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_handguard_01) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_handguard_01_mid) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_handguard_02) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_handguard_02_mid) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_handguard_03) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_handguard_03_mid) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_mag_01) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_mag_01_mid) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_mag_02) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_mag_02_mid) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_mag_03) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_mag_03_mid) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_muzzle_01) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_muzzle_01_mid) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_pgrip_01) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_pgrip_01_mid) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_receiver_01) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_receiver_01_mid) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_sight_r_01) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_sight_r_01_mid) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_sight_r_02) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_sight_r_02_mid) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_stock_01) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_stock_01_mid) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_stock_02) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_stock_02_mid) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_stock_03) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_trigger_01) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+AdB FRA (w_ar_adb_01_trigger_01_mid) - Iconic battle rifle manufactured by AdB. High power with high recoil. Caliber: 7.62×51mm.
+Duke 556 (w_ar_duke_01_barrel_01) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_barrel_01_mid) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_barrel_02) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_barrel_02_mid) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_barrel_03) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_barrel_03_mid) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_barrel_04) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_barrel_04_mid) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_barrel_05) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_barrel_05_mid) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_bolt_01) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_bolt_01_mid) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_bolt_02) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_bolt_02_mid) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_frontrail_01) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_frontrail_01_mid) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_frontrail_02) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_frontrail_02_mid) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_frontrail_03) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_frontrail_03_mid) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_frontrail_04) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_frontrail_04_mid) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_fsights_01) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_fsights_01_mid) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_handguard_01) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_handguard_01_mid) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_handguard_02) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_handguard_02_mid) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_handguard_03) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_handguard_03_mid) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_handguard_04) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_handguard_04_mid) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_handle_01) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_handle_01_mid) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_handle_02) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_handle_02_mid) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_pgrip_01) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_pgrip_01_mid) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_pgrip_02) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_pgrip_02_mid) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_receiver_01) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_receiver_01_mid) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_safety_01) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_safety_01_mid) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_stock_01) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_stock_01_mid) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_stock_02) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_stock_02_mid) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_stock_03) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_stock_03_mid) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_stock_04) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_stock_04_mid) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_trigger_01) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_trigger_01_mid) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_trigger_02) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Duke 556 (w_ar_duke_01_trigger_02_mid) - America's favorite rifle. Its dependability is valued on both sides of the law. Caliber: 5.56×45mm.
+Kozlov Assault Rifle · Barrel (w_ar_kozlov_01_barrel_01)
+Kozlov Assault Rifle · Barrel (w_ar_kozlov_01_barrel_01_mid)
+Kozlov Assault Rifle · Barrel (w_ar_kozlov_01_barrel_02)
+Kozlov Assault Rifle · Barrel (w_ar_kozlov_01_barrel_02_mid)
+Kozlov Assault Rifle · Barrel (w_ar_kozlov_01_barrel_03)
+Kozlov Assault Rifle · Barrel (w_ar_kozlov_01_barrel_03_mid)
+Kozlov Assault Rifle · Barrel (w_ar_kozlov_01_barrel_04)
+Kozlov Assault Rifle · Barrel (w_ar_kozlov_01_barrel_04_mid)
+Kozlov Assault Rifle · Bolt (w_ar_kozlov_01_bolt_01)
+Kozlov Assault Rifle · Dust Cover (w_ar_kozlov_01_dustcover_01)
+Kozlov Assault Rifle · Dust Cover (w_ar_kozlov_01_dustcover_01_mid)
+Kozlov Assault Rifle · Dust Cover (w_ar_kozlov_01_dustcover_02)
+Kozlov Assault Rifle · Dust Cover (w_ar_kozlov_01_dustcover_02_mid)
+Kozlov Assault Rifle · Follower (w_ar_kozlov_01_follower_01_mid)
+Kozlov Assault Rifle · Handguard (w_ar_kozlov_01_handguard_01)
+Kozlov Assault Rifle · Handguard (w_ar_kozlov_01_handguard_01_mid)
+Kozlov Assault Rifle · Handguard (w_ar_kozlov_01_handguard_02)
+Kozlov Assault Rifle · Handguard (w_ar_kozlov_01_handguard_02_mid)
+Kozlov Assault Rifle · Handguard (w_ar_kozlov_01_handguard_03)
+Kozlov Assault Rifle · Handguard (w_ar_kozlov_01_handguard_03_mid)
+Kozlov Assault Rifle · Handguard (w_ar_kozlov_01_handguard_04)
+Kozlov Assault Rifle · Handguard (w_ar_kozlov_01_handguard_04_mid)
+Kozlov Assault Rifle · Mag (w_ar_kozlov_01_mag_01)
+Kozlov Assault Rifle · Mag (w_ar_kozlov_01_mag_01_mid)
+Kozlov Assault Rifle · Mag (w_ar_kozlov_01_mag_02)
+Kozlov Assault Rifle · Mag (w_ar_kozlov_01_mag_02_mid)
+Kozlov Assault Rifle · Mag (w_ar_kozlov_01_mag_03)
+Kozlov Assault Rifle · Mag (w_ar_kozlov_01_mag_03_mid)
+Kozlov Assault Rifle · Mag (w_ar_kozlov_01_mag_04)
+Kozlov Assault Rifle · Mag (w_ar_kozlov_01_mag_04_mid)
+Kozlov Assault Rifle · Mag (w_ar_kozlov_01_mag_05)
+Kozlov Assault Rifle · Mag (w_ar_kozlov_01_mag_05_mid)
+Kozlov Assault Rifle · Mag (w_ar_kozlov_01_mag_06)
+Kozlov Assault Rifle · Mag (w_ar_kozlov_01_mag_06_mid)
+Kozlov Assault Rifle · Muzzle (w_ar_kozlov_01_muzzle_01)
+Kozlov Assault Rifle · Muzzle (w_ar_kozlov_01_muzzle_01_mid)
+Kozlov Assault Rifle · Muzzle (w_ar_kozlov_01_muzzle_02)
+Kozlov Assault Rifle · Muzzle (w_ar_kozlov_01_muzzle_02_mid)
+Kozlov Assault Rifle · Nos Tock (w_ar_kozlov_01_nostock)
+Kozlov Assault Rifle · Nos Tock (w_ar_kozlov_01_nostock_mid)
+Kozlov Assault Rifle · P Grip (w_ar_kozlov_01_pgrip_01)
+Kozlov Assault Rifle · P Grip (w_ar_kozlov_01_pgrip_01_mid)
+Kozlov Assault Rifle · P Grip (w_ar_kozlov_01_pgrip_02)
+Kozlov Assault Rifle · P Grip (w_ar_kozlov_01_pgrip_02_mid)
+Kozlov Assault Rifle · P Grip (w_ar_kozlov_01_pgrip_03)
+Kozlov Assault Rifle · P Grip (w_ar_kozlov_01_pgrip_03_mid)
+Kozlov Assault Rifle · Rear Sight (w_ar_kozlov_01_rearsight_01)
+Kozlov Assault Rifle · Rear Sight (w_ar_kozlov_01_rearsight_01_mid)
+Kozlov Assault Rifle · Rear Sight (w_ar_kozlov_01_rearsight_02)
+Kozlov Assault Rifle · Rear Sight (w_ar_kozlov_01_rearsight_02_mid)
+Kozlov Assault Rifle · Rear Sight (w_ar_kozlov_01_rearsight_03)
+Kozlov Assault Rifle · Rear Sight (w_ar_kozlov_01_rearsight_03_mid)
+Kozlov Assault Rifle · Receiver (w_ar_kozlov_01_receiver_01)
+Kozlov Assault Rifle · Receiver (w_ar_kozlov_01_receiver_01_mid)
+Kozlov Assault Rifle · Scope Mount (w_ar_kozlov_01_scopemount_01)
+Kozlov Assault Rifle · Scope Mount (w_ar_kozlov_01_scopemount_01_mid)
+Kozlov Assault Rifle · Sight F :( (w_ar_kozlov_01_sight_f_01)
+Kozlov Assault Rifle · Sight F :( (w_ar_kozlov_01_sight_f_01_mid)
+Kozlov Assault Rifle · Sight F :( (w_ar_kozlov_01_sight_f_02)
+Kozlov Assault Rifle · Sight F :( (w_ar_kozlov_01_sight_f_02_mid)
+Kozlov Assault Rifle · Stock (w_ar_kozlov_01_stock_01)
+Kozlov Assault Rifle · Stock (w_ar_kozlov_01_stock_02)
+Kozlov Assault Rifle · Stock (w_ar_kozlov_01_stock_02_mid)
+Kozlov Assault Rifle · Stock (w_ar_kozlov_01_stock_03)
+Kozlov Assault Rifle · Stock (w_ar_kozlov_01_stock_03_mid)
+Kozlov Assault Rifle · Stock (w_ar_kozlov_01_stock_04)
+Kozlov Assault Rifle · Stock (w_ar_kozlov_01_stock_04_mid)
+Kozlov Assault Rifle · Trigger (w_ar_kozlov_01_trigger_01_mid)
+Kozlov Assault Rifle · Trigger (w_ar_kozlov_01_trigger_02)
+Kozlov Assault Rifle · Trigger (w_ar_kozlov_01_trigger_02_mid)
+Vom Feuer VF-G1 (w_ar_vomfeuer_01_barrel_01) - Modern modular assault rifle produced by Vom Feuer. Professional and effective. Caliber: 5.56×45mm.
+Vom Feuer VF-G1 (w_ar_vomfeuer_01_barrel_01_mid) - Modern modular assault rifle produced by Vom Feuer. Professional and effective. Caliber: 5.56×45mm.
+Vom Feuer VF-G1 (w_ar_vomfeuer_01_barrel_02) - Modern modular assault rifle produced by Vom Feuer. Professional and effective. Caliber: 5.56×45mm.
+Vom Feuer VF-G1 (w_ar_vomfeuer_01_barrel_02_mid) - Modern modular assault rifle produced by Vom Feuer. Professional and effective. Caliber: 5.56×45mm.
+Vom Feuer VF-G1 (w_ar_vomfeuer_01_barrel_03) - Modern modular assault rifle produced by Vom Feuer. Professional and effective. Caliber: 5.56×45mm.
+Vom Feuer VF-G1 (w_ar_vomfeuer_01_barrel_03_mid) - Modern modular assault rifle produced by Vom Feuer. Professional and effective. Caliber: 5.56×45mm.
+Vom Feuer VF-G1 (w_ar_vomfeuer_01_bolt_01) - Modern modular assault rifle produced by Vom Feuer. Professional and effective. Caliber: 5.56×45mm.
+Vom Feuer VF-G1 (w_ar_vomfeuer_01_bolt_01_mid) - Modern modular assault rifle produced by Vom Feuer. Professional and effective. Caliber: 5.56×45mm.
+Vom Feuer VF-G1 (w_ar_vomfeuer_01_handguard_01_mid) - Modern modular assault rifle produced by Vom Feuer. Professional and effective. Caliber: 5.56×45mm.
+Vom Feuer VF-G1 (w_ar_vomfeuer_01_handguard_02) - Modern modular assault rifle produced by Vom Feuer. Professional and effective. Caliber: 5.56×45mm.
+Vom Feuer VF-G1 (w_ar_vomfeuer_01_handguard_02_mid) - Modern modular assault rifle produced by Vom Feuer. Professional and effective. Caliber: 5.56×45mm.
+Vom Feuer VF-G1 (w_ar_vomfeuer_01_handguard_03) - Modern modular assault rifle produced by Vom Feuer. Professional and effective. Caliber: 5.56×45mm.
+Vom Feuer VF-G1 (w_ar_vomfeuer_01_handguard_03_mid) - Modern modular assault rifle produced by Vom Feuer. Professional and effective. Caliber: 5.56×45mm.
+Vom Feuer VF-G1 (w_ar_vomfeuer_01_muzzle_01) - Modern modular assault rifle produced by Vom Feuer. Professional and effective. Caliber: 5.56×45mm.
+Vom Feuer VF-G1 (w_ar_vomfeuer_01_muzzle_01_mid) - Modern modular assault rifle produced by Vom Feuer. Professional and effective. Caliber: 5.56×45mm.
+Vom Feuer VF-G1 (w_ar_vomfeuer_01_muzzle_02) - Modern modular assault rifle produced by Vom Feuer. Professional and effective. Caliber: 5.56×45mm.
+Vom Feuer VF-G1 (w_ar_vomfeuer_01_muzzle_02_mid) - Modern modular assault rifle produced by Vom Feuer. Professional and effective. Caliber: 5.56×45mm.
+Vom Feuer VF-G1 (w_ar_vomfeuer_01_pgrip_01) - Modern modular assault rifle produced by Vom Feuer. Professional and effective. Caliber: 5.56×45mm.
+Vom Feuer VF-G1 (w_ar_vomfeuer_01_pgrip_01_mid) - Modern modular assault rifle produced by Vom Feuer. Professional and effective. Caliber: 5.56×45mm.
+Vom Feuer VF-G1 (w_ar_vomfeuer_01_pgrip_02) - Modern modular assault rifle produced by Vom Feuer. Professional and effective. Caliber: 5.56×45mm.
+Vom Feuer VF-G1 (w_ar_vomfeuer_01_pgrip_02_mid) - Modern modular assault rifle produced by Vom Feuer. Professional and effective. Caliber: 5.56×45mm.
+Vom Feuer VF-G1 (w_ar_vomfeuer_01_receiver_01) - Modern modular assault rifle produced by Vom Feuer. Professional and effective. Caliber: 5.56×45mm.
+Vom Feuer VF-G1 (w_ar_vomfeuer_01_receiver_01_mid) - Modern modular assault rifle produced by Vom Feuer. Professional and effective. Caliber: 5.56×45mm.
+Vom Feuer VF-G1 (w_ar_vomfeuer_01_sight_f_01) - Modern modular assault rifle produced by Vom Feuer. Professional and effective. Caliber: 5.56×45mm.
+Vom Feuer VF-G1 (w_ar_vomfeuer_01_sight_f_01_mid) - Modern modular assault rifle produced by Vom Feuer. Professional and effective. Caliber: 5.56×45mm.
+Vom Feuer VF-G1 (w_ar_vomfeuer_01_sight_r_01) - Modern modular assault rifle produced by Vom Feuer. Professional and effective. Caliber: 5.56×45mm.
+Vom Feuer VF-G1 (w_ar_vomfeuer_01_sight_r_01_mid) - Modern modular assault rifle produced by Vom Feuer. Professional and effective. Caliber: 5.56×45mm.
+Vom Feuer VF-G1 (w_ar_vomfeuer_01_stock_01) - Modern modular assault rifle produced by Vom Feuer. Professional and effective. Caliber: 5.56×45mm.
+Vom Feuer VF-G1 (w_ar_vomfeuer_01_stock_01_mid) - Modern modular assault rifle produced by Vom Feuer. Professional and effective. Caliber: 5.56×45mm.
+Vom Feuer VF-G1 (w_ar_vomfeuer_01_stock_02) - Modern modular assault rifle produced by Vom Feuer. Professional and effective. Caliber: 5.56×45mm.
+Vom Feuer VF-G1 (w_ar_vomfeuer_01_stock_02_mid) - Modern modular assault rifle produced by Vom Feuer. Professional and effective. Caliber: 5.56×45mm.
+Vom Feuer VF-G1 (w_ar_vomfeuer_01_trigger_01) - Modern modular assault rifle produced by Vom Feuer. Professional and effective. Caliber: 5.56×45mm.
+Vom Feuer VF-G1 (w_ar_vomfeuer_01_trigger_01_mid) - Modern modular assault rifle produced by Vom Feuer. Professional and effective. Caliber: 5.56×45mm.
+Flashbang (Explosive) · Body (w_ex_flashbang_body_01)
+Flashbang (Explosive) · Body (w_ex_flashbang_body_01_mid)
+Flashbang (Explosive) · Safety Lever (w_ex_flashbang_safetylever_01)
+Flashbang (Explosive) · Safety Lever (w_ex_flashbang_safetylever_01_mid)
+Flashbang (Explosive) · Safety Pin (w_ex_flashbang_safetypin_01)
+Flashbang (Explosive) · Safety Pin (w_ex_flashbang_safetypin_01_mid)
+Grenade (Explosive) · Body (w_ex_grenade_body_01)
+Grenade (Explosive) · Body (w_ex_grenade_body_01_mid)
+Grenade (Explosive) · Safety Lever (w_ex_grenade_safetylever_01)
+Grenade (Explosive) · Safety Lever (w_ex_grenade_safetylever_01_mid)
+Grenade (Explosive) · Safety Pin (w_ex_grenade_safetypin_01)
+Grenade (Explosive) · Safety Pin (w_ex_grenade_safetypin_01_mid)
+Molotov (w_ex_molotov_01_bottle_01) - Ignites on impact. Good for sowing chaos.
+Molotov (w_ex_molotov_01_bottle_01_mid) - Ignites on impact. Good for sowing chaos.
+Molotov (w_ex_molotov_01_bottle_02) - Ignites on impact. Good for sowing chaos.
+Molotov (w_ex_molotov_01_bottle_02_mid) - Ignites on impact. Good for sowing chaos.
+Molotov (w_ex_molotov_01_bottle_03) - Ignites on impact. Good for sowing chaos.
+Molotov (w_ex_molotov_01_bottle_03_mid) - Ignites on impact. Good for sowing chaos.
+Molotov (w_ex_molotov_01_label_01) - Ignites on impact. Good for sowing chaos.
+Molotov (w_ex_molotov_01_label_02) - Ignites on impact. Good for sowing chaos.
+Molotov (w_ex_molotov_01_label_03) - Ignites on impact. Good for sowing chaos.
+Molotov (w_ex_molotov_01_rag_01) - Ignites on impact. Good for sowing chaos.
+Molotov (w_ex_molotov_01_rag_01_mid) - Ignites on impact. Good for sowing chaos.
+Deever Tech GLR40 (w_lr_deever_01_ammoloader_01) - Rotary-fire grenade launcher made by Deever Tech. A quick way to neutralize multiple targets. Caliber: 40mm Grenade.
+Deever Tech GLR40 (w_lr_deever_01_ammoloader_01_mid) - Rotary-fire grenade launcher made by Deever Tech. A quick way to neutralize multiple targets. Caliber: 40mm Grenade.
+Deever Tech GLR40 (w_lr_deever_01_barrel_01) - Rotary-fire grenade launcher made by Deever Tech. A quick way to neutralize multiple targets. Caliber: 40mm Grenade.
+Deever Tech GLR40 (w_lr_deever_01_barrel_01_mid) - Rotary-fire grenade launcher made by Deever Tech. A quick way to neutralize multiple targets. Caliber: 40mm Grenade.
+Deever Tech GLR40 (w_lr_deever_01_frame_01) - Rotary-fire grenade launcher made by Deever Tech. A quick way to neutralize multiple targets. Caliber: 40mm Grenade.
+Deever Tech GLR40 (w_lr_deever_01_frame_01_mid) - Rotary-fire grenade launcher made by Deever Tech. A quick way to neutralize multiple targets. Caliber: 40mm Grenade.
+Deever Tech GLR40 (w_lr_deever_01_stock_01) - Rotary-fire grenade launcher made by Deever Tech. A quick way to neutralize multiple targets. Caliber: 40mm Grenade.
+Deever Tech GLR40 (w_lr_deever_01_stock_01_mid) - Rotary-fire grenade launcher made by Deever Tech. A quick way to neutralize multiple targets. Caliber: 40mm Grenade.
+Flare Gun Launcher · Ammo (w_lr_flaregun_01_ammo_01)
+Flare Gun Launcher · Frame (w_lr_flaregun_01_frame_01)
+Flare Gun Launcher · Frame (w_lr_flaregun_01_frame_01_mid)
+Hauners Launcher · Receiver (w_lr_hauners_01_receiver_01)
+Hauners Launcher · Receiver (w_lr_hauners_01_receiver_01_mid)
+Hauners Launcher · Rocket (w_lr_hauners_01_rocket_01)
+Hauners Launcher · Rocket (w_lr_hauners_01_rocket_01_mid)
+Hauners Launcher · Stock (w_lr_hauners_01_stock_01)
+Hauners Launcher · Stock (w_lr_hauners_01_stock_01_mid)
+Hauners Launcher · Receiver (w_lr_hauners_02_receiver_01)
+Hauners Launcher · Receiver (w_lr_hauners_02_receiver_01_mid)
+Hauners Launcher · Rocket (w_lr_hauners_02_rocket_01)
+Hauners Launcher · Rocket (w_lr_hauners_02_rocket_01_mid)
+Speargun Launcher · Frame (w_lr_speargun_frame)
+Speargun Launcher · Frame (w_lr_speargun_frame_mid)
+Speargun Launcher · Spear (w_lr_speargun_spear)
+Speargun Launcher · Spear (w_lr_speargun_spear_mid)
+AdB M350 (w_mg_adb_01_barrel_01) - Light machine gun manufactured by AdB. Wipes out clustered targets in seconds. Caliber: 5.56×45mm.
+AdB M350 (w_mg_adb_01_barrel_01_mid) - Light machine gun manufactured by AdB. Wipes out clustered targets in seconds. Caliber: 5.56×45mm.
+AdB M350 (w_mg_adb_01_barrel_02) - Light machine gun manufactured by AdB. Wipes out clustered targets in seconds. Caliber: 5.56×45mm.
+AdB M350 (w_mg_adb_01_barrel_02_mid) - Light machine gun manufactured by AdB. Wipes out clustered targets in seconds. Caliber: 5.56×45mm.
+AdB M350 (w_mg_adb_01_bolt_01) - Light machine gun manufactured by AdB. Wipes out clustered targets in seconds. Caliber: 5.56×45mm.
+AdB M350 (w_mg_adb_01_bolt_01_mid) - Light machine gun manufactured by AdB. Wipes out clustered targets in seconds. Caliber: 5.56×45mm.
+AdB M350 (w_mg_adb_01_handguard_01) - Light machine gun manufactured by AdB. Wipes out clustered targets in seconds. Caliber: 5.56×45mm.
+AdB M350 (w_mg_adb_01_handguard_01_mid) - Light machine gun manufactured by AdB. Wipes out clustered targets in seconds. Caliber: 5.56×45mm.
+AdB M350 (w_mg_adb_01_heatshield_01) - Light machine gun manufactured by AdB. Wipes out clustered targets in seconds. Caliber: 5.56×45mm.
+AdB M350 (w_mg_adb_01_heatshield_01_mid) - Light machine gun manufactured by AdB. Wipes out clustered targets in seconds. Caliber: 5.56×45mm.
+AdB M350 (w_mg_adb_01_lid_01) - Light machine gun manufactured by AdB. Wipes out clustered targets in seconds. Caliber: 5.56×45mm.
+AdB M350 (w_mg_adb_01_lid_01_mid) - Light machine gun manufactured by AdB. Wipes out clustered targets in seconds. Caliber: 5.56×45mm.
+AdB M350 (w_mg_adb_01_mag_01) - Light machine gun manufactured by AdB. Wipes out clustered targets in seconds. Caliber: 5.56×45mm.
+AdB M350 (w_mg_adb_01_mag_01_mid) - Light machine gun manufactured by AdB. Wipes out clustered targets in seconds. Caliber: 5.56×45mm.
+AdB M350 (w_mg_adb_01_mag_02) - Light machine gun manufactured by AdB. Wipes out clustered targets in seconds. Caliber: 5.56×45mm.
+AdB M350 (w_mg_adb_01_mag_02_mid) - Light machine gun manufactured by AdB. Wipes out clustered targets in seconds. Caliber: 5.56×45mm.
+AdB M350 (w_mg_adb_01_muzzle_01) - Light machine gun manufactured by AdB. Wipes out clustered targets in seconds. Caliber: 5.56×45mm.
+AdB M350 (w_mg_adb_01_muzzle_01_mid) - Light machine gun manufactured by AdB. Wipes out clustered targets in seconds. Caliber: 5.56×45mm.
+AdB M350 (w_mg_adb_01_pgrip_01) - Light machine gun manufactured by AdB. Wipes out clustered targets in seconds. Caliber: 5.56×45mm.
+AdB M350 (w_mg_adb_01_pgrip_01_mid) - Light machine gun manufactured by AdB. Wipes out clustered targets in seconds. Caliber: 5.56×45mm.
+AdB M350 (w_mg_adb_01_receiver_01) - Light machine gun manufactured by AdB. Wipes out clustered targets in seconds. Caliber: 5.56×45mm.
+AdB M350 (w_mg_adb_01_sight_f_01) - Light machine gun manufactured by AdB. Wipes out clustered targets in seconds. Caliber: 5.56×45mm.
+AdB M350 (w_mg_adb_01_sight_f_01_mid) - Light machine gun manufactured by AdB. Wipes out clustered targets in seconds. Caliber: 5.56×45mm.
+AdB M350 (w_mg_adb_01_sight_r_01) - Light machine gun manufactured by AdB. Wipes out clustered targets in seconds. Caliber: 5.56×45mm.
+AdB M350 (w_mg_adb_01_sight_r_01_mid) - Light machine gun manufactured by AdB. Wipes out clustered targets in seconds. Caliber: 5.56×45mm.
+AdB M350 (w_mg_adb_01_stock_01) - Light machine gun manufactured by AdB. Wipes out clustered targets in seconds. Caliber: 5.56×45mm.
+AdB M350 (w_mg_adb_01_stock_01_mid) - Light machine gun manufactured by AdB. Wipes out clustered targets in seconds. Caliber: 5.56×45mm.
+AdB M350 (w_mg_adb_01_stock_02) - Light machine gun manufactured by AdB. Wipes out clustered targets in seconds. Caliber: 5.56×45mm.
+AdB M350 (w_mg_adb_01_stock_02_mid) - Light machine gun manufactured by AdB. Wipes out clustered targets in seconds. Caliber: 5.56×45mm.
+Goodwin LMG 6 (w_mg_goodwin_01_barrel_01) - Powerful light machine gun produced by Goodwin. Capable of sustained destruction. Caliber: 7.62×51mm.
+Goodwin LMG 6 (w_mg_goodwin_01_barrel_01_mid) - Powerful light machine gun produced by Goodwin. Capable of sustained destruction. Caliber: 7.62×51mm.
+Goodwin LMG 6 (w_mg_goodwin_01_bolt_01) - Powerful light machine gun produced by Goodwin. Capable of sustained destruction. Caliber: 7.62×51mm.
+Goodwin LMG 6 (w_mg_goodwin_01_bolt_01_mid) - Powerful light machine gun produced by Goodwin. Capable of sustained destruction. Caliber: 7.62×51mm.
+Goodwin LMG 6 (w_mg_goodwin_01_handguard_01) - Powerful light machine gun produced by Goodwin. Capable of sustained destruction. Caliber: 7.62×51mm.
+Goodwin LMG 6 (w_mg_goodwin_01_handguard_01_mid) - Powerful light machine gun produced by Goodwin. Capable of sustained destruction. Caliber: 7.62×51mm.
+Goodwin LMG 6 (w_mg_goodwin_01_lid_01) - Powerful light machine gun produced by Goodwin. Capable of sustained destruction. Caliber: 7.62×51mm.
+Goodwin LMG 6 (w_mg_goodwin_01_mag_01) - Powerful light machine gun produced by Goodwin. Capable of sustained destruction. Caliber: 7.62×51mm.
+Goodwin LMG 6 (w_mg_goodwin_01_mag_01_mid) - Powerful light machine gun produced by Goodwin. Capable of sustained destruction. Caliber: 7.62×51mm.
+Goodwin LMG 6 (w_mg_goodwin_01_muzzle_01) - Powerful light machine gun produced by Goodwin. Capable of sustained destruction. Caliber: 7.62×51mm.
+Goodwin LMG 6 (w_mg_goodwin_01_muzzle_01_mid) - Powerful light machine gun produced by Goodwin. Capable of sustained destruction. Caliber: 7.62×51mm.
+Goodwin LMG 6 (w_mg_goodwin_01_pgrip_01) - Powerful light machine gun produced by Goodwin. Capable of sustained destruction. Caliber: 7.62×51mm.
+Goodwin LMG 6 (w_mg_goodwin_01_pgrip_01_mid) - Powerful light machine gun produced by Goodwin. Capable of sustained destruction. Caliber: 7.62×51mm.
+Goodwin LMG 6 (w_mg_goodwin_01_receiver_01) - Powerful light machine gun produced by Goodwin. Capable of sustained destruction. Caliber: 7.62×51mm.
+Goodwin LMG 6 (w_mg_goodwin_01_receiver_01_mid) - Powerful light machine gun produced by Goodwin. Capable of sustained destruction. Caliber: 7.62×51mm.
+Goodwin LMG 6 (w_mg_goodwin_01_sight_r_01) - Powerful light machine gun produced by Goodwin. Capable of sustained destruction. Caliber: 7.62×51mm.
+Goodwin LMG 6 (w_mg_goodwin_01_sight_r_01_mid) - Powerful light machine gun produced by Goodwin. Capable of sustained destruction. Caliber: 7.62×51mm.
+Goodwin LMG 6 (w_mg_goodwin_01_stock_01) - Powerful light machine gun produced by Goodwin. Capable of sustained destruction. Caliber: 7.62×51mm.
+Goodwin LMG 6 (w_mg_goodwin_01_stock_01_mid) - Powerful light machine gun produced by Goodwin. Capable of sustained destruction. Caliber: 7.62×51mm.
+Duke 1922 (w_pi_duke_01_barrel_01) - Timeless American classic with extra stopping power, manufactured by Duke. Caliber: .45 Cal.
+Duke 1922 (w_pi_duke_01_barrel_01_mid) - Timeless American classic with extra stopping power, manufactured by Duke. Caliber: .45 Cal.
+Duke 1922 (w_pi_duke_01_barrel_02) - Timeless American classic with extra stopping power, manufactured by Duke. Caliber: .45 Cal.
+Duke 1922 (w_pi_duke_01_barrel_02_mid) - Timeless American classic with extra stopping power, manufactured by Duke. Caliber: .45 Cal.
+Duke 1922 (w_pi_duke_01_follower_01_mid) - Timeless American classic with extra stopping power, manufactured by Duke. Caliber: .45 Cal.
+Duke 1922 (w_pi_duke_01_frame_01) - Timeless American classic with extra stopping power, manufactured by Duke. Caliber: .45 Cal.
+Duke 1922 (w_pi_duke_01_frame_01_mid) - Timeless American classic with extra stopping power, manufactured by Duke. Caliber: .45 Cal.
+Duke 1922 (w_pi_duke_01_frame_02) - Timeless American classic with extra stopping power, manufactured by Duke. Caliber: .45 Cal.
+Duke 1922 (w_pi_duke_01_frame_02_mid) - Timeless American classic with extra stopping power, manufactured by Duke. Caliber: .45 Cal.
+Duke 1922 (w_pi_duke_01_mag_01) - Timeless American classic with extra stopping power, manufactured by Duke. Caliber: .45 Cal.
+Duke 1922 (w_pi_duke_01_mag_01_mid) - Timeless American classic with extra stopping power, manufactured by Duke. Caliber: .45 Cal.
+Duke 1922 (w_pi_duke_01_mag_02) - Timeless American classic with extra stopping power, manufactured by Duke. Caliber: .45 Cal.
+Duke 1922 (w_pi_duke_01_mag_03) - Timeless American classic with extra stopping power, manufactured by Duke. Caliber: .45 Cal.
+Duke 1922 (w_pi_duke_01_magwell_01) - Timeless American classic with extra stopping power, manufactured by Duke. Caliber: .45 Cal.
+Duke 1922 (w_pi_duke_01_magwell_01_mid) - Timeless American classic with extra stopping power, manufactured by Duke. Caliber: .45 Cal.
+Duke 1922 (w_pi_duke_01_muzzle_01) - Timeless American classic with extra stopping power, manufactured by Duke. Caliber: .45 Cal.
+Duke 1922 (w_pi_duke_01_muzzle_01_mid) - Timeless American classic with extra stopping power, manufactured by Duke. Caliber: .45 Cal.
+Duke 1922 (w_pi_duke_01_pgrip_01) - Timeless American classic with extra stopping power, manufactured by Duke. Caliber: .45 Cal.
+Duke 1922 (w_pi_duke_01_pgrip_01_mid) - Timeless American classic with extra stopping power, manufactured by Duke. Caliber: .45 Cal.
+Duke 1922 (w_pi_duke_01_reflexmount_01) - Timeless American classic with extra stopping power, manufactured by Duke. Caliber: .45 Cal.
+Duke 1922 (w_pi_duke_01_reflexmount_01_mid) - Timeless American classic with extra stopping power, manufactured by Duke. Caliber: .45 Cal.
+Duke 1922 (w_pi_duke_01_sight_f_01_mid) - Timeless American classic with extra stopping power, manufactured by Duke. Caliber: .45 Cal.
+Duke 1922 (w_pi_duke_01_sight_f_02) - Timeless American classic with extra stopping power, manufactured by Duke. Caliber: .45 Cal.
+Duke 1922 (w_pi_duke_01_sight_f_02_mid) - Timeless American classic with extra stopping power, manufactured by Duke. Caliber: .45 Cal.
+Duke 1922 (w_pi_duke_01_sight_r_01) - Timeless American classic with extra stopping power, manufactured by Duke. Caliber: .45 Cal.
+Duke 1922 (w_pi_duke_01_sight_r_02) - Timeless American classic with extra stopping power, manufactured by Duke. Caliber: .45 Cal.
+Duke 1922 (w_pi_duke_01_sight_r_02_mid) - Timeless American classic with extra stopping power, manufactured by Duke. Caliber: .45 Cal.
+Duke 1922 (w_pi_duke_01_slide_01) - Timeless American classic with extra stopping power, manufactured by Duke. Caliber: .45 Cal.
+Duke 1922 (w_pi_duke_01_slide_01_mid) - Timeless American classic with extra stopping power, manufactured by Duke. Caliber: .45 Cal.
+Duke 1922 (w_pi_duke_01_slide_02) - Timeless American classic with extra stopping power, manufactured by Duke. Caliber: .45 Cal.
+Duke 1922 (w_pi_duke_01_trigger_01) - Timeless American classic with extra stopping power, manufactured by Duke. Caliber: .45 Cal.
+Duke 1922 (w_pi_duke_01_trigger_01_mid) - Timeless American classic with extra stopping power, manufactured by Duke. Caliber: .45 Cal.
+Duke 1922 (w_pi_duke_01_trigger_02) - Timeless American classic with extra stopping power, manufactured by Duke. Caliber: .45 Cal.
+Duke 1922 (w_pi_duke_01_trigger_02_mid) - Timeless American classic with extra stopping power, manufactured by Duke. Caliber: .45 Cal.
+Fairview Kalinga .50 (w_pi_fairview_01_barrel_01) - Heavy pistol manufactured by Fairview. Punches well above its weight. Caliber: .50 Magnum.
+Fairview Kalinga .50 (w_pi_fairview_01_barrel_01_mid) - Heavy pistol manufactured by Fairview. Punches well above its weight. Caliber: .50 Magnum.
+Fairview Kalinga .50 (w_pi_fairview_01_follower_01) - Heavy pistol manufactured by Fairview. Punches well above its weight. Caliber: .50 Magnum.
+Fairview Kalinga .50 (w_pi_fairview_01_follower_01_mid) - Heavy pistol manufactured by Fairview. Punches well above its weight. Caliber: .50 Magnum.
+Fairview Kalinga .50 (w_pi_fairview_01_frame_01) - Heavy pistol manufactured by Fairview. Punches well above its weight. Caliber: .50 Magnum.
+Fairview Kalinga .50 (w_pi_fairview_01_frame_01_mid) - Heavy pistol manufactured by Fairview. Punches well above its weight. Caliber: .50 Magnum.
+Fairview Kalinga .50 (w_pi_fairview_01_mag_01) - Heavy pistol manufactured by Fairview. Punches well above its weight. Caliber: .50 Magnum.
+Fairview Kalinga .50 (w_pi_fairview_01_mag_01_mid) - Heavy pistol manufactured by Fairview. Punches well above its weight. Caliber: .50 Magnum.
+Fairview Kalinga .50 (w_pi_fairview_01_mag_02) - Heavy pistol manufactured by Fairview. Punches well above its weight. Caliber: .50 Magnum.
+Fairview Kalinga .50 (w_pi_fairview_01_mag_02_mid) - Heavy pistol manufactured by Fairview. Punches well above its weight. Caliber: .50 Magnum.
+Fairview Kalinga .50 (w_pi_fairview_01_muzzle_01) - Heavy pistol manufactured by Fairview. Punches well above its weight. Caliber: .50 Magnum.
+Fairview Kalinga .50 (w_pi_fairview_01_muzzle_01_mid) - Heavy pistol manufactured by Fairview. Punches well above its weight. Caliber: .50 Magnum.
+Fairview Kalinga .50 (w_pi_fairview_01_pgrip_01) - Heavy pistol manufactured by Fairview. Punches well above its weight. Caliber: .50 Magnum.
+Fairview Kalinga .50 (w_pi_fairview_01_pgrip_01_mid) - Heavy pistol manufactured by Fairview. Punches well above its weight. Caliber: .50 Magnum.
+Fairview Kalinga .50 (w_pi_fairview_01_sight_f_01) - Heavy pistol manufactured by Fairview. Punches well above its weight. Caliber: .50 Magnum.
+Fairview Kalinga .50 (w_pi_fairview_01_sight_f_01_mid) - Heavy pistol manufactured by Fairview. Punches well above its weight. Caliber: .50 Magnum.
+Fairview Kalinga .50 (w_pi_fairview_01_sight_f_02) - Heavy pistol manufactured by Fairview. Punches well above its weight. Caliber: .50 Magnum.
+Fairview Kalinga .50 (w_pi_fairview_01_sight_f_02_mid) - Heavy pistol manufactured by Fairview. Punches well above its weight. Caliber: .50 Magnum.
+Fairview Kalinga .50 (w_pi_fairview_01_sight_r_01) - Heavy pistol manufactured by Fairview. Punches well above its weight. Caliber: .50 Magnum.
+Fairview Kalinga .50 (w_pi_fairview_01_sight_r_01_mid) - Heavy pistol manufactured by Fairview. Punches well above its weight. Caliber: .50 Magnum.
+Fairview Kalinga .50 (w_pi_fairview_01_sight_r_02) - Heavy pistol manufactured by Fairview. Punches well above its weight. Caliber: .50 Magnum.
+Fairview Kalinga .50 (w_pi_fairview_01_sight_r_02_mid) - Heavy pistol manufactured by Fairview. Punches well above its weight. Caliber: .50 Magnum.
+Fairview Kalinga .50 (w_pi_fairview_01_slide_01) - Heavy pistol manufactured by Fairview. Punches well above its weight. Caliber: .50 Magnum.
+Fairview Kalinga .50 (w_pi_fairview_01_slide_01_cover) - Heavy pistol manufactured by Fairview. Punches well above its weight. Caliber: .50 Magnum.
+Fairview Kalinga .50 (w_pi_fairview_01_slide_01_cover_mid) - Heavy pistol manufactured by Fairview. Punches well above its weight. Caliber: .50 Magnum.
+Fairview Kalinga .50 (w_pi_fairview_01_slide_01_mid) - Heavy pistol manufactured by Fairview. Punches well above its weight. Caliber: .50 Magnum.
+Fairview Kalinga .50 (w_pi_fairview_01_trigger_01) - Heavy pistol manufactured by Fairview. Punches well above its weight. Caliber: .50 Magnum.
+Fairview Kalinga .50 (w_pi_fairview_01_trigger_01_mid) - Heavy pistol manufactured by Fairview. Punches well above its weight. Caliber: .50 Magnum.
+Fairview Kalinga .50 (w_pi_fairview_01_trigger_02) - Heavy pistol manufactured by Fairview. Punches well above its weight. Caliber: .50 Magnum.
+Fairview Kalinga .50 (w_pi_fairview_01_trigger_02_mid) - Heavy pistol manufactured by Fairview. Punches well above its weight. Caliber: .50 Magnum.
+Girardi Pistol · Barrel (w_pi_girardi_01_barrel_01)
+Girardi Pistol · Barrel (w_pi_girardi_01_barrel_01_mid)
+Girardi Pistol · Barrel (w_pi_girardi_01_barrel_02)
+Girardi Pistol · Barrel (w_pi_girardi_01_barrel_02_mid)
+Girardi Pistol · F Grip (w_pi_girardi_01_fgrip_01)
+Girardi Pistol · F Grip (w_pi_girardi_01_fgrip_01_mid)
+Girardi Pistol · Follower (w_pi_girardi_01_follower_01)
+Girardi Pistol · Follower (w_pi_girardi_01_follower_01_mid)
+Girardi Pistol · Frame (w_pi_girardi_01_frame_01)
+Girardi Pistol · Frame (w_pi_girardi_01_frame_01_mid)
+Girardi Pistol · Frame (w_pi_girardi_01_frame_02)
+Girardi Pistol · Frame (w_pi_girardi_01_frame_02_mid)
+Girardi Pistol · Mag (w_pi_girardi_01_mag_01)
+Girardi Pistol · Mag (w_pi_girardi_01_mag_01_mid)
+Girardi Pistol · Mag (w_pi_girardi_01_mag_02)
+Girardi Pistol · Mag (w_pi_girardi_01_mag_02_mid)
+Girardi Pistol · Mag (w_pi_girardi_01_mag_03)
+Girardi Pistol · Mag (w_pi_girardi_01_mag_03_mid)
+Girardi Pistol · Mag Well 01a (w_pi_girardi_01_magwell_01a)
+Girardi Pistol · Mag Well 01a (w_pi_girardi_01_magwell_01a_mid)
+Girardi Pistol · Muzzle (w_pi_girardi_01_muzzle_01)
+Girardi Pistol · Muzzle (w_pi_girardi_01_muzzle_01_mid)
+Girardi Pistol · P Grip (w_pi_girardi_01_pgrip_01)
+Girardi Pistol · P Grip (w_pi_girardi_01_pgrip_01_mid)
+Girardi Pistol · P Grip (w_pi_girardi_01_pgrip_02)
+Girardi Pistol · P Grip (w_pi_girardi_01_pgrip_02_mid)
+Girardi Pistol · Reflex Mount (w_pi_girardi_01_reflexmount_01)
+Girardi Pistol · Reflex Mount (w_pi_girardi_01_reflexmount_01_mid)
+Girardi Pistol · Sight F :( (w_pi_girardi_01_sight_f_01_mid)
+Girardi Pistol · Sight F :( (w_pi_girardi_01_sight_f_02)
+Girardi Pistol · Sight F :( (w_pi_girardi_01_sight_f_02_mid)
+Girardi Pistol · Sight R (w_pi_girardi_01_sight_r_01)
+Girardi Pistol · Sight R (w_pi_girardi_01_sight_r_01_mid)
+Girardi Pistol · Sight R (w_pi_girardi_01_sight_r_02)
+Girardi Pistol · Sight R (w_pi_girardi_01_sight_r_02_mid)
+Girardi Pistol · Slide (w_pi_girardi_01_slide_01)
+Girardi Pistol · Slide (w_pi_girardi_01_slide_01_mid)
+Girardi Pistol · Slide (w_pi_girardi_01_slide_02)
+Girardi Pistol · Slide (w_pi_girardi_01_slide_02_mid)
+Girardi Pistol · Trigger (w_pi_girardi_01_trigger_01)
+Girardi Pistol · Trigger (w_pi_girardi_01_trigger_01_mid)
+Girardi Pistol · Trigger (w_pi_girardi_01_trigger_02)
+Girardi Pistol · Trigger (w_pi_girardi_01_trigger_02_mid)
+Klose Pistol · Barrel (w_pi_klose_01_barrel_01)
+Klose Pistol · Barrel (w_pi_klose_01_barrel_01_mid)
+Klose Pistol · Barrel (w_pi_klose_01_barrel_02)
+Klose Pistol · Barrel (w_pi_klose_01_barrel_02_mid)
+Klose Pistol · Follower (w_pi_klose_01_follower_01)
+Klose Pistol · Follower (w_pi_klose_01_follower_01_mid)
+Klose Pistol · Frame (w_pi_klose_01_frame_01)
+Klose Pistol · Frame (w_pi_klose_01_frame_01_mid)
+Klose Pistol · Frame (w_pi_klose_01_frame_02)
+Klose Pistol · Frame (w_pi_klose_01_frame_02_mid)
+Klose Pistol · Mag (w_pi_klose_01_mag_01)
+Klose Pistol · Mag (w_pi_klose_01_mag_01_mid)
+Klose Pistol · Mag (w_pi_klose_01_mag_02)
+Klose Pistol · Mag (w_pi_klose_01_mag_02_mid)
+Klose Pistol · Mag (w_pi_klose_01_mag_03)
+Klose Pistol · Mag (w_pi_klose_01_mag_03_mid)
+Klose Pistol · Mag (w_pi_klose_01_mag_05)
+Klose Pistol · Mag (w_pi_klose_01_mag_05_mid)
+Klose Pistol · Mag (w_pi_klose_01_mag_06)
+Klose Pistol · Mag (w_pi_klose_01_mag_06_mid)
+Klose Pistol · Mag Well (w_pi_klose_01_magwell_01)
+Klose Pistol · Mag Well (w_pi_klose_01_magwell_01_mid)
+Klose Pistol · Muzzle (w_pi_klose_01_muzzle_01)
+Klose Pistol · Muzzle (w_pi_klose_01_muzzle_01_mid)
+Klose Pistol · Rail Mount (w_pi_klose_01_railmount_01)
+Klose Pistol · Rail Mount (w_pi_klose_01_railmount_01_mid)
+Klose Pistol · Reflex Mount (w_pi_klose_01_reflexmount_01)
+Klose Pistol · Reflex Mount (w_pi_klose_01_reflexmount_01_mid)
+Klose Pistol · Sear (w_pi_klose_01_sear_01)
+Klose Pistol · Sear (w_pi_klose_01_sear_01_mid)
+Klose Pistol · Sight F :( (w_pi_klose_01_sight_f_01)
+Klose Pistol · Sight F :( (w_pi_klose_01_sight_f_01_mid)
+Klose Pistol · Sight F :( (w_pi_klose_01_sight_f_02)
+Klose Pistol · Sight F :( (w_pi_klose_01_sight_f_02_mid)
+Klose Pistol · Sight R (w_pi_klose_01_sight_r_01)
+Klose Pistol · Sight R (w_pi_klose_01_sight_r_01_mid)
+Klose Pistol · Sight R (w_pi_klose_01_sight_r_02)
+Klose Pistol · Sight R (w_pi_klose_01_sight_r_02_mid)
+Klose Pistol · Slide (w_pi_klose_01_slide_01)
+Klose Pistol · Slide (w_pi_klose_01_slide_01_mid)
+Klose Pistol · Slide (w_pi_klose_01_slide_02)
+Klose Pistol · Slide Cover (w_pi_klose_01_slide_02_cover)
+Klose Pistol · Slide Cover (w_pi_klose_01_slide_02_cover_mid)
+Klose Pistol · Slide (w_pi_klose_01_slide_02_mid)
+Klose Pistol · Trigger (w_pi_klose_01_trigger_01)
+Klose Pistol · Trigger (w_pi_klose_01_trigger_01_mid)
+Klose Pistol · Trigger (w_pi_klose_01_trigger_02)
+Klose Pistol · Trigger (w_pi_klose_01_trigger_02_mid)
+Schlamm DRX (w_pi_schlamm_01_barrel_01) - Flashy modern pistol manufactured by Schlamm. Ready for anything. Caliber: 9mm.
+Schlamm DRX (w_pi_schlamm_01_barrel_01_mid) - Flashy modern pistol manufactured by Schlamm. Ready for anything. Caliber: 9mm.
+Schlamm DRX (w_pi_schlamm_01_follower_01) - Flashy modern pistol manufactured by Schlamm. Ready for anything. Caliber: 9mm.
+Schlamm DRX (w_pi_schlamm_01_follower_01_mid) - Flashy modern pistol manufactured by Schlamm. Ready for anything. Caliber: 9mm.
+Schlamm DRX (w_pi_schlamm_01_frame_01) - Flashy modern pistol manufactured by Schlamm. Ready for anything. Caliber: 9mm.
+Schlamm DRX (w_pi_schlamm_01_frame_01_mid) - Flashy modern pistol manufactured by Schlamm. Ready for anything. Caliber: 9mm.
+Schlamm DRX (w_pi_schlamm_01_mag_01) - Flashy modern pistol manufactured by Schlamm. Ready for anything. Caliber: 9mm.
+Schlamm DRX (w_pi_schlamm_01_mag_02) - Flashy modern pistol manufactured by Schlamm. Ready for anything. Caliber: 9mm.
+Schlamm DRX (w_pi_schlamm_01_mag_02_mid) - Flashy modern pistol manufactured by Schlamm. Ready for anything. Caliber: 9mm.
+Schlamm DRX (w_pi_schlamm_01_mag_03) - Flashy modern pistol manufactured by Schlamm. Ready for anything. Caliber: 9mm.
+Schlamm DRX (w_pi_schlamm_01_mag_03_mid) - Flashy modern pistol manufactured by Schlamm. Ready for anything. Caliber: 9mm.
+Schlamm DRX (w_pi_schlamm_01_magwell_01) - Flashy modern pistol manufactured by Schlamm. Ready for anything. Caliber: 9mm.
+Schlamm DRX (w_pi_schlamm_01_magwell_01_mid) - Flashy modern pistol manufactured by Schlamm. Ready for anything. Caliber: 9mm.
+Schlamm DRX (w_pi_schlamm_01_muzzle_01) - Flashy modern pistol manufactured by Schlamm. Ready for anything. Caliber: 9mm.
+Schlamm DRX (w_pi_schlamm_01_muzzle_01_mid) - Flashy modern pistol manufactured by Schlamm. Ready for anything. Caliber: 9mm.
+Schlamm DRX (w_pi_schlamm_01_sight_f_01) - Flashy modern pistol manufactured by Schlamm. Ready for anything. Caliber: 9mm.
+Schlamm DRX (w_pi_schlamm_01_sight_f_01_mid) - Flashy modern pistol manufactured by Schlamm. Ready for anything. Caliber: 9mm.
+Schlamm DRX (w_pi_schlamm_01_sight_f_02) - Flashy modern pistol manufactured by Schlamm. Ready for anything. Caliber: 9mm.
+Schlamm DRX (w_pi_schlamm_01_sight_f_02_mid) - Flashy modern pistol manufactured by Schlamm. Ready for anything. Caliber: 9mm.
+Schlamm DRX (w_pi_schlamm_01_sight_r_01) - Flashy modern pistol manufactured by Schlamm. Ready for anything. Caliber: 9mm.
+Schlamm DRX (w_pi_schlamm_01_sight_r_01_mid) - Flashy modern pistol manufactured by Schlamm. Ready for anything. Caliber: 9mm.
+Schlamm DRX (w_pi_schlamm_01_sight_r_02) - Flashy modern pistol manufactured by Schlamm. Ready for anything. Caliber: 9mm.
+Schlamm DRX (w_pi_schlamm_01_sight_r_02_mid) - Flashy modern pistol manufactured by Schlamm. Ready for anything. Caliber: 9mm.
+Schlamm DRX (w_pi_schlamm_01_slide_01) - Flashy modern pistol manufactured by Schlamm. Ready for anything. Caliber: 9mm.
+Schlamm DRX (w_pi_schlamm_01_slide_01_mid) - Flashy modern pistol manufactured by Schlamm. Ready for anything. Caliber: 9mm.
+Schlamm DRX (w_pi_schlamm_01_slide_02) - Flashy modern pistol manufactured by Schlamm. Ready for anything. Caliber: 9mm.
+Schlamm DRX (w_pi_schlamm_01_slide_02_mid) - Flashy modern pistol manufactured by Schlamm. Ready for anything. Caliber: 9mm.
+Schlamm DRX (w_pi_schlamm_01_slide_cover_01) - Flashy modern pistol manufactured by Schlamm. Ready for anything. Caliber: 9mm.
+Schlamm DRX (w_pi_schlamm_01_slide_cover_01_mid) - Flashy modern pistol manufactured by Schlamm. Ready for anything. Caliber: 9mm.
+Schlamm DRX (w_pi_schlamm_01_trigger_01) - Flashy modern pistol manufactured by Schlamm. Ready for anything. Caliber: 9mm.
+Schlamm DRX (w_pi_schlamm_01_trigger_01_mid) - Flashy modern pistol manufactured by Schlamm. Ready for anything. Caliber: 9mm.
+Schlamm DRX (w_pi_schlamm_01_trigger_02) - Flashy modern pistol manufactured by Schlamm. Ready for anything. Caliber: 9mm.
+Schlamm DRX (w_pi_schlamm_01_trigger_02_mid) - Flashy modern pistol manufactured by Schlamm. Ready for anything. Caliber: 9mm.
+Scorpio Nipper .38 (w_pi_scorpio_01_barrel_01) - Compact, discreet pistol produced by Scorpio. Easily concealed until needed. Caliber: .380 Cal.
+Scorpio Nipper .38 (w_pi_scorpio_01_barrel_01_mid) - Compact, discreet pistol produced by Scorpio. Easily concealed until needed. Caliber: .380 Cal.
+Scorpio Nipper .38 (w_pi_scorpio_01_follower_01_mid) - Compact, discreet pistol produced by Scorpio. Easily concealed until needed. Caliber: .380 Cal.
+Scorpio Nipper .38 (w_pi_scorpio_01_frame_01) - Compact, discreet pistol produced by Scorpio. Easily concealed until needed. Caliber: .380 Cal.
+Scorpio Nipper .38 (w_pi_scorpio_01_frame_01_mid) - Compact, discreet pistol produced by Scorpio. Easily concealed until needed. Caliber: .380 Cal.
+Scorpio Nipper .38 (w_pi_scorpio_01_mag_01) - Compact, discreet pistol produced by Scorpio. Easily concealed until needed. Caliber: .380 Cal.
+Scorpio Nipper .38 (w_pi_scorpio_01_mag_01_mid) - Compact, discreet pistol produced by Scorpio. Easily concealed until needed. Caliber: .380 Cal.
+Scorpio Nipper .38 (w_pi_scorpio_01_mag_02) - Compact, discreet pistol produced by Scorpio. Easily concealed until needed. Caliber: .380 Cal.
+Scorpio Nipper .38 (w_pi_scorpio_01_mag_02_mid) - Compact, discreet pistol produced by Scorpio. Easily concealed until needed. Caliber: .380 Cal.
+Scorpio Nipper .38 (w_pi_scorpio_01_pgrip_01) - Compact, discreet pistol produced by Scorpio. Easily concealed until needed. Caliber: .380 Cal.
+Scorpio Nipper .38 (w_pi_scorpio_01_pgrip_01_mid) - Compact, discreet pistol produced by Scorpio. Easily concealed until needed. Caliber: .380 Cal.
+Scorpio Nipper .38 (w_pi_scorpio_01_pgrip_02) - Compact, discreet pistol produced by Scorpio. Easily concealed until needed. Caliber: .380 Cal.
+Scorpio Nipper .38 (w_pi_scorpio_01_sight_f_01) - Compact, discreet pistol produced by Scorpio. Easily concealed until needed. Caliber: .380 Cal.
+Scorpio Nipper .38 (w_pi_scorpio_01_sight_f_01_mid) - Compact, discreet pistol produced by Scorpio. Easily concealed until needed. Caliber: .380 Cal.
+Scorpio Nipper .38 (w_pi_scorpio_01_sight_f_02) - Compact, discreet pistol produced by Scorpio. Easily concealed until needed. Caliber: .380 Cal.
+Scorpio Nipper .38 (w_pi_scorpio_01_sight_f_02_mid) - Compact, discreet pistol produced by Scorpio. Easily concealed until needed. Caliber: .380 Cal.
+Scorpio Nipper .38 (w_pi_scorpio_01_sight_r_01) - Compact, discreet pistol produced by Scorpio. Easily concealed until needed. Caliber: .380 Cal.
+Scorpio Nipper .38 (w_pi_scorpio_01_sight_r_01_mid) - Compact, discreet pistol produced by Scorpio. Easily concealed until needed. Caliber: .380 Cal.
+Scorpio Nipper .38 (w_pi_scorpio_01_sight_r_02) - Compact, discreet pistol produced by Scorpio. Easily concealed until needed. Caliber: .380 Cal.
+Scorpio Nipper .38 (w_pi_scorpio_01_sight_r_02_mid) - Compact, discreet pistol produced by Scorpio. Easily concealed until needed. Caliber: .380 Cal.
+Scorpio Nipper .38 (w_pi_scorpio_01_slide_01) - Compact, discreet pistol produced by Scorpio. Easily concealed until needed. Caliber: .380 Cal.
+Scorpio Nipper .38 (w_pi_scorpio_01_slide_01_mid) - Compact, discreet pistol produced by Scorpio. Easily concealed until needed. Caliber: .380 Cal.
+Scorpio Nipper .38 (w_pi_scorpio_01_slide_02) - Compact, discreet pistol produced by Scorpio. Easily concealed until needed. Caliber: .380 Cal.
+Scorpio Nipper .38 (w_pi_scorpio_01_slide_02_mid) - Compact, discreet pistol produced by Scorpio. Easily concealed until needed. Caliber: .380 Cal.
+Scorpio Nipper .38 (w_pi_scorpio_01_slide_03) - Compact, discreet pistol produced by Scorpio. Easily concealed until needed. Caliber: .380 Cal.
+Scorpio Nipper .38 (w_pi_scorpio_01_slide_03_mid) - Compact, discreet pistol produced by Scorpio. Easily concealed until needed. Caliber: .380 Cal.
+Scorpio Nipper .38 (w_pi_scorpio_01_slide_04) - Compact, discreet pistol produced by Scorpio. Easily concealed until needed. Caliber: .380 Cal.
+Scorpio Nipper .38 (w_pi_scorpio_01_slide_04_mid) - Compact, discreet pistol produced by Scorpio. Easily concealed until needed. Caliber: .380 Cal.
+Scorpio Nipper .38 (w_pi_scorpio_01_slide_05) - Compact, discreet pistol produced by Scorpio. Easily concealed until needed. Caliber: .380 Cal.
+Scorpio Nipper .38 (w_pi_scorpio_01_slide_05_mid) - Compact, discreet pistol produced by Scorpio. Easily concealed until needed. Caliber: .380 Cal.
+Scorpio Nipper .38 (w_pi_scorpio_01_slide_06) - Compact, discreet pistol produced by Scorpio. Easily concealed until needed. Caliber: .380 Cal.
+Scorpio Nipper .38 (w_pi_scorpio_01_slide_06_mid) - Compact, discreet pistol produced by Scorpio. Easily concealed until needed. Caliber: .380 Cal.
+Scorpio Nipper .38 (w_pi_scorpio_01_trigger_01) - Compact, discreet pistol produced by Scorpio. Easily concealed until needed. Caliber: .380 Cal.
+Scorpio Nipper .38 (w_pi_scorpio_01_trigger_01_mid) - Compact, discreet pistol produced by Scorpio. Easily concealed until needed. Caliber: .380 Cal.
+Scorpio Nipper .38 (w_pi_scorpio_01_trigger_02) - Compact, discreet pistol produced by Scorpio. Easily concealed until needed. Caliber: .380 Cal.
+Scorpio Nipper .38 (w_pi_scorpio_01_trigger_02_mid) - Compact, discreet pistol produced by Scorpio. Easily concealed until needed. Caliber: .380 Cal.
+Shocker Pistol · Frame (w_pi_shocker_frame_01)
+Shocker Pistol · Frame (w_pi_shocker_frame_01_mid)
+Shocker Pistol · Mag (w_pi_shocker_mag_01)
+Shocker Pistol · Mag (w_pi_shocker_mag_01_mid)
+w_root_01
+Duke Mustang .357 (w_rv_duke_01_barrel_01) - Duke revolver with added kick. Great for a one-shot kill. Caliber: .357 Magnum.
+Duke Mustang .357 (w_rv_duke_01_barrel_01_mid) - Duke revolver with added kick. Great for a one-shot kill. Caliber: .357 Magnum.
+Duke Mustang .357 (w_rv_duke_01_barrel_02) - Duke revolver with added kick. Great for a one-shot kill. Caliber: .357 Magnum.
+Duke Mustang .357 (w_rv_duke_01_barrel_02_mid) - Duke revolver with added kick. Great for a one-shot kill. Caliber: .357 Magnum.
+Duke Mustang .357 (w_rv_duke_01_barrel_03) - Duke revolver with added kick. Great for a one-shot kill. Caliber: .357 Magnum.
+Duke Mustang .357 (w_rv_duke_01_barrel_03_mid) - Duke revolver with added kick. Great for a one-shot kill. Caliber: .357 Magnum.
+Duke Mustang .357 (w_rv_duke_01_frame_01) - Duke revolver with added kick. Great for a one-shot kill. Caliber: .357 Magnum.
+Duke Mustang .357 (w_rv_duke_01_frame_01_mid) - Duke revolver with added kick. Great for a one-shot kill. Caliber: .357 Magnum.
+Duke Mustang .357 (w_rv_duke_01_muzzle_01) - Duke revolver with added kick. Great for a one-shot kill. Caliber: .357 Magnum.
+Duke Mustang .357 (w_rv_duke_01_muzzle_01_mid) - Duke revolver with added kick. Great for a one-shot kill. Caliber: .357 Magnum.
+Duke Mustang .357 (w_rv_duke_01_pgrip_01) - Duke revolver with added kick. Great for a one-shot kill. Caliber: .357 Magnum.
+Duke Mustang .357 (w_rv_duke_01_pgrip_01_mid) - Duke revolver with added kick. Great for a one-shot kill. Caliber: .357 Magnum.
+Duke Mustang .357 (w_rv_duke_01_pgrip_02) - Duke revolver with added kick. Great for a one-shot kill. Caliber: .357 Magnum.
+Duke Mustang .357 (w_rv_duke_01_pgrip_02_mid) - Duke revolver with added kick. Great for a one-shot kill. Caliber: .357 Magnum.
+Duke Mustang .357 (w_rv_duke_01_rail_01) - Duke revolver with added kick. Great for a one-shot kill. Caliber: .357 Magnum.
+Duke Mustang .357 (w_rv_duke_01_rail_01_mid) - Duke revolver with added kick. Great for a one-shot kill. Caliber: .357 Magnum.
+Duke Mustang .357 (w_rv_duke_01_sight_f_01_mid) - Duke revolver with added kick. Great for a one-shot kill. Caliber: .357 Magnum.
+Duke Mustang .357 (w_rv_duke_01_sight_f_02_mid) - Duke revolver with added kick. Great for a one-shot kill. Caliber: .357 Magnum.
+Duke Mustang .357 (w_rv_duke_01_sight_r_01) - Duke revolver with added kick. Great for a one-shot kill. Caliber: .357 Magnum.
+Duke Mustang .357 (w_rv_duke_01_sight_r_01_mid) - Duke revolver with added kick. Great for a one-shot kill. Caliber: .357 Magnum.
+Duke Mustang .357 (w_rv_duke_01_sight_r_02) - Duke revolver with added kick. Great for a one-shot kill. Caliber: .357 Magnum.
+Duke Mustang .357 (w_rv_duke_01_sight_r_02_mid) - Duke revolver with added kick. Great for a one-shot kill. Caliber: .357 Magnum.
+Duke Mustang .357 (w_rv_duke_01_trigger_01) - Duke revolver with added kick. Great for a one-shot kill. Caliber: .357 Magnum.
+Duke Mustang .357 (w_rv_duke_01_trigger_01_mid) - Duke revolver with added kick. Great for a one-shot kill. Caliber: .357 Magnum.
+Hawk Little Revolver · Ammo Load Er (w_rv_hawklittle_01_ammo_loader_01)
+Hawk Little Revolver · Ammo Load Er (w_rv_hawklittle_01_ammo_loader_01_mid)
+Hawk Little Revolver · Barrel (w_rv_hawklittle_01_barrel_01)
+Hawk Little Revolver · Barrel (w_rv_hawklittle_01_barrel_01_mid)
+Hawk Little Revolver · Barrel (w_rv_hawklittle_01_barrel_02)
+Hawk Little Revolver · Barrel (w_rv_hawklittle_01_barrel_02_mid)
+Hawk Little Revolver · Barrel (w_rv_hawklittle_01_barrel_03)
+Hawk Little Revolver · Barrel (w_rv_hawklittle_01_barrel_03_mid)
+Hawk Little Revolver · Frame (w_rv_hawklittle_01_frame_01)
+Hawk Little Revolver · Frame (w_rv_hawklittle_01_frame_01_mid)
+Hawk Little Revolver · P Grip (w_rv_hawklittle_01_pgrip_01)
+Hawk Little Revolver · P Grip (w_rv_hawklittle_01_pgrip_01_mid)
+Hawk Little Revolver · P Grip (w_rv_hawklittle_01_pgrip_02)
+Hawk Little Revolver · P Grip (w_rv_hawklittle_01_pgrip_02_mid)
+Hawk Little Revolver · Reflex Mount (w_rv_hawklittle_01_reflexmount_01)
+Hawk Little Revolver · Reflex Mount (w_rv_hawklittle_01_reflexmount_01_mid)
+Hawk Little Revolver · Sight F :( (w_rv_hawklittle_01_sight_f_01_mid)
+Hawk Little Revolver · Sight F :( (w_rv_hawklittle_01_sight_f_02_mid)
+Hawk Little Revolver · Sight R (w_rv_hawklittle_01_sight_r_01)
+Hawk Little Revolver · Sight R (w_rv_hawklittle_01_sight_r_01_mid)
+Hawk Little Revolver · Trigger (w_rv_hawklittle_01_trigger_01)
+Hawk Little Revolver · Trigger (w_rv_hawklittle_01_trigger_01_mid)
+Hawk Little Revolver · Trigger (w_rv_hawklittle_01_trigger_02)
+Hawk Little Revolver · Trigger (w_rv_hawklittle_01_trigger_02_mid)
+Hawk Little Revolver · Barrel (w_rv_hawklittle_02_barrel_01)
+Hawk Little Revolver · Barrel (w_rv_hawklittle_02_barrel_01_mid)
+Hawk Little Revolver · Barrel (w_rv_hawklittle_02_barrel_02)
+Hawk Little Revolver · Barrel (w_rv_hawklittle_02_barrel_02_mid)
+Hawk Little Revolver · Frame (w_rv_hawklittle_02_frame_01)
+Hawk Little Revolver · Frame (w_rv_hawklittle_02_frame_01_mid)
+Hawk Little Revolver · P Grip (w_rv_hawklittle_02_pgrip_01)
+Hawk Little Revolver · P Grip (w_rv_hawklittle_02_pgrip_01_mid)
+Hawk Little Revolver · P Grip (w_rv_hawklittle_02_pgrip_02)
+Hawk Little Revolver · P Grip (w_rv_hawklittle_02_pgrip_02_mid)
+Hawk Little Revolver · Rail (w_rv_hawklittle_02_rail_01)
+Hawk Little Revolver · Rail (w_rv_hawklittle_02_rail_01_mid)
+Hawk Little Revolver · Rail (w_rv_hawklittle_02_rail_02)
+Hawk Little Revolver · Rail (w_rv_hawklittle_02_rail_02_mid)
+Hawk Little Revolver · Sight F :( (w_rv_hawklittle_02_sight_f_01_mid)
+Hawk Little Revolver · Sight R (w_rv_hawklittle_02_sight_r_01)
+Hawk Little Revolver · Sight R (w_rv_hawklittle_02_sight_r_01_mid)
+Hawk Little Revolver · Trigger (w_rv_hawklittle_02_trigger_01)
+Hawk Little Revolver · Trigger (w_rv_hawklittle_02_trigger_01_mid)
+Scorpio Akulus (w_rv_scorpio_01_ammo_loader_01) - Heavy revolver with stopping power to spare. Manufactured by Scorpio. Caliber: .44 Magnum.
+Scorpio Akulus (w_rv_scorpio_01_ammo_loader_01_mid) - Heavy revolver with stopping power to spare. Manufactured by Scorpio. Caliber: .44 Magnum.
+Scorpio Akulus (w_rv_scorpio_01_barrel_01) - Heavy revolver with stopping power to spare. Manufactured by Scorpio. Caliber: .44 Magnum.
+Scorpio Akulus (w_rv_scorpio_01_barrel_01_mid) - Heavy revolver with stopping power to spare. Manufactured by Scorpio. Caliber: .44 Magnum.
+Scorpio Akulus (w_rv_scorpio_01_barrel_02) - Heavy revolver with stopping power to spare. Manufactured by Scorpio. Caliber: .44 Magnum.
+Scorpio Akulus (w_rv_scorpio_01_barrel_02_mid) - Heavy revolver with stopping power to spare. Manufactured by Scorpio. Caliber: .44 Magnum.
+Scorpio Akulus (w_rv_scorpio_01_barrel_03) - Heavy revolver with stopping power to spare. Manufactured by Scorpio. Caliber: .44 Magnum.
+Scorpio Akulus (w_rv_scorpio_01_barrel_03_mid) - Heavy revolver with stopping power to spare. Manufactured by Scorpio. Caliber: .44 Magnum.
+Scorpio Akulus (w_rv_scorpio_01_frame_01) - Heavy revolver with stopping power to spare. Manufactured by Scorpio. Caliber: .44 Magnum.
+Scorpio Akulus (w_rv_scorpio_01_frame_01_mid) - Heavy revolver with stopping power to spare. Manufactured by Scorpio. Caliber: .44 Magnum.
+Scorpio Akulus (w_rv_scorpio_01_ironsights_02) - Heavy revolver with stopping power to spare. Manufactured by Scorpio. Caliber: .44 Magnum.
+Scorpio Akulus (w_rv_scorpio_01_ironsights_02_mid) - Heavy revolver with stopping power to spare. Manufactured by Scorpio. Caliber: .44 Magnum.
+Scorpio Akulus (w_rv_scorpio_01_muzzle_01) - Heavy revolver with stopping power to spare. Manufactured by Scorpio. Caliber: .44 Magnum.
+Scorpio Akulus (w_rv_scorpio_01_muzzle_01_mid) - Heavy revolver with stopping power to spare. Manufactured by Scorpio. Caliber: .44 Magnum.
+Scorpio Akulus (w_rv_scorpio_01_pgrip_01) - Heavy revolver with stopping power to spare. Manufactured by Scorpio. Caliber: .44 Magnum.
+Scorpio Akulus (w_rv_scorpio_01_pgrip_01_mid) - Heavy revolver with stopping power to spare. Manufactured by Scorpio. Caliber: .44 Magnum.
+Scorpio Akulus (w_rv_scorpio_01_rail_01) - Heavy revolver with stopping power to spare. Manufactured by Scorpio. Caliber: .44 Magnum.
+Scorpio Akulus (w_rv_scorpio_01_rail_01_mid) - Heavy revolver with stopping power to spare. Manufactured by Scorpio. Caliber: .44 Magnum.
+Scorpio Akulus (w_rv_scorpio_01_sight_f_01_mid) - Heavy revolver with stopping power to spare. Manufactured by Scorpio. Caliber: .44 Magnum.
+Scorpio Akulus (w_rv_scorpio_01_sight_r_01) - Heavy revolver with stopping power to spare. Manufactured by Scorpio. Caliber: .44 Magnum.
+Scorpio Akulus (w_rv_scorpio_01_sight_r_01_mid) - Heavy revolver with stopping power to spare. Manufactured by Scorpio. Caliber: .44 Magnum.
+Scorpio Akulus (w_rv_scorpio_01_trigger_01) - Heavy revolver with stopping power to spare. Manufactured by Scorpio. Caliber: .44 Magnum.
+Scorpio Akulus (w_rv_scorpio_01_trigger_01_mid) - Heavy revolver with stopping power to spare. Manufactured by Scorpio. Caliber: .44 Magnum.
+Wortham WCR1 (w_rv_wortham_01_ammo_loader_01) - Small, snubnose revolver manufactured by Wortham. Easy to conceal. Caliber: .38 Special.
+Wortham WCR1 (w_rv_wortham_01_ammo_loader_01_mid) - Small, snubnose revolver manufactured by Wortham. Easy to conceal. Caliber: .38 Special.
+Wortham WCR1 (w_rv_wortham_01_barrel_01) - Small, snubnose revolver manufactured by Wortham. Easy to conceal. Caliber: .38 Special.
+Wortham WCR1 (w_rv_wortham_01_barrel_01_mid) - Small, snubnose revolver manufactured by Wortham. Easy to conceal. Caliber: .38 Special.
+Wortham WCR1 (w_rv_wortham_01_barrel_02) - Small, snubnose revolver manufactured by Wortham. Easy to conceal. Caliber: .38 Special.
+Wortham WCR1 (w_rv_wortham_01_barrel_02_mid) - Small, snubnose revolver manufactured by Wortham. Easy to conceal. Caliber: .38 Special.
+Wortham WCR1 (w_rv_wortham_01_frame_01) - Small, snubnose revolver manufactured by Wortham. Easy to conceal. Caliber: .38 Special.
+Wortham WCR1 (w_rv_wortham_01_frame_01_mid) - Small, snubnose revolver manufactured by Wortham. Easy to conceal. Caliber: .38 Special.
+Wortham WCR1 (w_rv_wortham_01_pgrip_01) - Small, snubnose revolver manufactured by Wortham. Easy to conceal. Caliber: .38 Special.
+Wortham WCR1 (w_rv_wortham_01_pgrip_01_mid) - Small, snubnose revolver manufactured by Wortham. Easy to conceal. Caliber: .38 Special.
+Wortham WCR1 (w_rv_wortham_01_pgrip_02) - Small, snubnose revolver manufactured by Wortham. Easy to conceal. Caliber: .38 Special.
+Wortham WCR1 (w_rv_wortham_01_pgrip_02_mid) - Small, snubnose revolver manufactured by Wortham. Easy to conceal. Caliber: .38 Special.
+Wortham WCR1 (w_rv_wortham_01_pgrip_03) - Small, snubnose revolver manufactured by Wortham. Easy to conceal. Caliber: .38 Special.
+Wortham WCR1 (w_rv_wortham_01_pgrip_03_mid) - Small, snubnose revolver manufactured by Wortham. Easy to conceal. Caliber: .38 Special.
+Wortham WCR1 (w_rv_wortham_01_sight_f_01_mid) - Small, snubnose revolver manufactured by Wortham. Easy to conceal. Caliber: .38 Special.
+Wortham WCR1 (w_rv_wortham_01_sight_f_02_mid) - Small, snubnose revolver manufactured by Wortham. Easy to conceal. Caliber: .38 Special.
+Wortham WCR1 (w_rv_wortham_01_trigger_01) - Small, snubnose revolver manufactured by Wortham. Easy to conceal. Caliber: .38 Special.
+Wortham WCR1 (w_rv_wortham_01_trigger_01_mid) - Small, snubnose revolver manufactured by Wortham. Easy to conceal. Caliber: .38 Special.
+Fortune Shotgun · Barrel (w_sg_fortune_01_barrel_01)
+Fortune Shotgun · Barrel (w_sg_fortune_01_barrel_01_mid)
+Fortune Shotgun · Barrel (w_sg_fortune_01_barrel_02)
+Fortune Shotgun · Barrel (w_sg_fortune_01_barrel_02_mid)
+Fortune Shotgun · Barrel (w_sg_fortune_01_barrel_03)
+Fortune Shotgun · Barrel (w_sg_fortune_01_barrel_03_mid)
+Fortune Shotgun · Bolt (w_sg_fortune_01_bolt_01)
+Fortune Shotgun · Bolt (w_sg_fortune_01_bolt_01_mid)
+Fortune Shotgun · Cheek Riser (w_sg_fortune_01_cheekriser_01)
+Fortune Shotgun · Cheek Riser (w_sg_fortune_01_cheekriser_01_mid)
+Fortune Shotgun · Mag (w_sg_fortune_01_mag_01)
+Fortune Shotgun · Mag (w_sg_fortune_01_mag_01_mid)
+Fortune Shotgun · Mag (w_sg_fortune_01_mag_02)
+Fortune Shotgun · Mag (w_sg_fortune_01_mag_02_mid)
+Fortune Shotgun · Mag (w_sg_fortune_01_mag_03)
+Fortune Shotgun · Mag (w_sg_fortune_01_mag_03_mid)
+Fortune Shotgun · Nos Tock (w_sg_fortune_01_nostock_mid)
+Fortune Shotgun · P Grip (w_sg_fortune_01_pgrip_01)
+Fortune Shotgun · P Grip (w_sg_fortune_01_pgrip_01_mid)
+Fortune Shotgun · P Grip (w_sg_fortune_01_pgrip_02)
+Fortune Shotgun · P Grip (w_sg_fortune_01_pgrip_02_mid)
+Fortune Shotgun · Pump (w_sg_fortune_01_pump_01)
+Fortune Shotgun · Pump (w_sg_fortune_01_pump_01_mid)
+Fortune Shotgun · Pump (w_sg_fortune_01_pump_02)
+Fortune Shotgun · Pump (w_sg_fortune_01_pump_02_mid)
+Fortune Shotgun · Pump (w_sg_fortune_01_pump_03)
+Fortune Shotgun · Pump (w_sg_fortune_01_pump_03_mid)
+Fortune Shotgun · Rail Mount (w_sg_fortune_01_railmount_01)
+Fortune Shotgun · Rail Mount (w_sg_fortune_01_railmount_01_mid)
+Fortune Shotgun · Receiver (w_sg_fortune_01_receiver_01)
+Fortune Shotgun · Receiver (w_sg_fortune_01_receiver_01_mid)
+Fortune Shotgun · Reflex Mount (w_sg_fortune_01_reflexmount_01)
+Fortune Shotgun · Reflex Mount (w_sg_fortune_01_reflexmount_01_mid)
+Fortune Shotgun · Sight F :( (w_sg_fortune_01_sight_f_01)
+Fortune Shotgun · Sight F :( (w_sg_fortune_01_sight_f_01_mid)
+Fortune Shotgun · Sight F :( (w_sg_fortune_01_sight_f_02)
+Fortune Shotgun · Sight F :( (w_sg_fortune_01_sight_f_02_mid)
+Fortune Shotgun · Sight F :( (w_sg_fortune_01_sight_f_03_mid)
+Fortune Shotgun · Sight F :( (w_sg_fortune_01_sight_f_04)
+Fortune Shotgun · Sight F :( (w_sg_fortune_01_sight_f_04_mid)
+Fortune Shotgun · Sight R (w_sg_fortune_01_sight_r_01)
+Fortune Shotgun · Sight R (w_sg_fortune_01_sight_r_01_mid)
+Fortune Shotgun · Sight R (w_sg_fortune_01_sight_r_02)
+Fortune Shotgun · Sight R (w_sg_fortune_01_sight_r_02_mid)
+Fortune Shotgun · Stock (w_sg_fortune_01_stock_01)
+Fortune Shotgun · Stock (w_sg_fortune_01_stock_01_mid)
+Fortune Shotgun · Stock (w_sg_fortune_01_stock_04)
+Fortune Shotgun · Stock (w_sg_fortune_01_stock_04_mid)
+Fortune Shotgun · Trigger (w_sg_fortune_01_trigger_01)
+Fortune Shotgun · Trigger (w_sg_fortune_01_trigger_01_mid)
+Girardi Shotgun · Barrel (w_sg_girardi_01_barrel_01)
+Girardi Shotgun · Barrel (w_sg_girardi_01_barrel_01_mid)
+Girardi Shotgun · Barrel (w_sg_girardi_01_barrel_02)
+Girardi Shotgun · Barrel (w_sg_girardi_01_barrel_02_mid)
+Girardi Shotgun · Barrel (w_sg_girardi_01_barrel_03)
+Girardi Shotgun · Barrel (w_sg_girardi_01_barrel_03_mid)
+Girardi Shotgun · Barrel Rail (w_sg_girardi_01_barrel_rail_01)
+Girardi Shotgun · Barrel Rail (w_sg_girardi_01_barrel_rail_01_mid)
+Girardi Shotgun · Barrel Rail (w_sg_girardi_01_barrel_rail_02)
+Girardi Shotgun · Barrel Rail (w_sg_girardi_01_barrel_rail_02_mid)
+Girardi Shotgun · Barrel Rail (w_sg_girardi_01_barrel_rail_03)
+Girardi Shotgun · Barrel Rail (w_sg_girardi_01_barrel_rail_03_mid)
+Girardi Shotgun · Bolt (w_sg_girardi_01_bolt_01)
+Girardi Shotgun · Bolt (w_sg_girardi_01_bolt_01_mid)
+Girardi Shotgun · Bolt (w_sg_girardi_01_bolt_02)
+Girardi Shotgun · Bolt (w_sg_girardi_01_bolt_02_mid)
+Girardi Shotgun · Charge (w_sg_girardi_01_charge_01)
+Girardi Shotgun · Charge (w_sg_girardi_01_charge_01_mid)
+Girardi Shotgun · Charge (w_sg_girardi_01_charge_02)
+Girardi Shotgun · Charge (w_sg_girardi_01_charge_02_mid)
+Girardi Shotgun · Charge (w_sg_girardi_01_charge_03)
+Girardi Shotgun · Charge (w_sg_girardi_01_charge_03_mid)
+Girardi Shotgun · Cheek Riser (w_sg_girardi_01_cheekriser_01)
+Girardi Shotgun · Cheek Riser (w_sg_girardi_01_cheekriser_01_mid)
+Girardi Shotgun · Follower (w_sg_girardi_01_follower_01)
+Girardi Shotgun · Follower (w_sg_girardi_01_follower_01_mid)
+Girardi Shotgun · Handguard (w_sg_girardi_01_handguard_01)
+Girardi Shotgun · Handguard (w_sg_girardi_01_handguard_01_mid)
+Girardi Shotgun · Handguard (w_sg_girardi_01_handguard_02)
+Girardi Shotgun · Handguard (w_sg_girardi_01_handguard_02_mid)
+Girardi Shotgun · Handguard (w_sg_girardi_01_handguard_03)
+Girardi Shotgun · Handguard (w_sg_girardi_01_handguard_03_mid)
+Girardi Shotgun · Mag (w_sg_girardi_01_mag_01)
+Girardi Shotgun · Mag (w_sg_girardi_01_mag_01_mid)
+Girardi Shotgun · Mag (w_sg_girardi_01_mag_02)
+Girardi Shotgun · Mag (w_sg_girardi_01_mag_02_mid)
+Girardi Shotgun · Mag (w_sg_girardi_01_mag_03)
+Girardi Shotgun · Mag (w_sg_girardi_01_mag_03_mid)
+Girardi Shotgun · Muzzle (w_sg_girardi_01_muzzle_01)
+Girardi Shotgun · Muzzle (w_sg_girardi_01_muzzle_01_mid)
+Girardi Shotgun · Receiver (w_sg_girardi_01_receiver_01)
+Girardi Shotgun · Receiver (w_sg_girardi_01_receiver_01_mid)
+Girardi Shotgun · Receiver (w_sg_girardi_01_receiver_02)
+Girardi Shotgun · Receiver (w_sg_girardi_01_receiver_02_mid)
+Girardi Shotgun · R Grip (w_sg_girardi_01_rgrip_01)
+Girardi Shotgun · R Grip (w_sg_girardi_01_rgrip_01_mid)
+Girardi Shotgun · Scope Mount (w_sg_girardi_01_scopemount_01)
+Girardi Shotgun · Scope Mount (w_sg_girardi_01_scopemount_01_mid)
+Girardi Shotgun · Sight F :( (w_sg_girardi_01_sight_f_01)
+Girardi Shotgun · Sight F :( (w_sg_girardi_01_sight_f_01_mid)
+Girardi Shotgun · Sight R (w_sg_girardi_01_sight_r_01)
+Girardi Shotgun · Sight R (w_sg_girardi_01_sight_r_01_mid)
+Girardi Shotgun · Stock (w_sg_girardi_01_stock_01)
+Girardi Shotgun · Stock (w_sg_girardi_01_stock_01_mid)
+Girardi Shotgun · Stock (w_sg_girardi_01_stock_02)
+Girardi Shotgun · Stock (w_sg_girardi_01_stock_02_mid)
+Girardi Shotgun · Stock (w_sg_girardi_01_stock_03)
+Girardi Shotgun · Stock (w_sg_girardi_01_stock_03_mid)
+Girardi Shotgun · Trigger (w_sg_girardi_01_trigger_01)
+Girardi Shotgun · Trigger (w_sg_girardi_01_trigger_01_mid)
+Goodwin Comshot 12 (w_sg_goodwin_01_barrel_01) - Sturdy semi-automatic shotgun manufactured by Goodwin. Great for clearing a building. Caliber: 12-Gauge.
+Goodwin Comshot 12 (w_sg_goodwin_01_barrel_01_mid) - Sturdy semi-automatic shotgun manufactured by Goodwin. Great for clearing a building. Caliber: 12-Gauge.
+Goodwin Comshot 12 (w_sg_goodwin_01_bolt_01) - Sturdy semi-automatic shotgun manufactured by Goodwin. Great for clearing a building. Caliber: 12-Gauge.
+Goodwin Comshot 12 (w_sg_goodwin_01_bolt_01_mid) - Sturdy semi-automatic shotgun manufactured by Goodwin. Great for clearing a building. Caliber: 12-Gauge.
+Goodwin Comshot 12 (w_sg_goodwin_01_handguard_01) - Sturdy semi-automatic shotgun manufactured by Goodwin. Great for clearing a building. Caliber: 12-Gauge.
+Goodwin Comshot 12 (w_sg_goodwin_01_handguard_01_mid) - Sturdy semi-automatic shotgun manufactured by Goodwin. Great for clearing a building. Caliber: 12-Gauge.
+Goodwin Comshot 12 (w_sg_goodwin_01_mag_01) - Sturdy semi-automatic shotgun manufactured by Goodwin. Great for clearing a building. Caliber: 12-Gauge.
+Goodwin Comshot 12 (w_sg_goodwin_01_mag_01_mid) - Sturdy semi-automatic shotgun manufactured by Goodwin. Great for clearing a building. Caliber: 12-Gauge.
+Goodwin Comshot 12 (w_sg_goodwin_01_nostock_01) - Sturdy semi-automatic shotgun manufactured by Goodwin. Great for clearing a building. Caliber: 12-Gauge.
+Goodwin Comshot 12 (w_sg_goodwin_01_nostock_01_mid) - Sturdy semi-automatic shotgun manufactured by Goodwin. Great for clearing a building. Caliber: 12-Gauge.
+Goodwin Comshot 12 (w_sg_goodwin_01_pgrip_01) - Sturdy semi-automatic shotgun manufactured by Goodwin. Great for clearing a building. Caliber: 12-Gauge.
+Goodwin Comshot 12 (w_sg_goodwin_01_pgrip_01_mid) - Sturdy semi-automatic shotgun manufactured by Goodwin. Great for clearing a building. Caliber: 12-Gauge.
+Goodwin Comshot 12 (w_sg_goodwin_01_pump_01) - Sturdy semi-automatic shotgun manufactured by Goodwin. Great for clearing a building. Caliber: 12-Gauge.
+Goodwin Comshot 12 (w_sg_goodwin_01_pump_01_mid) - Sturdy semi-automatic shotgun manufactured by Goodwin. Great for clearing a building. Caliber: 12-Gauge.
+Goodwin Comshot 12 (w_sg_goodwin_01_receiver_01) - Sturdy semi-automatic shotgun manufactured by Goodwin. Great for clearing a building. Caliber: 12-Gauge.
+Goodwin Comshot 12 (w_sg_goodwin_01_receiver_01_mid) - Sturdy semi-automatic shotgun manufactured by Goodwin. Great for clearing a building. Caliber: 12-Gauge.
+Goodwin Comshot 12 (w_sg_goodwin_01_sight_f_01) - Sturdy semi-automatic shotgun manufactured by Goodwin. Great for clearing a building. Caliber: 12-Gauge.
+Goodwin Comshot 12 (w_sg_goodwin_01_sight_f_01_mid) - Sturdy semi-automatic shotgun manufactured by Goodwin. Great for clearing a building. Caliber: 12-Gauge.
+Goodwin Comshot 12 (w_sg_goodwin_01_sight_r_01) - Sturdy semi-automatic shotgun manufactured by Goodwin. Great for clearing a building. Caliber: 12-Gauge.
+Goodwin Comshot 12 (w_sg_goodwin_01_sight_r_01_mid) - Sturdy semi-automatic shotgun manufactured by Goodwin. Great for clearing a building. Caliber: 12-Gauge.
+Goodwin Comshot 12 (w_sg_goodwin_01_stock_01) - Sturdy semi-automatic shotgun manufactured by Goodwin. Great for clearing a building. Caliber: 12-Gauge.
+Goodwin Comshot 12 (w_sg_goodwin_01_stock_01_mid) - Sturdy semi-automatic shotgun manufactured by Goodwin. Great for clearing a building. Caliber: 12-Gauge.
+Goodwin Comshot 12 (w_sg_goodwin_01_trigger_01) - Sturdy semi-automatic shotgun manufactured by Goodwin. Great for clearing a building. Caliber: 12-Gauge.
+Goodwin Comshot 12 (w_sg_goodwin_01_trigger_01_mid) - Sturdy semi-automatic shotgun manufactured by Goodwin. Great for clearing a building. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01_barrel_01) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01_barrel_01_mid) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01_barrel_02) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01_barrel_02_mid) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01_barrel_03) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01_barrel_03_mid) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01_bolt_01) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01_bolt_01_mid) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01_dustcover_01) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01_dustcover_01_mid) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01_follower_01) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01_follower_01_mid) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01_handguard_01) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01_handguard_01_mid) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01_handguard_02) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01_handguard_02_mid) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01_mag_01) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01_mag_01_mid) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01_mag_02) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01_mag_02_mid) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01_muzzle_01) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01_muzzle_01_mid) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01_muzzle_02) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01_muzzle_02_mid) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01_pgrip_01) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01_pgrip_01_mid) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01_receiver_01) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01_receiver_01_mid) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01_sight_f_01) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01_sight_f_01_mid) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01_sight_f_02) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01_sight_f_02_mid) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01_sight_r_01) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01_sight_r_01_mid) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01_sight_r_02) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01_sight_r_02_mid) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01_stock_01) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01_stock_01_mid) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01_trigger_01) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Kozlov KVGA-12 (w_sg_kozlov_01_trigger_01_mid) - Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle. Caliber: 12-Gauge.
+Mason Keen Shotgun · Barrel (w_sg_masonkeen_01_barrel_01)
+Mason Keen Shotgun · Barrel (w_sg_masonkeen_01_barrel_01_mid)
+Mason Keen Shotgun · Barrel (w_sg_masonkeen_01_barrel_02)
+Mason Keen Shotgun · Barrel (w_sg_masonkeen_01_barrel_02_mid)
+Mason Keen Shotgun · Barrel (w_sg_masonkeen_01_barrel_03)
+Mason Keen Shotgun · Barrel (w_sg_masonkeen_01_barrel_03_mid)
+Mason Keen Shotgun · Cheek Riser (w_sg_masonkeen_01_cheekriser_01)
+Mason Keen Shotgun · Cheek Riser (w_sg_masonkeen_01_cheekriser_01_mid)
+Mason Keen Shotgun · Handguard (w_sg_masonkeen_01_handguard_01)
+Mason Keen Shotgun · Handguard (w_sg_masonkeen_01_handguard_01_mid)
+Mason Keen Shotgun · Receiver (w_sg_masonkeen_01_receiver_01)
+Mason Keen Shotgun · Receiver (w_sg_masonkeen_01_receiver_01_mid)
+Mason Keen Shotgun · Scope Mount (w_sg_masonkeen_01_scopemount_01_mid)
+Mason Keen Shotgun · Sight F :( (w_sg_masonkeen_01_sight_f_01_mid)
+Mason Keen Shotgun · Sight F :( (w_sg_masonkeen_01_sight_f_02_mid)
+Mason Keen Shotgun · Stock (w_sg_masonkeen_01_stock_01)
+Mason Keen Shotgun · Stock (w_sg_masonkeen_01_stock_01_mid)
+Mason Keen Shotgun · Stock (w_sg_masonkeen_01_stock_02)
+Mason Keen Shotgun · Stock (w_sg_masonkeen_01_stock_02_mid)
+Mason Keen Shotgun · Suppressor (w_sg_masonkeen_01_suppressor_01)
+Mason Keen Shotgun · Suppressor (w_sg_masonkeen_01_suppressor_01_mid)
+Shrewsbury Shotgun · Barrel (w_sg_shrewsbury_01_barrel_01)
+Shrewsbury Shotgun · Barrel (w_sg_shrewsbury_01_barrel_01_mid)
+Shrewsbury Shotgun · Barrel (w_sg_shrewsbury_01_barrel_03)
+Shrewsbury Shotgun · Barrel (w_sg_shrewsbury_01_barrel_03_mid)
+Shrewsbury Shotgun · Handguard (w_sg_shrewsbury_01_handguard_01)
+Shrewsbury Shotgun · Handguard (w_sg_shrewsbury_01_handguard_01_mid)
+Shrewsbury Shotgun · Receiver (w_sg_shrewsbury_01_receiver_01)
+Shrewsbury Shotgun · Receiver (w_sg_shrewsbury_01_receiver_01_mid)
+Shrewsbury Shotgun · Sight F :( (w_sg_shrewsbury_01_sight_f_01)
+Shrewsbury Shotgun · Sight F :( (w_sg_shrewsbury_01_sight_f_01_mid)
+Shrewsbury Shotgun · Stock (w_sg_shrewsbury_01_stock_01)
+Shrewsbury Shotgun · Stock (w_sg_shrewsbury_01_stock_01_mid)
+Shrewsbury Shotgun · Stock (w_sg_shrewsbury_01_stock_03)
+Shrewsbury Shotgun · Stock (w_sg_shrewsbury_01_stock_03_mid)
+AdB PD-90 (w_smg_adb_01_barrel_01) - Compact, robust SMG manufactured by AdB. Ideal for personal defense. Caliber: 5.7×28mm.
+AdB PD-90 (w_smg_adb_01_barrel_01_mid) - Compact, robust SMG manufactured by AdB. Ideal for personal defense. Caliber: 5.7×28mm.
+AdB PD-90 (w_smg_adb_01_barrel_02) - Compact, robust SMG manufactured by AdB. Ideal for personal defense. Caliber: 5.7×28mm.
+AdB PD-90 (w_smg_adb_01_barrel_02_mid) - Compact, robust SMG manufactured by AdB. Ideal for personal defense. Caliber: 5.7×28mm.
+AdB PD-90 (w_smg_adb_01_bolt_01) - Compact, robust SMG manufactured by AdB. Ideal for personal defense. Caliber: 5.7×28mm.
+AdB PD-90 (w_smg_adb_01_bolt_01_mid) - Compact, robust SMG manufactured by AdB. Ideal for personal defense. Caliber: 5.7×28mm.
+AdB PD-90 (w_smg_adb_01_cheekriser_01) - Compact, robust SMG manufactured by AdB. Ideal for personal defense. Caliber: 5.7×28mm.
+AdB PD-90 (w_smg_adb_01_cheekriser_01_mid) - Compact, robust SMG manufactured by AdB. Ideal for personal defense. Caliber: 5.7×28mm.
+AdB PD-90 (w_smg_adb_01_fgrip_01) - Compact, robust SMG manufactured by AdB. Ideal for personal defense. Caliber: 5.7×28mm.
+AdB PD-90 (w_smg_adb_01_fgrip_01_mid) - Compact, robust SMG manufactured by AdB. Ideal for personal defense. Caliber: 5.7×28mm.
+AdB PD-90 (w_smg_adb_01_follower_01_mid) - Compact, robust SMG manufactured by AdB. Ideal for personal defense. Caliber: 5.7×28mm.
+AdB PD-90 (w_smg_adb_01_handle_01) - Compact, robust SMG manufactured by AdB. Ideal for personal defense. Caliber: 5.7×28mm.
+AdB PD-90 (w_smg_adb_01_handle_01_mid) - Compact, robust SMG manufactured by AdB. Ideal for personal defense. Caliber: 5.7×28mm.
+AdB PD-90 (w_smg_adb_01_handle_02) - Compact, robust SMG manufactured by AdB. Ideal for personal defense. Caliber: 5.7×28mm.
+AdB PD-90 (w_smg_adb_01_handle_02_mid) - Compact, robust SMG manufactured by AdB. Ideal for personal defense. Caliber: 5.7×28mm.
+AdB PD-90 (w_smg_adb_01_ironsights_f_01) - Compact, robust SMG manufactured by AdB. Ideal for personal defense. Caliber: 5.7×28mm.
+AdB PD-90 (w_smg_adb_01_ironsights_f_01_mid) - Compact, robust SMG manufactured by AdB. Ideal for personal defense. Caliber: 5.7×28mm.
+AdB PD-90 (w_smg_adb_01_mag_01) - Compact, robust SMG manufactured by AdB. Ideal for personal defense. Caliber: 5.7×28mm.
+AdB PD-90 (w_smg_adb_01_mag_01_mid) - Compact, robust SMG manufactured by AdB. Ideal for personal defense. Caliber: 5.7×28mm.
+AdB PD-90 (w_smg_adb_01_mag_03) - Compact, robust SMG manufactured by AdB. Ideal for personal defense. Caliber: 5.7×28mm.
+AdB PD-90 (w_smg_adb_01_mag_03_mid) - Compact, robust SMG manufactured by AdB. Ideal for personal defense. Caliber: 5.7×28mm.
+AdB PD-90 (w_smg_adb_01_muzzle_01) - Compact, robust SMG manufactured by AdB. Ideal for personal defense. Caliber: 5.7×28mm.
+AdB PD-90 (w_smg_adb_01_muzzle_01_mid) - Compact, robust SMG manufactured by AdB. Ideal for personal defense. Caliber: 5.7×28mm.
+AdB PD-90 (w_smg_adb_01_muzzle_02) - Compact, robust SMG manufactured by AdB. Ideal for personal defense. Caliber: 5.7×28mm.
+AdB PD-90 (w_smg_adb_01_muzzle_02_mid) - Compact, robust SMG manufactured by AdB. Ideal for personal defense. Caliber: 5.7×28mm.
+AdB PD-90 (w_smg_adb_01_rail_01) - Compact, robust SMG manufactured by AdB. Ideal for personal defense. Caliber: 5.7×28mm.
+AdB PD-90 (w_smg_adb_01_rail_01_mid) - Compact, robust SMG manufactured by AdB. Ideal for personal defense. Caliber: 5.7×28mm.
+AdB PD-90 (w_smg_adb_01_receiver_01) - Compact, robust SMG manufactured by AdB. Ideal for personal defense. Caliber: 5.7×28mm.
+AdB PD-90 (w_smg_adb_01_receiver_01_mid) - Compact, robust SMG manufactured by AdB. Ideal for personal defense. Caliber: 5.7×28mm.
+AdB PD-90 (w_smg_adb_01_trigger_01) - Compact, robust SMG manufactured by AdB. Ideal for personal defense. Caliber: 5.7×28mm.
+AdB PD-90 (w_smg_adb_01_trigger_01_mid) - Compact, robust SMG manufactured by AdB. Ideal for personal defense. Caliber: 5.7×28mm.
+AdB PD-90 (w_smg_adb_01_trigger_02) - Compact, robust SMG manufactured by AdB. Ideal for personal defense. Caliber: 5.7×28mm.
+AdB PD-90 (w_smg_adb_01_trigger_02_mid) - Compact, robust SMG manufactured by AdB. Ideal for personal defense. Caliber: 5.7×28mm.
+BZI Vatra (w_smg_bzi_01_barrel_01) - Renowned full-auto SMG produced by BZI. Caliber: 9mm.
+BZI Vatra (w_smg_bzi_01_barrel_01_mid) - Renowned full-auto SMG produced by BZI. Caliber: 9mm.
+BZI Vatra (w_smg_bzi_01_barrel_02) - Renowned full-auto SMG produced by BZI. Caliber: 9mm.
+BZI Vatra (w_smg_bzi_01_barrel_02_mid) - Renowned full-auto SMG produced by BZI. Caliber: 9mm.
+BZI Vatra (w_smg_bzi_01_bolt_01) - Renowned full-auto SMG produced by BZI. Caliber: 9mm.
+BZI Vatra (w_smg_bzi_01_bolt_01_mid) - Renowned full-auto SMG produced by BZI. Caliber: 9mm.
+BZI Vatra (w_smg_bzi_01_handguard_01) - Renowned full-auto SMG produced by BZI. Caliber: 9mm.
+BZI Vatra (w_smg_bzi_01_handguard_01_mid) - Renowned full-auto SMG produced by BZI. Caliber: 9mm.
+BZI Vatra (w_smg_bzi_01_handguard_02) - Renowned full-auto SMG produced by BZI. Caliber: 9mm.
+BZI Vatra (w_smg_bzi_01_handguard_02_mid) - Renowned full-auto SMG produced by BZI. Caliber: 9mm.
+BZI Vatra (w_smg_bzi_01_nostock_01) - Renowned full-auto SMG produced by BZI. Caliber: 9mm.
+BZI Vatra (w_smg_bzi_01_nostock_01_mid) - Renowned full-auto SMG produced by BZI. Caliber: 9mm.
+BZI Vatra (w_smg_bzi_01_pgrip_01) - Renowned full-auto SMG produced by BZI. Caliber: 9mm.
+BZI Vatra (w_smg_bzi_01_pgrip_01_mid) - Renowned full-auto SMG produced by BZI. Caliber: 9mm.
+BZI Vatra (w_smg_bzi_01_railmount_01) - Renowned full-auto SMG produced by BZI. Caliber: 9mm.
+BZI Vatra (w_smg_bzi_01_railmount_01_mid) - Renowned full-auto SMG produced by BZI. Caliber: 9mm.
+BZI Vatra (w_smg_bzi_01_receiver_01) - Renowned full-auto SMG produced by BZI. Caliber: 9mm.
+BZI Vatra (w_smg_bzi_01_receiver_01_mid) - Renowned full-auto SMG produced by BZI. Caliber: 9mm.
+BZI Vatra (w_smg_bzi_01_sight_f_01) - Renowned full-auto SMG produced by BZI. Caliber: 9mm.
+BZI Vatra (w_smg_bzi_01_sight_f_01_mid) - Renowned full-auto SMG produced by BZI. Caliber: 9mm.
+BZI Vatra (w_smg_bzi_01_sight_r_01) - Renowned full-auto SMG produced by BZI. Caliber: 9mm.
+BZI Vatra (w_smg_bzi_01_sight_r_01_mid) - Renowned full-auto SMG produced by BZI. Caliber: 9mm.
+BZI Vatra (w_smg_bzi_01_stock_01) - Renowned full-auto SMG produced by BZI. Caliber: 9mm.
+BZI Vatra (w_smg_bzi_01_stock_01_mid) - Renowned full-auto SMG produced by BZI. Caliber: 9mm.
+BZI Vatra (w_smg_bzi_01_stock_02) - Renowned full-auto SMG produced by BZI. Caliber: 9mm.
+BZI Vatra (w_smg_bzi_01_stock_02_mid) - Renowned full-auto SMG produced by BZI. Caliber: 9mm.
+BZI Vatra (w_smg_bzi_01_stock_03) - Renowned full-auto SMG produced by BZI. Caliber: 9mm.
+BZI Vatra (w_smg_bzi_01_stock_03_mid) - Renowned full-auto SMG produced by BZI. Caliber: 9mm.
+BZI Vatra (w_smg_bzi_01_trigger_01) - Renowned full-auto SMG produced by BZI. Caliber: 9mm.
+BZI Vatra (w_smg_bzi_01_trigger_01_mid) - Renowned full-auto SMG produced by BZI. Caliber: 9mm.
+Deever Tech DSG (w_smg_deever_01_barrel_01) - Burst fire SMG produced by Deever Tech. Ideal for precision engagements. Caliber: 9mm.
+Deever Tech DSG (w_smg_deever_01_barrel_01_mid) - Burst fire SMG produced by Deever Tech. Ideal for precision engagements. Caliber: 9mm.
+Deever Tech DSG (w_smg_deever_01_bolt_01) - Burst fire SMG produced by Deever Tech. Ideal for precision engagements. Caliber: 9mm.
+Deever Tech DSG (w_smg_deever_01_fgrip_01) - Burst fire SMG produced by Deever Tech. Ideal for precision engagements. Caliber: 9mm.
+Deever Tech DSG (w_smg_deever_01_fgrip_01_mid) - Burst fire SMG produced by Deever Tech. Ideal for precision engagements. Caliber: 9mm.
+Deever Tech DSG (w_smg_deever_01_fgrip_02) - Burst fire SMG produced by Deever Tech. Ideal for precision engagements. Caliber: 9mm.
+Deever Tech DSG (w_smg_deever_01_fgrip_02_mid) - Burst fire SMG produced by Deever Tech. Ideal for precision engagements. Caliber: 9mm.
+Deever Tech DSG (w_smg_deever_01_fgrip_plate_01) - Burst fire SMG produced by Deever Tech. Ideal for precision engagements. Caliber: 9mm.
+Deever Tech DSG (w_smg_deever_01_fgrip_plate_01_mid) - Burst fire SMG produced by Deever Tech. Ideal for precision engagements. Caliber: 9mm.
+Deever Tech DSG (w_smg_deever_01_frail_01) - Burst fire SMG produced by Deever Tech. Ideal for precision engagements. Caliber: 9mm.
+Deever Tech DSG (w_smg_deever_01_frail_01_mid) - Burst fire SMG produced by Deever Tech. Ideal for precision engagements. Caliber: 9mm.
+Deever Tech DSG (w_smg_deever_01_nostock) - Burst fire SMG produced by Deever Tech. Ideal for precision engagements. Caliber: 9mm.
+Deever Tech DSG (w_smg_deever_01_nostock_mid) - Burst fire SMG produced by Deever Tech. Ideal for precision engagements. Caliber: 9mm.
+Deever Tech DSG (w_smg_deever_01_receiver_01) - Burst fire SMG produced by Deever Tech. Ideal for precision engagements. Caliber: 9mm.
+Deever Tech DSG (w_smg_deever_01_receiver_01_mid) - Burst fire SMG produced by Deever Tech. Ideal for precision engagements. Caliber: 9mm.
+Deever Tech DSG (w_smg_deever_01_stock_01) - Burst fire SMG produced by Deever Tech. Ideal for precision engagements. Caliber: 9mm.
+Deever Tech DSG (w_smg_deever_01_stock_01_mid) - Burst fire SMG produced by Deever Tech. Ideal for precision engagements. Caliber: 9mm.
+Deever Tech DSG (w_smg_deever_01_suppressor_01) - Burst fire SMG produced by Deever Tech. Ideal for precision engagements. Caliber: 9mm.
+Deever Tech DSG (w_smg_deever_01_suppressor_01_mid) - Burst fire SMG produced by Deever Tech. Ideal for precision engagements. Caliber: 9mm.
+Deever Tech DSG (w_smg_deever_01_trigger_01) - Burst fire SMG produced by Deever Tech. Ideal for precision engagements. Caliber: 9mm.
+Deever Tech DSG (w_smg_deever_01_trigger_01_mid) - Burst fire SMG produced by Deever Tech. Ideal for precision engagements. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01_barrel_01) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01_barrel_01_mid) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01_barrel_02) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01_barrel_02_mid) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01_barrel_03) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01_barrel_03_mid) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01_bolt_01) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01_bolt_01_mid) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01_follower_01) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01_follower_01_mid) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01_handguard_01) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01_handguard_01_mid) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01_handguard_02) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01_handguard_02_mid) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01_handguard_03) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01_handguard_03_mid) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01_mag_01) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01_mag_01_mid) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01_mag_02) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01_mag_02_mid) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01_mag_03) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01_mag_03_mid) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01_nostock_01) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01_nostock_01_mid) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01_pgrip_01) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01_pgrip_01_mid) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01_receiver_01) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01_receiver_01_mid) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01_selector_01) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01_selector_01_mid) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01_stock_01) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01_stock_01_mid) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01_stock_02) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01_stock_02_mid) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01_stock_03) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01_stock_03_mid) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01_suppressor_01) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01_suppressor_01_mid) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01_trigger_01) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Schlamm DW-9 (w_smg_schlamm_01_trigger_01_mid) - Tactical SMG with Schlamm precision. An effective rapid-fire longarm. Caliber: 9mm.
+Vom Feuer SMG · Barrel (w_smg_vomfeuer_01_barrel_01)
+Vom Feuer SMG · Barrel (w_smg_vomfeuer_01_barrel_01_mid)
+Vom Feuer SMG · Barrel (w_smg_vomfeuer_01_barrel_02)
+Vom Feuer SMG · Barrel (w_smg_vomfeuer_01_barrel_02_mid)
+Vom Feuer SMG · Bolt (w_smg_vomfeuer_01_bolt_01)
+Vom Feuer SMG · Bolt (w_smg_vomfeuer_01_bolt_01_mid)
+Vom Feuer SMG · Follower (w_smg_vomfeuer_01_follower_01_mid)
+Vom Feuer SMG · Handguard (w_smg_vomfeuer_01_handguard_01)
+Vom Feuer SMG · Handguard (w_smg_vomfeuer_01_handguard_01_mid)
+Vom Feuer SMG · Handguard (w_smg_vomfeuer_01_handguard_02)
+Vom Feuer SMG · Handguard (w_smg_vomfeuer_01_handguard_02_mid)
+Vom Feuer SMG · Handguard (w_smg_vomfeuer_01_handguard_03)
+Vom Feuer SMG · Handguard (w_smg_vomfeuer_01_handguard_03_mid)
+Vom Feuer SMG · Handguard (w_smg_vomfeuer_01_handguard_04)
+Vom Feuer SMG · Handguard (w_smg_vomfeuer_01_handguard_04_mid)
+Vom Feuer SMG · Iron Sights F :( (w_smg_vomfeuer_01_ironsights_f_01)
+Vom Feuer SMG · Iron Sights F :( (w_smg_vomfeuer_01_ironsights_f_01_mid)
+Vom Feuer SMG · Iron Sights R (w_smg_vomfeuer_01_ironsights_r_01)
+Vom Feuer SMG · Iron Sights R (w_smg_vomfeuer_01_ironsights_r_01_mid)
+Vom Feuer SMG · Mag (w_smg_vomfeuer_01_mag_01)
+Vom Feuer SMG · Mag (w_smg_vomfeuer_01_mag_01_mid)
+Vom Feuer SMG · Mag (w_smg_vomfeuer_01_mag_02)
+Vom Feuer SMG · Mag (w_smg_vomfeuer_01_mag_02_mid)
+Vom Feuer SMG · Mag (w_smg_vomfeuer_01_mag_03)
+Vom Feuer SMG · Mag (w_smg_vomfeuer_01_mag_03_mid)
+Vom Feuer SMG · Nos Tock (w_smg_vomfeuer_01_nostock)
+Vom Feuer SMG · Nos Tock (w_smg_vomfeuer_01_nostock_mid)
+Vom Feuer SMG · P Grip (w_smg_vomfeuer_01_pgrip_01)
+Vom Feuer SMG · P Grip (w_smg_vomfeuer_01_pgrip_01_mid)
+Vom Feuer SMG · P Grip (w_smg_vomfeuer_01_pgrip_02)
+Vom Feuer SMG · P Grip (w_smg_vomfeuer_01_pgrip_02_mid)
+Vom Feuer SMG · Rail (w_smg_vomfeuer_01_rail_01)
+Vom Feuer SMG · Rail (w_smg_vomfeuer_01_rail_01_mid)
+Vom Feuer SMG · Receiver (w_smg_vomfeuer_01_receiver_01)
+Vom Feuer SMG · Receiver (w_smg_vomfeuer_01_receiver_01_mid)
+Vom Feuer SMG · Select Or (w_smg_vomfeuer_01_selector_01)
+Vom Feuer SMG · Select Or (w_smg_vomfeuer_01_selector_01_mid)
+Vom Feuer SMG · Stock (w_smg_vomfeuer_01_stock_01)
+Vom Feuer SMG · Stock (w_smg_vomfeuer_01_stock_01_mid)
+Vom Feuer SMG · Stock (w_smg_vomfeuer_01_stock_02)
+Vom Feuer SMG · Stock (w_smg_vomfeuer_01_stock_02_mid)
+Vom Feuer SMG · Stock (w_smg_vomfeuer_01_stock_03)
+Vom Feuer SMG · Stock (w_smg_vomfeuer_01_stock_03_mid)
+Vom Feuer SMG · Trigger (w_smg_vomfeuer_01_trigger_01)
+Vom Feuer SMG · Trigger (w_smg_vomfeuer_01_trigger_01_mid)
+Vom Feuer SMG · Trigger (w_smg_vomfeuer_01_trigger_02)
+Vom Feuer SMG · Trigger (w_smg_vomfeuer_01_trigger_02_mid)
+Wortham W-10 (w_smg_wortham_01_barrel_01) - Lightweight SMG manufactured by Wortham. Quick to draw, quicker to shoot. Caliber: 9mm.
+Wortham W-10 (w_smg_wortham_01_barrel_01_mid) - Lightweight SMG manufactured by Wortham. Quick to draw, quicker to shoot. Caliber: 9mm.
+Wortham W-10 (w_smg_wortham_01_barrel_02) - Lightweight SMG manufactured by Wortham. Quick to draw, quicker to shoot. Caliber: 9mm.
+Wortham W-10 (w_smg_wortham_01_barrel_02_mid) - Lightweight SMG manufactured by Wortham. Quick to draw, quicker to shoot. Caliber: 9mm.
+Wortham W-10 (w_smg_wortham_01_bolt_01) - Lightweight SMG manufactured by Wortham. Quick to draw, quicker to shoot. Caliber: 9mm.
+Wortham W-10 (w_smg_wortham_01_bolt_01_mid) - Lightweight SMG manufactured by Wortham. Quick to draw, quicker to shoot. Caliber: 9mm.
+Wortham W-10 (w_smg_wortham_01_follower_01) - Lightweight SMG manufactured by Wortham. Quick to draw, quicker to shoot. Caliber: 9mm.
+Wortham W-10 (w_smg_wortham_01_follower_01_mid) - Lightweight SMG manufactured by Wortham. Quick to draw, quicker to shoot. Caliber: 9mm.
+Wortham W-10 (w_smg_wortham_01_mag_01) - Lightweight SMG manufactured by Wortham. Quick to draw, quicker to shoot. Caliber: 9mm.
+Wortham W-10 (w_smg_wortham_01_mag_01_mid) - Lightweight SMG manufactured by Wortham. Quick to draw, quicker to shoot. Caliber: 9mm.
+Wortham W-10 (w_smg_wortham_01_mag_02) - Lightweight SMG manufactured by Wortham. Quick to draw, quicker to shoot. Caliber: 9mm.
+Wortham W-10 (w_smg_wortham_01_mag_02_mid) - Lightweight SMG manufactured by Wortham. Quick to draw, quicker to shoot. Caliber: 9mm.
+Wortham W-10 (w_smg_wortham_01_mag_03) - Lightweight SMG manufactured by Wortham. Quick to draw, quicker to shoot. Caliber: 9mm.
+Wortham W-10 (w_smg_wortham_01_mag_03_mid) - Lightweight SMG manufactured by Wortham. Quick to draw, quicker to shoot. Caliber: 9mm.
+Wortham W-10 (w_smg_wortham_01_pgrip_01) - Lightweight SMG manufactured by Wortham. Quick to draw, quicker to shoot. Caliber: 9mm.
+Wortham W-10 (w_smg_wortham_01_pgrip_01_mid) - Lightweight SMG manufactured by Wortham. Quick to draw, quicker to shoot. Caliber: 9mm.
+Wortham W-10 (w_smg_wortham_01_rail_02) - Lightweight SMG manufactured by Wortham. Quick to draw, quicker to shoot. Caliber: 9mm.
+Wortham W-10 (w_smg_wortham_01_rail_02_mid) - Lightweight SMG manufactured by Wortham. Quick to draw, quicker to shoot. Caliber: 9mm.
+Wortham W-10 (w_smg_wortham_01_railmount_01) - Lightweight SMG manufactured by Wortham. Quick to draw, quicker to shoot. Caliber: 9mm.
+Wortham W-10 (w_smg_wortham_01_railmount_01_mid) - Lightweight SMG manufactured by Wortham. Quick to draw, quicker to shoot. Caliber: 9mm.
+Wortham W-10 (w_smg_wortham_01_receiver_01) - Lightweight SMG manufactured by Wortham. Quick to draw, quicker to shoot. Caliber: 9mm.
+Wortham W-10 (w_smg_wortham_01_receiver_01_mid) - Lightweight SMG manufactured by Wortham. Quick to draw, quicker to shoot. Caliber: 9mm.
+Wortham W-10 (w_smg_wortham_01_stock_01) - Lightweight SMG manufactured by Wortham. Quick to draw, quicker to shoot. Caliber: 9mm.
+Wortham W-10 (w_smg_wortham_01_stock_01_mid) - Lightweight SMG manufactured by Wortham. Quick to draw, quicker to shoot. Caliber: 9mm.
+Wortham W-10 (w_smg_wortham_01_stock_02) - Lightweight SMG manufactured by Wortham. Quick to draw, quicker to shoot. Caliber: 9mm.
+Wortham W-10 (w_smg_wortham_01_stock_02_mid) - Lightweight SMG manufactured by Wortham. Quick to draw, quicker to shoot. Caliber: 9mm.
+Wortham W-10 (w_smg_wortham_01_suppressor_01) - Lightweight SMG manufactured by Wortham. Quick to draw, quicker to shoot. Caliber: 9mm.
+Wortham W-10 (w_smg_wortham_01_suppressor_01_mid) - Lightweight SMG manufactured by Wortham. Quick to draw, quicker to shoot. Caliber: 9mm.
+Wortham W-10 (w_smg_wortham_01_trigger_01) - Lightweight SMG manufactured by Wortham. Quick to draw, quicker to shoot. Caliber: 9mm.
+Wortham W-10 (w_smg_wortham_01_trigger_01_mid) - Lightweight SMG manufactured by Wortham. Quick to draw, quicker to shoot. Caliber: 9mm.
+Zhang Wu Type 9 (w_smg_zhangwu_01_barrel_01) - Machine pistol mass-produced by Zhang Wu. Small but deadly, especially at close range. Caliber: 9mm.
+Zhang Wu Type 9 (w_smg_zhangwu_01_barrel_01_mid) - Machine pistol mass-produced by Zhang Wu. Small but deadly, especially at close range. Caliber: 9mm.
+Zhang Wu Type 9 (w_smg_zhangwu_01_barrel_02) - Machine pistol mass-produced by Zhang Wu. Small but deadly, especially at close range. Caliber: 9mm.
+Zhang Wu Type 9 (w_smg_zhangwu_01_barrel_02_mid) - Machine pistol mass-produced by Zhang Wu. Small but deadly, especially at close range. Caliber: 9mm.
+Zhang Wu Type 9 (w_smg_zhangwu_01_barrel_03) - Machine pistol mass-produced by Zhang Wu. Small but deadly, especially at close range. Caliber: 9mm.
+Zhang Wu Type 9 (w_smg_zhangwu_01_barrel_03_mid) - Machine pistol mass-produced by Zhang Wu. Small but deadly, especially at close range. Caliber: 9mm.
+Zhang Wu Type 9 (w_smg_zhangwu_01_bolt_01) - Machine pistol mass-produced by Zhang Wu. Small but deadly, especially at close range. Caliber: 9mm.
+Zhang Wu Type 9 (w_smg_zhangwu_01_bolt_01_mid) - Machine pistol mass-produced by Zhang Wu. Small but deadly, especially at close range. Caliber: 9mm.
+Zhang Wu Type 9 (w_smg_zhangwu_01_bolt_02) - Machine pistol mass-produced by Zhang Wu. Small but deadly, especially at close range. Caliber: 9mm.
+Zhang Wu Type 9 (w_smg_zhangwu_01_bolt_02_mid) - Machine pistol mass-produced by Zhang Wu. Small but deadly, especially at close range. Caliber: 9mm.
+Zhang Wu Type 9 (w_smg_zhangwu_01_fgrip_01) - Machine pistol mass-produced by Zhang Wu. Small but deadly, especially at close range. Caliber: 9mm.
+Zhang Wu Type 9 (w_smg_zhangwu_01_fgrip_01_mid) - Machine pistol mass-produced by Zhang Wu. Small but deadly, especially at close range. Caliber: 9mm.
+Zhang Wu Type 9 (w_smg_zhangwu_01_follower_01_mid) - Machine pistol mass-produced by Zhang Wu. Small but deadly, especially at close range. Caliber: 9mm.
+Zhang Wu Type 9 (w_smg_zhangwu_01_mag_01) - Machine pistol mass-produced by Zhang Wu. Small but deadly, especially at close range. Caliber: 9mm.
+Zhang Wu Type 9 (w_smg_zhangwu_01_mag_01_mid) - Machine pistol mass-produced by Zhang Wu. Small but deadly, especially at close range. Caliber: 9mm.
+Zhang Wu Type 9 (w_smg_zhangwu_01_mag_02) - Machine pistol mass-produced by Zhang Wu. Small but deadly, especially at close range. Caliber: 9mm.
+Zhang Wu Type 9 (w_smg_zhangwu_01_mag_02_mid) - Machine pistol mass-produced by Zhang Wu. Small but deadly, especially at close range. Caliber: 9mm.
+Zhang Wu Type 9 (w_smg_zhangwu_01_nostock) - Machine pistol mass-produced by Zhang Wu. Small but deadly, especially at close range. Caliber: 9mm.
+Zhang Wu Type 9 (w_smg_zhangwu_01_nostock_mid) - Machine pistol mass-produced by Zhang Wu. Small but deadly, especially at close range. Caliber: 9mm.
+Zhang Wu Type 9 (w_smg_zhangwu_01_receiver_01) - Machine pistol mass-produced by Zhang Wu. Small but deadly, especially at close range. Caliber: 9mm.
+Zhang Wu Type 9 (w_smg_zhangwu_01_receiver_01_mid) - Machine pistol mass-produced by Zhang Wu. Small but deadly, especially at close range. Caliber: 9mm.
+Zhang Wu Type 9 (w_smg_zhangwu_01_sight_f_01) - Machine pistol mass-produced by Zhang Wu. Small but deadly, especially at close range. Caliber: 9mm.
+Zhang Wu Type 9 (w_smg_zhangwu_01_sight_f_01_mid) - Machine pistol mass-produced by Zhang Wu. Small but deadly, especially at close range. Caliber: 9mm.
+Zhang Wu Type 9 (w_smg_zhangwu_01_sight_r_01) - Machine pistol mass-produced by Zhang Wu. Small but deadly, especially at close range. Caliber: 9mm.
+Zhang Wu Type 9 (w_smg_zhangwu_01_sight_r_01_mid) - Machine pistol mass-produced by Zhang Wu. Small but deadly, especially at close range. Caliber: 9mm.
+Zhang Wu Type 9 (w_smg_zhangwu_01_stock_01) - Machine pistol mass-produced by Zhang Wu. Small but deadly, especially at close range. Caliber: 9mm.
+Zhang Wu Type 9 (w_smg_zhangwu_01_stock_01_mid) - Machine pistol mass-produced by Zhang Wu. Small but deadly, especially at close range. Caliber: 9mm.
+Zhang Wu Type 9 (w_smg_zhangwu_01_stock_02) - Machine pistol mass-produced by Zhang Wu. Small but deadly, especially at close range. Caliber: 9mm.
+Zhang Wu Type 9 (w_smg_zhangwu_01_stock_02_mid) - Machine pistol mass-produced by Zhang Wu. Small but deadly, especially at close range. Caliber: 9mm.
+Zhang Wu Type 9 (w_smg_zhangwu_01_trigger_01) - Machine pistol mass-produced by Zhang Wu. Small but deadly, especially at close range. Caliber: 9mm.
+Zhang Wu Type 9 (w_smg_zhangwu_01_trigger_01_mid) - Machine pistol mass-produced by Zhang Wu. Small but deadly, especially at close range. Caliber: 9mm.
+Fairview Sniper Rifle · Barrel (w_sr_fairview_01_barrel_01)
+Fairview Sniper Rifle · Barrel (w_sr_fairview_01_barrel_01_mid)
+Fairview Sniper Rifle · Barrel (w_sr_fairview_01_barrel_02)
+Fairview Sniper Rifle · Barrel (w_sr_fairview_01_barrel_02_mid)
+Fairview Sniper Rifle · Bolt (w_sr_fairview_01_bolt_01)
+Fairview Sniper Rifle · Bolt (w_sr_fairview_01_bolt_01_mid)
+Fairview Sniper Rifle · Follower (w_sr_fairview_01_follower_01_mid)
+Fairview Sniper Rifle · Handguard (w_sr_fairview_01_handguard_01)
+Fairview Sniper Rifle · Handguard (w_sr_fairview_01_handguard_01_mid)
+Fairview Sniper Rifle · Mag (w_sr_fairview_01_mag_01)
+Fairview Sniper Rifle · Mag (w_sr_fairview_01_mag_01_mid)
+Fairview Sniper Rifle · Muzzle (w_sr_fairview_01_muzzle_01)
+Fairview Sniper Rifle · Muzzle (w_sr_fairview_01_muzzle_01_mid)
+Fairview Sniper Rifle · P Grip (w_sr_fairview_01_pgrip_01)
+Fairview Sniper Rifle · P Grip (w_sr_fairview_01_pgrip_01_mid)
+Fairview Sniper Rifle · Rail Mount (w_sr_fairview_01_railmount_01)
+Fairview Sniper Rifle · Rail Mount (w_sr_fairview_01_railmount_01_mid)
+Fairview Sniper Rifle · Receiver (w_sr_fairview_01_receiver_01)
+Fairview Sniper Rifle · Receiver (w_sr_fairview_01_receiver_01_mid)
+Fairview Sniper Rifle · Stock (w_sr_fairview_01_stock_01)
+Fairview Sniper Rifle · Stock (w_sr_fairview_01_stock_01_mid)
+Fairview Sniper Rifle · Trigger (w_sr_fairview_01_trigger_01)
+Fairview Sniper Rifle · Trigger (w_sr_fairview_01_trigger_01_mid)
+Fairview Sniper Rifle · Barrel (w_sr_fairview_02_barrel_01)
+Fairview Sniper Rifle · Barrel (w_sr_fairview_02_barrel_01_mid)
+Fairview Sniper Rifle · Bolt (w_sr_fairview_02_bolt_01)
+Fairview Sniper Rifle · Bolt (w_sr_fairview_02_bolt_01_mid)
+Fairview Sniper Rifle · Follower (w_sr_fairview_02_follower_01_mid)
+Fairview Sniper Rifle · Mag (w_sr_fairview_02_mag_01)
+Fairview Sniper Rifle · Mag (w_sr_fairview_02_mag_01_mid)
+Fairview Sniper Rifle · Muzzle (w_sr_fairview_02_muzzle_01)
+Fairview Sniper Rifle · Muzzle (w_sr_fairview_02_muzzle_01_mid)
+Fairview Sniper Rifle · Muzzle (w_sr_fairview_02_muzzle_02)
+Fairview Sniper Rifle · Muzzle (w_sr_fairview_02_muzzle_02_mid)
+Fairview Sniper Rifle · P Grip (w_sr_fairview_02_pgrip_01)
+Fairview Sniper Rifle · P Grip (w_sr_fairview_02_pgrip_01_mid)
+Fairview Sniper Rifle · Rail Mount (w_sr_fairview_02_railmount_01)
+Fairview Sniper Rifle · Rail Mount (w_sr_fairview_02_railmount_01_mid)
+Fairview Sniper Rifle · Receiver (w_sr_fairview_02_receiver_01)
+Fairview Sniper Rifle · Receiver (w_sr_fairview_02_receiver_01_mid)
+Fairview Sniper Rifle · Stock (w_sr_fairview_02_stock_01)
+Fairview Sniper Rifle · Stock (w_sr_fairview_02_stock_01_mid)
+Fairview Sniper Rifle · Trigger (w_sr_fairview_02_trigger_01)
+Fairview Sniper Rifle · Trigger (w_sr_fairview_02_trigger_01_mid)
+Fortune & Son Laird 350 (w_sr_fortune_01_barrel_01) - Sniper rifle trusted by hunters everywhere, produced by Fortune & Son. Caliber: 6.5mm.
+Fortune & Son Laird 350 (w_sr_fortune_01_barrel_01_mid) - Sniper rifle trusted by hunters everywhere, produced by Fortune & Son. Caliber: 6.5mm.
+Fortune & Son Laird 350 (w_sr_fortune_01_barrel_02) - Sniper rifle trusted by hunters everywhere, produced by Fortune & Son. Caliber: 6.5mm.
+Fortune & Son Laird 350 (w_sr_fortune_01_barrel_02_mid) - Sniper rifle trusted by hunters everywhere, produced by Fortune & Son. Caliber: 6.5mm.
+Fortune & Son Laird 350 (w_sr_fortune_01_bolt_01) - Sniper rifle trusted by hunters everywhere, produced by Fortune & Son. Caliber: 6.5mm.
+Fortune & Son Laird 350 (w_sr_fortune_01_bolt_01_mid) - Sniper rifle trusted by hunters everywhere, produced by Fortune & Son. Caliber: 6.5mm.
+Fortune & Son Laird 350 (w_sr_fortune_01_bolt_02) - Sniper rifle trusted by hunters everywhere, produced by Fortune & Son. Caliber: 6.5mm.
+Fortune & Son Laird 350 (w_sr_fortune_01_bolt_02_mid) - Sniper rifle trusted by hunters everywhere, produced by Fortune & Son. Caliber: 6.5mm.
+Fortune & Son Laird 350 (w_sr_fortune_01_bolt_03) - Sniper rifle trusted by hunters everywhere, produced by Fortune & Son. Caliber: 6.5mm.
+Fortune & Son Laird 350 (w_sr_fortune_01_bolt_03_mid) - Sniper rifle trusted by hunters everywhere, produced by Fortune & Son. Caliber: 6.5mm.
+Fortune & Son Laird 350 (w_sr_fortune_01_railmount_01) - Sniper rifle trusted by hunters everywhere, produced by Fortune & Son. Caliber: 6.5mm.
+Fortune & Son Laird 350 (w_sr_fortune_01_railmount_01_mid) - Sniper rifle trusted by hunters everywhere, produced by Fortune & Son. Caliber: 6.5mm.
+Fortune & Son Laird 350 (w_sr_fortune_01_receiver_01) - Sniper rifle trusted by hunters everywhere, produced by Fortune & Son. Caliber: 6.5mm.
+Fortune & Son Laird 350 (w_sr_fortune_01_receiver_01_mid) - Sniper rifle trusted by hunters everywhere, produced by Fortune & Son. Caliber: 6.5mm.
+Fortune & Son Laird 350 (w_sr_fortune_01_receiver_02) - Sniper rifle trusted by hunters everywhere, produced by Fortune & Son. Caliber: 6.5mm.
+Fortune & Son Laird 350 (w_sr_fortune_01_receiver_02_mid) - Sniper rifle trusted by hunters everywhere, produced by Fortune & Son. Caliber: 6.5mm.
+Fortune & Son Laird 350 (w_sr_fortune_01_sight_f_01) - Sniper rifle trusted by hunters everywhere, produced by Fortune & Son. Caliber: 6.5mm.
+Fortune & Son Laird 350 (w_sr_fortune_01_sight_f_01_mid) - Sniper rifle trusted by hunters everywhere, produced by Fortune & Son. Caliber: 6.5mm.
+Fortune & Son Laird 350 (w_sr_fortune_01_sight_f_02) - Sniper rifle trusted by hunters everywhere, produced by Fortune & Son. Caliber: 6.5mm.
+Fortune & Son Laird 350 (w_sr_fortune_01_sight_f_02_mid) - Sniper rifle trusted by hunters everywhere, produced by Fortune & Son. Caliber: 6.5mm.
+Fortune & Son Laird 350 (w_sr_fortune_01_sight_r_01) - Sniper rifle trusted by hunters everywhere, produced by Fortune & Son. Caliber: 6.5mm.
+Fortune & Son Laird 350 (w_sr_fortune_01_sight_r_01_mid) - Sniper rifle trusted by hunters everywhere, produced by Fortune & Son. Caliber: 6.5mm.
+Fortune & Son Laird 350 (w_sr_fortune_01_sight_r_02) - Sniper rifle trusted by hunters everywhere, produced by Fortune & Son. Caliber: 6.5mm.
+Fortune & Son Laird 350 (w_sr_fortune_01_sight_r_02_mid) - Sniper rifle trusted by hunters everywhere, produced by Fortune & Son. Caliber: 6.5mm.
+Fortune & Son Laird 350 (w_sr_fortune_01_stock_01) - Sniper rifle trusted by hunters everywhere, produced by Fortune & Son. Caliber: 6.5mm.
+Fortune & Son Laird 350 (w_sr_fortune_01_stock_01_mid) - Sniper rifle trusted by hunters everywhere, produced by Fortune & Son. Caliber: 6.5mm.
+Fortune & Son Laird 350 (w_sr_fortune_01_stock_02) - Sniper rifle trusted by hunters everywhere, produced by Fortune & Son. Caliber: 6.5mm.
+Fortune & Son Laird 350 (w_sr_fortune_01_stock_02_mid) - Sniper rifle trusted by hunters everywhere, produced by Fortune & Son. Caliber: 6.5mm.
+Fortune & Son Laird 350 (w_sr_fortune_01_trigger_01) - Sniper rifle trusted by hunters everywhere, produced by Fortune & Son. Caliber: 6.5mm.
+Fortune & Son Laird 350 (w_sr_fortune_01_trigger_01_mid) - Sniper rifle trusted by hunters everywhere, produced by Fortune & Son. Caliber: 6.5mm.
+Shrewsbury Sniper Rifle · Barrel (w_sr_shrewsbury_01_barrel_01)
+Shrewsbury Sniper Rifle · Barrel (w_sr_shrewsbury_01_barrel_01_mid)
+Shrewsbury Sniper Rifle · Barrel (w_sr_shrewsbury_01_barrel_02)
+Shrewsbury Sniper Rifle · Barrel (w_sr_shrewsbury_01_barrel_02_mid)
+Shrewsbury Sniper Rifle · Bolt (w_sr_shrewsbury_01_bolt_01)
+Shrewsbury Sniper Rifle · Bolt (w_sr_shrewsbury_01_bolt_01_mid)
+Shrewsbury Sniper Rifle · Bolt (w_sr_shrewsbury_01_bolt_02)
+Shrewsbury Sniper Rifle · Bolt (w_sr_shrewsbury_01_bolt_02_mid)
+Shrewsbury Sniper Rifle · Cheek Riser (w_sr_shrewsbury_01_cheekriser_01)
+Shrewsbury Sniper Rifle · Cheek Riser (w_sr_shrewsbury_01_cheekriser_01_mid)
+Shrewsbury Sniper Rifle · Follower (w_sr_shrewsbury_01_follower_01_mid)
+Shrewsbury Sniper Rifle · Mag (w_sr_shrewsbury_01_mag_01)
+Shrewsbury Sniper Rifle · Mag (w_sr_shrewsbury_01_mag_01_mid)
+Shrewsbury Sniper Rifle · Mag (w_sr_shrewsbury_01_mag_02)
+Shrewsbury Sniper Rifle · Mag (w_sr_shrewsbury_01_mag_02_mid)
+Shrewsbury Sniper Rifle · Receiver (w_sr_shrewsbury_01_receiver_01)
+Shrewsbury Sniper Rifle · Receiver (w_sr_shrewsbury_01_receiver_01_mid)
+Shrewsbury Sniper Rifle · Stock (w_sr_shrewsbury_01_stock_01)
+Shrewsbury Sniper Rifle · Stock (w_sr_shrewsbury_01_stock_01_mid)
+Shrewsbury Sniper Rifle · Stock (w_sr_shrewsbury_01_stock_03)
+Shrewsbury Sniper Rifle · Stock (w_sr_shrewsbury_01_stock_03_mid)
+Shrewsbury Sniper Rifle · Trigger (w_sr_shrewsbury_01_trigger_01)
+Shrewsbury Sniper Rifle · Trigger (w_sr_shrewsbury_01_trigger_01_mid)
+Shrewsbury Sniper Rifle · Trigger (w_sr_shrewsbury_01_trigger_02)
+Shrewsbury Sniper Rifle · Trigger (w_sr_shrewsbury_01_trigger_02_mid)
+Shrewsbury Sniper Rifle · Trigger (w_sr_shrewsbury_01_trigger_03)
+Shrewsbury Sniper Rifle · Trigger (w_sr_shrewsbury_01_trigger_03_mid)
+Hawk & Little Mediator (w_tr_hawklittle_01_barrel_01) - Modern 9mm carbine from Hawk & Little. Excels in multiple roles. Caliber: 9mm.
+Hawk & Little Mediator (w_tr_hawklittle_01_barrel_01_mid) - Modern 9mm carbine from Hawk & Little. Excels in multiple roles. Caliber: 9mm.
+Hawk & Little Mediator (w_tr_hawklittle_01_barrel_02) - Modern 9mm carbine from Hawk & Little. Excels in multiple roles. Caliber: 9mm.
+Hawk & Little Mediator (w_tr_hawklittle_01_barrel_02_mid) - Modern 9mm carbine from Hawk & Little. Excels in multiple roles. Caliber: 9mm.
+Hawk & Little Mediator (w_tr_hawklittle_01_bolt_01) - Modern 9mm carbine from Hawk & Little. Excels in multiple roles. Caliber: 9mm.
+Hawk & Little Mediator (w_tr_hawklittle_01_bolt_01_mid) - Modern 9mm carbine from Hawk & Little. Excels in multiple roles. Caliber: 9mm.
+Hawk & Little Mediator (w_tr_hawklittle_01_charge_01_mid) - Modern 9mm carbine from Hawk & Little. Excels in multiple roles. Caliber: 9mm.
+Hawk & Little Mediator (w_tr_hawklittle_01_handguard_01) - Modern 9mm carbine from Hawk & Little. Excels in multiple roles. Caliber: 9mm.
+Hawk & Little Mediator (w_tr_hawklittle_01_handguard_01_mid) - Modern 9mm carbine from Hawk & Little. Excels in multiple roles. Caliber: 9mm.
+Hawk & Little Mediator (w_tr_hawklittle_01_handguard_02) - Modern 9mm carbine from Hawk & Little. Excels in multiple roles. Caliber: 9mm.
+Hawk & Little Mediator (w_tr_hawklittle_01_handguard_02_mid) - Modern 9mm carbine from Hawk & Little. Excels in multiple roles. Caliber: 9mm.
+Hawk & Little Mediator (w_tr_hawklittle_01_muzzle_01) - Modern 9mm carbine from Hawk & Little. Excels in multiple roles. Caliber: 9mm.
+Hawk & Little Mediator (w_tr_hawklittle_01_muzzle_01_mid) - Modern 9mm carbine from Hawk & Little. Excels in multiple roles. Caliber: 9mm.
+Hawk & Little Mediator (w_tr_hawklittle_01_receiver_01) - Modern 9mm carbine from Hawk & Little. Excels in multiple roles. Caliber: 9mm.
+Hawk & Little Mediator (w_tr_hawklittle_01_receiver_01_mid) - Modern 9mm carbine from Hawk & Little. Excels in multiple roles. Caliber: 9mm.
+Hawk & Little Mediator (w_tr_hawklittle_01_receiver_02) - Modern 9mm carbine from Hawk & Little. Excels in multiple roles. Caliber: 9mm.
+Hawk & Little Mediator (w_tr_hawklittle_01_receiver_02_mid) - Modern 9mm carbine from Hawk & Little. Excels in multiple roles. Caliber: 9mm.
+Hawk & Little Mediator (w_tr_hawklittle_01_sight_f_01) - Modern 9mm carbine from Hawk & Little. Excels in multiple roles. Caliber: 9mm.
+Hawk & Little Mediator (w_tr_hawklittle_01_sight_f_01_mid) - Modern 9mm carbine from Hawk & Little. Excels in multiple roles. Caliber: 9mm.
+Hawk & Little Mediator (w_tr_hawklittle_01_sight_r_01) - Modern 9mm carbine from Hawk & Little. Excels in multiple roles. Caliber: 9mm.
+Hawk & Little Mediator (w_tr_hawklittle_01_sight_r_01_mid) - Modern 9mm carbine from Hawk & Little. Excels in multiple roles. Caliber: 9mm.
+Hawk & Little Mediator (w_tr_hawklittle_01_stock_01) - Modern 9mm carbine from Hawk & Little. Excels in multiple roles. Caliber: 9mm.
+Hawk & Little Mediator (w_tr_hawklittle_01_stock_01_mid) - Modern 9mm carbine from Hawk & Little. Excels in multiple roles. Caliber: 9mm.
+Hawk & Little Mediator (w_tr_hawklittle_01_trigger_01) - Modern 9mm carbine from Hawk & Little. Excels in multiple roles. Caliber: 9mm.
+Hawk & Little Mediator (w_tr_hawklittle_01_trigger_01_mid) - Modern 9mm carbine from Hawk & Little. Excels in multiple roles. Caliber: 9mm.
+Hawk & Little Mediator (w_tr_hawklittle_01_trigger_02) - Modern 9mm carbine from Hawk & Little. Excels in multiple roles. Caliber: 9mm.
+Hawk & Little Mediator (w_tr_hawklittle_01_trigger_02_mid) - Modern 9mm carbine from Hawk & Little. Excels in multiple roles. Caliber: 9mm.
+Wortham Rifle · Barrel (w_tr_wortham_01_barrel_01)
+Wortham Rifle · Barrel (w_tr_wortham_01_barrel_01_mid)
+Wortham Rifle · Bolt (w_tr_wortham_01_bolt_01)
+Wortham Rifle · Bolt (w_tr_wortham_01_bolt_01_mid)
+Wortham Rifle · Follower (w_tr_wortham_01_follower_01_mid)
+Wortham Rifle · Mag (w_tr_wortham_01_mag_02)
+Wortham Rifle · Mag (w_tr_wortham_01_mag_02_mid)
+Wortham Rifle · Mag (w_tr_wortham_01_mag_03)
+Wortham Rifle · Mag (w_tr_wortham_01_mag_03_mid)
+Wortham Rifle · Receiver (w_tr_wortham_01_receiver_01)
+Wortham Rifle · Receiver (w_tr_wortham_01_receiver_01_mid)
+Wortham Rifle · Scope Mount (w_tr_wortham_01_scopemount_01)
+Wortham Rifle · Scope Mount (w_tr_wortham_01_scopemount_01_mid)
+Wortham Rifle · Sight F :( (w_tr_wortham_01_sight_f_01)
+Wortham Rifle · Sight F :( (w_tr_wortham_01_sight_f_01_mid)
+Wortham Rifle · Sight R (w_tr_wortham_01_sight_r_01)
+Wortham Rifle · Sight R (w_tr_wortham_01_sight_r_01_mid)
+Wortham Rifle · Stock (w_tr_wortham_01_stock_01)
+Wortham Rifle · Stock (w_tr_wortham_01_stock_01_mid)
+Wortham Rifle · Trigger (w_tr_wortham_01_trigger_01)
+Wortham Rifle · Trigger (w_tr_wortham_01_trigger_01_mid)
+Wortham Rifle · Trigger (w_tr_wortham_01_trigger_02)
+Wortham Rifle · Trigger (w_tr_wortham_01_trigger_02_mid)
+Wortham Rifle · Barrel (w_tr_wortham_02_barrel_01)
+Wortham Rifle · Barrel (w_tr_wortham_02_barrel_01_mid)
+Wortham Rifle · Barrel (w_tr_wortham_02_barrel_03)
+Wortham Rifle · Barrel (w_tr_wortham_02_barrel_03_mid)
+Wortham Rifle · Bolt (w_tr_wortham_02_bolt_01)
+Wortham Rifle · Bolt (w_tr_wortham_02_bolt_01_mid)
+Wortham Rifle · Follower (w_tr_wortham_02_follower_01_mid)
+Wortham Rifle · Handguard (w_tr_wortham_02_handguard_01)
+Wortham Rifle · Handguard (w_tr_wortham_02_handguard_01_mid)
+Wortham Rifle · Mag (w_tr_wortham_02_mag_01)
+Wortham Rifle · Mag (w_tr_wortham_02_mag_01_mid)
+Wortham Rifle · Mag (w_tr_wortham_02_mag_02)
+Wortham Rifle · Mag (w_tr_wortham_02_mag_02_mid)
+Wortham Rifle · Mag (w_tr_wortham_02_mag_03)
+Wortham Rifle · Mag (w_tr_wortham_02_mag_03_mid)
+Wortham Rifle · Muzzle (w_tr_wortham_02_muzzle_01)
+Wortham Rifle · Muzzle (w_tr_wortham_02_muzzle_01_mid)
+Wortham Rifle · P Grip (w_tr_wortham_02_pgrip_01)
+Wortham Rifle · P Grip (w_tr_wortham_02_pgrip_01_mid)
+Wortham Rifle · Rail (w_tr_wortham_02_rail_01)
+Wortham Rifle · Rail (w_tr_wortham_02_rail_01_mid)
+Wortham Rifle · Rail (w_tr_wortham_02_rail_02)
+Wortham Rifle · Receiver (w_tr_wortham_02_receiver_01)
+Wortham Rifle · Receiver (w_tr_wortham_02_receiver_01_mid)
+Wortham Rifle · Sight F :( (w_tr_wortham_02_sight_f_01)
+Wortham Rifle · Sight F :( (w_tr_wortham_02_sight_f_01_mid)
+Wortham Rifle · Sight R (w_tr_wortham_02_sight_r_01)
+Wortham Rifle · Sight R (w_tr_wortham_02_sight_r_01_mid)
+Wortham Rifle · Stock (w_tr_wortham_02_stock_01)
+Wortham Rifle · Stock (w_tr_wortham_02_stock_01_mid)
+Wortham Rifle · Trigger (w_tr_wortham_02_trigger_01)
+Wortham Rifle · Trigger (w_tr_wortham_02_trigger_01_mid)
+
+## Gear & sports (34)
+Binoculars (Kit) (w_kit_binoculars_01)
+Binoculars (Kit) · Inner (w_kit_binoculars_01_inner)
+Binoculars (Kit) · Inner (w_kit_binoculars_01_inner_mid)
+Binoculars (Kit) (w_kit_binoculars_01_mid)
+Binoculars (Kit) (w_kit_binoculars_02)
+Binoculars (Kit) (w_kit_binoculars_02_mid)
+Metal Detector (w_kit_detector_01)
+Metal Detector (w_kit_detector_01_mid)
+Metal Detector (w_kit_detector_01_receiver_01)
+Metal Detector (w_kit_detector_01_receiver_01_mid)
+Torch (Kit) (w_kit_torch_01)
+Torch (Kit) (w_kit_torch_01_mid)
+Basketball (Sports) (w_sports_basketball_01)
+Basketball (Sports) · Ball (w_sports_basketball_01_ball_01)
+Basketball (Sports) · Ball (w_sports_basketball_01_ball_01_mid)
+Basketball (Sports) (w_sports_basketball_01_mid)
+Fishing Rod (Sports) (w_sports_fishingrod_01)
+Fishing Rod (Sports) (w_sports_fishingrod_01_mid)
+Fishing Rod (Sports) · Reel (w_sports_fishingrod_01_reel_01)
+Fishing Rod (Sports) · Reel (w_sports_fishingrod_01_reel_01_mid)
+Fishing Rod (Sports) · ROD (w_sports_fishingrod_01_rod_01)
+Fishing Rod (Sports) · ROD (w_sports_fishingrod_01_rod_01_mid)
+Football (Sports) (w_sports_football_01)
+Football (Sports) · Ball (w_sports_football_01_ball_01)
+Football (Sports) · Ball (w_sports_football_01_ball_01_mid)
+Football (Sports) (w_sports_football_01_mid)
+Football (Sports) (w_sports_football_02)
+Football (Sports) · Ball (w_sports_football_02_ball_01)
+Football (Sports) · Ball (w_sports_football_02_ball_01_mid)
+Football (Sports) (w_sports_football_02_mid)
+Football (Sports) (w_sports_football_03)
+Football (Sports) · Ball (w_sports_football_03_ball_01)
+Football (Sports) · Ball (w_sports_football_03_ball_01_mid)
+Football (Sports) (w_sports_football_03_mid)
+
+## Attachments (124)
+Angled Grip (Attachment) (w_at_angledgrip_01)
+Angled Grip (Attachment) (w_at_angledgrip_01_mid)
+Angled Grip (Attachment) (w_at_angledgrip_02)
+AR (Attachment) · Mag 01a (w_at_ar_mag_01a)
+AR (Attachment) · Mag 01a Follower (w_at_ar_mag_01a_follower_01_mid)
+AR (Attachment) · Mag 01a (w_at_ar_mag_01a_mid)
+AR (Attachment) · Mag 01b (w_at_ar_mag_01b)
+AR (Attachment) · Mag 01b (w_at_ar_mag_01b_mid)
+AR (Attachment) · Mag 02a (w_at_ar_mag_02a)
+AR (Attachment) · Mag 02a (w_at_ar_mag_02a_mid)
+AR (Attachment) · Mag 02b (w_at_ar_mag_02b)
+AR (Attachment) · Mag 02b (w_at_ar_mag_02b_mid)
+AR (Attachment) · Mag 03a (w_at_ar_mag_03a)
+AR (Attachment) · Mag 03a (w_at_ar_mag_03a_mid)
+AR (Attachment) · Mag 03b (w_at_ar_mag_03b)
+AR (Attachment) · Mag 03b (w_at_ar_mag_03b_mid)
+AR (Attachment) · Mag Pull (w_at_ar_magpull_01)
+AR (Attachment) · Mag Pull (w_at_ar_magpull_01_mid)
+AR (Attachment) · Muzzle (w_at_ar_muzzle_01)
+AR (Attachment) · Muzzle (w_at_ar_muzzle_01_mid)
+AR (Attachment) · Muzzle (w_at_ar_muzzle_02)
+AR (Attachment) · Muzzle (w_at_ar_muzzle_02_mid)
+AR (Attachment) · Muzzle (w_at_ar_muzzle_03)
+AR (Attachment) · Muzzle (w_at_ar_muzzle_03_mid)
+AR (Attachment) · Muzzle (w_at_ar_muzzle_04)
+Flashlight (Attachment) · Mount (w_at_flashlight_mount_01)
+Flashlight (Attachment) · Mount (w_at_flashlight_mount_01_mid)
+Flashlight (Attachment) · Mount (w_at_flashlight_mount_02)
+Flashlight (Attachment) · Mount (w_at_flashlight_mount_02_mid)
+Flashlight (Attachment) · Torch (w_at_flashlight_torch_01)
+Flashlight (Attachment) · Torch (w_at_flashlight_torch_01_mid)
+Flashlight (Attachment) · Torch (w_at_flashlight_torch_02)
+Flashlight (Attachment) · Torch (w_at_flashlight_torch_02_mid)
+Iron Sights (Attachment) · 01a (w_at_ironsights_01a)
+Iron Sights (Attachment) · 01a (w_at_ironsights_01a_mid)
+Iron Sights (Attachment) · 01b (w_at_ironsights_01b)
+Iron Sights (Attachment) · 01b (w_at_ironsights_01b_mid)
+Optic (Attachment) · Dot (w_at_optic_dot_01)
+Optic (Attachment) · Dot (w_at_optic_dot_01_mid)
+Optic (Attachment) · Dot (w_at_optic_dot_02)
+Optic (Attachment) · Dot (w_at_optic_dot_02_mid)
+Optic (Attachment) · Dot (w_at_optic_dot_03)
+Optic (Attachment) · Dot (w_at_optic_dot_03_mid)
+Optic (Attachment) · Holo (w_at_optic_holo_01)
+Optic (Attachment) · Holo (w_at_optic_holo_01_mid)
+Optic (Attachment) · Holo (w_at_optic_holo_02)
+Optic (Attachment) · Holo (w_at_optic_holo_02_mid)
+Optic (Attachment) · Rail (w_at_optic_rail_01)
+Optic (Attachment) · Rail (w_at_optic_rail_01_mid)
+Optic (Attachment) · Riser (w_at_optic_riser_01)
+Optic (Attachment) · Riser (w_at_optic_riser_01_mid)
+Optic (Attachment) · Riser (w_at_optic_riser_02)
+Optic (Attachment) · Scope (w_at_optic_scope_01)
+Optic (Attachment) · Scope (w_at_optic_scope_01_mid)
+Optic (Attachment) · Scope (w_at_optic_scope_02)
+Optic (Attachment) · Scope (w_at_optic_scope_02_mid)
+Optic (Attachment) · Scope (w_at_optic_scope_03)
+Optic (Attachment) · Scope (w_at_optic_scope_03_mid)
+Optic (Attachment) · Scope (w_at_optic_scope_04)
+Optic (Attachment) · Scope (w_at_optic_scope_04_mid)
+Optic (Attachment) · Scope Inner (w_at_optic_scopeinner_01)
+Optic (Attachment) · Scope Inner (w_at_optic_scopeinner_01_mid)
+PI (Attachment) · Flashlight (w_at_pi_flashlight_01)
+PI (Attachment) · Flashlight B (w_at_pi_flashlight_01_b)
+PI (Attachment) · Flashlight B (w_at_pi_flashlight_01_b_mid)
+PI (Attachment) · Flashlight (w_at_pi_flashlight_01_mid)
+PI (Attachment) · Flashlight (w_at_pi_flashlight_02)
+PI (Attachment) · Flashlight B (w_at_pi_flashlight_02_b)
+PI (Attachment) · Flashlight B (w_at_pi_flashlight_02_b_mid)
+PI (Attachment) · Flashlight (w_at_pi_flashlight_02_mid)
+PI (Attachment) · Muzzle (w_at_pi_muzzle_01)
+PI (Attachment) · Muzzle (w_at_pi_muzzle_01_mid)
+PI (Attachment) · Muzzle (w_at_pi_muzzle_02)
+PI (Attachment) · Muzzle (w_at_pi_muzzle_02_mid)
+PI (Attachment) · Muzzle (w_at_pi_muzzle_03)
+PI (Attachment) · Muzzle (w_at_pi_muzzle_03_mid)
+PI (Attachment) · Optic Dot (w_at_pi_optic_dot_01)
+PI (Attachment) · Optic Dot (w_at_pi_optic_dot_01_mid)
+PI (Attachment) · Optic Dot (w_at_pi_optic_dot_02)
+PI (Attachment) · Optic Dot (w_at_pi_optic_dot_02_mid)
+PI (Attachment) · Optic Holo (w_at_pi_optic_holo_01)
+PI (Attachment) · Optic Holo (w_at_pi_optic_holo_01_mid)
+PI (Attachment) · Optic Holo (w_at_pi_optic_holo_02)
+PI (Attachment) · Optic Holo (w_at_pi_optic_holo_02_mid)
+PI (Attachment) · Rail Plate (w_at_pi_railplate_01)
+PI (Attachment) · Suppressor (w_at_pi_suppressor_01)
+PI (Attachment) · Suppressor (w_at_pi_suppressor_01_mid)
+PI (Attachment) · Suppressor (w_at_pi_suppressor_02)
+PI (Attachment) · Suppressor (w_at_pi_suppressor_02_mid)
+Rail (Attachment) · Bottom (w_at_rail_bottom_01)
+Rail (Attachment) · Bottom (w_at_rail_bottom_02)
+Rail (Attachment) · Bottom (w_at_rail_bottom_02_mid)
+Rail (Attachment) · Side (w_at_rail_side_01)
+Rail (Attachment) · Side (w_at_rail_side_02)
+Rail (Attachment) · Side (w_at_rail_side_02_mid)
+Rail Cover (Attachment) (w_at_railcover_01)
+Rail Cover (Attachment) (w_at_railcover_01_mid)
+SG (Attachment) · Choke (w_at_sg_choke_01)
+SG (Attachment) · Choke D01 (w_at_sg_choke_01_d01)
+SG (Attachment) · Choke D01 (w_at_sg_choke_01_d01_mid)
+SG (Attachment) · Choke (w_at_sg_choke_01_mid)
+SG (Attachment) · Flashlight Mount (w_at_sg_flashlight_mount_01)
+SG (Attachment) · Flashlight Mount (w_at_sg_flashlight_mount_01_mid)
+SG (Attachment) · Follower (w_at_sg_follower_01)
+SG (Attachment) · Follower (w_at_sg_follower_01_mid)
+SG (Attachment) · Optic Mount (w_at_sg_opticmount_01)
+SG (Attachment) · Optic Mount (w_at_sg_opticmount_01_mid)
+SG (Attachment) · Rail (w_at_sg_rail_01)
+SG (Attachment) · Rail (w_at_sg_rail_01_mid)
+SG (Attachment) · Shell Saddle (w_at_sg_shellsaddle_01)
+SG (Attachment) · Shell Saddle (w_at_sg_shellsaddle_01_mid)
+SG (Attachment) · Suppressor (w_at_sg_suppressor_01)
+SG (Attachment) · Suppressor (w_at_sg_suppressor_01_mid)
+SR (Attachment) · Muzzle (w_at_sr_muzzle_01)
+SR (Attachment) · Muzzle (w_at_sr_muzzle_01_mid)
+SR (Attachment) · Suppressor (w_at_sr_suppressor_01)
+SR (Attachment) · Suppressor (w_at_sr_suppressor_02)
+Suppressor (Attachment) (w_at_suppressor_01)
+Suppressor (Attachment) (w_at_suppressor_01_mid)
+Suppressor (Attachment) (w_at_suppressor_02)
+Suppressor (Attachment) (w_at_suppressor_02_mid)
+Vert Grip (Attachment) (w_at_vertgrip_01)
+Vert Grip (Attachment) (w_at_vertgrip_01_mid)
+Vert Grip (Attachment) (w_at_vertgrip_02)
+
+## Ammo (228)
+120mm (Ammo) (w_ammo_120mm_01)
+120mm (Ammo) (w_ammo_120mm_01_mid)
+12g (Ammo) (w_ammo_12g_01)
+12g (Ammo) · D01 (w_ammo_12g_01_d01)
+12g (Ammo) · D01 (w_ammo_12g_01_d01_mid)
+12g (Ammo) · D02 (w_ammo_12g_01_d02)
+12g (Ammo) · D02 (w_ammo_12g_01_d02_mid)
+12g (Ammo) · D03 (w_ammo_12g_01_d03)
+12g (Ammo) · D03 (w_ammo_12g_01_d03_mid)
+12g (Ammo) · D04 (w_ammo_12g_01_d04)
+12g (Ammo) · D04 (w_ammo_12g_01_d04_mid)
+12g (Ammo) · D05 (w_ammo_12g_01_d05)
+12g (Ammo) · D05 (w_ammo_12g_01_d05_mid)
+12g (Ammo) · D06 (w_ammo_12g_01_d06)
+12g (Ammo) · D06 (w_ammo_12g_01_d06_mid)
+12g (Ammo) · D07 (w_ammo_12g_01_d07)
+12g (Ammo) · D07 (w_ammo_12g_01_d07_mid)
+12g (Ammo) · D08 (w_ammo_12g_01_d08)
+12g (Ammo) · D08 (w_ammo_12g_01_d08_mid)
+12g (Ammo) (w_ammo_12g_01_mid)
+22cal (Ammo) (w_ammo_22cal_01)
+22cal (Ammo) · D01 (w_ammo_22cal_01_d01)
+22cal (Ammo) · D01 (w_ammo_22cal_01_d01_mid)
+22cal (Ammo) · D02 (w_ammo_22cal_01_d02)
+22cal (Ammo) · D02 (w_ammo_22cal_01_d02_mid)
+22cal (Ammo) · D03 (w_ammo_22cal_01_d03)
+22cal (Ammo) · D03 (w_ammo_22cal_01_d03_mid)
+22cal (Ammo) (w_ammo_22cal_01_mid)
+338cal (Ammo) (w_ammo_338cal_01)
+338cal (Ammo) · D01 (w_ammo_338cal_01_d01)
+338cal (Ammo) · D01 (w_ammo_338cal_01_d01_mid)
+338cal (Ammo) · D02 (w_ammo_338cal_01_d02)
+338cal (Ammo) · D02 (w_ammo_338cal_01_d02_mid)
+338cal (Ammo) · D03 (w_ammo_338cal_01_d03)
+338cal (Ammo) · D03 (w_ammo_338cal_01_d03_mid)
+338cal (Ammo) (w_ammo_338cal_01_mid)
+357mag (Ammo) (w_ammo_357mag_01)
+357mag (Ammo) · D01 (w_ammo_357mag_01_d01)
+357mag (Ammo) · D01 (w_ammo_357mag_01_d01_mid)
+357mag (Ammo) · D02 (w_ammo_357mag_01_d02)
+357mag (Ammo) · D02 (w_ammo_357mag_01_d02_mid)
+357mag (Ammo) · D03 (w_ammo_357mag_01_d03)
+357mag (Ammo) · D03 (w_ammo_357mag_01_d03_mid)
+357mag (Ammo) · D04 (w_ammo_357mag_01_d04)
+357mag (Ammo) · D04 (w_ammo_357mag_01_d04_mid)
+357mag (Ammo) · D05 (w_ammo_357mag_01_d05)
+357mag (Ammo) · D05 (w_ammo_357mag_01_d05_mid)
+357mag (Ammo) (w_ammo_357mag_01_mid)
+380acp (Ammo) (w_ammo_380acp_01)
+380acp (Ammo) · D01 (w_ammo_380acp_01_d01)
+380acp (Ammo) · D01 (w_ammo_380acp_01_d01_mid)
+380acp (Ammo) · D02 (w_ammo_380acp_01_d02)
+380acp (Ammo) · D02 (w_ammo_380acp_01_d02_mid)
+380acp (Ammo) · D03 (w_ammo_380acp_01_d03)
+380acp (Ammo) · D03 (w_ammo_380acp_01_d03_mid)
+380acp (Ammo) (w_ammo_380acp_01_mid)
+38sp (Ammo) (w_ammo_38sp_01)
+38sp (Ammo) · D01 (w_ammo_38sp_01_d01)
+38sp (Ammo) · D01 (w_ammo_38sp_01_d01_mid)
+38sp (Ammo) · D02 (w_ammo_38sp_01_d02)
+38sp (Ammo) · D02 (w_ammo_38sp_01_d02_mid)
+38sp (Ammo) · D03 (w_ammo_38sp_01_d03)
+38sp (Ammo) · D03 (w_ammo_38sp_01_d03_mid)
+38sp (Ammo) · D04 (w_ammo_38sp_01_d04)
+38sp (Ammo) · D04 (w_ammo_38sp_01_d04_mid)
+38sp (Ammo) · D05 (w_ammo_38sp_01_d05)
+38sp (Ammo) · D05 (w_ammo_38sp_01_d05_mid)
+38sp (Ammo) (w_ammo_38sp_01_mid)
+40mm (Ammo) (w_ammo_40mm_01)
+40mm (Ammo) · D01 (w_ammo_40mm_01_d01)
+40mm (Ammo) · D01 (w_ammo_40mm_01_d01_mid)
+40mm (Ammo) · D02 (w_ammo_40mm_01_d02)
+40mm (Ammo) · D02 (w_ammo_40mm_01_d02_mid)
+40mm (Ammo) · D03 (w_ammo_40mm_01_d03)
+40mm (Ammo) · D03 (w_ammo_40mm_01_d03_mid)
+40mm (Ammo) · D04 (w_ammo_40mm_01_d04)
+40mm (Ammo) · D04 (w_ammo_40mm_01_d04_mid)
+40mm (Ammo) · D05 (w_ammo_40mm_01_d05)
+40mm (Ammo) · D05 (w_ammo_40mm_01_d05_mid)
+40mm (Ammo) (w_ammo_40mm_01_mid)
+40mm (Ammo) (w_ammo_40mm_02)
+40mm (Ammo) · D01 (w_ammo_40mm_02_d01)
+40mm (Ammo) · D01 (w_ammo_40mm_02_d01_mid)
+40mm (Ammo) · D02 (w_ammo_40mm_02_d02)
+40mm (Ammo) · D02 (w_ammo_40mm_02_d02_mid)
+40mm (Ammo) · D03 (w_ammo_40mm_02_d03)
+40mm (Ammo) · D03 (w_ammo_40mm_02_d03_mid)
+40mm (Ammo) · D04 (w_ammo_40mm_02_d04)
+40mm (Ammo) · D04 (w_ammo_40mm_02_d04_mid)
+40mm (Ammo) · D05 (w_ammo_40mm_02_d05)
+40mm (Ammo) · D05 (w_ammo_40mm_02_d05_mid)
+40mm (Ammo) (w_ammo_40mm_02_mid)
+44mag (Ammo) (w_ammo_44mag_01)
+44mag (Ammo) · D01 (w_ammo_44mag_01_d01)
+44mag (Ammo) · D01 (w_ammo_44mag_01_d01_mid)
+44mag (Ammo) · D02 (w_ammo_44mag_01_d02)
+44mag (Ammo) · D02 (w_ammo_44mag_01_d02_mid)
+44mag (Ammo) · D03 (w_ammo_44mag_01_d03)
+44mag (Ammo) · D03 (w_ammo_44mag_01_d03_mid)
+44mag (Ammo) · D04 (w_ammo_44mag_01_d04)
+44mag (Ammo) · D04 (w_ammo_44mag_01_d04_mid)
+44mag (Ammo) · D05 (w_ammo_44mag_01_d05)
+44mag (Ammo) · D05 (w_ammo_44mag_01_d05_mid)
+44mag (Ammo) (w_ammo_44mag_01_mid)
+45cal (Ammo) (w_ammo_45cal_01)
+45cal (Ammo) · D01 (w_ammo_45cal_01_d01)
+45cal (Ammo) · D01 (w_ammo_45cal_01_d01_mid)
+45cal (Ammo) · D02 (w_ammo_45cal_01_d02)
+45cal (Ammo) · D02 (w_ammo_45cal_01_d02_mid)
+45cal (Ammo) · D03 (w_ammo_45cal_01_d03)
+45cal (Ammo) · D03 (w_ammo_45cal_01_d03_mid)
+45cal (Ammo) (w_ammo_45cal_01_mid)
+50cal (Ammo) · Pistol (w_ammo_50cal_pistol_01)
+50cal (Ammo) · Pistol D01 (w_ammo_50cal_pistol_01_d01)
+50cal (Ammo) · Pistol D01 (w_ammo_50cal_pistol_01_d01_mid)
+50cal (Ammo) · Pistol D02 (w_ammo_50cal_pistol_01_d02)
+50cal (Ammo) · Pistol D02 (w_ammo_50cal_pistol_01_d02_mid)
+50cal (Ammo) · Pistol D03 (w_ammo_50cal_pistol_01_d03)
+50cal (Ammo) · Pistol (w_ammo_50cal_pistol_01_mid)
+50cal (Ammo) · Rifle (w_ammo_50cal_rifle_01)
+50cal (Ammo) · Rifle D01 (w_ammo_50cal_rifle_01_d01)
+50cal (Ammo) · Rifle D01 (w_ammo_50cal_rifle_01_d01_mid)
+50cal (Ammo) · Rifle D02 (w_ammo_50cal_rifle_01_d02)
+50cal (Ammo) · Rifle D02 (w_ammo_50cal_rifle_01_d02_mid)
+50cal (Ammo) · Rifle D03 (w_ammo_50cal_rifle_01_d03)
+50cal (Ammo) · Rifle (w_ammo_50cal_rifle_01_mid)
+556mm (Ammo) (w_ammo_556mm_01)
+556mm (Ammo) · D01 (w_ammo_556mm_01_d01)
+556mm (Ammo) · D01 (w_ammo_556mm_01_d01_mid)
+556mm (Ammo) · D02 (w_ammo_556mm_01_d02)
+556mm (Ammo) · D02 (w_ammo_556mm_01_d02_mid)
+556mm (Ammo) · D03 (w_ammo_556mm_01_d03)
+556mm (Ammo) · D03 (w_ammo_556mm_01_d03_mid)
+556mm (Ammo) (w_ammo_556mm_01_mid)
+556mm (Ammo) · Link (w_ammo_556mm_link_full)
+556mm (Ammo) · Link Full D01 (w_ammo_556mm_link_full_d01)
+556mm (Ammo) · Link Full D01 (w_ammo_556mm_link_full_d01_mid)
+556mm (Ammo) · Link Full D02 (w_ammo_556mm_link_full_d02)
+556mm (Ammo) · Link Full D02 (w_ammo_556mm_link_full_d02_mid)
+556mm (Ammo) · Link Full D03 (w_ammo_556mm_link_full_d03)
+556mm (Ammo) · Link Full D04 (w_ammo_556mm_link_full_d04)
+556mm (Ammo) · Link Full D04 (w_ammo_556mm_link_full_d04_mid)
+556mm (Ammo) · Link Full D05 (w_ammo_556mm_link_full_d05)
+556mm (Ammo) · Link Full D05 (w_ammo_556mm_link_full_d05_mid)
+556mm (Ammo) · Link Full D06 (w_ammo_556mm_link_full_d06)
+556mm (Ammo) · Link Full D06 (w_ammo_556mm_link_full_d06_mid)
+556mm (Ammo) · Link Full D07 (w_ammo_556mm_link_full_d07)
+556mm (Ammo) · Link Full D07 (w_ammo_556mm_link_full_d07_mid)
+556mm (Ammo) · Link Full D08 (w_ammo_556mm_link_full_d08)
+556mm (Ammo) · Link Full D08 (w_ammo_556mm_link_full_d08_mid)
+556mm (Ammo) · Link Full D09 (w_ammo_556mm_link_full_d09)
+556mm (Ammo) · Link Full D09 (w_ammo_556mm_link_full_d09_mid)
+556mm (Ammo) · Link Full D10 (w_ammo_556mm_link_full_d10)
+556mm (Ammo) · Link Full D10 (w_ammo_556mm_link_full_d10_mid)
+556mm (Ammo) · Link Full D11 (w_ammo_556mm_link_full_d11)
+556mm (Ammo) · Link Full D11 (w_ammo_556mm_link_full_d11_mid)
+556mm (Ammo) · Link (w_ammo_556mm_link_full_mid)
+570mm (Ammo) (w_ammo_570mm_01)
+570mm (Ammo) · D01 (w_ammo_570mm_01_d01)
+570mm (Ammo) · D01 (w_ammo_570mm_01_d01_mid)
+570mm (Ammo) · D02 (w_ammo_570mm_01_d02)
+570mm (Ammo) · D02 (w_ammo_570mm_01_d02_mid)
+570mm (Ammo) · D03 (w_ammo_570mm_01_d03)
+570mm (Ammo) · D03 (w_ammo_570mm_01_d03_mid)
+570mm (Ammo) (w_ammo_570mm_01_mid)
+650mm (Ammo) (w_ammo_650mm_01)
+650mm (Ammo) · D01 (w_ammo_650mm_01_d01)
+650mm (Ammo) · D01 (w_ammo_650mm_01_d01_mid)
+650mm (Ammo) · D02 (w_ammo_650mm_01_d02)
+650mm (Ammo) · D02 (w_ammo_650mm_01_d02_mid)
+650mm (Ammo) · D03 (w_ammo_650mm_01_d03)
+650mm (Ammo) · D03 (w_ammo_650mm_01_d03_mid)
+650mm (Ammo) (w_ammo_650mm_01_mid)
+70mm (Ammo) · Rocket (w_ammo_70mm_rocket_01)
+70mm (Ammo) · Rocket (w_ammo_70mm_rocket_01_mid)
+762mm (Ammo) (w_ammo_762mm_01)
+762mm (Ammo) · D01 (w_ammo_762mm_01_d01)
+762mm (Ammo) · D01 (w_ammo_762mm_01_d01_mid)
+762mm (Ammo) · D02 (w_ammo_762mm_01_d02)
+762mm (Ammo) · D02 (w_ammo_762mm_01_d02_mid)
+762mm (Ammo) · D03 (w_ammo_762mm_01_d03)
+762mm (Ammo) · D03 (w_ammo_762mm_01_d03_mid)
+762mm (Ammo) (w_ammo_762mm_01_mid)
+762mm (Ammo) · 02a (w_ammo_762mm_02a)
+762mm (Ammo) · 02a D01 (w_ammo_762mm_02a_d01)
+762mm (Ammo) · 02a D01 (w_ammo_762mm_02a_d01_mid)
+762mm (Ammo) · 02a D02 (w_ammo_762mm_02a_d02)
+762mm (Ammo) · 02a D02 (w_ammo_762mm_02a_d02_mid)
+762mm (Ammo) · 02a D03 (w_ammo_762mm_02a_d03)
+762mm (Ammo) · 02a D03 (w_ammo_762mm_02a_d03_mid)
+762mm (Ammo) · 02a (w_ammo_762mm_02a_mid)
+762mm (Ammo) · Link (w_ammo_762mm_link_01)
+762mm (Ammo) · Link D01 (w_ammo_762mm_link_01_d01)
+762mm (Ammo) · Link D01 (w_ammo_762mm_link_01_d01_mid)
+762mm (Ammo) · Link D02 (w_ammo_762mm_link_01_d02)
+762mm (Ammo) · Link D02 (w_ammo_762mm_link_01_d02_mid)
+762mm (Ammo) · Link D03 (w_ammo_762mm_link_01_d03)
+762mm (Ammo) · Link (w_ammo_762mm_link_01_mid)
+762mm (Ammo) · Link (w_ammo_762mm_link_full)
+762mm (Ammo) · Link Full D01 (w_ammo_762mm_link_full_d01)
+762mm (Ammo) · Link Full D01 (w_ammo_762mm_link_full_d01_mid)
+762mm (Ammo) · Link Full D02 (w_ammo_762mm_link_full_d02)
+762mm (Ammo) · Link Full D02 (w_ammo_762mm_link_full_d02_mid)
+762mm (Ammo) · Link Full D03 (w_ammo_762mm_link_full_d03)
+762mm (Ammo) · Link Full D03 (w_ammo_762mm_link_full_d03_mid)
+762mm (Ammo) · Link Full D04 (w_ammo_762mm_link_full_d04)
+762mm (Ammo) · Link Full D04 (w_ammo_762mm_link_full_d04_mid)
+762mm (Ammo) · Link Full D05 (w_ammo_762mm_link_full_d05)
+762mm (Ammo) · Link Full D05 (w_ammo_762mm_link_full_d05_mid)
+762mm (Ammo) · Link Full D06 (w_ammo_762mm_link_full_d06)
+762mm (Ammo) · Link Full D06 (w_ammo_762mm_link_full_d06_mid)
+762mm (Ammo) · Link Full D07 (w_ammo_762mm_link_full_d07)
+762mm (Ammo) · Link Full D07 (w_ammo_762mm_link_full_d07_mid)
+762mm (Ammo) · Link Full D08 (w_ammo_762mm_link_full_d08)
+762mm (Ammo) · Link Full D08 (w_ammo_762mm_link_full_d08_mid)
+762mm (Ammo) · Link (w_ammo_762mm_link_full_mid)
+9mm (Ammo) (w_ammo_9mm_01)
+9mm (Ammo) · D01 (w_ammo_9mm_01_d01)
+9mm (Ammo) · D01 (w_ammo_9mm_01_d01_mid)
+9mm (Ammo) · D02 (w_ammo_9mm_01_d02)
+9mm (Ammo) · D02 (w_ammo_9mm_01_d02_mid)
+9mm (Ammo) · D03 (w_ammo_9mm_01_d03)
+9mm (Ammo) · D03 (w_ammo_9mm_01_d03_mid)
+9mm (Ammo) (w_ammo_9mm_01_mid)
+APC (Ammo) · Missile (w_ammo_apc_missile_01)
+APC (Ammo) · Missile (w_ammo_apc_missile_01_mid)
+JET (Ammo) · Rocket (w_ammo_jet_rocket_01)
+JET (Ammo) · Rocket (w_ammo_jet_rocket_01_mid)
+
+## Stand-ins (14)
+Explosive (Preset) (w_preset_explosive_01)
+Explosive (Preset) (w_preset_explosive_02)
+Explosive (Preset) (w_preset_explosive_03)
+Handgun (Preset) · Large (w_preset_handgun_large_01)
+Handgun (Preset) · MID (w_preset_handgun_mid_01)
+Handgun (Preset) · Small (w_preset_handgun_small_01)
+Knife (Preset) (w_preset_knife_01)
+Rifle (Preset) · ASSAULT (w_preset_rifle_assault_01)
+Rifle (Preset) · Sniper (w_preset_rifle_sniper_01)
+Shotgun (Preset) (w_preset_shotgun_01)
+Shotgun (Preset) · Short (w_preset_shotgun_short_01)
+SMG (Preset) · Large (w_preset_smg_large_01)
+SMG (Preset) · Small (w_preset_smg_small_01)
+Sports (Preset) · Golf (w_preset_sports_golf_01)

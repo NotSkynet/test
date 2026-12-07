@@ -1,0 +1,187 @@
+PAGE: More challenges
+Source: https://six.mics.dev/extras/more-challenges
+========================================================================
+GTA VI · From the game's own text
+
+More challenges
+
+These are challenge conditions from GTA VI's text that our Challenges page doesn't list yet: kill streaks, robbing stores in a day, sports and fishing goals, timed runs and spending targets. These lines don't name the challenge or say what it rewards. One appears twice, once in miles and once in kilometers.
+
+Combat (5)
+
+In alphabetical order. The grouping is ours.
+
+Kill 3 enemies in under 30 seconds.
+
+Kill 6 enemies with headshots using a revolver without reloading or switching weapons.
+
+Kill 7 unalerted enemies using a scoped sniper rifle without dying or being arrested.
+
+Kill a boar, rattlesnake, and a panther in under 15 minutes without taking damage from enemies or animals.
+
+Kill or knock out 5 enemies in a row using melee weapons without dying.
+
+Robbery and stolen cars (6)
+
+In alphabetical order. The grouping is ours.
+
+Carjack 3 vehicles and take them to a Pay 'n' Spray in a day without dying or being arrested.Roba 3 vehículos y llévalos a un Pay 'n' Spray en un día sin que te maten ni te detengan.
+
+Earn $100,000 from selling stolen vehicles to any fence or Pay 'n' Spray in a day without dying or being arrested.
+
+Register or respray a stolen vehicle from 10 different manufacturers at a Pay 'n' Spray in under 30 minutes without dying or being arrested.Registra o repinta un vehículo robado de 10 fabricantes diferentes en un Pay 'n' Spray en menos de 30 minutos sin que te maten ni te detengan.
+
+Rob 2 stores in all 5 counties in under 20 minutes without dying or being arrested.
+
+Rob 3 stores in a day without dying or being arrested.
+
+Steal $500 in cash from pedestrians in a day without dying or being arrested.
+
+Sports, games and fishing (7)
+
+In alphabetical order. The grouping is ours.
+
+Catch 3 fish using each type of lure in a day.
+
+Catch 4 different species of fish in under 6 minutes.
+
+Earn a gold medal in the Master challenge for 3 different shooting range events in a row without failing or quitting.
+
+Get a hole in one twice in a row in a single game, at either King Gator or Frontier Adventure Golf.
+
+Make 10 basketball shots in a row in under 2 minutes.
+
+Play 18 holes at either King Gator or Frontier Adventure Golf in under 30 minutes, finishing with a score of 3 under par or less.
+
+Win a game of pool at 3 different locations in a day without losing or quitting.
+
+Timed runs and travel (4)
+
+In alphabetical order. The grouping is ours.
+
+Ride a bicycle from Williams Guest House in Grayson to Chicky's Tiki Bar in Southwind without falling off in under 22 minutes.
+
+Travel 5 miles on foot in a day.
+
+Travel 8 kilometers on foot in a day.Recorre 8 kilómetros a pie en un día.
+
+Travel from the gate of The Tip pier to Waning Sands on foot in under 13 minutes without taking damage.Viaja desde la entrada del embarcadero de «The Tip» a Waning Sands a pie en menos de 13 minutos sin sufrir daño.
+
+Spending (3)
+
+In alphabetical order. The grouping is ours.
+
+Spend over $1,000 at barbershops, hairdressers, or salons.
+
+Spend over $125,000 at mod shops.
+
+Spend over $20,000 on a single mod shop visit.
+
+The named challenges and their unlock conditions are on Challenges.
+
+Basketball challenges (2)
+
+Two more basketball challenge conditions. In alphabetical order.
+
+Complete the Eris store basketball challenge
+
+Score a basketball shot in every county.
+
+Flying challenges (5)
+
+Flying stunt conditions, and a help line about flying low. In alphabetical order.
+
+Fly a plane with wings tilted vertically between two buildings.Pasa con un avión entre dos edificios inclinando las alas verticalmente.
+
+Fly an aircraft under this bridge.Pasa por debajo de este puente volando en una aeronave.
+
+Fly your aircraft through tight gaps under bridges and emerge unscathed on the other side.Pilota tu aeronave a través de huecos estrechos debajo de puentes y consigue pasar sin sufrir daños.
+
+Flying at a lower altitude can reduce your chance of being spotted by law enforcement.
+
+Touch down a flying airplane on a moving train without destroying the aircraft.Pósate con un avión sobre un tren en movimiento sin destruir la aeronave.
+
+Speed, wanted and explosive challenges (5)
+
+More challenge conditions. Two are the same challenge in miles and in kilometers. In alphabetical order.
+
+Hit a speed of 175mph in a car, truck, or on a motorcycle.
+
+Kill or injure 3 enemies with a single explosive.
+
+Maintain a speed of over 100mph in a motor vehicle for 2 miles.
+
+Maintain a speed of over 161kph in a motor vehicle for 3.2 kilometers.
+
+Maintain a wanted level for 5 minutes in a stolen law enforcement motor vehicle.
+
+Ocean floor (2)
+
+Challenge conditions about the unusual sights on the ocean floor. In alphabetical order.
+
+Locate and explore any 25 unusual sights on the ocean floor.
+
+Locate and explore unusual sights on the ocean floor.Encuentra y explora vistas inusuales en el fondo del océano.
+
+Cocaine flamingos (1)
+
+The description of the lawn flamingo hunt. Our cheats page lists destroying 50 of them as the unlock for the Inflatable Flamingo.
+
+Find and destroy white-beaked lawn flamingos filled with cocaine.
+
+Flight fail messages (2)
+
+Fail messages for two flying activities, Knife Flight and Under the Bridge, with the game's internal tag still after them. In alphabetical order.
+
+Knife Flight failed ~BLIP_AMBIENT_ACTIVITY_KNIFE_FLIGHT|COLOR_METER_FILL_VEHICLE_LOW~Vuelo a cuchillo fallido ~BLIP_AMBIENT_ACTIVITY_KNIFE_FLIGHT|COLOR_METER_FILL_VEHICLE_LOW~
+
+Under the Bridge failed ~BLIP_AMBIENT_ACTIVITY_BRIDGE_FLIGHT|COLOR_METER_FILL_VEHICLE_LOW~
+
+Two more goals (2)
+
+Climbing the five tallest skyscrapers in Vice-Dale County, and kayaking at Mount Kalaga. The text doesn't say what they belong to; that they're challenge conditions is our reading. In alphabetical order.
+
+Climb to the highest point of the 5 tallest skyscrapers in Vice-Dale County.
+
+Get a firm paddling kayaking Mount KalagaDate una buena paliza con el kayak en el monte Kalaga
+
+Stat-like labels (8)
+
+Labels that read like entries in a list of player stats: crimes in a mask, time at six stars, money spent, cars resprayed and stolen, jobs completed. That they're stats is our reading; the text doesn't say where they appear. In alphabetical order.
+
+Crimes Committed Wearing a MaskDelitos cometidos llevando una máscara
+
+Longest Time with 6-Star Wanted Level
+
+Payday Loan Jobs Fully Completed
+
+Smash 'n' Grabs Fully CompletedRobos relámpago completados al 100 %
+
+Time Spent with a 6-Star Wanted LevelTiempo con un nivel de búsqueda de 6 estrellas
+
+Total Spent on Weapons & EquipmentTotal gastado en armas y equipo
+
+Vehicles Resprayed At Pay 'n' Sprays
+
+Vehicles Stolen By Breaking InVehículos robados tras ser forzados
+
+Three more goals (3)
+
+Discovering animals, vehicles and weapons, examining vehicles, and a wheelie in miles (the /challenges page has a 0.4 km wheelie, about the same distance). The text doesn't say what the first two belong to. In alphabetical order.
+
+Discover 100 animals, vehicles, and weapons.
+
+Examine or discover 6 different vehicles.Examina o descubre 6 vehículos diferentes.
+
+Perform a wheelie for 0.25 miles.
+
+Source
+
+Every line comes from the text in the game files of GTA VI (version 1.0.2.1, Xbox Series), with the Spanish (Spain) text where we could pair it. The summary at the top, the sections, the order of the objectives and the headings are ours. Some posts contain strong language, as in the game.
+
+Spotted a mistake? Tell us on Discord.
+
+More lists
+
+RobberiesStunt jumpsDrug labsMore placesMissing personsHome lifeRacesGarages and vehiclesMore unique carsBuckMe bankMemesPetsWellnessMore tipsCryptoFurriesMagazinesNavy ORCAsPranks and challengesBooksJournals and notesWinesComicsBurg IndustriesAhol Sniffs GlueCamila FuentesKirk and Mr MangroveAbandoned placesBeefslapValentinaKilltelligencePreppersMattia and KatPresident RussoDodos Rising1010 muralsFire tower logsHalifaxGiorgioPeeweesTyroneNavarro familyWymanKordellAbeCalRaulBrian and DonnieBoobieDunkFOILEDReal DimezBillyKentonNo FlushersCellericaPapa AudacityRules and quick tipsGangs and gang operationsGyms and fitnessCar thefts and robbery jobsSide activitiesWAiNK app descriptionsFishing guideControls: every buttonCheatsUnique cars and where to find themWildlife field guideTrading cardsNews articlesTV news broadcastsTreasure: doubloons and meteoritesHow to play, in the game's own wordsBars, food and storesArcade perks (zombie survival)ChallengesFood and drinksActivities: races, mini golf, shooting ranges and moreShops and what they sell
+

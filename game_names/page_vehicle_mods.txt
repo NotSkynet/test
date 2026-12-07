@@ -1,0 +1,5037 @@
+PAGE: Unique cars & customization
+Source: https://six.mics.dev/vehicle-mods
+========================================================================
+GTA VI · From the game's vehicle data files
+
+Unique cars & customization
+
+The 203 one-off cars you can find and collect in GTA VI, and what every car can change at a mod shop. A livery is a paint job or wrap (stripes, logos, stickers). The game gives liveries no names, so we can only count them. Every rim and rim colour is on Wheels & rims.
+
+Unique cars 203One-of-a-kind cars with their own look, parked somewhere in the world. Each has a card in the game's vehicle collection.Mod shop, car by car 309How many paint jobs each car has and which parts you can change (bumpers, spoilers, wheels…).Mod slot list 727For modders: the game's internal list of mod slots and how many cars use each one.
+
+Unique cars (203)
+
+Grouped like the game's vehicle collection. 101 cars have a description, usually saying where to find them; for more places see Unique cars and where to find them. The picture is the normal version of the car, not the unique one.
+
+Only some collection groups have a title in the game text; for the rest we show the group's internal name. The colour swatch is our reading of the stored body colour, so it is close but not exact. Spanish names come from the game's Spanish (Spain) text.
+
+Girlypop 14
+
+Azalea Street BlazerStreet Blazer azalea
+
+Unique Nagasaki Street Blazer with a one-off finish, found parked outside a house in Watson Bay.
+
+main colour (our reading)
+
+Based on Street Blazer (our guess from the card name)
+
+Preset id 0x8C15816F · model blazer4 0xE5BA6858
+
+Paint job: one of a kind, only on this car
+
+13 custom parts
+blazer4, blazer4_bullbar_quadbk_01, blazer4_exhaust_allbk_07, blazer4_fairing_f_01, blazer4_fairing_r_01, blazer4_handguards_l_allbk_03, blazer4_handguards_r_allbk_03, blazer4_handlebars_quadbk_01, blazer4_handlebars_quadbk_01_brake_f_mod, blazer4_handlebars_quadbk_01_throttle_mod, blazer4_nerfguards_l_quadbk_02, blazer4_nerfguards_r_quadbk_02, blazer4_seat_dside_01
+Bubblegum GrowlerGrowler chicle
+
+Pfister Growler with a hot pink makeover. Parked in a garage at wealthy residence on Rialto Islands.
+
+main colour (our reading)
+
+Based on Growler
+
+Preset id 0x2F6C8B92 · model growler 0x4DC079D7
+
+Paint job: one of a kind, only on this car
+
+3 custom parts
+growler, growler_lights_roof_offr_bar_sml_mnt_x1, growler_lights_roof_offr_bar_xsml_mnt_x2
+Cotton Candy DevanityDevanity algodón de azúcar
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on '59 Devanity
+
+Preset id 0x9FBB8D0F · model devanity 0xFA9D4065
+
+Paint job: one of a kind, only on this car
+
+15 custom parts
+devanity, devanity_aerial_lr_mnt_02, devanity_aerial_lr_mnt_04, devanity_aerial_lr_mnt_05, devanity_aerial_lr_mnt_06_x2, devanity_bonnet_mu_01a, devanity_curbfeeler_lr_mnt_x2_01_lf, devanity_curbfeeler_lr_mnt_x2_01_rf, devanity_curbfeeler_lr_mnt_x4_01_lr_rr, devanity_exhaust_lr_mu_06, devanity_exhaust_rr_mu_06, devanity_intakes_filter_01, devanity_intakes_manifold_01, devanity_lights_roof_offr_bar_med_mnt_x1, devanity_lights_roof_offr_bar_xsml_mnt_x2
+GILF WindsorWindsor abuelita sexy
+
+Buckingham Windsor Drop with a custom paint job. Discovered outside a luxury residence in Capri.
+
+main colour (our reading)
+
+Based on Windsor Drop
+
+Preset id 0xB7C942F8 · model windsor2 0x8CF5CAE1
+
+No special paint job
+
+1 custom part
+windsor2
+Glitterbomb APOCAPOC purpurina
+
+Unique Übermacht APOC with a sparkling custom finish, found at a suburban residence in Belville.
+
+main colour (our reading)
+
+Based on APOC
+
+Preset id 0xFD0D78A2 · model zion2 0xB8E2AE18
+
+No special paint job
+
+2 custom parts
+zion2, zion2_platemount_f
+Lipgloss VitelloVitello lipgloss
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Vitello
+
+Preset id 0x2202E671 · model vitello 0x78529595
+
+Paint job: one of a kind, only on this car
+
+1 custom part
+vitello
+Ocean Pearl CB69
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on CB69
+
+Preset id 0x9CFD1970 · model calder 0x6C2BB75F
+
+No special paint job
+
+6 custom parts
+calder, calder_horn, calder_radar_base, calder_radarframe, calder_sign_mesh_01, calder_speaker
+Party Girl PenumbraPenumbra noche de chicas
+
+Maibatsu Penumbra with hot pink accents and underglow. Found in a hotel parking lot in Capri.
+
+main colour (our reading)
+
+Based on Penumbra
+
+Preset id 0xF47383D1 · model penumbra 0xE9805550
+
+No special paint job
+
+5 custom parts
+penumbra, penumbra_lights_roof_offr_bar_med_mnt_x1, penumbra_lights_roof_offr_bar_xsml_mnt_x2, penumbra_skirt_split_l_histr_04, penumbra_skirt_split_r_histr_04
+Pink Champagne CaddyCaddy champán rosa
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Caddy
+
+Preset id 0x18032F0F · model caddy 0x44623884
+
+Paint job: one of a kind, only on this car
+
+2 custom parts
+caddy, caddy_rear_passenger_seat
+Pink Licorice AstronAstron regaliz rosa
+
+Pfister Astron with hot pink accents. Discovered in a garage at a house in Belville.
+
+main colour (our reading)
+
+Based on Astron
+
+Preset id 0xC6B07AF5 · model astron 0x258C9364
+
+Paint job: one of a kind, only on this car
+
+3 custom parts
+astron, astron_lights_roof_offr_bar_med_mnt_x1, astron_lights_roof_offr_bar_xsml_mnt_x2
+Princess JubileeJubilee princesa
+
+Luxurious Buckingham Jubilee, lifted and modified with thicker tires. Found at a wealthy home in Rialto Islands.
+
+main colour (our reading)
+
+Based on Jubilee
+
+Preset id 0x1F2C2272 · model jubilee 0x1B8165D3
+
+No special paint job
+
+3 custom parts
+jubilee, jubilee_lights_roof_offr_bar_sml_mnt_x1, jubilee_lights_roof_offr_bar_xsml_mnt_x2
+Pussycat MammatusMammatus gatita
+
+Head-turning Lapwing Mammatus with a custom design and plush interior. Found in a hangar in Grassrivers.
+
+main colour (our reading)
+
+Based on Mammatus
+
+Preset id 0xB1315F87 · model mammatus 0x97E55D11
+
+Paint job: 7 stickers; adds parts: mammatus_callsign_body_03
+
+4 custom parts
+mammatus, mammatus_callsign_body_03, rim_industrial_f_005, rim_industrial_r_006
+Seashell BoomazoomBoomazoom caracola
+
+Custom Maibatsu Boomazoom, lifted and modified with large tires and an eye-catching paint job.
+
+main colour (our reading)
+
+Based on Boomazoom
+
+Preset id 0x6D686ADE · model mobilityscooter 0xA9CD7AA5
+
+No special paint job
+
+2 custom parts
+mobilityscooter, mobilityscooter_armrest
+She's All That BlistaBlista y guapa
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Blista
+
+Preset id 0x8E6ABBBE · model blista2 0x3DEE5EDA
+
+Paint job: plain paint job
+
+3 custom parts
+blista2, blista2_lights_roof_offr_bar_sml_mnt_x1, blista2_lights_roof_offr_bar_xsml_mnt_x2
+
+Patriot 10
+
+1776 PhantomPhantom 1776
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on '81 Phantom Custom
+
+Preset id 0x255B1CCD · model phantom3 0x0A90ED5C
+
+Paint job: plain paint job
+
+2 custom parts
+phantom3, rim_truck_001
+Allegiance DoradoDorado juramento
+
+Custom Bravado Dorado with a unique roof livery, discovered at a car wash in Ambrosia.
+
+main colour (our reading)
+
+Based on Dorado '00
+
+Preset id 0x037446BA · model dorado 0xD2389392
+
+Paint job: plain paint job
+
+11 custom parts
+dorado, dorado_aerial_offr_mnt_02, dorado_aerial_offr_mnt_03, dorado_aerial_offr_mnt_03_x2, dorado_aerial_offr_mnt_05, dorado_bumr_01_dangle_mount_01, dorado_lights_roof_offr_bar_med_mnt_x1, dorado_lights_roof_offr_bar_xsml_mnt_x2, dorado_lights_roof_offr_spot_mnt_01, dorado_snorkel_body_offr_02, dorado_snorkel_body_offr_03
+Beer Buggy BanditoBandito cervecero
+
+'77 BF Bandito sponsored by Patriot Beer. Found outside a home at Wild Hog Point.
+
+main colour (our reading)
+
+Based on '77 Bandito
+
+Preset id 0x10C74479 · model bandito 0x0B6CD7A4
+
+Paint job: 1 sticker
+
+2 custom parts
+bandito, bandito_bumper_r_dangle
+Beer Monster MarshallMarshall monstruo de la cerveza
+
+Vapid Marshall promoting Patriot Beer at Thrillbilly Mud Club.
+
+main colour (our reading)
+
+Based on '20 Marshall
+
+Preset id 0x421C7C91 · model marshall 0x49863E9C
+
+Paint job: plain paint job
+
+13 custom parts
+marshall, marshall_aerial_offr_mnt_03, marshall_aerial_offr_mnt_05, marshall_aerial_offr_mnt_06, marshall_aerial_offr_mnt_07_x2, marshall_bumr_01, marshall_bumr_01_dangle_mount_01, marshall_lights_roof_offr_bar_med_mnt_x1, marshall_lights_roof_offr_bar_xsml_mnt_x2, marshall_lights_roof_offr_spot_mnt_02, marshall_pickup, marshall_whiplight_offr_mnt_01_x1, marshall_whiplight_offr_mnt_01_x2
+Henshaw RhodeRhode de Henshaw
+
+One-off Rugger Rhode endorsing Erin Henshaw for mayor of Ambrosia. Found at Lake Leonida.
+
+main colour (our reading)
+
+Based on Rhode
+
+Preset id 0x7E7C4236 · model rhode 0xF219AF13
+
+Paint job: plain paint job
+
+18 custom parts
+cmn_boat_aerial_01, cmn_boat_aerial_01a, cmn_boat_aerial_01b, cmn_boat_aerial_01c, cmn_boat_aerial_small_01, cmn_boat_aerial_small_01a, rhode, rhode_canopy_00_lights_mount_x2, rhode_canopy_00_lights_mount_x3, rhode_horn_l, rhode_horn_r, rhode_outboard, rhode_outboard_02, rhode_outboard_03, rhode_outboard_04, rhode_radar_base, rhode_roof_01, rhode_sign_mesh_02
+Independence BoomazoomBoomazoom Independencia
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Boomazoom
+
+Preset id 0x044A4C13 · model mobilityscooter 0xA9CD7AA5
+
+Paint job: one of a kind, only on this car
+
+1 custom part
+mobilityscooter
+Old Glory CaracaraCaracara vieja gloria
+
+One-of-a-kind Vapid Caracara 4x4 with a vivid stars and stripes finish. Parked at Allied Crystal in Ambrosia.
+
+main colour (our reading)
+
+Based on Caracara 4x4
+
+Preset id 0x1E4E69FA · model caracara4x4 0xF3A5F200
+
+Paint job: plain paint job
+
+28 custom parts
+caracara4x4, caracara4x4_aerial_offr_mnt_03, caracara4x4_aerial_offr_mnt_05, caracara4x4_aerial_offr_mnt_07_x2, caracara4x4_bonnet_a, caracara4x4_bumf_offr_13, caracara4x4_bumf_offr_13_light_bar_sml_mnt_x1, caracara4x4_bumf_offr_13_light_fog_mnt_x2, caracara4x4_bumper_r_00, caracara4x4_bumper_r_00_dangle_mount_01, caracara4x4_bumr_offr_07, caracara4x4_bumr_offr_07_dangle_mount_01, caracara4x4_exhaust_offr_06, caracara4x4_lights_roof_offr_bar_med_mnt_x1, caracara4x4_lights_roof_offr_bar_xsml_mnt_x2, caracara4x4_lights_roof_offr_spot_mnt_02, caracara4x4_mod_exhaustpipe, caracara4x4_pickup, caracara4x4_roof_att_offr_sml_mnt_09, caracara4x4_sidestep_l_offr_04, caracara4x4_sidestep_r_offr_04, caracara4x4_skidplate_offr_12, caracara4x4_snorkel_body_offr_01, caracara4x4_snorkel_body_offr_03, caracara4x4_towbar_offr_01, caracara4x4_towbar_offr_mnt_01, caracara4x4_whiplight_offr_mnt_01_x1, caracara4x4_whiplight_offr_mnt_01_x2
+Revolutionary AzureAzure revolucionaria
+
+Unique Seashark Azure with a proudly American color scheme. Parked outside a house in Key Lento.
+
+main colour (our reading)
+
+Based on Azure
+
+Preset id 0xB637068F · model azure 0xB66EAD61
+
+Paint job: plain paint job
+
+1 custom part
+azure
+Shining Sea SqualoSqualo mar brillante
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Squalo
+
+Preset id 0x6A8F503D · model squalo 0x17DF5EC2
+
+Paint job: plain paint job
+
+6 custom parts
+squalo, squalo_horn, squalo_inboard, squalo_navlight_top, squalo_rear_radar, squalo_sign_mesh_01
+Sweet Land CaddyCaddy dulce patria
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Caddy
+
+Preset id 0x37A43DAF · model caddy 0x44623884
+
+Paint job: one of a kind, only on this car
+
+1 custom part
+caddy
+
+Swamp Style 10
+
+Big Game AirboatAirboat cazador
+
+Patriotic Airgator Airboat 09 loaded with alligator carcasses. Found in the waters outside Swampy Sal's
+
+main colour (our reading)
+
+Based on Airboat 09
+
+Preset id 0x21DE78C4 · model airgator 0x32E37F93
+
+Paint job: one of a kind, only on this car
+
+7 custom parts
+airgator, airgator_armour_plate, airgator_cage_00_lights_mount_x2, airgator_cage_3, airgator_pol_siren_mount, airgator_prop_2, airgator_seat_base_rf_02
+Bogskimmer Sea SparrowSea Sparrow del pantano
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Sea Sparrow
+
+Preset id 0x45CAC0F8 · model seasparrow 0xD4AE63D9
+
+Paint job: one of a kind, only on this car
+
+1 custom part
+seasparrow
+Camo CaddyCaddy de camuflaje
+
+Unique Maibatsu Caddy with a jungle camo finish, decorated with American flags. Found by a hut in Buckskin Swamp.
+
+main colour (our reading)
+
+Based on Caddy
+
+Preset id 0x6D2F22DC · model caddy 0x44623884
+
+Paint job: one of a kind, only on this car
+
+2 custom parts
+caddy, caddy_rear_golfkit_holder
+Dr Sheehan's AirboatAirboat de la doctora Sheehan
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Airboat 09
+
+Preset id 0x3F2A0CF3 · model airgator 0x32E37F93
+
+Paint job: one of a kind, only on this car
+
+5 custom parts
+airgator, airgator_cage_00_lights_mount_x2, airgator_grassrake, airgator_grassrake_lightbar_mount_x1, airgator_pol_siren_mount
+Gator Shack BisonBison de Gator Shack
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on '95 Bison 900
+
+Preset id 0xD693412E · model bison900 0xAB092C04
+
+Paint job: plain paint job
+
+20 custom parts
+bison900, bison900_aerial_offr_mnt_02, bison900_aerial_offr_mnt_04, bison900_aerial_offr_mnt_06, bison900_aerial_offr_mnt_06_x2, bison900_bumr_01, bison900_bumr_01_dangle_mount_01, bison900_int_pol_dashcam_01_mount, bison900_int_pol_scanner_mount, bison900_lights_roof_offr_bar_med_mnt_x1, bison900_lights_roof_offr_bar_xsml_mnt_x2, bison900_lights_roof_offr_spot_mnt_02, bison900_pickup, bison900_siren_roofbar1_mount_01, bison900_siren_roofbar1_mount_02, bison900_snorkel_body_offr_03, bison900_towbar_offr_01, bison900_towbar_offr_mnt_01, bison900_whiplight_offr_mnt_01_x1, bison900_whiplight_offr_mnt_01_x2
+Kowaachobee AirboatAirboat de Kowaachobee
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Airboat 09
+
+Preset id 0x7F3252B7 · model airgator 0x32E37F93
+
+Paint job: plain paint job; traffic 100 %
+
+8 custom parts
+airgator, airgator_cage_00_lights_mount_x2, airgator_cage_3, airgator_grassrake, airgator_grassrake_grill, airgator_pol_siren_mount, airgator_prop_3, airgator_seat_base_rf_01
+Naughty Boy AirboatAirboat chico malo
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Airboat 09
+
+Preset id 0xB852DC90 · model airgator 0x32E37F93
+
+Paint job: one of a kind, only on this car
+
+7 custom parts
+airgator, airgator_cage_00_lights_mount_x2, airgator_cage_02_lights_mount_x2, airgator_cage_2, airgator_grassrake, airgator_grassrake_lightbar_mount_x1, airgator_pol_siren_mount
+Spec Ops BoomazoomBoomazoom operaciones especiales
+
+Maibatsu Boomazoom modified for jungle warfare. Discovered by a hiking trail in Manifest Canyon.
+
+main colour (our reading)
+
+Based on Boomazoom
+
+Preset id 0x79CBF7C9 · model mobilityscooter 0xA9CD7AA5
+
+Paint job: one of a kind, only on this car
+
+2 custom parts
+mobilityscooter, mobilityscooter_armrest
+Swampy Sal's CaddyCaddy de Swampy Sal's
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Caddy
+
+Preset id 0x53F706EB · model caddy 0x44623884
+
+Paint job: plain paint job; traffic 100 %
+
+2 custom parts
+caddy, caddy_rear_passenger_seat
+Will O' The Wisp AirboatAirboat fuego fatuo
+
+Customized Airgator Airboat 09 with eye-catching flame decals. Found at a dock in Buckskin Swamp.
+
+main colour (our reading)
+
+Based on Airboat 09
+
+Preset id 0x099B081E · model airgator 0x32E37F93
+
+Paint job: plain paint job
+
+7 custom parts
+airgator, airgator_cage_00_lights_mount_x2, airgator_grassrake, airgator_grassrake_lightbar_mount_x1, airgator_pol_siren_mount, airgator_prop_2, airgator_seat_base_rf_01
+
+Hot Rods 8
+
+Blazing MallardMallard llameante
+
+One-of-a-kind Lapwing Mallard with custom flame decals, found at an airport in Bobcat Key.
+
+main colour (our reading)
+
+Based on Mallard
+
+Preset id 0x7B889598 · model mallard 0x8C0B8052
+
+Paint job: plain paint job
+
+3 custom parts
+mallard, rim_industrial_f_005, rim_industrial_r_006
+Blood Fever SovereignSovereign sed de sangre
+
+Western Sovereign 107 augmented with hot rod mods and a bespoke livery. Found in a garage in La Perle.
+
+main colour (our reading)
+
+Based on Sovereign 107
+
+Preset id 0xB8530947 · model sovereign107 0x0AAA8B43
+
+Paint job: one of a kind, only on this car
+
+5 custom parts
+sovereign107, sovereign107_forks_tourbk_01, sovereign107_handlebars_tourbk_01, sovereign107_sprocket_allbk_03, sovereign107_sumpguard_allbk_06
+Brimstone GolferCarrito de golf Brimstone
+
+Heavily customized '32 Vapid Golfer resembling a miniature hot rod. Discovered in a garage in Leaf Links.
+
+main colour (our reading)
+
+Based on '32 Golfer
+
+Preset id 0x534C361A · model golfcarthotrod 0x77F52591
+
+Paint job: plain paint job
+
+1 custom part
+golfcarthotrod
+Broken Oak BobcatBobcat Broken Oak
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on '55 Bobcat 500
+
+Preset id 0x4EBCB975 · model declasse500 0x0443B4F4
+
+Paint job: one of a kind, only on this car
+
+23 custom parts
+declasse500, declasse500_aerial_lr_mnt_01, declasse500_aerial_lr_mnt_03, declasse500_aerial_lr_mnt_05, declasse500_aerial_lr_mnt_06_x2_lf, declasse500_aerial_lr_mnt_06_x2_rf, declasse500_bonnet_b, declasse500_bonnet_c, declasse500_bonnet_d, declasse500_bumf_01, declasse500_bumr_00, declasse500_bumr_01, declasse500_curbfeeler_lf_mnt_x2_01, declasse500_curbfeeler_lr_mnt_x4_01, declasse500_curbfeeler_rf_mnt_x2_01, declasse500_exhaust_lr_mu_01, declasse500_exhaust_rr_mu_01, declasse500_intakes_filter_01, declasse500_intakes_manifold_01, declasse500_lights_roof_offr_bar_med_mnt_x1, declasse500_lights_roof_offr_bar_xsml_mnt_x2, declasse500_pickup, declasse500_spoiler_mu_15
+Oxygen Zombie BobberWestern Zombie Bobber
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Zombie Bobber
+
+Preset id 0x069139F3 · model zombieb 0xDE05FB87
+
+Paint job: one of a kind, only on this car
+
+12 custom parts
+rim_motorbike_street_002, zombieb, zombieb_exhaust_chopbk_01, zombieb_forks_chopbk_02, zombieb_forks_chopbk_02_caliper_f, zombieb_fuel_tank_chopbk_02, zombieb_handlebars_stock, zombieb_mirror_l_allbk_01, zombieb_mirror_r_allbk_01, zombieb_mudguard_r_chopbk_05, zombieb_sprocket_allbk_01, zombieb_sumpguard_allbk_02
+Rampant StallionStallion galopante
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on '68 Stallion
+
+Preset id 0x72C66294 · model stallion 0xA6A7128A
+
+No special paint job
+
+25 custom parts
+stallion, stallion_aerial_lr_mnt_01, stallion_aerial_lr_mnt_03, stallion_aerial_lr_mnt_06, stallion_aerial_lr_mnt_06_x2, stallion_bonnet_b, stallion_bonnet_c, stallion_curbfeeler_lf_mnt_x2_01, stallion_curbfeeler_lf_mnt_x4_01, stallion_curbfeeler_lr_mnt_x4_01, stallion_curbfeeler_rf_mnt_x2_01, stallion_curbfeeler_rf_mnt_x4_01, stallion_engine_manifold_01, stallion_exhaust_lr_mu_06, stallion_exhaust_rr_mu_06, stallion_induction_hrmu_base_a, stallion_induction_hrmu_blower_07, stallion_induction_hrmu_carb_01_x2, stallion_intakes_filter_01, stallion_lights_roof_offr_bar_med_mnt_x1, stallion_lights_roof_offr_bar_xsml_mnt_x2, stallion_roof_01, stallion_splitter_02, stallion_spoiler_mu_19, stallion_wheeliebar_mu_02
+Rocket SlamvanSlamvan cohete
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on '56 Slamvan
+
+Preset id 0xE911179B · model slamvan 0x2B7F9DE3
+
+Paint job: one of a kind, only on this car
+
+22 custom parts
+slamvan, slamvan_aerial_lr_mnt_01, slamvan_aerial_lr_mnt_03, slamvan_aerial_lr_mnt_04_x2, slamvan_aerial_lr_mnt_05, slamvan_bonnet_mu_01a, slamvan_bonnet_mu_01b, slamvan_bonnet_mu_01c, slamvan_bumper_r_00, slamvan_curbfeeler_mnt_01_lf, slamvan_curbfeeler_mnt_01_lr_rr, slamvan_curbfeeler_mnt_01_rf, slamvan_exhaust_mu_11, slamvan_induction_hrmu_base_a, slamvan_induction_hrmu_blower_08, slamvan_induction_hrmu_carb_01_x2, slamvan_intakes_filter_01, slamvan_intakes_manifold_01, slamvan_lights_roof_offr_bar_med_mnt_x1, slamvan_lights_roof_offr_bar_xsml_mnt_x2, slamvan_pickup, slamvan_spoiler_mu_16
+Turbo RuinerRuiner turbo
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on '82 Ruiner
+
+Preset id 0x526C57B9 · model ruiner 0xF26CEFF9
+
+Paint job: plain paint job
+
+19 custom parts
+ruiner, ruiner_aerial_lr_mnt_01, ruiner_aerial_lr_mnt_03, ruiner_aerial_lr_mnt_04_x2, ruiner_aerial_lr_mnt_06, ruiner_bonnet_mu_01a, ruiner_bonnet_mu_01b, ruiner_exhaust_l_mu_10, ruiner_exhaust_r_mu_10, ruiner_induction_hrmu_base_a, ruiner_induction_hrmu_blower_04a, ruiner_induction_hrmu_carb_01_x2, ruiner_intakes_filter_01, ruiner_intakes_manifold_01, ruiner_roof_01, ruiner_splitter_01, ruiner_spoiler_01, ruiner_spoiler_lr_01, ruiner_spoiler_rr_01
+
+Demolition Derby 6
+
+Apocalypse StallionStallion apocalipsis
+
+'68 Classique Stallion modded for the roughest demolition races. Discovered in a garage near Mount Kalaga.
+
+main colour (our reading)
+
+Based on '68 Stallion
+
+Preset id 0x2A62BCD3 · model stallion 0xA6A7128A
+
+No special paint job
+
+24 custom parts
+stallion, stallion_aerial_lr_mnt_01, stallion_aerial_lr_mnt_03, stallion_aerial_lr_mnt_06, stallion_aerial_lr_mnt_06_x2, stallion_bonnet_b, stallion_bonnet_c, stallion_curbfeeler_lf_mnt_x2_01, stallion_curbfeeler_lf_mnt_x4_01, stallion_curbfeeler_lr_mnt_x4_01, stallion_curbfeeler_rf_mnt_x2_01, stallion_curbfeeler_rf_mnt_x4_01, stallion_dmg_mod_bumper_f_003, stallion_dmg_mod_wing_rf_002, stallion_engine_manifold_01, stallion_exhaust_mu_18, stallion_frame_derby_01, stallion_induction_hrmu_base_a, stallion_induction_hrmu_blower_05, stallion_induction_hrmu_carb_01_x2, stallion_intakes_filter_01, stallion_lights_roof_offr_bar_med_mnt_x1, stallion_lights_roof_offr_bar_xsml_mnt_x2, stallion_roof_01
+Cheshire RebelRebel Cheshire
+
+'84 Karin Rebel with a distinctive DIY paint job, found in a garage near Port Gellhorn. Customized specifically for demolition events.
+
+main colour (our reading)
+
+Based on '84 Rebel
+
+Preset id 0x8A5430CF · model rebel 0xB802DD46
+
+Paint job: plain paint job
+
+27 custom parts
+rebel, rebel_aerial_offr_mnt_03, rebel_aerial_offr_mnt_05, rebel_aerial_offr_mnt_06_x2, rebel_aerial_offr_mnt_07, rebel_bumf_offr_17, rebel_bumf_offr_17_bar_xsml_mnt_x1, rebel_bumr_01_dangle_mount_01, rebel_bumr_offr_02, rebel_bumr_offr_02_dangle_mount_01, rebel_exhaust_offr_10, rebel_lights_roof_offr_bar_med_mnt_x1, rebel_lights_roof_offr_bar_xsml_mnt_x2, rebel_lights_roof_offr_spot_mnt_02, rebel_pickup, rebel_sidestep_l_offr_10, rebel_sidestep_r_offr_10, rebel_snorkel_body_offr_03, rebel_tb_acc_offr_02a, rebel_tb_acc_offr_02a_bar_med_mnt_x1, rebel_tb_acc_offr_02a_bar_xsml_mnt_x2, rebel_tb_acc_offr_02a_light_spot_mnt_x2, rebel_tb_acc_offr_02a_light_spot_mnt_x3, rebel_tb_acc_offr_02a_light_spot_mnt_x4, rebel_tb_acc_offr_02a_light_spot_mnt_x5, rebel_tb_ext_offr_02, rebel_towbar_offr_mnt_01
+Getaway GrouseGrouse de huida
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on '92 Grouse
+
+Preset id 0xF3939953 · model grouse 0x7EAAC5F4
+
+Paint job: plain paint job
+
+4 custom parts
+grouse, grouse_bumf_offr_04, grouse_bumr_offr_02, grouse_exhaust_histr_14
+Gravekeeper WaltonWalton de ultratumba
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on '81 Walton
+
+Preset id 0x619D1F5C · model walton 0x62D848C4
+
+Paint job: plain paint job
+
+23 custom parts
+walton, walton_aerial_offr_mnt_03, walton_aerial_offr_mnt_05, walton_aerial_offr_mnt_07, walton_bonnet_a, walton_bumf_derby_01, walton_bumr_01, walton_bumr_01_dangle_mount_01, walton_bumr_offr_02, walton_bumr_offr_02_dangle_mount_01, walton_dmg_mod_wing_lf_003, walton_dmg_mod_wing_rf_002, walton_exhaust_offr_02, walton_frame_derby_01, walton_lights_roof_offr_bar_med_mnt_x1, walton_lights_roof_offr_bar_xsml_mnt_x2, walton_lights_roof_offr_spot_mnt_02, walton_pickup, walton_sidestep_l_offr_07, walton_sidestep_r_offr_07, walton_snorkel_body_offr_02, walton_snorkel_body_offr_03, walton_towbar_offr_mnt_01
+Thirsty GrouseGrouse sediento
+
+'92 Willard Grouse given a new lease of life in demolition derbies. Found modified and reinforced at a gas station in Moreau.
+
+main colour (our reading)
+
+Based on '92 Grouse
+
+Preset id 0x25047C34 · model grouse 0x7EAAC5F4
+
+Paint job: plain paint job
+
+3 custom parts
+grouse, grouse_bumf_offr_04a, grouse_bumr_offr_02
+Trash RebelRebel basura
+
+'84 Karin Rebel reinforced to withstand more punishment, discovered by a trailer in Ambrosia.
+
+main colour (our reading)
+
+Based on '84 Rebel
+
+Preset id 0x5C1E5464 · model rebel 0xB802DD46
+
+Paint job: plain paint job
+
+23 custom parts
+rebel, rebel_aerial_offr_mnt_03, rebel_aerial_offr_mnt_05, rebel_aerial_offr_mnt_06_x2, rebel_aerial_offr_mnt_07, rebel_bumf_offr_04a, rebel_bumr_01_dangle_mount_01, rebel_bumr_offr_01, rebel_bumr_offr_01_dangle_mount_01, rebel_exhaust_offr_10, rebel_lights_roof_offr_bar_med_mnt_x1, rebel_lights_roof_offr_bar_xsml_mnt_x2, rebel_lights_roof_offr_spot_mnt_02, rebel_pickup, rebel_snorkel_body_offr_03, rebel_tb_acc_offr_01, rebel_tb_acc_offr_01_bar_med_mnt_x1, rebel_tb_acc_offr_01_bar_xsml_mnt_x2, rebel_tb_acc_offr_01_light_spot_mnt_x2, rebel_tb_acc_offr_01_light_spot_mnt_x3, rebel_tb_acc_offr_01_light_spot_mnt_x4, rebel_tb_acc_offr_01_light_spot_mnt_x5, rebel_towbar_offr_mnt_01
+
+Topper 6
+
+Cherry Popper BoxvilleBoxville de Cherry Popper
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Boxville
+
+Preset id 0xA6678999 · model boxville 0x898ECCEA
+
+Paint job: plain paint job
+
+3 custom parts
+boxville, boxville_int_acc_deliveryshelving_02, rim_truck_001
+Cousin Carlo's AkaneAkane de Cousin Carlo's
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Akane
+
+Preset id 0xC67F51F8 · model akane 0x8777EE43
+
+Paint job: 10 stickers
+
+2 custom parts
+akane, akane_lights_roof_offr_bar_sml_mnt_x1
+Fruit Outlet WaltonWalton de Fruit Outlet
+
+'81 Declasse Walton used as an advertisement by a fruit stand in Port Gellhorn.
+
+main colour (our reading)
+
+Based on '81 Walton
+
+Preset id 0xA01E3B91 · model walton 0x62D848C4
+
+Paint job: 7 stickers
+
+14 custom parts
+walton, walton_aerial_offr_mnt_03, walton_aerial_offr_mnt_05, walton_aerial_offr_mnt_07, walton_bonnet_a, walton_bumr_01, walton_bumr_01_dangle_mount_01, walton_lights_roof_offr_bar_med_mnt_x1, walton_lights_roof_offr_bar_xsml_mnt_x2, walton_lights_roof_offr_spot_mnt_02, walton_pickup, walton_snorkel_body_offr_02, walton_snorkel_body_offr_03, walton_towbar_offr_mnt_01
+Red Apple Orchard RancherRancher del huerto Red Apple
+
+'86 Declasse Rancher converted to advertise a tourist attraction in Manifest Canyon.
+
+main colour (our reading)
+
+Based on '86 Rancher
+
+Preset id 0x51F511DC · model rancher 0x52DB01E0
+
+Paint job: 14 stickers
+
+21 custom parts
+rancher, rancher_aerial_offr_mnt_03, rancher_aerial_offr_mnt_05, rancher_aerial_offr_mnt_06, rancher_bodyshell_trim, rancher_bumr_01, rancher_bumr_01_dangle_mount_01, rancher_door_dside_f_trim, rancher_door_pside_f_trim, rancher_lights_roof_offr_bar_med_mnt_x1, rancher_lights_roof_offr_bar_xsml_mnt_x2, rancher_lights_roof_offr_spot_mnt_02, rancher_pickup, rancher_pickup_trim, rancher_snorkel_body_offr_03, rancher_whiplight_offr_mnt_01_x1, rancher_whiplight_offr_mnt_01_x2, rancher_wing_lf_badge, rancher_wing_lf_trim, rancher_wing_rf_badge, rancher_wing_rf_trim
+Shrimp and Save ShifterShifter de Shrimp and Save
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Shifter
+
+Preset id 0xAA2412B9 · model shifter 0xAE679517
+
+Paint job: 12 stickers
+
+4 custom parts
+shifter, shifter_door_dside_r_badge, shifter_door_pside_r_badge, shifter_roof_utilityrack_02
+Smush! GanadoGanado de Smush!
+
+'70 Vapid Ganado promoting an abandoned juice bar in Gellhorn.
+
+main colour (our reading)
+
+Based on '70 Ganado
+
+Preset id 0x8765A4A1 · model ganado 0xCB84DF29
+
+Paint job: 4 stickers
+
+13 custom parts
+ganado, ganado_aerial_lr_mnt_02, ganado_aerial_lr_mnt_03, ganado_aerial_lr_mnt_05, ganado_aerial_lr_mnt_06_x2, ganado_bonnet_01b, ganado_bonnet_01d, ganado_dmg_mod_bumper_f_003, ganado_intakes_filter_01, ganado_intakes_manifold_01, ganado_lights_roof_offr_04_bar_med_mnt_x1, ganado_lights_roof_offr_04_bar_xsml_mnt_x2, ganado_splitter_02
+
+Law & Order 5
+
+Alpha BisonBison alfa
+
+Extra-rugged Bravado Bison 1800, modified for extreme cross-country pursuits. Found at a highway patrol station in Moreau.
+
+main colour (our reading)
+
+Based on Bison 1800
+
+Preset id 0xD0A2E0E5 · model bison1800 0x17B17BF8
+
+Paint job: 8 stickers; adds parts: bison1800_sign_mesh_police_roof, bison1800_sign_mesh_police_wing_lf_02, bison1800_sign_mesh_police_wing_rf_02; traffic 100 %
+
+32 custom parts
+bison1800, bison1800_aerial_offr_mnt_03, bison1800_aerial_offr_mnt_04, bison1800_aerial_offr_mnt_06_x2, bison1800_aerial_offr_mnt_07, bison1800_bonnet_badge, bison1800_bumf_offr_14, bison1800_bumr_01, bison1800_door_dside_f_badge, bison1800_door_pside_f_badge, bison1800_int_pol_dashcam_01_mount, bison1800_int_pol_f_lightmount_01, bison1800_int_pol_laptop_mount_1, bison1800_int_pol_partition_01, bison1800_int_pol_r_lightmount_01, bison1800_int_pol_scanner_mount, bison1800_lights_roof_offr_bar_med_mnt_x1, bison1800_lights_roof_offr_bar_xsml_mnt_x2, bison1800_lights_roof_offr_spot_mnt_02, bison1800_pickup, bison1800_pol_spotlight_mount, bison1800_sidestep_l_offr_07, bison1800_sidestep_r_offr_07, bison1800_sign_mesh_police_roof, bison1800_sign_mesh_police_wing_lf_02, bison1800_sign_mesh_police_wing_rf_02, bison1800_siren_roofbar1_mount_01, bison1800_siren_roofbar1_mount_02, bison1800_skidplate_offr_08a, bison1800_snorkel_body_offr_04, bison1800_whiplight_offr_mnt_01_x1, bison1800_whiplight_offr_mnt_01_x2
+Cold Case L35PL35P caso abierto
+
+Police Lure Predator L35P, lost to the swamps of Watson Bay.
+
+main colour (our reading)
+
+Based on L35P
+
+Preset id 0x5146CDE3 · model lurepredator 0x8332A49A
+
+Paint job: 11 stickers
+
+10 custom parts
+lurepredator, lurepredator_canopy_03, lurepredator_canopy_03_base, lurepredator_canopy_03_lights_mount_x1, lurepredator_canopy_03_lights_mount_x2, lurepredator_canopy_03_lights_mount_x3, lurepredator_lights_front_lightmount_x1, lurepredator_outboard_03, lurepredator_outboard_04, lurepredator_sign_mesh_02
+Enforcer CoquetteCoquette escolta
+
+Promotional Invetero Coquette, found on display outside the police HQ in Capri.
+
+main colour (our reading)
+
+Based on Coquette
+
+Preset id 0x230ECC8D · model coquette4 0x98F65A5E
+
+Paint job: 13 stickers
+
+4 custom parts
+coquette4, coquette4_roof, coquette4_siren_roofbar1_mount_01, coquette4_siren_roofbar1_mount_01_alt
+Lacewing MaverickMaverick crisopa
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Police Maverick
+
+Preset id 0x63A09D9A · model polmav 0x1517D4D9
+
+Paint job: 26 stickers; adds parts: polmav_callsign_tail_03; traffic 100 %
+
+2 custom parts
+polmav, polmav_callsign_tail_03
+Valiant TempestaTempesta valor
+
+Unique Pegassi Tempesta, found at a VCPD recruitment drive in Vice Beach.
+
+main colour (our reading)
+
+Based on Tempesta
+
+Preset id 0x1A685B97 · model tempesta 0x1044926F
+
+Paint job: 15 stickers
+
+2 custom parts
+tempesta, tempesta_siren_roof_mount_01
+
+Chopper 2
+
+Cultist NightbladeNightblade sectaria
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Nightblade
+
+Preset id 0x46D98AA4 · model nightblade2 0x4B70D427
+
+Paint job: one of a kind, only on this car
+
+4 custom parts
+nightblade2, nightblade2_fork_l_tourbk_02, nightblade2_fork_l_tourbk_02_caliper_f, nightblade2_handlebars_tourbk_02
+Hellraiser AvarusAvarus alborotadora
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Avarus
+
+Preset id 0x46DFA44F · model avarus 0x81E38F7F
+
+Paint job: one of a kind, only on this car
+
+5 custom parts
+avarus, avarus_forks_chopbk_03, avarus_forks_chopbk_03_caliper_f, avarus_handlebars_stock, avarus_plate_plinth_01
+
+LEONIDA group key, no title in the game text 24
+
+Beer Nuts YosemiteYosemite birra y pelotas
+
+Distinctive '67 Declasse Yosemite with swinging truck nuts. Parked outside a house in Port Gellhorn.
+
+main colour (our reading)
+
+Based on Yosemite 1500
+
+Preset id 0x36E73A73 · model yosemite1500 0x8EF5E388
+
+No special paint job
+
+16 custom parts
+yosemite1500, yosemite1500_aerial_offr_mnt_03, yosemite1500_aerial_offr_mnt_05, yosemite1500_aerial_offr_mnt_07, yosemite1500_bonnet_a, yosemite1500_bumr_01, yosemite1500_bumr_01_dangle_mount, yosemite1500_bumr_offr_06, yosemite1500_bumr_offr_06_dangle_mount_01, yosemite1500_exhaust_offr_10, yosemite1500_lights_roof_offr_bar_med_mnt_x1, yosemite1500_lights_roof_offr_bar_xsml_mnt_x2, yosemite1500_lights_roof_offr_spot_mnt_02, yosemite1500_pickup, yosemite1500_snorkel_body_offr_01, yosemite1500_snorkel_body_offr_03
+Berserker SanchezSanchez de Berserker
+
+Unique Maibatsu Sanchez, gifted by Berserker for completing stunt jumps and advertising their brand.
+
+main colour (our reading)
+
+Based on Sanchez
+
+Preset id 0x1E6617AD · model sanchez 0x2EF89E46
+
+Paint job: plain paint job
+
+1 custom part
+sanchez
+Big Cat FuriaFuria de leopardo
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Furia
+
+Preset id 0x537EE853 · model furia 0x3944D5A0
+
+Paint job: one of a kind, only on this car
+
+1 custom part
+furia
+Black Dragon MallardMallard Black Dragon
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Mallard
+
+Preset id 0x10AE2625 · model mallard 0x8C0B8052
+
+Paint job: 18 stickers
+
+3 custom parts
+mallard, rim_industrial_f_005, rim_industrial_r_006
+Black Dragon MaverickMaverick Black Dragon
+
+Buckingham Maverick with a one-off livery, awarded for completing under the bridge stunts.
+
+main colour (our reading)
+
+Based on Maverick
+
+Preset id 0x5BA71C65 · model maverick 0x9D0450CA
+
+Paint job: 6 stickers
+
+1 custom part
+maverick
+Celebration Caddy
+
+Hard-to-miss Maibatsu Caddy festooned with large balloons. Found in a garage at Mount Hailes Country Club.
+
+main colour (our reading)
+
+Based on '82 Caddy
+
+Preset id 0x3F82B740 · model caddy2 0xDFF0594C
+
+Paint job: one of a kind, only on this car
+
+1 custom part
+caddy2
+Cellerica CaddyCaddy de Cellerica
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Caddy
+
+Preset id 0xD7C5BF8C · model caddy 0x44623884
+
+Paint job: plain paint job; traffic 100 %
+
+2 custom parts
+caddy, caddy_rear_golfkit_holder
+DIY ChavosChavos DIY
+
+One-off Dinka Chavos XS with a DIY paint job. Parked outside an apartment building in La Perle.
+
+main colour (our reading)
+
+Based on Chavos XS
+
+Preset id 0xEB5090FA · model chavosxs 0x16186345
+
+Paint job: one of a kind, only on this car
+
+5 custom parts
+chavosxs, chavosxs_exhaust_l_histr_05, chavosxs_exhaust_r_histr_05, chavosxs_lights_roof_offr_bar_med_mnt_x1, chavosxs_lights_roof_offr_bar_xsml_mnt_x2
+Donk BoomazoomBoomazoom donk
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Boomazoom
+
+Preset id 0x9BF8F077 · model mobilityscooter 0xA9CD7AA5
+
+No special paint job
+
+2 custom parts
+mobilityscooter, mobilityscooter_armrest
+Donk CaddyCaddy donk
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Caddy
+
+Preset id 0x16238411 · model caddy 0x44623884
+
+No special paint job
+
+3 custom parts
+caddy, caddy_rear_footboard, caddy_rear_passenger_seat
+Donk VerusVerus donk
+
+Attention-grabbing Dinka Verus, lifted with XL wheels. Discovered in a shipping container in Rockridge.
+
+main colour (our reading)
+
+Based on Verus
+
+Preset id 0xC83E9FC3 · model verus 0x11CBC051
+
+Paint job: one of a kind, only on this car
+
+2 custom parts
+verus, verus_bar_xsml_mnt_x1
+Erotic JourneyJourney erótica
+
+Well-used '78 Osprey Journey showing signs of sexual adventure. Found at an RV park in Watson Bay.
+
+main colour (our reading)
+
+Based on '78 Journey
+
+Preset id 0x38DB3490 · model journey 0xF8D48E7A
+
+Paint job: plain paint job
+
+2 custom parts
+journey, journey_rusty_light_overlay
+Finns ReclaimerReclaimer de Finns
+
+'70 Vapid Reclaimer promoting Finns Diner, parked by the side of the road in Millport.
+
+main colour (our reading)
+
+Based on '70 Reclaimer
+
+Preset id 0xAE2F6D34 · model reclaimerclassic 0xB9AB1496
+
+Paint job: 2 stickers
+
+13 custom parts
+reclaimerclassic, reclaimerclassic_aerial_offr_mnt_03, reclaimerclassic_aerial_offr_mnt_05, reclaimerclassic_aerial_offr_mnt_07, reclaimerclassic_bumr_01, reclaimerclassic_bumr_01_dangle_mount_01, reclaimerclassic_lights_roof_offr_bar_med_mnt_x1, reclaimerclassic_lights_roof_offr_bar_xsml_mnt_x2, reclaimerclassic_lights_roof_offr_spot_mnt_02, reclaimerclassic_pickup, reclaimerclassic_towbar_offr_mnt_01, reclaimerclassic_whiplight_offr_mnt_01_x1, reclaimerclassic_whiplight_offr_mnt_01_x2
+Flamingo BobcatBobcat con flamencos
+
+'84 Declasse Bobcat XL loaded with lawn flamingos. Found parked at a ranger station in Belpoint.
+
+main colour (our reading)
+
+Based on '84 Bobcat XL
+
+Preset id 0xC4513279 · model bobcatxl 0x3FC5D440
+
+No special paint job
+
+17 custom parts
+bobcatxl, bobcatxl_aerial_offr_mnt_01, bobcatxl_aerial_offr_mnt_04, bobcatxl_aerial_offr_mnt_06, bobcatxl_bumr_01, bobcatxl_bumr_01_dangle_mount_01, bobcatxl_dmg_mod_bumper_f_001, bobcatxl_dmg_mod_bumper_r_001, bobcatxl_lights_roof_offr_bar_lrg_mnt_x1, bobcatxl_lights_roof_offr_bar_xsml_mnt_x2, bobcatxl_lights_roof_offr_spot_mnt_02, bobcatxl_pickup, bobcatxl_sidestep_l_offr_06, bobcatxl_sidestep_r_offr_06, bobcatxl_snorkel_body_offr_03, bobcatxl_towbar_offr_01, bobcatxl_towbar_offr_mnt_01
+Lowrider BoomazoomBoomazoom lowrider
+
+Custom Maibatsu Boomazoom somewhat resembling a lowrider. Found parked at Dwindle Wood.
+
+main colour (our reading)
+
+Based on Boomazoom
+
+Preset id 0x0ECD7E0D · model mobilityscooter 0xA9CD7AA5
+
+Paint job: one of a kind, only on this car
+
+1 custom part
+mobilityscooter
+Lowrider CaddyCaddy lowrider
+
+Maibatsu Caddy resembling a lowrider, with a custom finish and swangaz. Found outside a home in Dwindle Wood.
+
+main colour (our reading)
+
+Based on Caddy
+
+Preset id 0xC46ACF92 · model caddy 0x44623884
+
+Paint job: one of a kind, only on this car
+
+1 custom part
+caddy
+Monster FutoFuto monstruo
+
+Heavily modded '85 Karin Futo with thick tires and extra lights. Found in a shipping container in Port Gellhorn.
+
+main colour (our reading)
+
+Based on '85 Futo
+
+Preset id 0xC7833A34 · model futo 0x7836CE2F
+
+Paint job: one of a kind, only on this car
+
+5 custom parts
+futo, futo_dmg_mod_bonnet_001, futo_dmg_mod_bumper_r_001, futo_exhaust_histr_11, futo_lights_roof_offr_bar_sml_mnt_x1
+Partytime CaddyCaddy fiesta
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Caddy
+
+Preset id 0xE5F6CD18 · model caddy 0x44623884
+
+Paint job: one of a kind, only on this car
+
+3 custom parts
+caddy, caddy_rear_footboard, caddy_rear_golfkit_holder
+Preacher's MoocherMoocher de predicador
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on '83 Moocher
+
+Preset id 0x0A5E975A · model moocher 0x3E5DC117
+
+Paint job: 9 stickers
+
+3 custom parts
+moocher, moocher_centerconsole_mod, rim_truck_006
+Punk Putter CaddyCaddy punkarra
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Caddy
+
+Preset id 0xB18F7182 · model caddy 0x44623884
+
+Paint job: one of a kind, only on this car
+
+3 custom parts
+caddy, caddy_rear_footboard, caddy_rear_golfkit_holder
+Rudolph TaoTao de Rudolph
+
+Uniquely modified Nagasaki Tao, full of festive cheer. Found outside a house in Key Lento.
+
+main colour (our reading)
+
+Based on Tao
+
+Preset id 0xAA87C1C9 · model tao 0xBDFEA41A
+
+Paint job: plain paint job
+
+3 custom parts
+tao, tao_canopy_1c, tao_canopy_1d
+Speedy BoomazoomBoomazoom trucada
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Boomazoom (our guess from the card name)
+
+Preset id 0xB5185308 · model mobilityscooter 0xA9CD7AA5
+
+No special paint job
+
+2 custom parts
+mobilityscooter, mobilityscooter_armrest
+Westbound AzureAzure oeste
+
+Custom Seashark Azure with an eye-catching color scheme. Discovered near its owner in Pelican Valley.
+
+main colour (our reading)
+
+Based on Azure
+
+Preset id 0xB7EF1A57 · model azure 0xB66EAD61
+
+Paint job: one of a kind, only on this car
+
+1 custom part
+azure
+Yesteryear BoomazoomBoomazoom nostálgica
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Boomazoom
+
+Preset id 0x3FDAE70E · model mobilityscooter 0xA9CD7AA5
+
+No special paint job
+
+1 custom part
+mobilityscooter
+
+BLING group key, no title in the game text 14
+
+Ambergris TorlanTorlan ámbar
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on torlan
+
+Preset id 0x568917C0 · model torlan 0xAA8E730D
+
+No special paint job
+
+8 custom parts
+torlan, torlan_horn_l, torlan_horn_r, torlan_inboard, torlan_radar_base, torlan_radarframe, torlan_sign_mesh_01, torlan_sunroof_closed
+Big Shot Baller-STDBaller-STD pez gordo
+
+Gallivanter Baller ST-D with XL gold wheels. Found by a luxury apartment building in Washington Beach.
+
+main colour (our reading)
+
+Based on Baller ST-D
+
+Preset id 0x0E48C701 · model baller8 0xCC8A305C
+
+No special paint job
+
+3 custom parts
+baller8, baller8_lights_roof_offr_bar_med_mnt_x1, baller8_lights_roof_offr_bar_xsml_mnt_x2
+Booty FCR 1000FCR 1000 culona
+
+Übermacht FCR 1000 with an unusual gold frame and extra-thick tires. Discovered in a lockup at VCIA.
+
+main colour (our reading)
+
+Based on FCR 1000
+
+Preset id 0x018CB956 · model fcr 0x25676EAF
+
+Paint job: one of a kind, only on this car
+
+3 custom parts
+fcr, fcr_bodyshell_badge, fcr_fuel_tank_badge
+Buttermilk Comet RetroComet Retro Buttermilk
+
+'88 Pfister Comet, customized with a flamboyant gold and cream design. Found at a mansion on the Capri coast.
+
+main colour (our reading)
+
+Based on '88 Comet
+
+Preset id 0x56CEFBB3 · model cometretro 0xC189E231
+
+Paint job: one of a kind, only on this car
+
+2 custom parts
+cometretro, cometretro_lights_roof_offr_bar_sml_mnt_x1
+Freddie's DubstaDubsta de Freddie
+
+Custom Benefactor Dubsta, stashed in Freddie's bunker in readiness for the collapse of society.
+
+main colour (our reading)
+
+Based on Dubsta
+
+Preset id 0x0DDAC988 · model dubsta 0x462FE277
+
+No special paint job
+
+12 custom parts
+cmn_bonnet_catch_l_05, cmn_bonnet_catch_r_05, dubsta, dubsta_bonnet_01, dubsta_dre_bumr, dubsta_exhaust_lr_histr_23, dubsta_exhaust_rr_histr_23, dubsta_lights_roof_offr_bar_lrg_mnt_x1, dubsta_lights_roof_offr_bar_xsml_mnt_x2, dubsta_platemount_f, dubsta_skirt_split_l_histr_12, dubsta_skirt_split_r_histr_12
+Gilded DubstaDubsta oro
+
+Heavily customized Benefactor Dubsta with a rich gold finish. Found at a wealthy residence on Starfish Island.
+
+main colour (our reading)
+
+Based on Dubsta
+
+Preset id 0x80255E69 · model dubsta 0x462FE277
+
+No special paint job
+
+5 custom parts
+dubsta, dubsta_dre_hood, dubsta_lights_roof_offr_bar_lrg_mnt_x1, dubsta_lights_roof_offr_bar_xsml_mnt_x2, dubsta_platemount_f
+Glamor CaddyCaddy glamuroso
+
+One-off Maibatsu Caddy with a flashy gold finish. Discovered at Mount Hailes Country Club.
+
+main colour (our reading)
+
+Based on Caddy
+
+Preset id 0x735EC08D · model caddy 0x44623884
+
+Paint job: one of a kind, only on this car
+
+2 custom parts
+caddy, caddy_rear_golfkit_holder
+Gold Rush TempestaTempesta fiebre del oro
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Tempesta
+
+Preset id 0x55D2367E · model tempesta 0x1044926F
+
+Paint job: one of a kind, only on this car
+
+1 custom part
+tempesta
+Gold Scarab WindsorWindsor escarabajo dorado
+
+Buckingham Windsor Drop specially modded with gold accents. Discovered at a large property in Waning Sands.
+
+main colour (our reading)
+
+Based on Windsor Drop
+
+Preset id 0xA8AFBECF · model windsor2 0x8CF5CAE1
+
+No special paint job
+
+1 custom part
+windsor2
+Lustrous TorosToros reluciente
+
+Luxury Pegassi Toros discovered at a residence in Rialto Islands. Unmistakable, thanks to its golden finish.
+
+main colour (our reading)
+
+Based on Toros
+
+Preset id 0x1E5F29DD · model toros 0xBA5334AC
+
+No special paint job
+
+9 custom parts
+toros, toros_bonnet_histr_02, toros_exhaust_histr_23, toros_lights_roof_offr_bar_med_mnt_x1, toros_lights_roof_offr_bar_xsml_mnt_x2, toros_skirt_split_l_histr_22, toros_skirt_split_r_histr_22, toros_splitter_histr_15, toros_spoiler_02
+Nugget BoomazoomBoomazoom pepita
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Boomazoom
+
+Preset id 0xC2F60698 · model mobilityscooter 0xA9CD7AA5
+
+No special paint job
+
+2 custom parts
+mobilityscooter, mobilityscooter_armrest
+Pink Sunset BallerBaller ocaso malva
+
+Gleaming Gallivanter Baller with a custom rose gold finish. Discovered in a suburban garage in Belville.
+
+main colour (our reading)
+
+Based on Baller
+
+Preset id 0x314067EA · model baller2 0x08852855
+
+Paint job: one of a kind, only on this car
+
+6 custom parts
+baller2, baller2_lights_roof_offr_bar_med_mnt_x1, baller2_lights_roof_offr_bar_xsml_mnt_x2, baller2_skirt_split_l_histr_06, baller2_skirt_split_r_histr_06, baller2_spoiler_02
+Queen Bee ParagonParagon abeja reina
+
+Ascot Paragon with a striking rose gold finish. Discovered outside a huge property in Waning Sands.
+
+main colour (our reading)
+
+Based on Paragon
+
+Preset id 0x403B6182 · model paragon 0xE550775B
+
+No special paint job
+
+4 custom parts
+paragon, paragon_lights_roof_offr_bar_med_mnt_x1, paragon_lights_roof_offr_bar_xsml_mnt_x2, paragon_spoiler_histr_31
+Red Queen DubstaDubsta monarca roja
+
+Opulent Benefactor Dubsta with a head-turning red and gold design. Found in a garage at a large property in Leaf Links.
+
+main colour (our reading)
+
+Based on Dubsta
+
+Preset id 0x82271314 · model dubsta 0x462FE277
+
+Paint job: one of a kind, only on this car
+
+7 custom parts
+dubsta, dubsta_dre_roof, dubsta_lights_roof_offr_bar_lrg_mnt_x1, dubsta_lights_roof_offr_bar_xsml_mnt_x2, dubsta_platemount_f, dubsta_skirt_split_l_histr_11, dubsta_skirt_split_r_histr_11
+
+HIGHLIFE group key, no title in the game text 12
+
+Atlantic VolatusVolatus atlántico
+
+One-of-a-kind Buckingham Volatus with a distinctive ocean camo finish, found in a VCIA hangar.
+
+main colour (our reading)
+
+Based on Volatus
+
+Preset id 0x770C2153 · model volatus 0x920016F1
+
+Paint job: plain paint job
+
+5 custom parts
+cmn_searchlight_heli_02, rim_industrial_f_005, rim_industrial_r_006, volatus, volatus_callsign_tail_01
+Avalanche SupervolitoSuperVolito alud
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on SuperVolito
+
+Preset id 0x045E00FA · model supervolito 0x2A54C47D
+
+Paint job: one of a kind, only on this car
+
+4 custom parts
+supervolito, supervolito_callsign_body_01, supervolito_callsign_door_extra_1, supervolito_callsign_door_extra_2
+Cellerica ShamalShamal de Cellerica
+
+Buckingham Shamal owned by Cecilia, leader of the Cellerica organization. Tasteful and elegant.
+
+main colour (our reading)
+
+Based on Shamal
+
+Preset id 0x46F03F68 · model shamal 0xB79C1BF5
+
+Paint job: one of a kind, only on this car
+
+6 custom parts
+rim_industrial_012, rim_industrial_f_005, shamal, shamal_callsign_engine_l_01, shamal_callsign_engine_r_01, shamal_callsign_tail_01
+Dante's VitelloVitello de Dante
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Vitello
+
+Preset id 0x9D2D2556 · model vitello 0x78529595
+
+Paint job: one of a kind, only on this car
+
+8 custom parts
+vitello, vitello_bumf_canards_l_histr_01, vitello_bumf_canards_r_histr_01, vitello_exhaust_histr_32, vitello_skirt_split_l_histr_02, vitello_skirt_split_r_histr_02, vitello_splitter_histr_04, vitello_spoiler_histr_16
+Diamond JubileeJubilee diamante
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Jubilee
+
+Preset id 0x837E43B6 · model jubilee 0x1B8165D3
+
+No special paint job
+
+3 custom parts
+jubilee, jubilee_lights_roof_offr_bar_sml_mnt_x1, jubilee_lights_roof_offr_bar_xsml_mnt_x2
+Dolce Vita RSXRSX dolce vita
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Itali RSX
+
+Preset id 0x094D3020 · model italirsx 0xBB78956A
+
+Paint job: one of a kind, only on this car
+
+8 custom parts
+italirsx, italirsx_diffuser_02, italirsx_exhaust_l_histr_38, italirsx_exhaust_r_histr_38, italirsx_skirt_split_l_histr_06, italirsx_skirt_split_r_histr_06, italirsx_spoiler_01_lr, italirsx_spoiler_01_rr
+Dragonfly VolatusVolatus libélula
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Volatus
+
+Preset id 0xEB73D48F · model volatus 0x920016F1
+
+Paint job: one of a kind, only on this car
+
+5 custom parts
+cmn_searchlight_heli_02, rim_industrial_f_005, rim_industrial_r_006, volatus, volatus_callsign_tail_01
+Fatstaks DubstaDubsta pasta gansa
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Dubsta
+
+Preset id 0x9789190A · model dubsta 0x462FE277
+
+No special paint job
+
+7 custom parts
+dubsta, dubsta_dre_grill, dubsta_exhaust_lr_histr_43, dubsta_exhaust_rr_histr_43, dubsta_lights_roof_offr_bar_lrg_mnt_x1, dubsta_lights_roof_offr_bar_xsml_mnt_x2, dubsta_platemount_f
+Honeycomb EmerusEmerus colmena
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Emerus
+
+Preset id 0x92772724 · model emerus 0x4EE74355
+
+Paint job: one of a kind, only on this car
+
+1 custom part
+emerus
+Mosaic DibnahDibnah mosaico
+
+No description in the game text.
+
+no colour in the data
+
+Based on Dibnah
+
+Preset id 0x50883601 · model dibnah 0x50F2D941
+
+No special paint job
+
+5 custom parts
+dibnah, dibnah_radar_base, dibnah_roof_tower, dibnah_sign_mesh_01, dibnah_sunroof_open
+Raul's TempestaTempesta de Raúl
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Tempesta
+
+Preset id 0x19FDB62C · model tempesta 0x1044926F
+
+Paint job: one of a kind, only on this car
+
+11 custom parts
+tempesta, tempesta_exhaust_l_histr_23, tempesta_exhaust_r_histr_23, tempesta_lights_bon_offr_01, tempesta_lights_roof_offr_03, tempesta_offr_arches, tempesta_offr_arches_wing_l, tempesta_offr_arches_wing_r, tempesta_offr_fbum_arches, tempesta_offr_splitter, tempesta_roof_att_offr_mnt_02
+Royal Ruby EmerusEmerus rubí real
+
+Custom Progen Emerus with a unique blood-red design. Found parked at the home of a drug lord on Rialto Islands.
+
+main colour (our reading)
+
+Based on Emerus
+
+Preset id 0x4E34A0D5 · model emerus 0x4EE74355
+
+Paint job: one of a kind, only on this car
+
+8 custom parts
+emerus, emerus_bumf_canards_l_histr_06, emerus_bumf_canards_r_histr_06, emerus_exhaust_histr_23, emerus_int_cage_histr_03, emerus_roof_scoop_histr_06, emerus_skirt_split_l_histr_19, emerus_skirt_split_r_histr_19
+
+CANVAS group key, no title in the game text 10
+
+Acid YougaYouga ácida
+
+Colorful, hand-painted '79 Bravado Youga XL belonging to a party house near Gellhorn Raceway.
+
+main colour (our reading)
+
+Based on '79 Youga XL
+
+Preset id 0xDCE8433F · model yougaxl 0x1779BDF3
+
+Paint job: plain paint job
+
+5 custom parts
+yougaxl, yougaxl_bonnet_mesh_badge, yougaxl_door_dside_f_badge, yougaxl_door_pside_f_badge, yougaxl_door_pside_r_badge
+Dot Matrix DibnahDibnah matricial
+
+Unique Calder Dibnah, customized with a colorful pop art finish. Found docked at Rialto Islands.
+
+main colour (our reading)
+
+Based on Dibnah
+
+Preset id 0xD8FB92DF · model dibnah 0x50F2D941
+
+Paint job: one of a kind, only on this car
+
+3 custom parts
+dibnah, dibnah_radar_base, dibnah_roof_tower
+Flower Child WoodlandWoodland hippie
+
+'85 Schyster Woodland covered in hippy designs and bumper stickers. Parked by a psychic's parlor in Key Lento.
+
+main colour (our reading)
+
+Based on '85 Woodland
+
+Preset id 0xF8B13F4B · model woodland 0xDCBE2E3F
+
+Paint job: plain paint job
+
+13 custom parts
+woodland, woodland_aerial_lr_mnt_02, woodland_aerial_lr_mnt_03, woodland_aerial_lr_mnt_04_x2_lf, woodland_aerial_lr_mnt_04_x2_rf, woodland_aerial_lr_mnt_05, woodland_curbfeeler_lr_mnt_x2_01_lf, woodland_curbfeeler_lr_mnt_x2_01_rf, woodland_curbfeeler_lr_mnt_x4_01_lf, woodland_curbfeeler_lr_mnt_x4_01_lr_rr, woodland_curbfeeler_lr_mnt_x4_01_rf, woodland_lights_roof_offr_bar_med_mnt_x1, woodland_lights_roof_offr_bar_xsml_mnt_x2
+Hung Carbon RSCarbon RS colgada
+
+Vandalized Nagasaki Carbon RS. Found hanging from a tree near a biker bar in Belville.
+
+main colour (our reading)
+
+Based on Carbon RS
+
+Preset id 0xC60D5F39 · model carbonrs 0x00ABB0C0
+
+Paint job: plain paint job
+
+1 custom part
+carbonrs
+King of Swing YougaYouga rey del swing
+
+'74 Bravado Youga sprayed in bright floral patterns. Found at an RV park in Watson Bay.
+
+main colour (our reading)
+
+Based on '74 Youga
+
+Preset id 0x65EF5216 · model youga2 0x3D29CD2B
+
+Paint job: plain paint job
+
+1 custom part
+youga2
+Pop Art CypherCypher pop art
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Cypher
+
+Preset id 0xD915651A · model cypher 0x68A5D1EF
+
+Paint job: plain paint job
+
+9 custom parts
+cypher, cypher_exhaust_lr_histr_22, cypher_exhaust_rr_histr_22, cypher_lights_roof_offr_bar_sml_mnt_x1, cypher_lights_roof_offr_bar_xsml_mnt_x2, cypher_skirt_split_l_histr_09, cypher_skirt_split_r_histr_09, cypher_splitter_histr_20, cypher_spoiler_histr_34
+Street Art SqualoSqualo arte urbano
+
+Custom Shitzu Squalo with a unique, graffiti-inspired finish. Parked outside a Key Lento residence.
+
+main colour (our reading)
+
+Based on Squalo
+
+Preset id 0xC9FF270B · model squalo 0x17DF5EC2
+
+Paint job: plain paint job
+
+6 custom parts
+squalo, squalo_horn, squalo_inboard, squalo_navlight_top, squalo_rear_radar, squalo_sign_mesh_01
+Tap-Tap WaltonWalton tap-tap
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on '81 Walton
+
+Preset id 0xFB625129 · model walton 0x62D848C4
+
+Paint job: plain paint job
+
+21 custom parts
+walton, walton_aerial_offr_mnt_03, walton_aerial_offr_mnt_05, walton_aerial_offr_mnt_07, walton_bonnet_a, walton_bumr_01, walton_bumr_01_dangle_mount_01, walton_bumr_offr_06, walton_bumr_offr_06_dangle_mount_01, walton_dmg_bonnet_01, walton_dmg_mirror_l_01, walton_lights_roof_offr_bar_med_mnt_x1, walton_lights_roof_offr_bar_xsml_mnt_x2, walton_lights_roof_offr_spot_mnt_02, walton_pickup, walton_roof_att_retro_xsml_04, walton_snorkel_body_offr_02, walton_snorkel_body_offr_03, walton_tb_acc_uni_rack_01, walton_towbar_offr_01, walton_towbar_offr_mnt_01
+Third Eye YougaYouga tercer ojo
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on '74 Youga
+
+Preset id 0xC1C1E7E8 · model youga2 0x3D29CD2B
+
+Paint job: plain paint job
+
+1 custom part
+youga2
+Trippin' PicadorPicador tripi
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on '72 Picador
+
+Preset id 0x490C0408 · model picador 0x59E0FBF3
+
+Paint job: plain paint job
+
+12 custom parts
+picador, picador_aerial_lr_mnt_02, picador_aerial_lr_mnt_04, picador_aerial_lr_mnt_05_x2, picador_aerial_lr_mnt_06, picador_bonnet_b, picador_bonnet_c, picador_bonnet_d, picador_intakes_filter_01, picador_intakes_manifold_01, picador_lights_roof_offr_bar_med_mnt_x1, picador_lights_roof_offr_bar_xsml_mnt_x2
+
+STREET group key, no title in the game text 10
+
+Bareback CypherCypher a pelo
+
+Unique Übermacht Cypher modded for street racing with an exposed engine. Discovered in a garage in Crosstown.
+
+main colour (our reading)
+
+Based on Cypher
+
+Preset id 0x3F707695 · model cypher 0x68A5D1EF
+
+No special paint job
+
+5 custom parts
+cypher, cypher_diffuser_histr_05, cypher_lights_roof_offr_bar_sml_mnt_x1, cypher_lights_roof_offr_bar_xsml_mnt_x2, cypher_spoiler_histr_18
+Black Widow EmerusEmerus viuda negra
+
+Race-spec Progen Emerus found in a shipping container in Port Vice City, modded to bolster its performance.
+
+main colour (our reading)
+
+Based on Emerus
+
+Preset id 0x632F5612 · model emerus 0x4EE74355
+
+Paint job: one of a kind, only on this car
+
+6 custom parts
+emerus, emerus_bumf_canards_l_histr_24, emerus_bumf_canards_r_histr_24, emerus_int_cage_histr_03, emerus_skirt_split_l_histr_14, emerus_skirt_split_r_histr_14
+Chameleon ElegyElegy camaleón
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on '90 Elegy
+
+Preset id 0xBF432176 · model elegy 0x0BBA2261
+
+No special paint job
+
+12 custom parts
+cmn_bonnet_catch_l_04, cmn_bonnet_catch_r_04, elegy, elegy_boot_spoiler_histr_03, elegy_bumpf_00_platemount, elegy_diffuser_histr_24, elegy_exhaust_histr_35, elegy_lights_roof_offr_bar_sml_mnt_x1, elegy_roof_spoiler_histr_01, elegy_skirt_split_l_histr_01, elegy_skirt_split_r_histr_01, elegy_wind_deflector_histr_01
+Drifter ElegyElegy derrapador
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on '90 Elegy
+
+Preset id 0xC1642D0E · model elegy 0x0BBA2261
+
+Paint job: one of a kind, only on this car
+
+9 custom parts
+cmn_bonnet_catch_l_02, cmn_bonnet_catch_r_02, elegy, elegy_bumpf_00_platemount, elegy_exhaust_histr_35, elegy_int_cage_histr_09, elegy_lights_roof_offr_bar_sml_mnt_x1, elegy_spoiler_histr_18, elegy_wind_deflector_histr_01
+Hornet GrowlerGrowler abejorro
+
+Sleek Pfister Growler, modded for racing. Discovered in a parking garage in Ocean Beach.
+
+main colour (our reading)
+
+Based on Growler
+
+Preset id 0x37B4D614 · model growler 0x4DC079D7
+
+Paint job: one of a kind, only on this car
+
+9 custom parts
+growler, growler_diffuser_histr_19, growler_exhaust_histr_39, growler_lights_roof_offr_bar_sml_mnt_x1, growler_lights_roof_offr_bar_xsml_mnt_x2, growler_skirt_split_l_histr_02, growler_skirt_split_r_histr_02, growler_splitter_histr_23, growler_spoiler_histr_13
+Kinetic DominatorDominator cinético
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Dominator ASP
+
+Preset id 0x36D6ADBB · model dominator7 0x196F9418
+
+Paint job: plain paint job
+
+11 custom parts
+cmn_bonnet_catch_l_04, cmn_bonnet_catch_r_04, dominator7, dominator7_bonnet_b, dominator7_bonnet_c, dominator7_bonnet_d, dominator7_exhaust_mu_12, dominator7_intake_filter_01, dominator7_lights_roof_offr_bar_med_mnt_x1, dominator7_lights_roof_offr_bar_xsml_mnt_x2, dominator7_spoiler_mu_05
+Lagoon SchafterSchafter laguna
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Schafter S
+
+Preset id 0x74FC6096 · model schafters 0xCFF986EB
+
+Paint job: one of a kind, only on this car
+
+11 custom parts
+schafters, schafters_bumf_canards_l_histr_18, schafters_bumf_canards_r_histr_18, schafters_diffuser_histr_09, schafters_lights_roof_offr_bar_sml_mnt_x1, schafters_lights_roof_offr_bar_xsml_mnt_x2, schafters_plate_plinth, schafters_skirt_split_l_histr_03, schafters_skirt_split_r_histr_03, schafters_splitter_histr_01, schafters_spoiler_histr_28
+Mojito TempestaTempesta mojito
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Tempesta
+
+Preset id 0xE3229CE3 · model tempesta 0x1044926F
+
+Paint job: one of a kind, only on this car
+
+6 custom parts
+tempesta, tempesta_exhaust_l_histr_22, tempesta_exhaust_r_histr_22, tempesta_int_cage_histr_03, tempesta_splitter_histr_28, tempesta_spoiler_histr_19
+Twinstripe VigeroVigero franja doble
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Vigero ZX
+
+Preset id 0x77B518F2 · model vigero3 0x1635C007
+
+Paint job: 1 sticker
+
+5 custom parts
+vigero3, vigero3_bonnet_c, vigero3_intakes_filter_01, vigero3_intakes_manifold_01, vigero3_spoiler_01
+Vice Vinyl CoquetteCoquette de Vice Vinyl
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Coquette
+
+Preset id 0x0FD3CE15 · model coquette4 0x98F65A5E
+
+Paint job: one of a kind, only on this car
+
+8 custom parts
+coquette4, coquette4_diffuser_histr_09, coquette4_roof, coquette4_siren_roofbar1_mount_01, coquette4_siren_roofbar1_mount_01_alt, coquette4_skirt_split_l_histr_05, coquette4_skirt_split_r_histr_05, coquette4_splitter_histr_03
+
+TERRAIN group key, no title in the game text 10
+
+Black Moth KamachoKamacho de La Polilla Negra
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Kamacho
+
+Preset id 0x13BBF564 · model kamacho 0xF8C2E0E7
+
+Paint job: one of a kind, only on this car
+
+11 custom parts
+kamacho, kamacho_aerial_offr_mnt_03, kamacho_aerial_offr_mnt_05, kamacho_aerial_offr_mnt_07, kamacho_aerial_offr_mnt_07_x2, kamacho_bumf_offr_18, kamacho_bumr_01, kamacho_bumr_01_dangle_mount_01, kamacho_pickup, kamacho_sidestep_l_offr_09, kamacho_sidestep_r_offr_09
+Blood Moon BanditoBandito luna de sangre
+
+'77 BF Bandito, customized for superior off-roading. Discovered at Boone Speedway.
+
+main colour (our reading)
+
+Based on '77 Bandito
+
+Preset id 0xE1FF54EC · model bandito 0x0B6CD7A4
+
+Paint job: one of a kind, only on this car
+
+2 custom parts
+bandito, bandito_bumper_r_dangle
+Chrome Street BlazerStreet Blazer cromado
+
+No description in the game text.
+
+no colour in the data
+
+Based on Street Blazer (our guess from the card name)
+
+Preset id 0x7B053F0A · model blazer4 0xE5BA6858
+
+Paint job: one of a kind, only on this car
+
+4 custom parts
+blazer4, blazer4_bullbar_quadbk_02, blazer4_exhaust_allbk_03, blazer4_fairing_f_01
+Dirt Rocket Zombie BobberZombie Bobber polvareda
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Zombie Bobber
+
+Preset id 0x8F842006 · model zombieb 0xDE05FB87
+
+Paint job: one of a kind, only on this car
+
+8 custom parts
+zombieb, zombieb_exhaust_chopbk_01, zombieb_forks_chopbk_02, zombieb_forks_chopbk_02_caliper_f, zombieb_handlebars_chopbk_02, zombieb_plate_plinth_02, zombieb_sprocket_allbk_01, zombieb_sumpguard_allbk_06
+Flipside EnduroEnduro reverso
+
+'72 Dinka Enduro with a unique retro design. Found in a shipping container near Mount Kalaga.
+
+main colour (our reading)
+
+Based on '72 Enduro
+
+Preset id 0x0BD5F6B7 · model enduro 0x6882FA73
+
+Paint job: plain paint job
+
+2 custom parts
+enduro, enduro_forks_offrbk_01
+Muckspreader BanditoBandito esparcidor
+
+Heavily customized '77 BF Bandito with massive rear tires and extra thrust. Found in a container in a Hamlet junkyard.
+
+main colour (our reading)
+
+Based on '77 Bandito
+
+Preset id 0xABDC7B7B · model bandito 0x0B6CD7A4
+
+Paint job: one of a kind, only on this car
+
+2 custom parts
+bandito, bandito_bumper_r_dangle
+Sandblasted CliffhangerCliffhanger chorro de arena
+
+'72 Western Cliffhanger, modded for speed with a brushed metal finish. Found in a shipping container in Breakwater Quarry.
+
+main colour (our reading)
+
+Based on '72 Cliffhanger
+
+Preset id 0xC55A915D · model cliffhanger 0x17420102
+
+No special paint job
+
+5 custom parts
+cliffhanger, cliffhanger_forks_offrbk_05, cliffhanger_fuel_tank_allbk_04, cliffhanger_headlightcase_allbk_01, rim_motorbike_street_002
+Survivor RiataRiata Survivor
+
+Custom '70 Vapid Riata. Put together by Wyman at his scrapyard, using parts recovered from other vehicles. Ultimate Edition reward.
+
+main colour (our reading)
+
+Based on '70 Riata
+
+Preset id 0x4A48C34C · model riataclassic 0x457926D1
+
+Paint job: plain paint job
+
+11 custom parts
+riataclassic, riataclassic_aerial_offr_mnt_01, riataclassic_aerial_offr_mnt_05, riataclassic_aerial_offr_mnt_06, riataclassic_bumr_01_dangle_mount_01, riataclassic_lights_roof_offr_bar_lrg_mnt_x1, riataclassic_lights_roof_offr_bar_xsml_mnt_x1, riataclassic_lights_roof_offr_spot_mnt_02, riataclassic_roof_01, riataclassic_snorkel_body_offr_03, riataclassic_towbar_offr_mnt_01
+Tactical CaddyCaddy táctico
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Caddy
+
+Preset id 0x867E1133 · model caddy 0x44623884
+
+Paint job: one of a kind, only on this car
+
+2 custom parts
+caddy, caddy_rear_golfkit_holder
+Thicc EsskeyEsskey Thicc
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Donnie's '85 Blista
+
+Preset id 0x65AC24F1 · model esskey 0x794CB30C
+
+Paint job: one of a kind, only on this car
+
+4 custom parts
+esskey, esskey_forks_allbk_01, esskey_forks_allbk_01_caliper_f, esskey_mudguard_f_allbk_01
+
+POWER group key, no title in the game text 8
+
+Anarchist DominatorDominator anarquía
+
+'65 Vapid Dominator with modern upgrades and a matte finish. Discovered in a Balsero parking garage.
+
+main colour (our reading)
+
+Based on '65 Dominator
+
+Preset id 0xB28A4ECB · model dominatorclassic 0xE2234987
+
+Paint job: one of a kind, only on this car
+
+14 custom parts
+cmn_bonnet_catch_l_05, cmn_bonnet_catch_r_05, dominatorclassic, dominatorclassic_aerial_lr_mnt_02, dominatorclassic_aerial_lr_mnt_03, dominatorclassic_aerial_lr_mnt_04_x2, dominatorclassic_aerial_lr_mnt_05, dominatorclassic_bonnet_mu_01b, dominatorclassic_bonnet_mu_01c, dominatorclassic_bonnet_mu_01d, dominatorclassic_exhaust_mu_16, dominatorclassic_intakes_filter_01, dominatorclassic_intakes_manifold_01, dominatorclassic_spoiler_mu_11
+Axanthic TransgressorTransgressor Axanthic
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on '67 Transgressor
+
+Preset id 0x0E5CEF56 · model transgressor 0x59B35F0C
+
+Paint job: one of a kind, only on this car
+
+19 custom parts
+transgressor, transgressor_aerial_lr_mnt_02, transgressor_aerial_lr_mnt_03, transgressor_aerial_lr_mnt_04, transgressor_aerial_lr_mnt_04_x2, transgressor_bonnet_b, transgressor_bonnet_c, transgressor_bonnet_d, transgressor_curbfeeler_lr_mnt_x2_01_lf, transgressor_curbfeeler_lr_mnt_x2_01_rf, transgressor_curbfeeler_mnt_01_lr_rr, transgressor_exhaust_l_mu_07, transgressor_exhaust_r_mu_07, transgressor_intake_filter_01, transgressor_intake_manifold_01, transgressor_lights_roof_offr_bar_med_mnt_x1, transgressor_lights_roof_offr_bar_xsml_mnt_x2, transgressor_splitter_01, transgressor_spoiler_mu_01
+Blazin' PhoenixPhoenix centelleante
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on '77 Phoenix
+
+Preset id 0x2EF0FA20 · model phoenix 0x831A21D5
+
+Paint job: plain paint job
+
+20 custom parts
+phoenix, phoenix_aerial_lr_mnt_02, phoenix_aerial_lr_mnt_04, phoenix_aerial_lr_mnt_05, phoenix_aerial_lr_mnt_06_x2, phoenix_bonnet_mu_01b, phoenix_bonnet_mu_01c, phoenix_intakes_filter_01, phoenix_intakes_manifold_01, phoenix_lights_roof_offr_bar_med_mnt_x1, phoenix_lights_roof_offr_bar_xsml_mnt_x2, phoenix_roof_uni_01, phoenix_skirts_lr_01, phoenix_skirts_rr_01, phoenix_splitter_03, phoenix_splitter_lf_03, phoenix_splitter_rf_03, phoenix_spoiler_01, phoenix_spoiler_lr_01, phoenix_spoiler_rr_01
+Bullion GauntletGauntlet lingote
+
+'69 Bravado Gauntlet Custom, augmented with modern upgrades. Discovered in a cargo container in Millport.
+
+main colour (our reading)
+
+Based on '69 Gauntlet Custom
+
+Preset id 0xE95C6021 · model gauntlet5 0x817AFAAD
+
+Paint job: one of a kind, only on this car
+
+17 custom parts
+gauntlet5, gauntlet5_aerial_lr_mnt_01, gauntlet5_aerial_lr_mnt_02, gauntlet5_aerial_lr_mnt_04, gauntlet5_aerial_lr_mnt_05, gauntlet5_aerial_lr_mnt_06_x2, gauntlet5_bonnet_mu_01a, gauntlet5_bonnet_mu_01b, gauntlet5_bonnet_mu_01c, gauntlet5_exhaust_mu_11, gauntlet5_intake_filter_01, gauntlet5_intakes_hrmu_base_c, gauntlet5_intakes_hrmu_vstack_x8_01, gauntlet5_intakes_manifold_01, gauntlet5_lights_roof_offr_bar_med_mnt_x1, gauntlet5_lights_roof_offr_bar_xsml_mnt_x2, gauntlet5_spoiler_mu_04
+Citrus GanadoGanado cítrico
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on '70 Ganado
+
+Preset id 0xF13A3748 · model ganado 0xCB84DF29
+
+Paint job: one of a kind, only on this car
+
+18 custom parts
+ganado, ganado_aerial_lr_mnt_02, ganado_aerial_lr_mnt_03, ganado_aerial_lr_mnt_05, ganado_aerial_lr_mnt_06_x2, ganado_bonnet_01b, ganado_bonnet_01d, ganado_bumf_01, ganado_bumr_01, ganado_exhaust_mu_08, ganado_intakes_filter_01, ganado_intakes_hrmu_base_c, ganado_intakes_hrmu_vstack_x8_12, ganado_intakes_manifold_01, ganado_lights_roof_offr_04_bar_med_mnt_x1, ganado_lights_roof_offr_04_bar_xsml_mnt_x2, ganado_splitter_02, ganado_spoiler_mu_20
+Emerald Zombie BobberZombie Bobber esmeralda
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Zombie Bobber
+
+Preset id 0xFD08FDF5 · model zombieb 0xDE05FB87
+
+Paint job: one of a kind, only on this car
+
+8 custom parts
+zombieb, zombieb_exhaust_chopbk_02, zombieb_forks_chopbk_02, zombieb_forks_chopbk_02_caliper_f, zombieb_handlebars_chopbk_02, zombieb_mudguard_r_chopbk_04, zombieb_sissybar_allbk_01, zombieb_sprocket_allbk_03
+Revenant GauntletGauntlet aparición
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on '69 Gauntlet Custom
+
+Preset id 0x05695C09 · model gauntlet5 0x817AFAAD
+
+Paint job: one of a kind, only on this car
+
+20 custom parts
+gauntlet5, gauntlet5_aerial_lr_mnt_01, gauntlet5_aerial_lr_mnt_02, gauntlet5_aerial_lr_mnt_04, gauntlet5_aerial_lr_mnt_05, gauntlet5_aerial_lr_mnt_06_x2, gauntlet5_bonnet_mu_01a, gauntlet5_bonnet_mu_01b, gauntlet5_bonnet_mu_01c, gauntlet5_dmg_mod_boot_001, gauntlet5_dmg_mod_wing_rf_002, gauntlet5_exhaust_mu_12, gauntlet5_induction_hrmu_base_a, gauntlet5_induction_hrmu_blower_02, gauntlet5_induction_hrmu_carb_01_x2, gauntlet5_intake_filter_01, gauntlet5_intakes_manifold_01, gauntlet5_lights_roof_offr_bar_med_mnt_x1, gauntlet5_lights_roof_offr_bar_xsml_mnt_x2, gauntlet5_spoiler_mu_12
+Soaring PhoenixPhoenix ascenso
+
+'77 Imponte Phoenix, modified with a large supercharger and a custom finish. Discovered in a Watson Bay garage.
+
+main colour (our reading)
+
+Based on '77 Phoenix
+
+Preset id 0xD50F585E · model phoenix 0x831A21D5
+
+Paint job: plain paint job
+
+19 custom parts
+phoenix, phoenix_aerial_lr_mnt_02, phoenix_aerial_lr_mnt_04, phoenix_aerial_lr_mnt_05, phoenix_aerial_lr_mnt_06_x2, phoenix_bonnet_mu_01b, phoenix_bonnet_mu_01c, phoenix_exhaust_mu_18, phoenix_induction_hrmu_base_a, phoenix_induction_hrmu_blower_05, phoenix_induction_hrmu_carb_01_x2, phoenix_intakes_filter_01, phoenix_intakes_manifold_01, phoenix_lights_roof_offr_bar_med_mnt_x1, phoenix_lights_roof_offr_bar_xsml_mnt_x2, phoenix_roof, phoenix_skirts_lr_01, phoenix_skirts_rr_01, phoenix_spoiler_mu_10
+
+RETRO group key, no title in the game text 8
+
+Dogfight FCRFCR combate aéreo
+
+Übermacht FCR 1000, modified with a classic aviation vibe. Found at a flight school by VCIA.
+
+main colour (our reading)
+
+Based on FCR 1000
+
+Preset id 0x7EC36336 · model fcr 0x25676EAF
+
+Paint job: one of a kind, only on this car
+
+4 custom parts
+fcr, fcr_handlebars_stndbk_01, fcr_mudguard_f_allbk_03, fcr_seat_dside_01
+Kyle's MallardMallard de Kyle
+
+Lapwing Mallard used by Kyle McKittrick for dusting his crops. Found at his farm in Frogswater.
+
+main colour (our reading)
+
+Based on Mallard
+
+Preset id 0x3CB4BA66 · model mallard 0x8C0B8052
+
+Paint job: 14 stickers
+
+6 custom parts
+mallard, mallard_crop_sprayer, mallard_crop_sprayer_nozzle_l, mallard_crop_sprayer_nozzle_r, rim_industrial_f_005, rim_industrial_r_006
+Meteor DusterAvioneta fumigadora meteoro
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Duster
+
+Preset id 0xA1FA81F9 · model duster 0x39D6779E
+
+Paint job: adds parts: duster_callsign_01
+
+4 custom parts
+duster, duster_callsign_01, rim_industrial_f_005, rim_industrial_r_006
+Oubliette CoquetteCoquette olvido
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Coquette
+
+Preset id 0xA5FC669A · model coquette2 0x3C4E2113
+
+No special paint job
+
+14 custom parts
+coquette2, coquette2_aerial_lr_mnt_01, coquette2_aerial_lr_mnt_03, coquette2_aerial_lr_mnt_05_x2, coquette2_aerial_lr_mnt_06, coquette2_bonnet_mu_01a, coquette2_bonnet_mu_01b, coquette2_bonnet_mu_01c, coquette2_exhaust_mu_19, coquette2_intakes_filter_01, coquette2_intakes_hrmu_filter_06, coquette2_intakes_manifold_01, coquette2_lights_roof_offr_bar_med_mnt_x1, coquette2_lights_roof_offr_bar_xsml_mnt_x2
+Peacock SovereignSovereign pavo real
+
+Iridescent Western Sovereign 107 with XL exhausts, discovered in a convenience store back room in Grassrivers.
+
+main colour (our reading)
+
+Based on Sovereign 107
+
+Preset id 0xBA8C8E0E · model sovereign107 0x0AAA8B43
+
+No special paint job
+
+7 custom parts
+sovereign107, sovereign107_forks_tourbk_01, sovereign107_fuel_tank_badge, sovereign107_handlebars_tourbk_01, sovereign107_mudguard_f_badge, sovereign107_sprocket_allbk_02, sovereign107_sumpguard_allbk_03
+Silver Bullet MallardMallard bala de plata
+
+Custom Lapwing Mallard with a gleaming silver finish. Found in a hangar at Wild Hog Point.
+
+main colour (our reading)
+
+Based on Mallard
+
+Preset id 0xC7F161B9 · model mallard 0x8C0B8052
+
+No special paint job
+
+3 custom parts
+mallard, rim_industrial_f_005, rim_industrial_r_006
+Springtime SungrazerSungrazer primavera
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on '61 Sungrazer
+
+Preset id 0x669D46BC · model sungrazer 0xCC891FEB
+
+Paint job: one of a kind, only on this car
+
+15 custom parts
+sungrazer, sungrazer_aerial_lr_mnt_02, sungrazer_aerial_lr_mnt_04, sungrazer_aerial_lr_mnt_05, sungrazer_aerial_lr_mnt_06_x2, sungrazer_bonnet_mu_01a, sungrazer_bonnet_mu_01b, sungrazer_curbfeeler_mnt_01_lf, sungrazer_curbfeeler_mnt_01_lr_rr, sungrazer_curbfeeler_mnt_01_rf, sungrazer_intakes_filter_01, sungrazer_intakes_hrmu_filter_01, sungrazer_intakes_manifold_01, sungrazer_lights_roof_offr_bar_med_mnt_x1, sungrazer_lights_roof_offr_bar_xsml_mnt_x2
+Stolen Valor 300-H300-H impostora militar
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on duster2
+
+Preset id 0xFF57B260 · model duster2 0x05071B2D
+
+Paint job: 13 stickers
+
+3 custom parts
+duster2, rim_industrial_f_005, rim_industrial_r_006
+
+SHAFT group key, no title in the game text 7
+
+DriveShaft BansheeBanshee de Tracción dura
+
+Unusual Bravado Banshee, lifted and reinforced for dirt track racing by an Emma Gary. Discovered in a junkyard in Hamlet.
+
+main colour (our reading)
+
+Based on Banshee
+
+Preset id 0xFEF736ED · model banshee 0xC1E908D2
+
+Paint job: one of a kind, only on this car
+
+10 custom parts
+banshee, banshee_bumr_offr_02, banshee_exhaust_l_histr_23, banshee_exhaust_r_histr_23, banshee_lights_roof_offr_bar_med_mnt_x1, banshee_lights_roof_offr_bar_xsml_mnt_x2, banshee_roof_stock, banshee_spoiler_histr_33, cmn_bonnet_catch_l_05, cmn_bonnet_catch_r_05
+DriveShaft GauntletGauntlet de Tracción dura
+
+Severely rusted '69 Bravado Gauntlet Custom. A family heirloom discovered at the home of Sid Thompson in Grayson.
+
+main colour (our reading)
+
+Based on '69 Gauntlet Custom
+
+Preset id 0xFABA755B · model gauntlet5 0x817AFAAD
+
+Paint job: one of a kind, only on this car
+
+21 custom parts
+gauntlet5, gauntlet5_aerial_lr_mnt_01, gauntlet5_aerial_lr_mnt_02, gauntlet5_aerial_lr_mnt_04, gauntlet5_aerial_lr_mnt_05, gauntlet5_aerial_lr_mnt_06_x2, gauntlet5_bonnet_mu_01a, gauntlet5_bonnet_mu_01b, gauntlet5_bonnet_mu_01c, gauntlet5_dmg_mod_bumper_f_002, gauntlet5_dmg_mod_bumper_r_002, gauntlet5_dmg_mod_wing_rf_003, gauntlet5_exhaust_mu_12, gauntlet5_induction_hrmu_base_a, gauntlet5_induction_hrmu_blower_05, gauntlet5_induction_hrmu_carb_01_x2, gauntlet5_intake_filter_01, gauntlet5_intakes_manifold_01, gauntlet5_lights_roof_offr_bar_med_mnt_x1, gauntlet5_lights_roof_offr_bar_xsml_mnt_x2, gauntlet5_spoiler_mu_03
+DriveShaft HustlerHustler de Tracción dura
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on '32 Hustler
+
+Preset id 0x298D53DC · model hustler 0x23CA25F2
+
+Paint job: one of a kind, only on this car
+
+14 custom parts
+hustler, hustler_aerial_lr_mnt_01, hustler_aerial_lr_mnt_03, hustler_aerial_lr_mnt_05_x2, hustler_aerial_lr_mnt_06, hustler_exhaust_lf_hr_09, hustler_exhaust_rf_hr_09, hustler_headlights_hr_mnt_02, hustler_headlights_hr_mnt_04, hustler_headlights_hr_mnt_06, hustler_headlights_hr_mnt_07, hustler_intakes_hrmu_base_c, hustler_intakes_hrmu_vstack_x8_10c, hustler_intakes_manifold_01
+DriveShaft JourneyJourney de Tracción dura
+
+Unique '78 Osprey Journey with a lot of miles on the clock. Found at the residence of Antigone Robertson in Watson Bay.
+
+main colour (our reading)
+
+Based on '78 Journey
+
+Preset id 0x312775E1 · model journey 0xF8D48E7A
+
+Paint job: 4 stickers
+
+2 custom parts
+journey, journey_rusty_medium_overlay
+DriveShaft MarshallMarshall de Tracción dura
+
+Fearsome Vapid Marshall, used for cross-country racing by Port Gellhorn Resident Benny Copperfield.
+
+main colour (our reading)
+
+Based on '20 Marshall
+
+Preset id 0x6F1EFBD7 · model marshall 0x49863E9C
+
+Paint job: plain paint job
+
+20 custom parts
+cmn_bonnet_catch_l_04, cmn_bonnet_catch_r_04, marshall, marshall_aerial_offr_mnt_03, marshall_aerial_offr_mnt_05, marshall_aerial_offr_mnt_06, marshall_aerial_offr_mnt_07_x2, marshall_bullbar_offr_01, marshall_bullbar_offr_01_bar_xsml_mnt_x1, marshall_bullbar_offr_01d, marshall_bumr_01, marshall_bumr_01_dangle_mount_01, marshall_exhaust_offr_06, marshall_lights_roof_offr_bar_med_mnt_x1, marshall_lights_roof_offr_bar_xsml_mnt_x2, marshall_lights_roof_offr_spot_mnt_02, marshall_mod_exhaustpipe, marshall_pickup, marshall_whiplight_offr_mnt_01_x1, marshall_whiplight_offr_mnt_01_x2
+DriveShaft SovereignSovereign de Tracción dura
+
+Stylish Western Sovereign 107, lovingly customized by Gellhorn resident Hunter Bradley.
+
+main colour (our reading)
+
+Based on Sovereign 107
+
+Preset id 0x2F046A07 · model sovereign107 0x0AAA8B43
+
+Paint job: one of a kind, only on this car
+
+7 custom parts
+sovereign107, sovereign107_fuel_tank_badge, sovereign107_handlebars_stock, sovereign107_mudguard_f_badge, sovereign107_sissybar_allbk_03, sovereign107_sumpguard_allbk_02, sovereign107_windshield_tourbk_02
+DriveShaft YougaYouga de Tracción dura
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on '79 Youga XL
+
+Preset id 0x8749544A · model yougaxl 0x1779BDF3
+
+Paint job: plain paint job
+
+5 custom parts
+yougaxl, yougaxl_bonnet_mesh_badge, yougaxl_door_dside_f_badge, yougaxl_door_pside_f_badge, yougaxl_door_pside_r_badge
+
+STOCK group key, no title in the game text 7
+
+Battler PicadorPicador lucha
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on '72 Picador
+
+Preset id 0xD4E77E1F · model picador 0x59E0FBF3
+
+Paint job: plain paint job
+
+19 custom parts
+picador, picador_aerial_lr_mnt_02, picador_aerial_lr_mnt_04, picador_aerial_lr_mnt_05_x2, picador_aerial_lr_mnt_06, picador_bonnet_b, picador_bonnet_c, picador_bonnet_d, picador_bootmesh_badge, picador_exhaust_mu_11, picador_frame_derby_01, picador_intakes_filter_01, picador_intakes_hrmu_filter_02, picador_intakes_manifold_01, picador_lights_roof_offr_bar_med_mnt_x1, picador_lights_roof_offr_bar_xsml_mnt_x2, picador_splitter_02, picador_wing_lf_badge, picador_wing_rf_badge
+Blue Drake PenumbraPenumbra dragón azul
+
+Track-ready Maibatsu Penumbra with a custom finish, discovered at Ambrosia Raceway.
+
+main colour (our reading)
+
+Based on '97 Penumbra FF
+
+Preset id 0xA1613B42 · model penumbraff 0xD3BE5F0C
+
+Paint job: 7 stickers
+
+12 custom parts
+cmn_bonnet_catch_l_04, cmn_bonnet_catch_r_04, penumbraff, penumbraff_bonnet_02, penumbraff_diffuser_histr_25, penumbraff_exhaust_histr_35, penumbraff_lights_roof_offr_bar_med_mnt_x1, penumbraff_lights_roof_offr_bar_xsml_mnt_x2, penumbraff_skirt_split_l_histr_11, penumbraff_skirt_split_r_histr_11, penumbraff_splitter_histr_28, penumbraff_spoiler_histr_18
+Burning CypherCypher combustión
+
+Übermacht Cypher found in a shipping container in Port Gellhorn. Comes with custom track-racing mods and a distinctive livery.
+
+main colour (our reading)
+
+Based on Cypher
+
+Preset id 0x9129D639 · model cypher 0x68A5D1EF
+
+Paint job: 3 stickers
+
+4 custom parts
+cypher, cypher_lights_roof_offr_bar_sml_mnt_x1, cypher_lights_roof_offr_bar_xsml_mnt_x2, cypher_spoiler_histr_33
+Darkling DominatorDominator iridiscente
+
+Vapid Dominator found at Gellhorn International Raceway. Customized for track racing with an iridescent finish.
+
+main colour (our reading)
+
+Based on Dominator ASP
+
+Preset id 0xF55DB7A2 · model dominator7 0x196F9418
+
+Paint job: plain paint job
+
+9 custom parts
+dominator7, dominator7_bonnet_b, dominator7_bonnet_c, dominator7_bonnet_d, dominator7_exhaust_mu_16, dominator7_intake_filter_01, dominator7_lights_roof_offr_bar_med_mnt_x1, dominator7_lights_roof_offr_bar_xsml_mnt_x2, dominator7_spoiler_mu_05
+Murica DominatorDominator 55
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Dominator ASP
+
+Preset id 0x7BAD172A · model dominator7 0x196F9418
+
+Paint job: plain paint job; traffic 20 %
+
+11 custom parts
+dominator7, dominator7_bonnet_b, dominator7_bonnet_c, dominator7_bonnet_d, dominator7_intake_filter_01, dominator7_lights_roof_offr_bar_med_mnt_x1, dominator7_lights_roof_offr_bar_xsml_mnt_x2, dominator7_skirt_l_01, dominator7_skirt_r_01, dominator7_splitter_01, dominator7_spoiler_03
+Seaspray EmerusEmerus espuma
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Emerus
+
+Preset id 0x418215C2 · model emerus 0x4EE74355
+
+Paint job: one of a kind, only on this car
+
+4 custom parts
+emerus, emerus_int_cage_histr_03, emerus_skirt_split_l_histr_14, emerus_skirt_split_r_histr_14
+Status RSXRSX Status
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Itali RSX
+
+Preset id 0x38DBF713 · model italirsx 0xBB78956A
+
+Paint job: plain paint job
+
+7 custom parts
+italirsx, italirsx_diffuser_01, italirsx_exhaust_l_histr_05, italirsx_exhaust_r_histr_05, italirsx_skirt_split_l_histr_20, italirsx_skirt_split_r_histr_20, italirsx_spoiler_histr_13
+
+INFLUENTIAL group key, no title in the game text 6
+
+Booty Bang CavalcadeCavalcade de Booty Bang
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Cavalcade XL
+
+Preset id 0xCB3A9FD8 · model cavalcade3 0xC29F8F4E
+
+Paint job: plain paint job
+
+3 custom parts
+cavalcade3, cavalcade3_lights_roof_offr_bar_med_mnt_x1, cavalcade3_lights_roof_offr_bar_xsml_mnt_x2
+Booty Bang NimbusNimbus de Booty Bang
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Nimbus
+
+Preset id 0xE4A8586C · model nimbus 0xB2CF7250
+
+Paint job: 12 stickers; adds parts: nimbus_callsign_engine_l_02, nimbus_callsign_engine_r_02
+
+5 custom parts
+nimbus, nimbus_callsign_engine_l_02, nimbus_callsign_engine_r_02, rim_industrial_f_005, rim_industrial_r_006
+Jackals CaracaraCaracara de los Jackals
+
+Vapid Caracara 4x4 with a unique livery advertising the Capri City Jackals. Found in their hometown stadium.
+
+main colour (our reading)
+
+Based on Caracara 4x4
+
+Preset id 0x0816BAF4 · model caracara4x4 0xF3A5F200
+
+Paint job: plain paint job
+
+18 custom parts
+caracara4x4, caracara4x4_aerial_offr_mnt_03, caracara4x4_aerial_offr_mnt_05, caracara4x4_aerial_offr_mnt_07_x2, caracara4x4_bonnet_a, caracara4x4_bumper_r_00, caracara4x4_bumper_r_00_dangle_mount_01, caracara4x4_lights_roof_offr_bar_med_mnt_x1, caracara4x4_lights_roof_offr_bar_xsml_mnt_x2, caracara4x4_lights_roof_offr_spot_mnt_02, caracara4x4_pickup, caracara4x4_sidestep_l_offr_05, caracara4x4_sidestep_r_offr_05, caracara4x4_snorkel_body_offr_01, caracara4x4_snorkel_body_offr_03, caracara4x4_towbar_offr_mnt_01, caracara4x4_whiplight_offr_mnt_01_x1, caracara4x4_whiplight_offr_mnt_01_x2
+Jackals SanchezSanchez de los Jackals
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Sanchez
+
+Preset id 0x0B360851 · model sanchez 0x2EF89E46
+
+Paint job: plain paint job
+
+1 custom part
+sanchez
+Narcos CavalcadeCavalcade de los Narcos
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Cavalcade XL
+
+Preset id 0x062F893B · model cavalcade3 0xC29F8F4E
+
+Paint job: 1 sticker; traffic 100 %
+
+3 custom parts
+cavalcade3, cavalcade3_lights_roof_offr_bar_med_mnt_x1, cavalcade3_lights_roof_offr_bar_xsml_mnt_x2
+Rainbow Ripple L20SL20S de Ola arcoíris
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on L20S
+
+Preset id 0x19D2340D · model skivvy 0x928C8BBC
+
+Paint job: plain paint job
+
+4 custom parts
+skivvy, skivvy_lights_mount_x2, skivvy_outboard, skivvy_sign_mesh_01
+
+MUDCLUB group key, no title in the game text 6
+
+Love Buggy OutlawOutlaw del amor
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Outlaw
+
+Preset id 0x03FE242C · model outlaw 0x185E2FF3
+
+Paint job: plain paint job
+
+4 custom parts
+outlaw, outlaw_dangle_mount, outlaw_whiplight_offr_mnt_01_x1, outlaw_whiplight_offr_mnt_01_x2
+Mud Crasher RancherRancher antibarro
+
+Modified '86 Declasse Rancher with a patriotic design, discovered in a Port Gellhorn lockup.
+
+main colour (our reading)
+
+Based on '86 Rancher
+
+Preset id 0xFFF5C79A · model rancher 0x52DB01E0
+
+Paint job: plain paint job
+
+28 custom parts
+cmn_bonnet_catch_l_04, cmn_bonnet_catch_r_04, rancher, rancher_aerial_offr_mnt_03, rancher_aerial_offr_mnt_05, rancher_aerial_offr_mnt_06, rancher_bodyshell_trim, rancher_bumr_01, rancher_bumr_01_dangle_mount_01, rancher_dmg_mod_wing_lf_03, rancher_dmg_mod_wing_rf_03, rancher_door_dside_f_trim, rancher_door_pside_f_trim, rancher_exhaust_offr_04, rancher_lights_roof_offr_bar_med_mnt_x1, rancher_lights_roof_offr_bar_xsml_mnt_x2, rancher_lights_roof_offr_spot_mnt_02, rancher_mod_exhaustpipe, rancher_pickup, rancher_pickup_trim, rancher_sidestep_l_offr_01, rancher_sidestep_r_offr_01, rancher_skidplate_offr_05, rancher_snorkel_body_offr_03, rancher_whiplight_offr_mnt_01_x1, rancher_whiplight_offr_mnt_01_x2, rancher_wing_lf_trim, rancher_wing_rf_trim
+Sunset SanchezSanchez crepúsculo
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Sanchez
+
+Preset id 0x7A73E6EA · model sanchez 0x2EF89E46
+
+Paint job: plain paint job
+
+7 custom parts
+sanchez, sanchez_fuel_tank_offrbk_02, sanchez_handlebars_offrbk_05, sanchez_handlebars_offrbk_05_brake_f_mod, sanchez_handlebars_offrbk_05_clutch_mod, sanchez_handlebars_offrbk_05_throttle_mod, sanchez_sumpguard_allbk_04
+Tormentor Street BlazerStreet Blazer tormento
+
+Custom Nagasaki Street Blazer with a hellish livery, found in an old fishing shack in Bonanza.
+
+main colour (our reading)
+
+Based on Street Blazer (our guess from the card name)
+
+Preset id 0xF6A84189 · model blazer4 0xE5BA6858
+
+Paint job: plain paint job
+
+4 custom parts
+blazer4, blazer4_fairing_f_01, blazer4_fairing_r_01, blazer4_seat_dside_01
+Vapid Dominator Buggy
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on '67 Dominator Buggy
+
+Preset id 0xFBC312FD · model dominatorbuggy 0xFE6D9E0B
+
+Paint job: 10 stickers
+
+15 custom parts
+dominatorbuggy, dominatorbuggy_bonnet_mu_01a, dominatorbuggy_bonnet_mu_01b, dominatorbuggy_bonnet_mu_01c, dominatorbuggy_bumr_01_dangle_mount_01, dominatorbuggy_intakes_filter_01, dominatorbuggy_intakes_manifold_01, dominatorbuggy_lights_roof_mnt_01, dominatorbuggy_lights_roof_mnt_02, dominatorbuggy_lights_roof_offr_bar_med_mnt_x1, dominatorbuggy_lights_roof_offr_bar_xsml_mnt_x2, dominatorbuggy_snorkel_body_offr_04, dominatorbuggy_spare_wheel_mount_01, dominatorbuggy_whiplight_offr_mnt_01_x1, dominatorbuggy_whiplight_offr_mnt_01_x2
+Venomous MarshallMarshall venenoso
+
+One-off Vapid Marshall with a vibrant custom livery, discovered in a barn in Mount Kalaga National Park.
+
+main colour (our reading)
+
+Based on '20 Marshall
+
+Preset id 0xC1C2B33A · model marshall 0x49863E9C
+
+Paint job: plain paint job
+
+13 custom parts
+marshall, marshall_aerial_offr_mnt_03, marshall_aerial_offr_mnt_05, marshall_aerial_offr_mnt_06, marshall_aerial_offr_mnt_07_x2, marshall_bumr_01, marshall_bumr_01_dangle_mount_01, marshall_lights_roof_offr_bar_med_mnt_x1, marshall_lights_roof_offr_bar_xsml_mnt_x2, marshall_lights_roof_offr_spot_mnt_02, marshall_pickup, marshall_whiplight_offr_mnt_01_x1, marshall_whiplight_offr_mnt_01_x2
+
+RACEB group key, no title in the game text 6
+
+Burnished AlvinoAlvino pulida
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Alvino V1
+
+Preset id 0x4C11961C · model alvinov1 0x2D6D913B
+
+No special paint job
+
+13 custom parts
+alvinov1, alvinov1_exhaust_allbk_06, alvinov1_fairing_r_sprtbk_03, alvinov1_fairing_r_sprtbk_03_lights_rev, alvinov1_forks_sprtbk_03, alvinov1_forks_sprtbk_03_caliper_f_mod, alvinov1_fuel_tank_allbk_02, alvinov1_mirror_l_sprtbk_04, alvinov1_mirror_r_sprtbk_04, alvinov1_mudguard_r_allbk_04, alvinov1_seat_pside_sprtbk_03, alvinov1_sprocket_allbk_08, alvinov1_windshield_02
+Double T
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on '03 Double-T
+
+Preset id 0x61B99994 · model double 0x9C669788
+
+Paint job: one of a kind, only on this car
+
+5 custom parts
+double, double_fairing_r_sprtbk_03, double_mirror_l_sprtbk_02, double_mirror_r_sprtbk_02, double_seat_dside_01
+Emilio's LectroLectro de Emilio
+
+Bespoke Principe Lectro with a custom livery and racing mods, discovered at Emilio's Auto Center in Rockridge.
+
+main colour (our reading)
+
+Based on Lectro
+
+Preset id 0x6E42F79B · model lectro 0x26321E67
+
+Paint job: one of a kind, only on this car
+
+13 custom parts
+lectro, lectro_exhaust_allbk_06, lectro_exhaust_base_sprtbk_01, lectro_fairing_r_sprtbk_02, lectro_forks_sprtbk_01, lectro_forks_sprtbk_01_caliper_f, lectro_fuel_tank_sprtbk_01, lectro_handguard_l_sprtbk_02, lectro_handguard_r_sprtbk_02, lectro_mirror_l_sprtbk_01, lectro_mirror_r_sprtbk_01, lectro_mudguard_r_sprtbk_02, lectro_sprocket_allbk_08
+Pacific ManchezManchez Pacific
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Manchez
+
+Preset id 0x7FF6B297 · model manchez 0xA5325278
+
+Paint job: one of a kind, only on this car
+
+12 custom parts
+manchez, manchez_fairing_r_offrbk_01, manchez_fairing_r_offrbk_01_lights_rev, manchez_forks_offrbk_07, manchez_fuel_tank_offrbk_03, manchez_handguard_l_offrbk_02, manchez_handguard_r_offrbk_02, manchez_handlebars_offrbk_05, manchez_mudguard_f_allbk_02, manchez_seat_dside_01, manchez_sprocket_allbk_07, manchez_sumpguard_allbk_05
+Pharaoh SanchezSanchez faraón
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Sanchez
+
+Preset id 0xEE05B1A1 · model sanchez 0x2EF89E46
+
+Paint job: plain paint job
+
+9 custom parts
+sanchez, sanchez_handguard_l_offrbk_01, sanchez_handguard_r_offrbk_01, sanchez_handlebars_offrbk_04, sanchez_handlebars_offrbk_04_brake_f_mod, sanchez_handlebars_offrbk_04_clutch_mod, sanchez_handlebars_offrbk_04_throttle_mod, sanchez_sprocket_allbk_04, sanchez_sumpguard_allbk_03
+Royal SanchezSanchez realeza
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Sanchez
+
+Preset id 0xE45B9E4D · model sanchez 0x2EF89E46
+
+Paint job: one of a kind, only on this car
+
+9 custom parts
+sanchez, sanchez_handguard_l_offrbk_03, sanchez_handguard_r_offrbk_03, sanchez_handlebars_offrbk_05, sanchez_handlebars_offrbk_05_brake_f_mod, sanchez_handlebars_offrbk_05_clutch_mod, sanchez_handlebars_offrbk_05_throttle_mod, sanchez_sprocket_allbk_04, sanchez_sumpguard_allbk_01
+
+CYCLIST group key, no title in the game text 5
+
+Candyman ScorcherScorcher Candyman
+
+Del Perro Scorcher with a striking purple finish, discovered outside a Port Gellhorn convenience store.
+
+main colour (our reading)
+
+Based on Scorcher
+
+Preset id 0xCA7BC3D0 · model scorcher 0xF4E1AA15
+
+Paint job: one of a kind, only on this car
+
+2 custom parts
+rim_motorbike_bicycle_003, scorcher
+Ghost CruiserCruiser espectro
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Cruiser
+
+Preset id 0xE1A4F886 · model cruiser 0x1ABA13B5
+
+No special paint job
+
+2 custom parts
+cruiser, rim_motorbike_bicycle_002
+Glacier ErodeErode glaciar
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Erode
+
+Preset id 0xCD3A5D4B · model erode 0x7324E3D9
+
+No special paint job
+
+3 custom parts
+erode, erode_speakermount, rim_motorbike_bicycle_002
+Immortal BMXBMX inmortal
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on BMX
+
+Preset id 0xAF71F266 · model bmx 0x43779C54
+
+Paint job: plain paint job
+
+2 custom parts
+bmx, rim_motorbike_bicycle_001
+Millionaire BMXBMX millonetis
+
+Tuff BMX with a unique gold paint job. Found behind a payday loans store in Little Cuba.
+
+main colour (our reading)
+
+Based on BMX
+
+Preset id 0xEC6DD54A · model bmx 0x43779C54
+
+No special paint job
+
+2 custom parts
+bmx, rim_motorbike_bicycle_001
+
+DONK group key, no title in the game text 2
+
+Blue Silk WaltonWalton azul seda
+
+Donk made from an '81 Declasse Walton with a pearlescent finish and gold trim, discovered in a Rockridge parking lot.
+
+main colour (our reading)
+
+Based on '81 Walton
+
+Preset id 0xC5C83D4D · model walton 0x62D848C4
+
+Paint job: one of a kind, only on this car
+
+16 custom parts
+walton, walton_aerial_offr_mnt_03, walton_aerial_offr_mnt_05, walton_aerial_offr_mnt_07, walton_bonnet_a, walton_bumr_01, walton_bumr_01_dangle_mount_01, walton_exhaust_offr_04, walton_lights_roof_offr_bar_med_mnt_x1, walton_lights_roof_offr_bar_xsml_mnt_x2, walton_lights_roof_offr_spot_mnt_02, walton_mod_exhaustpipe, walton_pickup, walton_snorkel_body_offr_02, walton_snorkel_body_offr_03, walton_towbar_offr_mnt_01
+Peppermint StanierStanier pimienta
+
+Donk built out of a '98 Vapid Stanier, with XL wheels and a pearlescent finish. Found outside a store in La Perle.
+
+main colour (our reading)
+
+Based on Stanier G2
+
+Preset id 0x2ED87C6A · model stanierg2 0x33F2DEA5
+
+No special paint job
+
+15 custom parts
+stanierg2, stanierg2_aerial_lr_mnt_01, stanierg2_aerial_lr_mnt_03, stanierg2_aerial_lr_mnt_04_x2, stanierg2_aerial_lr_mnt_05, stanierg2_bonnet_mu_01b, stanierg2_int_pol_dashcam_01_mount, stanierg2_int_pol_scanner_mount, stanierg2_lights_roof_offr_bar_med_mnt_x1, stanierg2_lights_roof_offr_bar_xsml_mnt_x2, stanierg2_plate_reader_01_x2_front_mount, stanierg2_plate_reader_01_x2_rear_mount, stanierg2_pol_spotlight_mount, stanierg2_siren_roofbar1_mount_01, stanierg2_siren_roofbar1_mount_02
+
+LOWRIDER group key, no title in the game text 2
+
+Seafoam PicadorPicador mar
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on '72 Picador
+
+Preset id 0xC80B936B · model picador 0x59E0FBF3
+
+No special paint job
+
+17 custom parts
+picador, picador_aerial_lr_mnt_02, picador_aerial_lr_mnt_04, picador_aerial_lr_mnt_05_x2, picador_aerial_lr_mnt_06, picador_bonnet_b, picador_bonnet_c, picador_bonnet_d, picador_bootmesh_badge, picador_exhaust_mu_16, picador_intakes_filter_01, picador_intakes_hrmu_filter_02, picador_intakes_manifold_01, picador_lights_roof_offr_bar_med_mnt_x1, picador_lights_roof_offr_bar_xsml_mnt_x2, picador_wing_lf_badge, picador_wing_rf_badge
+Sunrise EmperorEmperor amanecer
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on '85 Emperor
+
+Preset id 0xB5E2A933 · model emperor 0xD7278283
+
+Paint job: one of a kind, only on this car
+
+18 custom parts
+emperor, emperor_aerial_lr_mnt_02, emperor_aerial_lr_mnt_03_x2, emperor_aerial_lr_mnt_04, emperor_aerial_lr_mnt_05, emperor_bonnet_mu_01a, emperor_bonnet_mu_01b, emperor_curbfeeler_lr_mnt_x2_01_lf, emperor_curbfeeler_lr_mnt_x2_01_rf, emperor_curbfeeler_lr_mnt_x4_01_lr_rr, emperor_engine_manifold_01, emperor_exhaust_lr_mu_04, emperor_exhaust_mu_pipes, emperor_exhaust_rr_mu_04, emperor_intakes_filter_01, emperor_intakes_hrmu_filter_04, emperor_lights_roof_offr_bar_med_mnt_x1, emperor_lights_roof_offr_bar_xsml_mnt_x2
+
+THROWBACK group key, no title in the game text 2
+
+Love Fist ShamalShamal de Love Fist
+
+Buckingham Shamal covered in branding for legendary rockers Love Fist. Discovered in a hangar at VCIA.
+
+main colour (our reading)
+
+Based on Shamal
+
+Preset id 0x712B218C · model shamal 0xB79C1BF5
+
+Paint job: 6 stickers
+
+3 custom parts
+rim_industrial_012, rim_industrial_f_005, shamal
+Love Fist YougaYouga de Love Fist
+
+'74 Bravado Youga depicting a long-running Scottish heavy metal band. Found in a hangar at VCIA.
+
+main colour (our reading)
+
+Based on '74 Youga
+
+Preset id 0x1CBC0434 · model youga2 0x3D29CD2B
+
+Paint job: plain paint job
+
+1 custom part
+youga2
+
+No collection card 3
+
+Nightlight Schafter
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on Schafter V12
+
+No special paint job
+
+3 custom parts
+schafter3, schafter3_lights_roof_offr_bar_sml_mnt_x1, schafter3_lights_roof_offr_bar_xsml_mnt_x2
+Venturas BLVD Elegy
+
+No description in the game text.
+
+main colour (our reading)
+
+Base car not found in the data
+
+Paint job: one of a kind, only on this car
+
+19 custom parts
+cmn_bonnet_catch_l_04, cmn_bonnet_catch_r_04, elegy, elegy_body_kit_widearch_bumf_l_01, elegy_body_kit_widearch_bumf_r_01, elegy_body_kit_widearch_l_01, elegy_body_kit_widearch_r_01, elegy_body_kit_widearch_skirts_l_01, elegy_body_kit_widearch_skirts_r_01, elegy_body_kit_widearch_wing_l_01, elegy_body_kit_widearch_wing_r_01, elegy_boot_spoiler_histr_03, elegy_bumpf_00_platemount, elegy_diffuser_01, elegy_exhaust_histr_35, elegy_int_cage_histr_09, elegy_lights_roof_offr_bar_sml_mnt_x1, elegy_roof_spoiler_histr_01, elegy_spoiler_03
+Youga XL
+
+No description in the game text.
+
+main colour (our reading)
+
+Based on '79 Youga XL
+
+Paint job: plain paint job
+
+2 custom parts
+yougaxl, yougaxl_bonnet_mesh_badge
+
+Mod shop, car by car (309)
+
+Search a car and open its row to see its paint jobs and every part slot in its mod shop list, with how many options each has.
+
+What the numbers mean
+
+Preset id: a unique vehicle uses the same model, and so the same model hash, as the normal car (the police Tempesta is a tempesta). What tells it apart is its preset id, the hash of its vehiclepreset_… key, shown on each card; hover it for the key. You can search for either hash.
+
+Paint jobs: the car's liveries. "With stickers" means the paint job puts stickers on the body; some also add parts (police signs, call signs). For the rest the data does not say what they change.
+
+A traffic % on a paint job is the highest chance the game's traffic lists give it. It is not the share of all cars on the road.
+
+Mod shop slots: the slots in the car's mod shop list and how many options they hold in total. Most are paint, colour and wear sub-slots, so the numbers are big. Slot labels are developer text, not what the game shows you.
+
+A–ZMost liveriesMost mod slotsMost options Only with liveries
+
+VehiclePaint jobsMod shop slots
+
+020jetPaint jobs4 4 with stickersMod shop slots22 319 options
+
+'03 Double-Tdouble1 unique versionPaint jobs3 0 with stickersMod shop slots106 2,137 options
+
+'07 BuffalobuffaloPaint jobs8 0 with stickersMod shop slots186 4,445 options
+
+'19 Buffalobuffalo6Paint jobs28 8 with stickersMod shop slots221 5,868 options
+
+'20 ImpalermeritlxPaint jobs1 0 with stickersMod shop slots153 3,230 options
+
+'20 Marshallmarshall3 unique versionsPaint jobs13 1 with stickersMod shop slots139 3,025 options
+
+'32 Golfergolfcarthotrod1 unique versionPaint jobs1 0 with stickersMod shop slots57 1,469 options
+
+'32 Hustlerhustler1 unique versionPaint jobs3 1 with stickersMod shop slots120 2,908 options
+
+'50 HermeshermesPaint jobs4 0 with stickersMod shop slots128 2,931 options
+
+'55 Bobcat 500declasse5001 unique versionPaint jobs2 1 with stickersMod shop slots121 2,775 options
+
+'55 Stanierstanier55Paint jobs1 0 with stickersMod shop slots132 3,217 options
+
+'56 Slamvanslamvan1 unique versionPaint jobs7 2 with stickersMod shop slots128 2,916 options
+
+'59 Devanitydevanity1 unique versionPaint jobs2 0 with stickersMod shop slots136 3,324 options
+
+'61 Sungrazersungrazer1 unique versionPaint jobs2 0 with stickersMod shop slots135 3,146 options
+
+'65 BuccaneerbuccaneerPaint jobs4 0 with stickersMod shop slots156 3,483 options
+
+'65 ChinochinoPaint jobs8 5 with stickersMod shop slots149 3,491 options
+
+'65 Dominatordominatorclassic1 unique versionPaint jobs1 0 with stickersMod shop slots149 3,633 options
+
+'67 Dominator Buggydominatorbuggy1 unique versionPaint jobs4 1 with stickersMod shop slots130 2,807 options
+
+'67 Transgressortransgressor1 unique versionPaint jobs2 1 with stickersMod shop slots139 2,886 options
+
+'67 YosemiteyosemitePaint jobs23 1 with stickersMod shop slots136 3,122 options
+
+'68 Stallionstallion2 unique versionsPaint jobs23 0 with stickersMod shop slots147 3,440 options
+
+'69 Gauntlet Customgauntlet53 unique versionsPaint jobs22 0 with stickersMod shop slots146 3,666 options
+
+'70 Ganadoganado2 unique versionsPaint jobs24 1 with stickersMod shop slots166 3,733 options
+
+'70 Reclaimerreclaimerclassic1 unique versionPaint jobs3 2 with stickersMod shop slots161 3,527 options
+
+'70 Riatariataclassic1 unique versionPaint jobs23 0 with stickersMod shop slots139 2,995 options
+
+700 GTspeeder700gtPaint jobs4 3 with stickersMod shop slots47 1,247 options
+
+'71 ParklandparklandPaint jobs9 5 with stickersMod shop slots139 2,990 options
+
+'72 Cliffhangercliffhanger1 unique versionPaint jobs1 0 with stickersMod shop slots103 2,058 options
+
+'72 DeviantdeviantPaint jobs23 0 with stickersMod shop slots141 3,406 options
+
+'72 Enduroenduro1 unique versionPaint jobs5 0 with stickersMod shop slots103 2,780 options
+
+'72 Picadorpicador3 unique versionsPaint jobs25 0 with stickersMod shop slots149 3,405 options
+
+'72 TuliptulipPaint jobs25 0 with stickersMod shop slots162 3,890 options
+
+'73 Injectionbfinjection4Paint jobs3 0 with stickersMod shop slots84 1,952 options
+
+'74 VamosvamosPaint jobs23 0 with stickersMod shop slots152 3,368 options
+
+'74 Yougayouga23 unique versionsPaint jobs32 7 with stickersMod shop slots121 2,616 options
+
+'77 Banditobandito3 unique versionsPaint jobs2 2 with stickersMod shop slots85 1,942 options
+
+'77 MananamananaPaint jobs4 0 with stickersMod shop slots133 3,225 options
+
+'77 Phoenixphoenix2 unique versionsPaint jobs8 1 with stickersMod shop slots167 3,299 options
+
+'78 Journeyjourney2 unique versionsPaint jobs10 6 with stickersMod shop slots110 2,944 options
+
+'78 Tulip M-100tulip2Paint jobs3 0 with stickersMod shop slots167 3,135 options
+
+'79 Youga XLyougaxl3 unique versionsPaint jobs14 3 with stickersMod shop slots128 2,811 options
+
+'80 Impalerimpaler6Paint jobs3 0 with stickersMod shop slots153 3,372 options
+
+'80 YankeetowtruckPaint jobs10 7 with stickersMod shop slots114 2,584 options
+
+'81 Phantom Customphantom31 unique versionPaint jobs11 9 with stickersMod shop slots120 2,639 options
+
+'81 Waltonwalton4 unique versionsPaint jobs29 4 with stickersMod shop slots164 3,582 options
+
+'82 Caddycaddy21 unique versionPaint jobs7 5 with stickersMod shop slots45 916 options
+
+'82 CrawlercrawlerPaint jobs26 2 with stickersMod shop slots139 2,936 options
+
+'82 Ruinerruiner1 unique versionPaint jobs22 0 with stickersMod shop slots159 3,286 options
+
+'83 Moochermoocher1 unique versionPaint jobs11 8 with stickersMod shop slots90 2,641 options
+
+'84 Bobcat XLbobcatxl1 unique versionPaint jobs25 4 with stickersMod shop slots158 3,597 options
+
+'84 Rebelrebel2 unique versionsPaint jobs27 1 with stickersMod shop slots137 3,182 options
+
+'85 Emperoremperor1 unique versionPaint jobs3 0 with stickersMod shop slots152 3,637 options
+
+'85 Futofuto1 unique versionPaint jobs1 0 with stickersMod shop slots156 3,295 options
+
+'85 HemminghemmingPaint jobs2 2 with stickersMod shop slots60 1,117 options
+
+'85 Sentinelsentinelclassic2Paint jobs1 0 with stickersMod shop slots162 3,473 options
+
+'85 Woodlandwoodland1 unique versionPaint jobs4 0 with stickersMod shop slots124 2,582 options
+
+'86 Rancherrancher2 unique versionsPaint jobs28 2 with stickersMod shop slots144 3,299 options
+
+'88 Cometcometretro1 unique versionPaint jobs3 0 with stickersMod shop slots153 3,168 options
+
+8F DrafterdrafterPaint jobs3 1 with stickersMod shop slots155 3,433 options
+
+'90 Elegyelegy2 unique versionsPaint jobs3 0 with stickersMod shop slots179 3,631 options
+
+'90 LassolassoPaint jobs1 0 with stickersMod shop slots127 3,075 options
+
+'92 Grousegrouse2 unique versionsPaint jobs3 0 with stickersMod shop slots136 2,803 options
+
+'92 Patriotpatriot3Paint jobs5 3 with stickersMod shop slots127 2,885 options
+
+'93 ArcturusarcturusPaint jobs3 0 with stickersMod shop slots134 3,097 options
+
+'95 Bisonbison4Paint jobs3 0 with stickersMod shop slots128 2,912 options
+
+'95 Bison 900bison9001 unique versionPaint jobs31 5 with stickersMod shop slots191 4,057 options
+
+'95 Cheetahcheetah2Paint jobs3 0 with stickersMod shop slots138 2,799 options
+
+'95 HellionhellionPaint jobs26 0 with stickersMod shop slots149 3,436 options
+
+'95 Impaler SZimpaler5Paint jobs3 1 with stickersMod shop slots161 3,368 options
+
+'95 TrottertrotterPaint jobs2 2 with stickersMod shop slots79 1,952 options
+
+'96 Infernusinfernus2Paint jobs2 0 with stickersMod shop slots138 2,747 options
+
+'97 BensonbensonPaint jobs38 37 with stickersMod shop slots113 3,851 options
+
+'97 Penumbra FFpenumbraff1 unique versionPaint jobs3 1 with stickersMod shop slots155 3,225 options
+
+'98 BurritoburritoPaint jobs68 36 with stickersMod shop slots137 3,023 options
+
+'98 FerociferociPaint jobs1 0 with stickersMod shop slots146 3,206 options
+
+'98 StanierstanierPaint jobs8 5 with stickersMod shop slots121 2,516 options
+
+'99 Fieldmastertractor2Paint jobs0 noneMod shop slots44 1,684 options
+
+'99 StockadestockadePaint jobs6 6 with stickersMod shop slots122 2,954 options
+
+AerobiketribikePaint jobs0 noneMod shop slots45 1,219 options
+
+Airboat 09airgator5 unique versionsPaint jobs8 3 with stickersMod shop slots60 1,018 options
+
+Airport BusairbusPaint jobs1 1 with stickersMod shop slots85 1,755 options
+
+AirtugairtugPaint jobs5 5 with stickersMod shop slots43 1,276 options
+
+Akaneakane1 unique versionPaint jobs13 12 with stickersMod shop slots165 3,342 options
+
+AleutianaleutianPaint jobs7 1 with stickersMod shop slots124 2,716 options
+
+AllanderallanderPaint jobs4 3 with stickersMod shop slots136 3,055 options
+
+Alvino V1alvinov11 unique versionPaint jobs8 0 with stickersMod shop slots97 2,289 options
+
+AmbulanceambulancePaint jobs6 2 with stickersMod shop slots108 2,337 options
+
+Ambulanceambulance2Paint jobs2 1 with stickersMod shop slots117 2,383 options
+
+AnimusanimusPaint jobs5 1 with stickersMod shop slots152 3,326 options
+
+apcapcPaint jobs2 2 with stickersMod shop slots38 1,103 options
+
+AphidaphidPaint jobs1 0 with stickersMod shop slots79 2,098 options
+
+APOCzion21 unique versionPaint jobs2 1 with stickersMod shop slots139 3,190 options
+
+Asterope GZasterope2Paint jobs2 1 with stickersMod shop slots144 3,190 options
+
+Astronastron1 unique versionPaint jobs3 2 with stickersMod shop slots141 3,158 options
+
+Avarusavarus1 unique versionPaint jobs2 0 with stickersMod shop slots109 2,971 options
+
+Azureazure2 unique versionsPaint jobs1 0 with stickersMod shop slots46 834 options
+
+B3000 ExcavatordiggerPaint jobs6 6 with stickersMod shop slots46 706 options
+
+baletrailerbaletrailerPaint jobs0 noneMod shop slots23 392 options
+
+Ballerballer21 unique versionPaint jobs3 1 with stickersMod shop slots151 3,213 options
+
+Baller ST-Dballer81 unique versionPaint jobs4 2 with stickersMod shop slots144 3,208 options
+
+Bansheebanshee1 unique versionPaint jobs3 0 with stickersMod shop slots155 3,296 options
+
+BiffbiffPaint jobs16 16 with stickersMod shop slots115 2,586 options
+
+BisonbisonPaint jobs31 9 with stickersMod shop slots174 3,697 options
+
+Bison 1800bison18001 unique versionPaint jobs29 19 with stickersMod shop slots179 3,670 options
+
+Bison 3800bison3800Paint jobs6 3 with stickersMod shop slots161 3,611 options
+
+Bladeblade500Paint jobs7 1 with stickersMod shop slots58 1,365 options
+
+BlastblastPaint jobs13 10 with stickersMod shop slots100 1,941 options
+
+Blistablista21 unique versionPaint jobs4 2 with stickersMod shop slots145 3,126 options
+
+BMXbmx2 unique versionsPaint jobs2 1 with stickersMod shop slots39 928 options
+
+BoganboganPaint jobs2 1 with stickersMod shop slots150 3,245 options
+
+BomborabomboraPaint jobs13 9 with stickersMod shop slots59 1,316 options
+
+Boomazoommobilityscooter8 unique versionsPaint jobs0 noneMod shop slots72 5,308 options
+
+Boxvilleboxville1 unique versionPaint jobs48 20 with stickersMod shop slots100 2,255 options
+
+BrigadebrigadePaint jobs1 1 with stickersMod shop slots92 1,785 options
+
+BulldozerbulldozerPaint jobs2 2 with stickersMod shop slots60 1,115 options
+
+Busbus2Paint jobs2 2 with stickersMod shop slots72 1,671 options
+
+BuzzardbuzzardPaint jobs10 10 with stickersMod shop slots47 856 options
+
+Caddycaddy11 unique versionsPaint jobs24 14 with stickersMod shop slots54 1,417 options
+
+Caracara 4x4caracara4x42 unique versionsPaint jobs13 3 with stickersMod shop slots165 3,579 options
+
+Carbon RScarbonrs1 unique versionPaint jobs10 3 with stickersMod shop slots96 1,950 options
+
+CarbonizzarecarbonizzarePaint jobs3 1 with stickersMod shop slots159 3,105 options
+
+CargobobcargobobPaint jobs1 1 with stickersMod shop slots51 937 options
+
+Cavalcade XLcavalcade32 unique versionsPaint jobs10 7 with stickersMod shop slots143 3,098 options
+
+CB69calder1 unique versionPaint jobs0 noneMod shop slots46 867 options
+
+Chavos XSchavosxs1 unique versionPaint jobs4 2 with stickersMod shop slots145 3,007 options
+
+ClarionclarionPaint jobs19 2 with stickersMod shop slots61 1,501 options
+
+Comet S2comet7Paint jobs4 2 with stickersMod shop slots154 3,339 options
+
+ComodinghyPaint jobs6 6 with stickersMod shop slots56 861 options
+
+ContendercontenderPaint jobs1 0 with stickersMod shop slots149 3,446 options
+
+CoquettecoquettePaint jobs1 0 with stickersMod shop slots147 3,183 options
+
+Coquettecoquette21 unique versionPaint jobs1 0 with stickersMod shop slots136 3,071 options
+
+Coquettecoquette42 unique versionsPaint jobs6 4 with stickersMod shop slots190 6,689 options
+
+CR5013cranePaint jobs1 1 with stickersMod shop slots16 254 options
+
+CrakecrakePaint jobs0 noneMod shop slots48 950 options
+
+CretaceancretaceanPaint jobs0 noneMod shop slots57 947 options
+
+Cruisercruiser1 unique versionPaint jobs0 noneMod shop slots35 738 options
+
+CrushercrusherPaint jobs0 noneMod shop slots35 794 options
+
+Cyphercypher3 unique versionsPaint jobs6 3 with stickersMod shop slots161 3,525 options
+
+D7700tiptruckPaint jobs32 31 with stickersMod shop slots117 3,441 options
+
+DashoundcoachPaint jobs7 7 with stickersMod shop slots86 2,138 options
+
+Dibnahdibnah2 unique versionsPaint jobs0 noneMod shop slots67 1,501 options
+
+DodododoPaint jobs5 3 with stickersMod shop slots40 895 options
+
+DominatordominatorPaint jobs4 0 with stickersMod shop slots159 3,440 options
+
+Dominator ASPdominator73 unique versionsPaint jobs7 0 with stickersMod shop slots154 3,223 options
+
+Dominator GTdominator9Paint jobs2 0 with stickersMod shop slots149 3,623 options
+
+Donnie's '85 Blistaesskey1 unique versionPaint jobs1 0 with stickersMod shop slots103 2,491 options
+
+Dorado '00dorado1 unique versionPaint jobs2 0 with stickersMod shop slots142 3,142 options
+
+Dubstadubsta4 unique versionsPaint jobs5 4 with stickersMod shop slots160 3,455 options
+
+Dusterduster1 unique versionPaint jobs2 1 with stickersMod shop slots46 906 options
+
+duster2duster21 unique versionPaint jobs1 1 with stickersMod shop slots30 767 options
+
+DZYdzy200Paint jobs0 noneMod shop slots8 214 options
+
+DZYdzy80Paint jobs0 noneMod shop slots7 213 options
+
+Emerusemerus4 unique versionsPaint jobs5 2 with stickersMod shop slots131 2,578 options
+
+Erodeerode1 unique versionPaint jobs0 noneMod shop slots56 1,310 options
+
+FAN-EeboostPaint jobs7 7 with stickersMod shop slots53 1,046 options
+
+FCR 1000fcr2 unique versionsPaint jobs3 0 with stickersMod shop slots89 2,122 options
+
+Fire Truckfiretruk2Paint jobs6 6 with stickersMod shop slots98 2,155 options
+
+FlatdeckflatdeckPaint jobs1 1 with stickersMod shop slots59 1,184 options
+
+FortunefortunePaint jobs1 1 with stickersMod shop slots45 849 options
+
+FR36fr36Paint jobs2 1 with stickersMod shop slots162 3,486 options
+
+freighttrailerfreighttrailerPaint jobs0 noneMod shop slots25 440 options
+
+Furiafuria1 unique versionPaint jobs3 2 with stickersMod shop slots150 3,051 options
+
+Furrow TC 2350furrowtc2350Paint jobs0 noneMod shop slots45 906 options
+
+GardacoastguardPaint jobs7 7 with stickersMod shop slots64 1,641 options
+
+Gauntlet Hellfiregauntlet4Paint jobs8 4 with stickersMod shop slots208 5,706 options
+
+graintrailergraintrailerPaint jobs0 noneMod shop slots25 568 options
+
+GrangergrangerPaint jobs13 12 with stickersMod shop slots174 3,370 options
+
+Granger 3600LXgranger3600lxPaint jobs5 4 with stickersMod shop slots163 3,399 options
+
+Gresley XTgresleyxtPaint jobs1 0 with stickersMod shop slots124 2,761 options
+
+GretagretaPaint jobs1 0 with stickersMod shop slots145 3,209 options
+
+Growlergrowler2 unique versionsPaint jobs5 3 with stickersMod shop slots146 3,064 options
+
+Guardian TX2guardiantx2Paint jobs23 18 with stickersMod shop slots133 5,222 options
+
+HaulerhaulerPaint jobs9 7 with stickersMod shop slots95 2,286 options
+
+HydroblastseasharkPaint jobs24 1 with stickersMod shop slots48 1,268 options
+
+inflatableflamingoinflatableflamingoPaint jobs0 noneMod shop slots16 282 options
+
+IntruderintruderPaint jobs1 0 with stickersMod shop slots163 3,472 options
+
+IotaiotaPaint jobs14 14 with stickersMod shop slots104 2,585 options
+
+Itali RSXitalirsx2 unique versionsPaint jobs3 0 with stickersMod shop slots140 2,922 options
+
+jet2jet2Paint jobs15 15 with stickersMod shop slots17 316 options
+
+Jubileejubilee2 unique versionsPaint jobs2 1 with stickersMod shop slots132 2,921 options
+
+JugularjugularPaint jobs3 0 with stickersMod shop slots154 3,383 options
+
+Kamachokamacho1 unique versionPaint jobs1 0 with stickersMod shop slots139 3,535 options
+
+KayakkayakPaint jobs2 2 with stickersMod shop slots18 332 options
+
+L20Sskivvy1 unique versionPaint jobs31 23 with stickersMod shop slots71 1,823 options
+
+L35Plurepredator1 unique versionPaint jobs20 8 with stickersMod shop slots82 1,487 options
+
+Landstalker XLlandstalker2Paint jobs8 7 with stickersMod shop slots249 8,275 options
+
+Lectrolectro1 unique versionPaint jobs4 0 with stickersMod shop slots103 2,223 options
+
+LiftaforkliftPaint jobs3 3 with stickersMod shop slots24 740 options
+
+LombikelombikePaint jobs3 3 with stickersMod shop slots44 965 options
+
+LowlinelowlinePaint jobs14 9 with stickersMod shop slots187 3,397 options
+
+Mallardmallard4 unique versionsPaint jobs6 4 with stickersMod shop slots42 896 options
+
+mambagtmambagtPaint jobs7 1 with stickersMod shop slots110 2,502 options
+
+Mammatusmammatus1 unique versionPaint jobs5 5 with stickersMod shop slots37 818 options
+
+Manchezmanchez1 unique versionPaint jobs4 1 with stickersMod shop slots105 2,409 options
+
+MarquismarquisPaint jobs0 noneMod shop slots46 866 options
+
+Maverickmaverick1 unique versionPaint jobs11 6 with stickersMod shop slots51 946 options
+
+MB2-10mb210Paint jobs35 33 with stickersMod shop slots113 3,762 options
+
+MesamesaPaint jobs4 3 with stickersMod shop slots140 3,069 options
+
+MontagnemontagnePaint jobs28 22 with stickersMod shop slots164 3,136 options
+
+Montagne PickupmontagnepuPaint jobs9 5 with stickersMod shop slots148 3,307 options
+
+Montagne XLmontagnexlPaint jobs3 0 with stickersMod shop slots143 3,096 options
+
+muckspreadermuckspreaderPaint jobs0 noneMod shop slots41 3,114 options
+
+MulemulePaint jobs55 53 with stickersMod shop slots105 2,478 options
+
+NeonneonPaint jobs1 0 with stickersMod shop slots134 2,955 options
+
+NepanepaPaint jobs0 noneMod shop slots44 1,611 options
+
+Nightbladenightblade21 unique versionPaint jobs2 0 with stickersMod shop slots96 2,358 options
+
+NimbenimbePaint jobs2 1 with stickersMod shop slots80 1,971 options
+
+Nimbusnimbus1 unique versionPaint jobs13 13 with stickersMod shop slots36 821 options
+
+Outlawoutlaw1 unique versionPaint jobs6 0 with stickersMod shop slots99 2,352 options
+
+P-996 LAZERlazerPaint jobs0 noneMod shop slots14 600 options
+
+PackerpackerPaint jobs20 19 with stickersMod shop slots111 2,266 options
+
+Paragonparagon1 unique versionPaint jobs1 0 with stickersMod shop slots153 3,348 options
+
+Penumbrapenumbra1 unique versionPaint jobs2 1 with stickersMod shop slots156 3,266 options
+
+PMP 700pmp700Paint jobs5 3 with stickersMod shop slots158 3,160 options
+
+Police Maverickpolmav1 unique versionPaint jobs9 9 with stickersMod shop slots53 932 options
+
+Police RiotriotPaint jobs4 4 with stickersMod shop slots97 2,232 options
+
+PontoonpontoonPaint jobs0 noneMod shop slots53 845 options
+
+PrimoprimoPaint jobs4 1 with stickersMod shop slots138 2,924 options
+
+pulsebikepulsebikePaint jobs1 0 with stickersMod shop slots46 1,468 options
+
+quadtrailerquadtrailerPaint jobs0 noneMod shop slots21 604 options
+
+RagnoragnoPaint jobs3 2 with stickersMod shop slots89 2,114 options
+
+RaidenraidenPaint jobs4 3 with stickersMod shop slots103 2,307 options
+
+Rebla GTSreblagtsPaint jobs1 0 with stickersMod shop slots144 3,231 options
+
+ReclaimerreclaimerPaint jobs20 19 with stickersMod shop slots155 3,471 options
+
+Rental BusrentalbusPaint jobs22 14 with stickersMod shop slots98 2,336 options
+
+Rhino TankrhinoPaint jobs2 2 with stickersMod shop slots39 1,613 options
+
+Rhoderhode1 unique versionPaint jobs12 7 with stickersMod shop slots79 1,231 options
+
+RiatariataPaint jobs1 0 with stickersMod shop slots143 3,363 options
+
+ridgwayridgwayPaint jobs1 1 with stickersMod shop slots19 774 options
+
+RipleyripleyPaint jobs6 6 with stickersMod shop slots67 1,376 options
+
+RubblerubblePaint jobs7 7 with stickersMod shop slots118 2,896 options
+
+RumporumpoPaint jobs42 21 with stickersMod shop slots126 3,051 options
+
+Sanchezsanchez5 unique versionsPaint jobs14 0 with stickersMod shop slots107 2,927 options
+
+Sandking XLsandking_4drPaint jobs3 1 with stickersMod shop slots158 3,440 options
+
+Sandking XTsandkingxtPaint jobs8 2 with stickersMod shop slots152 3,380 options
+
+Schafter Sschafters1 unique versionPaint jobs2 0 with stickersMod shop slots159 3,354 options
+
+Schafter V12schafter31 unique versionPaint jobs5 4 with stickersMod shop slots152 3,172 options
+
+SchutzenschutzenPaint jobs2 1 with stickersMod shop slots103 2,664 options
+
+Scorcherscorcher1 unique versionPaint jobs3 3 with stickersMod shop slots53 1,305 options
+
+Sea EnchantressseaenchantressPaint jobs5 4 with stickersMod shop slots65 1,170 options
+
+Sea Sparrowseasparrow1 unique versionPaint jobs16 16 with stickersMod shop slots45 742 options
+
+SeacabseacabPaint jobs16 16 with stickersMod shop slots53 1,278 options
+
+SednasednaPaint jobs4 0 with stickersMod shop slots46 1,173 options
+
+SFB 1000sfb1000Paint jobs6 2 with stickersMod shop slots103 2,172 options
+
+Shamalshamal2 unique versionsPaint jobs1 1 with stickersMod shop slots37 821 options
+
+ShasashasaPaint jobs0 noneMod shop slots66 1,539 options
+
+Shiftershifter1 unique versionPaint jobs72 29 with stickersMod shop slots132 2,913 options
+
+ShuttleshuttlePaint jobs18 6 with stickersMod shop slots107 2,456 options
+
+SojournminivanPaint jobs28 19 with stickersMod shop slots128 2,598 options
+
+Sovereign 107sovereign1073 unique versionsPaint jobs8 7 with stickersMod shop slots120 3,037 options
+
+SpeedospeedoPaint jobs35 17 with stickersMod shop slots121 2,850 options
+
+sprayersprayerPaint jobs1 1 with stickersMod shop slots14 295 options
+
+SpritzspritzPaint jobs7 5 with stickersMod shop slots106 2,413 options
+
+Squalosqualo2 unique versionsPaint jobs4 0 with stickersMod shop slots56 1,321 options
+
+Stanier G2stanierg21 unique versionPaint jobs29 23 with stickersMod shop slots190 3,572 options
+
+Streamer 216-C216cstreamerPaint jobs0 noneMod shop slots44 874 options
+
+Street Blazerblazer43 unique versionsPaint jobs6 1 with stickersMod shop slots110 2,417 options
+
+SugoisugoiPaint jobs8 3 with stickersMod shop slots149 3,234 options
+
+SultansultanPaint jobs7 4 with stickersMod shop slots160 3,334 options
+
+SuperVolitosupervolito1 unique versionPaint jobs0 noneMod shop slots49 928 options
+
+Swamp BlasterswampPaint jobs3 2 with stickersMod shop slots73 1,842 options
+
+SwiftswiftPaint jobs3 3 with stickersMod shop slots47 847 options
+
+tacotacoPaint jobs0 noneMod shop slots93 2,252 options
+
+Tailgater Stailgater2Paint jobs9 7 with stickersMod shop slots162 3,320 options
+
+Taotao1 unique versionPaint jobs5 0 with stickersMod shop slots55 1,079 options
+
+Tempestatempesta4 unique versionsPaint jobs8 5 with stickersMod shop slots166 3,229 options
+
+TH42 TelehandlertelehandlerPaint jobs3 3 with stickersMod shop slots68 1,417 options
+
+ThraxthraxPaint jobs1 0 with stickersMod shop slots146 3,150 options
+
+torlantorlan1 unique versionPaint jobs1 0 with stickersMod shop slots58 1,321 options
+
+Torostoros1 unique versionPaint jobs7 6 with stickersMod shop slots145 3,120 options
+
+traileradverttraileradvertPaint jobs18 18 with stickersMod shop slots20 511 options
+
+trailerboats3trailerboats3Paint jobs0 noneMod shop slots22 539 options
+
+trailerboats4trailerboats4Paint jobs0 noneMod shop slots22 539 options
+
+trailerboats5trailerboats5Paint jobs0 noneMod shop slots22 539 options
+
+trailerboxtrailerboxPaint jobs6 5 with stickersMod shop slots30 696 options
+
+trailercartrailercarPaint jobs0 noneMod shop slots21 498 options
+
+trailerfoodtrailerfoodPaint jobs10 10 with stickersMod shop slots24 621 options
+
+trailerfueltrailerfuelPaint jobs0 noneMod shop slots21 543 options
+
+trailergeneratortrailergeneratorPaint jobs1 1 with stickersMod shop slots21 458 options
+
+trailergoosenecktrailergooseneckPaint jobs1 1 with stickersMod shop slots28 568 options
+
+trailerjetfueltrailerjetfuelPaint jobs0 noneMod shop slots23 527 options
+
+trailerlivestocktrailerlivestockPaint jobs5 5 with stickersMod shop slots31 581 options
+
+trailermotorbiketrailermotorbikePaint jobs0 noneMod shop slots21 561 options
+
+trailersmalltrailersmallPaint jobs8 0 with stickersMod shop slots24 524 options
+
+trailersmokertrailersmokerPaint jobs0 noneMod shop slots21 503 options
+
+trailertiptrailertipPaint jobs0 noneMod shop slots19 494 options
+
+traileruld1traileruld1Paint jobs0 noneMod shop slots13 315 options
+
+traileruld2traileruld2Paint jobs0 noneMod shop slots14 300 options
+
+trailerwymantrailerwymanPaint jobs0 noneMod shop slots19 488 options
+
+traintrainPaint jobs1 1 with stickersMod shop slots18 1,270 options
+
+traincar2traincar2Paint jobs1 1 with stickersMod shop slots22 1,227 options
+
+TransientwillardPaint jobs2 0 with stickersMod shop slots148 3,102 options
+
+V-STRvstrPaint jobs3 0 with stickersMod shop slots152 3,329 options
+
+ValkyrievalkyriePaint jobs7 7 with stickersMod shop slots59 914 options
+
+VectrevectrePaint jobs1 0 with stickersMod shop slots143 3,164 options
+
+Verusverus1 unique versionPaint jobs23 4 with stickersMod shop slots86 1,539 options
+
+Vigero ZXvigero31 unique versionPaint jobs4 1 with stickersMod shop slots152 3,654 options
+
+Vitellovitello2 unique versionsPaint jobs7 2 with stickersMod shop slots141 2,948 options
+
+VivanitevivanitePaint jobs14 13 with stickersMod shop slots126 2,774 options
+
+Volatusvolatus2 unique versionsPaint jobs3 1 with stickersMod shop slots49 844 options
+
+WastelanderwastelanderPaint jobs2 0 with stickersMod shop slots50 1,199 options
+
+wheelchairwheelchairPaint jobs0 noneMod shop slots25 449 options
+
+Windsor Dropwindsor22 unique versionsPaint jobs1 0 with stickersMod shop slots140 3,227 options
+
+wymankitcarwymankitcarPaint jobs1 0 with stickersMod shop slots112 2,685 options
+
+XLSxlsPaint jobs2 1 with stickersMod shop slots137 2,909 options
+
+YakurunayakurunaPaint jobs0 noneMod shop slots64 1,484 options
+
+Yosemite 1500yosemite15001 unique versionPaint jobs17 9 with stickersMod shop slots155 3,560 options
+
+Zombie Bobberzombieb3 unique versionsPaint jobs2 0 with stickersMod shop slots108 3,070 options
+
+ZorrussozorrussoPaint jobs1 0 with stickersMod shop slots150 3,083 options
+
+Mod slot list, for modders (727)
+
+Show the full slot list
+
+Every slot used in a vehicle shop list, with the number of vehicles that use it and its options across all of them. 644 of the 727 have a name or a label; 125 carry part models.
+
+These are not names the game shows to players. The label is an English string the developers stored next to the slot (kept as stored, typos and capitals included), and several slots share one label. The name is the slot's internal id, which we recovered from its hash: name list (45) is an exact match from a list of known names; word search (32) came from our 2-word dictionary search (about 0.1 chance hits expected over all of them); guess (22) came from a 3-word search where about one hit is expected by chance, so treat those as guesses. Slots without either show only their hash.
+
+Slot | Vehicles | Options
+
+chassis name listd418625eparts: 216cstreamer, airbus, airgator, airgator_cage_00_lights_mount_x2 … (1,199 part models) | 309 | 342
+
+no nameWindscreen Rear Stickers574ac2cd | 308 | 367
+
+no nameREAR WINDSCREEN HEIGHT STICKER CONTROL12e67559 | 306 | 29
+
+no nameREAR WINDSCREEN HEIGHT STICKER CONTROL24976c6b | 306 | 29
+
+no nameREAR WINDSCREEN HEIGHT STICKER CONTROL90f3c780 | 306 | 29
+
+no nameREAR WINDSCREEN HEIGHT STICKER CONTROL9128a436 | 306 | 29
+
+no nameREAR WINDSCREEN HEIGHT STICKER CONTROL9d8534a4 | 306 | 29
+
+no nameInterior Seat Outter Respray3140aebb | 269 | 30
+
+livery name list805d8f10parts: apc_callsign_army_01_body, bison1800_sign_mesh_police_body, bison1800_sign_mesh_police_roof, bison1800_sign_mesh_police_wing_lf … (84 part models) | 268 | 4,182
+
+no namePrimary Trim Respray2d2757fb | 267 | 115
+
+no nameInterior Trim 1 Resprayf9391309 | 239 | 79
+
+no nameInterior Seat Center Respray36cedde9 | 239 | 30
+
+no nameInterior Seat Inner Respray59682587 | 236 | 30
+
+no nameInterior Stitching Respray25a87527 | 228 | 322
+
+no nameIndicator Light Tint Colord0fabda3 | 228 | 14
+
+no nameac89920dparts: bombora_flag_pole (1 part models) | 225 | 2,109
+
+no name1466f110 | 224 | 6
+
+no nameIndicator Light Tint Colord3e631b2 | 222 | 14
+
+no name4ad94f0d | 218 | 1
+
+no nameInterior Steering Respray578961cd | 214 | 100
+
+no nameChassis Frame Respray58ebcb76 | 211 | 82
+
+no nameEngine Cables Respray59f17af5 | 211 | 11
+
+no nameRestore Chassisba158183 | 210 | 1
+
+no nameFront Light Tint Color1ead7c99 | 207 | 14
+
+no name46268feeparts: 216cstreamer_callsign_body_01, crake_callsign_tail_01, dodo_callsign_body_01, dodo_callsign_body_02 … (50 part models) | 205 | 3,081
+
+no namecargo area for attaching cargof225a922parts: jet_walkway_floor (1 part models) | 205 | 2,892
+
+no name75139cd6 | 202 | 6
+
+no nameExterior Wing Mirror Respray0d18aab9 | 201 | 46
+
+no nameLightmod Headlightsdba01671 | 198 | 76
+
+no nameInterior Seat Belts Resprayd489479d | 198 | 9
+
+no nameEngine wear state082beb2b | 198 | 6
+
+no nameBodyshell Respray07fd5385 | 194 | 14
+
+no nameInterior Carpet Resprayda607094 | 193 | 5
+
+no nameInterior Dashboard Respray72c8fc3a | 192 | 89
+
+no name40c38113 | 192 | 6
+
+no nameWindscreen Front Stickersae6293fd | 191 | 182
+
+no nameExhaust Tips Respraya4148d12 | 190 | 56
+
+no nameChassis Underbody Respray610a5726 | 190 | 51
+
+no nameFront Bumper Respray0c11ae5a | 187 | 47
+
+bonnet word search659da09bparts: akane_bonnet_01, akane_bonnet_02, allander_bonnet_01, allander_bonnet_02 … (369 part models) | 186 | 447
+
+no nameRear Light Tint Color95786aeb | 186 | 14
+
+respray_ext_bonnet guessad04b881 | 185 | 16
+
+no namec4b2fb37 | 185 | 1
+
+no nameInterior Floor Mat Respray07a2acf0 | 184 | 13
+
+no nameInterior Seat Props4acff0eb | 183 | 566
+
+no nameAll Doors Respraye68e11f7 | 183 | 15
+
+sheen_bullbar_bodywork guess8a121327 | 183 | 1
+
+no nameInterior Main Inlay Respray41d16c7e | 182 | 69
+
+no nameRear Bumper Respray18ec47fb | 182 | 45
+
+no nameFuel Tank Respray562e47cd | 182 | 42
+
+respray_ext_badge guess341c88ca | 182 | 39
+
+doors_front word search00137dc6parts: freightgrain_dsidedoor1, freightgrain_dsidedoor2, traincar2_gangway_closed_f, traincar2_gangway_f (4 part models) | 182 | 16
+
+no nameManufacturer Bodywork Layout63e56ddf | 181 | 18
+
+bumper_f word searche7a4b1f5parts: akane_bumf_offr_04, akane_bumf_offr_04a, allander_bumf_offr_04, allander_bumf_offr_04a … (634 part models) | 180 | 590
+
+no nameWindscreen Wiper Respray77eb1976 | 180 | 37
+
+no nameRestore Front Bumper76cb71b7 | 178 | 1
+
+body_kit guess9bbfb64cparts: airgator_armour_plate, airgator_grassrake, airgator_grassrake_grill, airgator_grassrake_lightbar_mount_x1 … (29 part models) | 177 | 4,168
+
+no nameEngine Cylinder Head Cover Respray924525b6 | 175 | 93
+
+no nameSlot for adding forced induction (turbo, supercharger)da2aa669parts: buccaneer_induction_hrmu_base_a, buccaneer_induction_hrmu_blower_01, buccaneer_induction_hrmu_blower_02, buccaneer_induction_hrmu_blower_03 … (246 part models) | 174 | 183
+
+no nameSuspension Coil/Spring Respraya4a1d57e | 174 | 38
+
+bumper_r word search8d48fd33parts: akane_bumr_offr_01, akane_bumr_offr_02, allander_bumr_offr_01, allander_bumr_offr_02 … (700 part models) | 172 | 555
+
+intakes name listba5dedeeparts: arcturus_intakes_hrmu_base_c, arcturus_intakes_hrmu_filter_03, arcturus_intakes_hrmu_filter_05, arcturus_intakes_hrmu_vstack_x8_01c … (260 part models) | 172 | 211
+
+no nameInterior Roof Lining Respray10d5fcf9 | 172 | 26
+
+no nameInterior Pedals Respray2a8f6816 | 171 | 35
+
+no name312aab15 | 171 | 6
+
+no nameRestore Rear Bumpera308ca35 | 169 | 1
+
+no nameDoor Handle Respray35c7e31d | 168 | 38
+
+no name8a4a3454 | 167 | 134
+
+no nameInterior Seat Back Respray5d32dcec | 166 | 61
+
+no nameInterior Middle Door Respray53a49ce6 | 165 | 29
+
+no nameEngine Configurationfb653f49 | 161 | 68
+
+no nameInterior Speaker Respraycdac6fc5 | 160 | 56
+
+no nameRadiator Housing Respraye74062bd | 160 | 42
+
+no nameEngine Pullies Respray3d40b0e3 | 159 | 30
+
+no nameEngine Belt Respray7cbf2dce | 159 | 22
+
+no name228a800e | 157 | 41
+
+respray_ext_grill guess24ca341c | 157 | 40
+
+no name3715e740 | 157 | 1
+
+no nameInterior Door Propsfc3062ec | 156 | 431
+
+no nameSuspension Axles Resprayf49f3c7d | 156 | 39
+
+no nameInterior Steering Detail Respray3e6b7cf0 | 155 | 49
+
+no nameEngine Hoses 1 Respray624c7a83 | 155 | 25
+
+no nameEngine Fan Respray737522ec | 153 | 18
+
+transmission name list03bc4fb4 | 153 | 3
+
+no nameGrill Detail Resprayd24d2e65 | 151 | 39
+
+no nameSuspension Damper Respray73ceb82f | 151 | 34
+
+boot name listb55e9119parts: buccaneer_dmg_mod_boot_001, buccaneer_dmg_mod_boot_002, buccaneer_dmg_mod_boot_003, chino_dmg_mod_boot_001 … (71 part models) | 150 | 132
+
+no nameInterior Lower Dashboard Respray568c4dc1 | 150 | 73
+
+engine name list1324c9daparts: airgator_prop_2, airgator_prop_3, airgator_prop_4 (3 part models) | 150 | 51
+
+no nameSuspension Wishbones Respray287b46b3 | 149 | 43
+
+respray_ext_boot guess8de64860 | 149 | 17
+
+no nameRestore Boot / Tailgatefca9414c | 149 | 1
+
+exhaust name list80116e55parts: akane_exhaust_histr_07, akane_exhaust_histr_33, akane_exhaust_histr_35, allander_exhaust_lr_histr_15 … (808 part models) | 148 | 554
+
+no nameUsed for idenfiticaition features57f3c1f7parts: supervolito_callsign_body_01, supervolito_callsign_door_extra_1, supervolito_callsign_door_extra_2 (3 part models) | 146 | 286
+
+wing_l word search15c4ca9bparts: ambulance_dmg_wing_lf_01, ambulance_dmg_wing_lf_02, ambulance_dmg_wing_lf_03, ambulance_dmg_wing_lf_04 … (144 part models) | 146 | 144
+
+wing_r word search32418394parts: ambulance_dmg_wing_rf_01, ambulance_dmg_wing_rf_02, ambulance_dmg_wing_rf_03, ambulance_dmg_wing_rf_04 … (141 part models) | 146 | 143
+
+no nameWash Reservior Respray2aa9244f | 146 | 22
+
+no name6de8311a | 146 | 16
+
+no named8e5283b | 146 | 1
+
+no nameSuspension Damper2 Respray20df7f59 | 145 | 34
+
+no nameInterior Piping Respray33aa7c14 | 144 | 35
+
+no nameExterior Roof Material138dff3f | 143 | 32
+
+no nameWash Cap Resprayddf53267 | 143 | 22
+
+no name5f826643 | 141 | 464
+
+no nameInterior Doorcard Insert Respray34396d26 | 141 | 68
+
+no nameEngine Block Respray3ffe47ca | 140 | 51
+
+no nameChange the offset for the Rim center position (width)6132676b | 140 | 6
+
+no nameInterior Middle Arm Rest Respray9e63d3eb | 139 | 68
+
+no nameRoof Livery Options673756c7 | 139 | 3
+
+no nameInterior Lower Door Respray384c3aff | 137 | 34
+
+no nameRoof Attachmentsff4fb4a6parts: akane_bike_lf1, akane_bike_rf1, akane_roof_att_histr_14, akane_roof_att_histr_mnt_06 … (667 part models) | 136 | 638
+
+no nameInterior Steering Marker Respray93574412 | 134 | 41
+
+no nameb19577af | 131 | 40
+
+no nameInterior Tunnel Respray41b9ede0 | 130 | 65
+
+no nameLicense Plate Texta622a940 | 129 | 923
+
+no name0796d948parts: buccaneer_bonnet_catches_derby_01, cmn_bonnet_catch_l_01, cmn_bonnet_catch_l_02, cmn_bonnet_catch_l_03 … (20 part models) | 129 | 14
+
+no nameRoof Accessories707a6c65parts: airgator_cage_01_lights_mount_x2, airgator_cage_02_lights_mount_x2, airgator_cage_1, airgator_cage_2 … (29 part models) | 127 | 36
+
+no nameExterior Roof Accessory Basedc126c27 | 126 | 75
+
+lights_roof word search253270abparts: bison1800_lights_roof_offr_01, bison1800_lights_roof_offr_02, bison3800_lights_roof_offr_01, bison3800_lights_roof_offr_02 … (69 part models) | 124 | 126
+
+no nameBrake Resovior Cap Respray5e915549 | 124 | 22
+
+no nameExterior Roof Attachmentsfa5bc941 | 120 | 44
+
+no nameInterior Shifter Top Respray690dc8ad | 119 | 59
+
+no nameBrake Reservior Respray6141e232 | 118 | 22
+
+towing name list8d608ff1parts: akane_towing_histr_06, aleutian_towbar_offr_04, aleutian_towbar_offr_mnt_04, allander_towbar_offr_04 … (185 part models) | 114 | 153
+
+aerials name listee6777a4parts: ambulance2_antennaset1, antenna_base_lr, antenna_base_rr, cmn_boat_aerial_01 … (13 part models) | 113 | 74
+
+no nameExterior Roof Accessories9795f416 | 112 | 45
+
+no nameEngine Hoses 2 Respray5421de2e | 111 | 22
+
+no nameInduction Cast Base Respray47f43d92 | 109 | 40
+
+no nameInterior Upper Door Respray4244d62e | 104 | 29
+
+badges_sticker word search2b768e01 | 103 | 120
+
+no nameExterior Front Splitter Respray3125cf57 | 99 | 17
+
+no nameExterior Wing Mirror Detail Respray624e5db0 | 97 | 19
+
+no nameMain Body Stickersf665aa7a | 94 | 251
+
+no nameInterior Secondary Inlay Resprayd0a80a29 | 93 | 48
+
+no nameSpoiler Blade Respray1b5879f1 | 91 | 26
+
+spoiler name list8cb81681parts: akane_spoiler_02, akane_spolier_01, allander_spoiler_01, allander_spoiler_02 … (401 part models) | 89 | 395
+
+doors_rear word searchd318b641parts: ambulance_dmg_door_dside_r_01, ambulance_dmg_door_dside_r_02, ambulance_dmg_door_pside_r_01, ambulance_dmg_door_pside_r_02 … (20 part models) | 86 | 32
+
+splitter name list473ddc0cparts: akane_splitter_histr_03, akane_splitter_histr_15, akane_splitter_histr_21, allander_splitter_histr_01 … (237 part models) | 85 | 264
+
+no nameFront Bumper Trim Detail Respray3c1ec8ff | 85 | 19
+
+no nameRear Bumper Stickerse9e16d84 | 83 | 170
+
+no nameRadio Playback Style6e24e5b7 | 83 | 71
+
+no nameEngine Cover Respray8be1dc83 | 83 | 23
+
+brakes name list3a25339a | 83 | 8
+
+no nameSide Windows Stickersb341236f | 82 | 111
+
+no nameSecondary Trim Respray36b46b15 | 82 | 95
+
+no name232d2b5fparts: blast_gun_rack (1 part models) | 81 | 124
+
+no nameExterior Side Skirt Respray52db7bf0 | 79 | 37
+
+no nameAir Filter Casing Respray656609aa | 78 | 43
+
+no name5016c2c5 | 78 | 1
+
+no nameRear Diffuser Respray40f88895 | 75 | 17
+
+no nameExterior Side Splitter Respray576a6977 | 73 | 17
+
+no nameCargo Containerd450d996 | 69 | 112
+
+no nameSpoiler Struts Respray433cc704 | 67 | 38
+
+no nameSpoiler Blade Tips Resprayfa7d6115 | 67 | 17
+
+diffuser name liste646752cparts: akane_diffuser_histr_08, akane_diffuser_histr_15, akane_diffuser_histr_25, allander_diffuser_histr_01 … (186 part models) | 66 | 184
+
+no nameFuel Cap Respraydf2c750a | 65 | 70
+
+no nameSide Skirts Splitter/Diffuser5a4394abparts: akane_skirt_split_l_histr_01, akane_skirt_split_l_histr_02, akane_skirt_split_l_histr_11, akane_skirt_split_l_histr_15 … (585 part models) | 62 | 297
+
+no nameLicense Plate basee6190438 | 61 | 21
+
+no nameRear Bumper Trim Detail Respray95143768 | 60 | 19
+
+no nameAccent 1 Respray71101f81 | 58 | 27
+
+no nameEngine Dressings Respray1d62311d | 57 | 39
+
+no nameb0f5bddc | 55 | 44
+
+no nameBraided Hose Resprayaafbaeab | 54 | 22
+
+no nameExterior Rear Splitter Respray8ce406ca | 54 | 17
+
+no name254dd4a9 | 54 | 11
+
+no nameAit Filter Element Respraya72352c8 | 54 | 11
+
+no nameFront Bumper Canardsb32aea33parts: akane_bumf_canards_l_histr_04, akane_bumf_canards_l_histr_18, akane_bumf_canards_l_histr_19, akane_bumf_canards_r_histr_04 … (296 part models) | 52 | 151
+
+no nameedcedd22 | 52 | 17
+
+interior_rollcage word search75705483parts: banshee_int_cage_histr_03, buccaneer_frame_derby_01, buffalo6_int_cage_histr_09, buffalo_int_cage_histr_09 … (52 part models) | 51 | 52
+
+no nameRoll Cage Respray5f0df297 | 51 | 51
+
+no nameExterior Skirt Detail Respray77246eea | 51 | 19
+
+no nameFront Tow decorations2d2f5cab | 51 | 6
+
+no nameInterior Shifter Gaiter Resprayceda968e | 50 | 20
+
+no nameBed Liner Material315ddfc7 | 49 | 31
+
+no nameExterior Skidplatesb9c3d96f | 46 | 29
+
+no nameArch Cover Resprayee7d5d51 | 45 | 46
+
+no namea44b452aparts: akane_roof_scoop_histr_03, akane_roof_scoop_histr_05, akane_roof_scoop_histr_12, animus_roof_scoop_histr_04 … (122 part models) | 44 | 122
+
+no nameExterior Roof Scoop73807192 | 44 | 17
+
+no nameLicense Plate Front / Reara239ac32parts: veh_plate_1_hvy, veh_plate_1_light, veh_plate_1_med (3 part models) | 43 | 189
+
+no nameManufacturer Trim Presetsd2d6addc | 43 | 149
+
+no name112391d1 | 43 | 42
+
+no nameEngine wear state2a69584d | 43 | 6
+
+lights_front word search1e614435parts: cliffhanger_headlightcase_allbk_01, emerus_lights_bon_offr_01, furia_lights_bon_offr_01, hustler_headlightcase_lf … (9 part models) | 42 | 67
+
+no nameInterior wear state542b6530 | 42 | 6
+
+no nameDistributor Resprayb53d0901 | 41 | 25
+
+no nameInduction Base Resprayd5eaf751 | 40 | 32
+
+no nameBullbars Respray5d7b0c1c | 39 | 42
+
+no nameEngine Plastic Resprayd663824d | 38 | 22
+
+roof name listbc96a7e5parts: airgator_tarp_cover, aleutian_siren_emg_top_sirenbase01, banshee_roof_stock, bombora_canvascanopy … (104 part models) | 37 | 113
+
+no nameButterfly Valve Respray15c9ea96 | 37 | 44
+
+rims name list5fbd8e4dparts: rim_industrial_012, rim_industrial_f_001, rim_industrial_f_003, rim_industrial_f_005 … (32 part models) | 35 | 651
+
+no nameWARNING STICKERS 573f2ff0 | 34 | 338
+
+no namePreset Caliper Disc Sets7280f71f | 34 | 13
+
+brakediscs name list814a6407 | 34 | 13
+
+no nameBRAKEDISCS REARee557cc2 | 34 | 13
+
+no nameTruckbed Accessories86795afcparts: bison1800_tb_acc_offr_01a, bison1800_tb_acc_offr_01a_bar_med_mnt_x1, bison1800_tb_acc_offr_01a_bar_xsml_mnt_x2, bison1800_tb_acc_offr_01a_light_spot_mnt_x2 … (632 part models) | 33 | 142
+
+grill word searchf7df3bd4parts: ambulance_dmg_grill_01, ambulance_dmg_grill_02, ambulance_dmg_grill_03, benson_dmg_grill_01 … (59 part models) | 33 | 69
+
+no nameHandlebar Respray405525e9 | 33 | 36
+
+calipers name liste2f7859b | 33 | 11
+
+no namec98dbea6 | 33 | 8
+
+no name98b9b49a | 33 | 1
+
+no nameExterior Roof Colour1966440b | 32 | 319
+
+truckbed name list1c9dd6feparts: bison1800_bumr_01, bison1800_pickup, bison3800_bumr_01, bison3800_bumr_01_dangle_mount_01 … (86 part models) | 32 | 133
+
+bullbars word search7057084cparts: bison1800_bullbar_heavy_02, bison1800_bullbar_heavy_02_brushguards_01, bison1800_bullbar_heavy_02_sirens_integrated, bison1800_bullbar_offr_01 … (217 part models) | 31 | 122
+
+no name31168094parts: azure_sign_mesh_01, blade500_sign_mesh_01, blade500_sign_mesh_02, blade500_sign_mesh_03 … (74 part models) | 31 | 61
+
+no nameRubber Trim Respraycc310145 | 31 | 11
+
+no nameHull Waterline Resprayd1181c95 | 31 | 7
+
+no nameRear Bumper Accessories050257b2 | 31 | 3
+
+no namef55a8915parts: biff_spare_wheel_mount_01 (1 part models) | 30 | 17
+
+no nameLightmod Emergency2964c66a | 30 | 13
+
+no nameHandlebar Grip Respray053b12e3 | 30 | 10
+
+sidesteps word search47f5fa25parts: bison1800_sidestep_l_offr_03, bison1800_sidestep_l_offr_05, bison1800_sidestep_l_offr_06, bison1800_sidestep_l_offr_07 … (281 part models) | 29 | 142
+
+no nameSign Colour Override578de5e6 | 29 | 41
+
+no nameHandlebar Levers Respray33dbdd21 | 29 | 39
+
+no nameHull Upper 1 Respray349b3ab8 | 29 | 8
+
+no nameTowhook Physics Prop93f5716c | 29 | 8
+
+rims_rear word searchcd3c05e8parts: rim_industrial_012, rim_industrial_f_001, rim_industrial_f_003, rim_industrial_f_005 … (29 part models) | 28 | 587
+
+no nameHandrails REspraya065f82a | 28 | 43
+
+no nameChange the stats of the tyre handling40665bb5 | 28 | 32
+
+no nameLower Hull Respraya228dd7a | 28 | 7
+
+no nameFittings Respray138849d7 | 27 | 41
+
+no nameFor rim size adjustments39d5e253 | 27 | 39
+
+siren_sfx guess6bb95519 | 27 | 10
+
+no nameRoofbar Siren 13b15e7e2 | 27 | 7
+
+no nameInterior Primary Flooring Respraya2489f08 | 26 | 35
+
+no nameHandlebar End/Tip Resprayee1bbdf0 | 26 | 26
+
+no nameInterior Hull 1 Respray8a6e4ee1 | 26 | 11
+
+no name8dc31efa | 26 | 2
+
+no name080c1e2a | 25 | 1,423
+
+interior name list216993eaparts: bison1800_int_pol_f_lightmount_01, bison1800_int_pol_laptop_mount_1, bison1800_int_pol_partition_01, bison1800_int_pol_r_lightmount_01 … (192 part models) | 25 | 90
+
+no nameSuspension Forks Lower Respraycff57158 | 25 | 39
+
+no nameSign Boat Number1a98695d | 25 | 37
+
+no nameStrutbrace Bar Respray2ae1e728 | 25 | 34
+
+no nameIncreases or Decreases max steering angle4c41a65e | 25 | 8
+
+no nameTruckbed Extras626a2997parts: bison1800_tb_ext_offr_02, bison1800_tb_ext_offr_04, bison3800_tb_ext_offr_02, bison3800_tb_ext_offr_04 … (38 part models) | 24 | 42
+
+no nameExterior License Plate Frame Respraya41a8945 | 24 | 39
+
+no nameWheel Brake Caliper 2977b3a4e | 24 | 32
+
+wing_mirrors word search170c3d78parts: alvinov1_mirror_l_sprtbk_01, alvinov1_mirror_l_sprtbk_02, alvinov1_mirror_l_sprtbk_04, alvinov1_mirror_r_sprtbk_01 … (111 part models) | 23 | 89
+
+no nameExhaust Tips Resprayf0c79f47 | 23 | 44
+
+no nameInterior Controls Respray864e173b | 23 | 31
+
+no name11e06eadparts: coquette2_drag_chute_mu_01, coquette2_towbar_offr_mnt_02, declasse500_drag_chute_mu_02, declasse500_towbar_offr_mnt_03 … (46 part models) | 23 | 23
+
+no nameFront Wheel Guard Respray7845c833 | 23 | 19
+
+no namea3f3538aparts: cmn_searchlight_heli_02 (1 part models) | 23 | 9
+
+snorkel name list661831ad | 23 | 8
+
+no nameHull Upper 2 Resprayef0e2fa3 | 23 | 8
+
+no nameLicense Plate Front18acf659 | 23 | 1
+
+no nameSeat Left Headrest Stickers1ace9851 | 22 | 87
+
+no nameSeat Right Headrest Stickersb93c5532 | 22 | 87
+
+seats word searchf977af0dparts: airgator_seat_base_rf_01, airgator_seat_base_rf_02, alvinov1_seat_pside_sprtbk_02, alvinov1_seat_pside_sprtbk_03 … (29 part models) | 22 | 71
+
+no nameHull Bumper Strip Respraydd2c2b3b | 22 | 52
+
+no nameInterior Control Grips Respray9ca144b6 | 22 | 36
+
+no nameWeight Reduction or Increase performance mods9c0e774c | 22 | 30
+
+no nameExterior Rollbarsc08740ad | 22 | 30
+
+no name2012e970parts: coquette2_wheeliebar_mu_01, coquette2_wheeliebar_mu_02, coquette2_wheeliebar_mu_03, deviant_wheeliebar_mu_01 … (63 part models) | 21 | 63
+
+fuel_tank word search278dd8a3parts: alvinov1_fuel_tank_allbk_01, alvinov1_fuel_tank_allbk_02, alvinov1_fuel_tank_sprtbk_02, aphid_fuel_tank_allbk_04 … (75 part models) | 21 | 63
+
+wheels name list975ac445 | 21 | 59
+
+no nameInterior Steering Center Respray85bcbeed | 21 | 58
+
+no nameInterior Accessoriesd628c6adparts: boxville_int_acc_deliveryshelving_01, boxville_int_acc_deliveryshelving_02, boxville_int_acc_shelving_01, burrito_int_acc_cabinet_01 … (46 part models) | 21 | 55
+
+no nameTruckbed Lights4149e54f | 21 | 49
+
+no nameEngine Chain Respraybd76cdad | 21 | 31
+
+no nameEngine Block Bolts Respray471a2ac0 | 21 | 30
+
+no nameSuspension Travel Respray55ec5a10 | 21 | 26
+
+no nameRear Wheel Guard Respray2618a3d2 | 21 | 19
+
+windows name listbf7dcc43parts: ambulance_dmg_brokenglasses2, ambulance_dmg_brokenglasses3, ambulance_dmg_door_dside_m, ambulance_dmg_door_pside_m … (203 part models) | 20 | 103
+
+no nameInstrument Panel Resprayd56eb2a0 | 20 | 59
+
+no nameChassis Frame2 Respray6f176fac | 20 | 46
+
+no nameSuspension Forks Upper Respraycc6118fa | 20 | 40
+
+no nameSuspension Swingarm Respraye114e59a | 20 | 31
+
+no nameEngine Fittings Resprayfadd2cd0 | 20 | 30
+
+mudflaps_r word searche07d65e0 | 20 | 23
+
+no nameInterior Hull 2 Respray9783690b | 20 | 10
+
+no nameHull Upper 3 Resprayf7474015 | 20 | 8
+
+skidplate name list731d1927parts: bison1800_skidplate_offr_01, bison1800_skidplate_offr_02, bison1800_skidplate_offr_08a, bison1800_skidplate_offr_11a … (95 part models) | 19 | 95
+
+no nameEngine Power/Thrust Respray3cd412b5 | 19 | 31
+
+no nameEngine Clutch Cover Respray99998905 | 19 | 30
+
+no nameSuspension Handlebar Clamp Respraydd31e7f9 | 19 | 30
+
+no nameEngine Gearbox Resprayfcc8e95d | 19 | 30
+
+no nameFairing Bolts Resprayffc32560 | 19 | 30
+
+no nameFairing3 Respraybe94af7f | 19 | 19
+
+no nameMisc Exterior Sirens290f4879 | 19 | 5
+
+no nameMisc Exterior Sirens 2f1ea1f74 | 19 | 4
+
+sirens_ext_grill guessc8027e7eparts: ambulance2_siren_grill1, ambulance2_siren_grill2 (2 part models) | 19 | 3
+
+no nameRoofbar Siren 13dafd9ee | 19 | 1
+
+no namedecals and overlays086fab61parts: airtug_bodyshell_rusty_heavy_overlay, airtug_bodyshell_rusty_light_overlay, airtug_bodyshell_rusty_medium_overlay, airtug_bodyshell_tarnished_heavy_overlay … (117 part models) | 18 | 120
+
+no namef8b27977parts: alvinov1_mudguard_f_sprtbk_01, alvinov1_mudguard_f_sprtbk_02, alvinov1_mudguard_f_sprtbk_03, aphid_mudguard_f_allbk_03 … (48 part models) | 18 | 49
+
+no nameSuspension Axel Nut Respray314a8679 | 18 | 30
+
+no nameebd66314 | 18 | 27
+
+no nameHandlebar Lever Guard Respray8408de6e | 18 | 20
+
+no nameInterior Upholstery 1 Resprayb60b7d76 | 18 | 15
+
+curbfeelers name list6a3db192 | 18 | 4
+
+no nameTruckbed Lights 2a90bda68 | 18 | 2
+
+no nameFront Bumper Sirens1b69fd33 | 18 | 1
+
+no nameRear Bumper Sirens42a54ba9 | 18 | 1
+
+no nameSide Skirt/Step Sirensaaca74e4 | 18 | 1
+
+no name5b2d3e8aparts: alvinov1_handguard_l_allbk_02, alvinov1_handguard_l_sprtbk_01, alvinov1_handguard_l_sprtbk_02, alvinov1_handguard_r_allbk_02 … (102 part models) | 17 | 51
+
+no namePrimary Decking29d37c44 | 17 | 45
+
+no nameEngine Rudder Respray55b394d5 | 17 | 31
+
+no nameSuspension Coil/Spring Respray56e673e1 | 17 | 30
+
+no nameExhaust Heatsheild Respray9aff25d8 | 17 | 30
+
+no nameEngine Chrome Respraybfe03518 | 17 | 30
+
+no nameStrutbrace Mount Respray866be5da | 17 | 28
+
+no nameSuspension Shock Reservior Resprayd76a707f | 17 | 7
+
+no nameFlyer Nose Resprayfd12dc55 | 17 | 3
+
+tyres name list85be39beparts: tyre_aircraft_001 (1 part models) | 16 | 69
+
+sprocket guessf9cd9857parts: alvinov1_sprocket_allbk_04, alvinov1_sprocket_allbk_08, alvinov1_sprocket_allbk_10, aphid_sprocket_allbk_04 … (48 part models) | 16 | 48
+
+no name0b6be600parts: alvinov1_forks_allbk_02, alvinov1_forks_allbk_02_caliper_f_mod, alvinov1_forks_sprtbk_03, alvinov1_forks_sprtbk_03_caliper_f_mod … (53 part models) | 16 | 32
+
+no nameEngine Gearbox Cover Respray48c6959e | 16 | 30
+
+no nameEngine Rear Sprocket Respray758b5c65 | 16 | 30
+
+no name6387aedf | 16 | 20
+
+no nameFairing2 Respray884c42eb | 16 | 19
+
+no nameFairing1 Respraye2067662 | 16 | 19
+
+no nameChassis Footrest Respraya179e2a2 | 16 | 13
+
+no nameHull Roof1 Resprayd4c4e6b3 | 16 | 10
+
+no nameTire wear state2c29ea96 | 16 | 6
+
+no nameWheel wear state369585aa | 16 | 6
+
+no nameAnimScript Boat Radardcca0177 | 16 | 4
+
+no nameTorque + Weight Increase21637767 | 16 | 3
+
+no nameTorque + Weight Reduction2b3e2378 | 16 | 3
+
+no nameTorque + Drag Reduction3be36a74 | 16 | 3
+
+no nameTorque + Weight Increase53964537 | 16 | 3
+
+no name6d5207fa | 16 | 3
+
+no nameTorque + Weight Reduction845694ee | 16 | 3
+
+no nameTorque + Weight Reduction895fe9cb | 16 | 3
+
+no nameTorque + Weight Reduction8a9adbb6 | 16 | 3
+
+no nameEngine Rotor Blade Resprayc687896e | 16 | 3
+
+no nameTorque + Weight Reductioneff9f698 | 16 | 3
+
+no nameEngine Rotor Stripe1 Respray93f3dcef | 16 | 2
+
+no nameEngine Rotor Stripe2 Resprayd0085517 | 16 | 2
+
+no nameEngine Rotor Tip Respray36f56c5c | 16 | 1
+
+no name316ce5e1parts: squalo_sign_mesh_custom_01 (1 part models) | 15 | 186
+
+skirts word searcha0e3ab7fparts: buffalo_skirt_split_l_01, buffalo_skirt_split_r_01, dominator7_skirt_l_01, dominator7_skirt_r_01 … (20 part models) | 15 | 42
+
+no nameSuspension Axel Nut2 Respray612a663c | 15 | 30
+
+no nameEngine Transmission Cover Resprayac7fb019 | 15 | 30
+
+no nameInboard Outboardbe7e6e4dparts: blade500_inboard, blade500_outboard, blade500_outboard_02, bombora_outboard … (36 part models) | 15 | 26
+
+rims_front word searchbb36e0ee | 15 | 22
+
+no nameExterior Vinyl Roof Materiale6c55472 | 15 | 8
+
+no nameFront Doors Resprayc97615dd | 15 | 3
+
+badges name list3f7f3587parts: bison1800_bonnet_badge, bison1800_door_dside_f_badge, bison1800_door_pside_f_badge, bison_door_dside_f_badge … (35 part models) | 14 | 43
+
+no name487b1907parts: alvinov1_mudguard_r_allbk_01, alvinov1_mudguard_r_allbk_02, alvinov1_mudguard_r_allbk_04, aphid_mudguard_r_offrbk_01 … (42 part models) | 14 | 42
+
+no nameExhaust Muffler Resprayed820980 | 14 | 32
+
+no nameEngine Clutch Cover2 Respray8148d888 | 14 | 30
+
+no nameEngine Solenoid Respray9b4ea8b2 | 14 | 30
+
+spoiler_stickers word search97b2584c | 14 | 21
+
+no nameEngine Rotor Hub Respray49761481 | 14 | 6
+
+no nameRear Doors Respray32bd6ae3 | 14 | 3
+
+dirt name list18824e6bparts: tulip_headlightdirt_lf, tulip_headlightdirt_rf, tulip_platedirt_f, tulip_platedirt_r … (5 part models) | 13 | 74
+
+no nameSump Guard Respray8dbd8531 | 13 | 65
+
+no nameLanding Gear Resprayfc3b839f | 13 | 37
+
+no name06def7cdparts: alvinov1_windshield_01, alvinov1_windshield_02, carbonrs_windshield_01, carbonrs_windshield_02 … (26 part models) | 13 | 27
+
+no nameHeadlight Case Respray8632c92c | 13 | 26
+
+no nameTailBox Resprayb5e4332e | 13 | 22
+
+no nameAccent 2 Respray58236da8 | 13 | 19
+
+exhaust_vfx guess2a1b3fe0 | 13 | 17
+
+no nameInterior Saddlebag Resprayb37a7ac2 | 13 | 16
+
+plate_position guessefb569f5parts: alvinov1_fairing_r_sprtbk_01, alvinov1_fairing_r_sprtbk_01_lights_norev, alvinov1_fairing_r_sprtbk_01_lights_rev, alvinov1_fairing_r_sprtbk_02 … (46 part models) | 12 | 37
+
+no nameWheel Brake Caliper1713bfaf | 12 | 32
+
+no nameExterior Soft top Material5ea03f6e | 12 | 27
+
+no nameBodywork - Full Conversion6d7226e5 | 12 | 25
+
+no namef28477ceparts: aphid_handlebars_allbk_01, aphid_handlebars_offrbk_05, avarus_handlebars_chopbk_01, avarus_handlebars_chopbk_03 … (36 part models) | 12 | 25
+
+no nameInterior Gripmat1 Resprayb145a2d2 | 12 | 22
+
+no nameInterior Seat Spare Respray53993351 | 12 | 20
+
+sirens_roof word search3df45510 | 12 | 18
+
+no nameExterior Lip Spoiler Resprayd630e498 | 12 | 17
+
+no nameInterior Extras41842dc9parts: bus2_dmg_seats_lr, bus2_dmg_seats_lr2, bus2_dmg_seats_lr3, bus2_dmg_seats_lr4 … (15 part models) | 12 | 6
+
+no nameFlyer Legs Respray46029ac1 | 12 | 3
+
+no nameTyre tread Swap892f1b11 | 11 | 58
+
+no nameTyre tread rear Swapfb87b9b9 | 11 | 58
+
+no name9233ba5eparts: burrito_aerial_lr_mnt_01, burrito_aerial_lr_mnt_02, burrito_aerial_lr_mnt_03, burrito_aerial_lr_mnt_04 … (50 part models) | 11 | 44
+
+no nameSuspension Forks Lower2 Respraye6379ddc | 11 | 39
+
+no name11480fe5parts: aphid_sumpguard_allbk_03, aphid_sumpguard_allbk_06, aphid_sumpguard_offrbk_02, avarus_sumpguard_allbk_03 … (32 part models) | 11 | 32
+
+no nameEngine Cam Cover Respray9896084e | 11 | 30
+
+no nameEngine Carburettor Resprayfa8d87ce | 11 | 30
+
+no nameEngine Casing Respray7b77a566 | 11 | 28
+
+no nameHandlebar Cushion Respraycb17b540 | 11 | 25
+
+no nameInterior Framework Respraycfee8114 | 11 | 17
+
+no nameQuinary Body Colourfcc27e2b | 10 | 250
+
+no nameInterior Configuration90bb6343 | 10 | 65
+
+tyres_rear word searchcdad26d9 | 10 | 60
+
+no nameFull Body Graffiti1c85a733 | 10 | 50
+
+no nameEngine Casing Detail Respray41727b85 | 10 | 26
+
+no nameEngine Casing Detail Respray26c6462d | 10 | 25
+
+no nameEngine Casing Detail Respraye1e4bc6b | 10 | 25
+
+no nameInterior Dashcam08c08bc7 | 10 | 1
+
+no nameEngine Rotor Trim Edge Respray1bfb7787 | 10 | 1
+
+no nameEngine Rotor Blade Respray378b60fa | 10 | 1
+
+no nameEngine Rotor Stripe2 Respray66e18121 | 10 | 1
+
+no nameEngine Rotor Stripe4 Respray675a0206 | 10 | 1
+
+no nameEngine Rotor Stripe3 Respray792725ac | 10 | 1
+
+no nameEngine Rotor Stripe5 Respray83133978 | 10 | 1
+
+no nameSirens interior89ff4acf | 10 | 1
+
+no nameEngine Rotor Tip Respray97ae3dc1 | 10 | 1
+
+no nameEngine Rotor Stripe1 Respray9cccecf7 | 10 | 1
+
+no nameEngine Rotor Top1 Resprayd18be0e5 | 10 | 1
+
+no nameEngine Rotor Bottom Respraydf31ec9d | 10 | 1
+
+no nameEngine Rotor Top2 Respraye7d30d73 | 10 | 1
+
+sticker word search22c10b34parts: lazer_callsign_army_body, lazer_callsign_army_tailfin, lazer_callsign_army_tailfin_2, wheelchair_hospitalsticker (4 part models) | 9 | 100
+
+no nameTyre wall rear Swape8cb93ed | 9 | 50
+
+no name17937b6a | 9 | 48
+
+no nameSecondary Deckingb3d79042 | 9 | 45
+
+no namec2dc6608 | 9 | 37
+
+no nameEngine Sp Cover Resprayf9468234 | 9 | 30
+
+no nameTruckbed Footboard428c78d4 | 9 | 22
+
+caliper_rear_angle name listCALIPER_REAR_ANGLE13a1a102 | 9 | 19
+
+no nameInterior Decor1 Respray9791c476 | 9 | 17
+
+no nameRear Bumper Accessories5405652cparts: ambulance2_reflector_bumr1, erode_deliverybag, erode_deliverybag_mount, skivvy_siren_light_r_bar1_base … (5 part models) | 9 | 13
+
+no nameLower Hull Respray906239ed | 9 | 7
+
+no nameTruckbed Side Wallsf301bb67 | 9 | 6
+
+no nameInterior Colourway7e462aec | 8 | 348
+
+no nameSign Emg Number0de015ea | 8 | 151
+
+no nameInterior Material07e6c5f6 | 8 | 129
+
+tyre_presets word search90c4ff07 | 8 | 90
+
+suspension name liste6de018f | 8 | 60
+
+no nameChain Guard Resprayb484e92b | 8 | 48
+
+no nameKickstand1 Resprayae325b2a | 8 | 47
+
+no name983ba8fdparts: blazer4_rear_extra_quadbk_01, blazer4_rear_extra_quadbk_02, blazer4_rear_extra_quadbk_03, enduro_rear_extras_offrbk_01 … (28 part models) | 8 | 44
+
+no nameSuspension Forks Upper2 Respray7312665e | 8 | 40
+
+no nameTruckback Stickers655afdae | 8 | 33
+
+no nameSeat Post Respray5c752a1d | 8 | 31
+
+no nameEngine Drive Cover Respray3ea0a2cd | 8 | 30
+
+no nameEngine Cylinder Fins Respraya236078c | 8 | 30
+
+no nameEngine Cam Cover2 Respraya8002722 | 8 | 30
+
+no nameEngine Cylinder Fin Edge Respraye741f608 | 8 | 30
+
+no name6ae72f96 | 8 | 26
+
+no nameInterior Decor1 Trims Respray058f495f | 8 | 23
+
+caliper_front_angle name listCALIPER_FRONT_ANGLEec1ec086 | 8 | 19
+
+no nameInterior Upholstery 2 Respray6f306fbd | 8 | 15
+
+no nameInterior Upholstery 3 Respray9184b469 | 8 | 15
+
+no nameMod Kit / Bundles6ddf749bparts: allander_bumper_f_wide_01, allander_bumper_r_wide_01, allander_wing_lf_wide_01, allander_wing_rf_wide_01 … (36 part models) | 8 | 14
+
+no nameTrunk Accessories18729f39parts: akane_bike_b1, akane_bike_b2, akane_boot_bikemount_histr_01, caddy_rear_golfkit_holder … (7 part models) | 8 | 13
+
+no nameInterior Hull 3 Respray65fd05ff | 8 | 10
+
+no nameSissybar Resprayd4c85b8c | 8 | 4
+
+no name3932473b | 8 | 3
+
+no namePolice Scanner Behaviour8a28644c | 8 | 2
+
+no nameWheel Rim 1 Paint Type4fdcec19 | 7 | 421
+
+no nameQuinary Specular Colour69d2023b | 7 | 420
+
+no nameWheel Rim 1 Colour8ac08784 | 7 | 258
+
+no nameQuinary Body Colourca4430c4 | 7 | 250
+
+no nameQuinary Paint Finishfd5446d9 | 7 | 93
+
+tyre_presets_rear guess113e14bb | 7 | 73
+
+no nameWheel Rim 1 Paint Typeb4e0aa5f | 7 | 59
+
+bodyshell name list7570e9f7parts: clarion_bodyshell_damage, cretacean_exhaust_mesh, cretacean_mast, cretacean_mast_wire … (10 part models) | 7 | 46
+
+no nameCanopy Rails Resprayd2eae9d0 | 7 | 42
+
+no nameHeadlight Covers Respray9e0b14c2 | 7 | 38
+
+no nameFixed Lines Respray0642402b | 7 | 26
+
+no name7bd41e6fparts: avarus_sissybar_chopbk_01, avarus_sissybar_chopbk_02, avarus_sissybar_chopbk_03, fcr_sissybar_allbk_01 … (21 part models) | 7 | 21
+
+no nameFlight Number Maind73595a6 | 7 | 15
+
+no nameInterior Decor1 Surfaces Resprayeb5804e9 | 7 | 13
+
+no nameLightmod Interior Accent Lightsf3b1d1ab | 7 | 11
+
+turret name listf77d2a3eparts: apc_turret_1mod, brigade_turret_1mod, buzzard_turret_2mod, buzzard_turret_3mod … (9 part models) | 7 | 9
+
+no nameHull Bumpers Resprayed919164 | 7 | 8
+
+no nameWheel Rim 1 Carbon Type9b0df510 | 7 | 6
+
+no nameInterior Boot Modsde13880b | 7 | 5
+
+no nameLightmod Auxlights4ba8c802 | 7 | 4
+
+no nameFront Wing Respray3555ac1c | 7 | 3
+
+no name752c1a7b | 7 | 3
+
+no nameChassis Wheelie Bar Respray1fd9d815 | 7 | 2
+
+no nameTailBox2 Respray72764034 | 7 | 1
+
+no nameFairing4 Resprayf4ce9bf2 | 7 | 1
+
+no nameSkid Shoes Resprayc6df8239 | 6 | 37
+
+lightmod_boats guess3b8f9da8 | 6 | 36
+
+no nameGear Cassette1 Respray66b04bcf | 6 | 31
+
+no nameWidth of the wheelaff34718 | 6 | 31
+
+no nameCrankset Resprayb50f45c4 | 6 | 31
+
+no nameChainring Respraybc4f2490 | 6 | 31
+
+no nameBraided Fittings Respray5dd71156 | 6 | 29
+
+no nameInterior Decor2 Respray6f3bf3cb | 6 | 17
+
+no named491099d | 6 | 16
+
+no nameLightmod Interior Ceiling Lightse3285a0d | 6 | 11
+
+no nameTruckbed Canvas Straps0f8f5950 | 6 | 10
+
+no nameTruckbed Sideguarde8ea14fcparts: trlr_guards_1, trlr_guards_2, trlr_guards_a, trlr_guards_b (4 part models) | 6 | 9
+
+sfx name list411ed897 | 6 | 7
+
+no nameCanopy Materialab67274f | 6 | 6
+
+no nameFlyer Tail Resprayce8baa69 | 6 | 3
+
+manufacturer_wheel_colourway guesse3bfb1ac | 5 | 282
+
+no nameKickstand2 Respray64d54871 | 5 | 47
+
+doors name list87c4912bparts: freightgrain_psidedoor1, freightgrain_psidedoor2, polmav_door_dside_r_static, polmav_door_pside_r_static … (11 part models) | 5 | 40
+
+no namedecals and overlays5dcf79c3parts: bulldozer_cylinder_right1_tarnished_heavy_overlay, bulldozer_cylinder_right1_tarnished_light_overlay, bulldozer_cylinder_right1_tarnished_medium_overlay, bulldozer_cylinder_right1_worn_heavy_overlay … (32 part models) | 5 | 37
+
+no nameEngine Oil Tank Respray4d873b26 | 5 | 30
+
+no nameTaillight Case Respray10374e1a | 5 | 26
+
+no nameWheel Config/Layout9377c44b | 5 | 24
+
+no nameFront Mud Flapsba841972parts: tempesta_offr_mudguards, tempesta_offr_mudguards_lf, tempesta_offr_mudguards_rf (3 part models) | 5 | 22
+
+no nameInterior Gripmat2 Respray37bfafd8 | 5 | 20
+
+no nameLightmod Neon Lightscd9de464 | 5 | 15
+
+utility name listdaf5042eparts: bucket_mod, bus2_dmg_wiper_arm_lf, bus2_dmg_wiper_arm_rf, buzzard_pol_seat1 … (18 part models) | 5 | 15
+
+no nameAirline1 Respray607e72ff | 5 | 11
+
+roof_extras word search6e5e9918parts: elegy_roof_vort_01, elegy_roof_vort_02, emg_ext_cooler2, minivan_roofext_taxi_cv_01 … (11 part models) | 5 | 11
+
+no nameCOMMON AERO COVER DECALS32e44efb | 5 | 8
+
+truckbed_crane_top guess6c83dbdb | 5 | 3
+
+no nameRear Wing Respray6e603220 | 5 | 3
+
+no nameRear Aileron Respraya87d9c47 | 5 | 3
+
+no nameFlyer Tail Rudder Resprayaf8116c5 | 5 | 3
+
+no nameFront Aileron Respraydac61157 | 5 | 3
+
+no nameWheel Brake Disc29653e61 | 5 | 2
+
+no nameAero Cover Motorbike Front794fffd3 | 5 | 1
+
+no nameAero Cover Motorbike Rear9e5f49f1 | 5 | 1
+
+no nameUnified Aero Coversae729cc4 | 5 | 1
+
+no nameSuspension Axle Hubs Resprayca347ed4 | 5 | 1
+
+no nameWheel Rim 3 Specular Colour37f76518 | 4 | 421
+
+no nameWheel Rim 2 Specular Colourdd63a61f | 4 | 421
+
+no nameWheel Rim 2 Colour5dea4cac | 4 | 258
+
+no nameWheel Rim 3 Colour838441f1 | 4 | 258
+
+no namePICKUP TRUCK TAILGATE WRAPS166ca9ca | 4 | 148
+
+no namePrimary Paint Finishc22b0bd3 | 4 | 94
+
+steering name list74d5e091 | 4 | 89
+
+no nameWheel Rim 2 Paint Type815f9aad | 4 | 59
+
+no nameWheel Rim 3 Paint Typedb0d6047 | 4 | 59
+
+no nameHeadset Respray3f2bd4ee | 4 | 47
+
+no nameTruckbed Deck/Floor785eda9f | 4 | 46
+
+no nameEngine Sp Cover2 Respray1010afc8 | 4 | 30
+
+no nameEngine Pushrod Respray622af853 | 4 | 30
+
+wings word searchef9f3dc2parts: dubsta_dre_archl_l, dubsta_dre_archl_r, dubsta_dre_wing_l, dubsta_dre_wing_r … (13 part models) | 4 | 30
+
+no nameHeadlight Case2 Respray94e5e692 | 4 | 26
+
+wheel_suspension_spacing guess8b99c9bc | 4 | 25
+
+no namePickup/Truck Bed Respray35be9654 | 4 | 16
+
+no nameInterior Decor2 Surfaces Respray9b6aaaac | 4 | 13
+
+no nameLightmod Exterior Accent Lightsb2b56355 | 4 | 13
+
+no name9a9019bcparts: apc_shorad, buzzard_weap_ammo1, buzzard_weap_lf1, buzzard_weap_lf2 … (14 part models) | 4 | 8
+
+no nameHull Upper 4 Resprayd1b174ea | 4 | 8
+
+no nameLower Hull Respray7e6c1601 | 4 | 7
+
+tracker name list8c570222 | 4 | 6
+
+no nameLightmod Brakelightse8ea93aa | 4 | 6
+
+main_trim word search075ae741parts: ambulance2_reflector_body1, parkland_bodyshell_woodtrim, parkland_boot_woodtrim, parkland_door_dside_f_woodtrim … (29 part models) | 4 | 5
+
+no nameSuspension Damper3 Respray0e44da24 | 4 | 5
+
+horn name list3e34681f | 4 | 4
+
+no nameFront Bumper Accessories7029e21bparts: caddy_headlightcase, skivvy_siren_light_f_bar1_base, skivvy_siren_light_f_bar2_base, stanierg2_bumfaccess_taxi_c_01 (4 part models) | 4 | 4
+
+no name981b6345 | 3 | 54
+
+no nameSeat Right Frontb05e2751parts: cmn_seat_rf_hiend_03a, cmn_seat_rf_race_01a, cmn_seat_rf_race_02a, cmn_seat_rf_race_03a … (6 part models) | 3 | 42
+
+no nameSeat Left Front5bf3aa11parts: cmn_seat_lf_hiend_03a, cmn_seat_lf_race_01a, cmn_seat_lf_race_02a, cmn_seat_lf_race_03a … (6 part models) | 3 | 41
+
+no namedecals and overlays70e9b2a7parts: bulldozer_bucket_rusty_heavy_overlay, bulldozer_bucket_rusty_light_overlay, bulldozer_bucket_rusty_medium_overlay, bulldozer_bucket_tarnished_heavy_overlay … (33 part models) | 3 | 36
+
+no namedecals and overlaysd57f5359parts: bulldozer_cylinder_left_tarnished_heavy_overlay, bulldozer_cylinder_left_tarnished_light_overlay, bulldozer_cylinder_left_tarnished_medium_overlay, bulldozer_cylinder_left_worn_heavy_overlay … (33 part models) | 3 | 36
+
+no nameTaxi Static Adsd71712c2 | 3 | 36
+
+no nameTruckbed Step Plate526bdf44 | 3 | 34
+
+no nameRear Gear Derailleur Respray09a929c8 | 3 | 31
+
+no nameGear Cassette2 Respray5c7c3767 | 3 | 31
+
+no nameFront Gear Derailleur Respray9aca4c08 | 3 | 31
+
+no nameEngine Block Cover Respray3db70c13 | 3 | 30
+
+no namedecals and overlays00c20479parts: bulldozer_cylinder_right_tarnished_heavy_overlay, bulldozer_cylinder_right_tarnished_light_overlay, bulldozer_cylinder_right_tarnished_medium_overlay, bulldozer_cylinder_right_worn_heavy_overlay … (24 part models) | 3 | 27
+
+no nameTaillight Case2 Respray3e822aaf | 3 | 26
+
+no nameInterior Decor2 Trims Resprayda3a9a24 | 3 | 23
+
+no nameWheel Aero Cover Respray8a632329 | 3 | 19
+
+no nameExterior Rope Colourc3d5de34 | 3 | 19
+
+no nameLightmod Boats Interior Accent Lights04266861 | 3 | 14
+
+no nameLightmod Neon Light Back15ceb2aa | 3 | 11
+
+no nameLightmod Neon Light Front52b492a1 | 3 | 11
+
+no nameLeft Side Toolbox3f347673parts: packer_dmg_tool_box_l_01, packer_dmg_tool_box_l_02, packer_dmg_tool_box_l_03, phantom3_dmg_tool_box_l_01 … (9 part models) | 3 | 10
+
+no nameInterior Hull 4 Respray7325a050 | 3 | 10
+
+no nameRight Side toolboxa8c0c98eparts: packer_dmg_tool_box_r_01, packer_dmg_tool_box_r_02, packer_dmg_tool_box_r_03, phantom3_dmg_tool_box_r_01 … (9 part models) | 3 | 10
+
+no nameLeft Side Steps139a5752parts: benson_dmg_foot_step_l_01, benson_dmg_foot_step_l_02, benson_dmg_foot_step_l_03, biff_dmg_foot_step_l_01 … (9 part models) | 3 | 9
+
+no nameRight Side Stepsf3a7176cparts: benson_dmg_foot_step_r_01, benson_dmg_foot_step_r_02, benson_dmg_foot_step_r_03, biff_dmg_foot_step_r_01 … (9 part models) | 3 | 9
+
+no nameMast / Boom Respray1467a9b0 | 3 | 8
+
+no nameFULL INTERIOR LAYOUT3957be3f | 3 | 8
+
+no name078f7b8f | 3 | 6
+
+no nameInflatable Rib Respray57b0400e | 3 | 6
+
+no nameLightmod Platelights4c023413 | 3 | 5
+
+no name54376a3cparts: blazer4_fairing_r_01, nimbe_fairing_r_scootbk_01, nimbe_fairing_r_scootbk_04, ragno_fairing_r_scootbk_02 … (5 part models) | 3 | 5
+
+no nameFront Bullbar Extras635872aa | 3 | 5
+
+no nameBody Main Stickers0151fe4d | 3 | 4
+
+no nameFULL INTERIOR MAT LAYOUT2e3acce1 | 3 | 4
+
+no nameTaxi Animated Adsc120c701 | 3 | 4
+
+no nameLightmod Taillightscca81837 | 3 | 4
+
+no nameTorque + Weight Reduction235e97c9 | 3 | 3
+
+no nameRentable vehicle mods3be4d2cc | 3 | 3
+
+respray_truckbed_roof guessd8970ccc | 3 | 3
+
+no nameSign Taxi Number2f888063 | 3 | 2
+
+no nameFifth Wheel Plate Respray4673c99f | 3 | 1
+
+no nameLightmod Rear Indicatorse30a7b55 | 3 | 1
+
+no nameSecondary Paint Finish1fd596cb | 2 | 93
+
+no nameQuaternary Paint Finish6791dbb5 | 2 | 93
+
+no nameTertiary Paint Finishdd9e4400 | 2 | 93
+
+no nameSwap the handling IDfb1f80ff | 2 | 64
+
+no nameWHEEL PAINT TYPE69916bd7 | 2 | 53
+
+no nameAxle Bolt Tip Respray7c4f4786 | 2 | 47
+
+no nameAxle Bolt Resprayde5c25ca | 2 | 47
+
+no nameChassis Frame3 Respray584a4212 | 2 | 46
+
+no nameAir Tank Respray0c3ae2f2 | 2 | 41
+
+no nameWheel Center Detailf8451dd4 | 2 | 41
+
+no nameExhaust Muffler Sleeve Respray98c53c77 | 2 | 38
+
+no nameWheel Rim Bolts 2357978a1 | 2 | 31
+
+no nameWheel Rim Bolts 14fd7ad01 | 2 | 31
+
+no nameWheel Center Detail8a2d1486 | 2 | 31
+
+no nameEngine Drive Bolts Respray0d66e508 | 2 | 30
+
+no nameSeat Spring Respray283e14f5 | 2 | 30
+
+no nameEngine Drive Sprocket2 Respray28474417 | 2 | 30
+
+no nameEngine Drive Sprocket Respray53fc9b85 | 2 | 30
+
+no nameManufacturer Chassis Layouta657751c | 2 | 30
+
+no nameGuard Support Resprayd6ce2887 | 2 | 30
+
+no nameEngine Drive Bolts2 Respraydbaa018f | 2 | 30
+
+no nameWheel Center Cap9f20aa3f | 2 | 29
+
+no nameWheel Valve Cap2b81a780 | 2 | 28
+
+no namedecals and overlays795a553bparts: bulldozer_cylinder_left1_tarnished_heavy_overlay, bulldozer_cylinder_left1_tarnished_light_overlay, bulldozer_cylinder_left1_tarnished_medium_overlay, bulldozer_cylinder_left1_worn_heavy_overlay … (21 part models) | 2 | 27
+
+no nameSuspension Travel Adjust Respray0a914213 | 2 | 26
+
+no nameFor wheel radius and width adjustments70cc453c | 2 | 26
+
+no name79259ac6 | 2 | 25
+
+no nameMiddle Mud Flaps74ad8e42 | 2 | 21
+
+no name8eca95b0 | 2 | 20
+
+no namea008b82c | 2 | 20
+
+no namea6c3459d | 2 | 20
+
+no namedecals and overlaysb99a4692parts: bulldozer_engine_tarnished_heavy_overlay, bulldozer_engine_tarnished_light_overlay, bulldozer_engine_tarnished_medium_overlay, bulldozer_engine_worn_heavy_overlay … (15 part models) | 2 | 18
+
+no nameInterior Trim Configurationfee28844 | 2 | 16
+
+no nameShifter heads/tips3997fad5 | 2 | 14
+
+no name63c2f84c | 2 | 14
+
+no nameBus Route Stickers62193769 | 2 | 13
+
+no nameWheel Rim Barrel Outerf1010ae0 | 2 | 13
+
+no nameWheel Rim Face 241504f3f | 2 | 12
+
+no nameWheel Rim Barrel Inner632b6f33 | 2 | 12
+
+no nameWheel Rim Face 16f642b5a | 2 | 12
+
+no nameWheel Rim Side 276ea25fc | 2 | 12
+
+no nameWheel Rim Side 188084838 | 2 | 12
+
+no nameWheel Rim Accent Lineaace9da3 | 2 | 12
+
+no nameb3749b39 | 2 | 12
+
+no nameWheel Rim Centerce34fe6b | 2 | 12
+
+no nameWheel Rim Insert6b020859 | 2 | 11
+
+no nameLightmod Whip Lights82bf5c08 | 2 | 11
+
+no nameLightmod Neon Light Sided0a6f538 | 2 | 11
+
+no nameInterior Hull 5 Respray8753c8c4 | 2 | 10
+
+no nameDownforce performance modsf6a0ea1c | 2 | 9
+
+no nameWheel Rim Back Platef50312cd | 2 | 8
+
+no nameLightmod Boats Interior Ceiling Lights960a3bb8 | 2 | 6
+
+no nameWheel Rim Face Machined96e85435 | 2 | 6
+
+no nameLightmod overheadlights42e78d49 | 2 | 4
+
+no nameTruckbed Extras Livery Options8deec911parts: pontoon_rust_overlay (1 part models) | 2 | 4
+
+no nameTruckbed Bodywork2c1f40ec | 2 | 3
+
+no name4e618bceparts: blazer4_nerfguards_l_quadbk_01, blazer4_nerfguards_l_quadbk_02, blazer4_nerfguards_r_quadbk_01, blazer4_nerfguards_r_quadbk_02 (4 part models) | 2 | 3
+
+no nameSign Train Number9dc13f7c | 2 | 3
+
+no nameAvailable Seating05b54c9bparts: stockade_rear_ped_blocker (1 part models) | 2 | 2
+
+no nameHeadlight Covers0ab3d718parts: polmav_body_dmg, valkyrie_billionaire_dmg (2 part models) | 2 | 2
+
+no nameLightmod Bootlights35c96218 | 2 | 2
+
+no nameRecipe Plate Control5f2ac772 | 2 | 2
+
+no nameHood Accessories8d0cf489parts: cometretro_whaletail_intake_01, elegy_bonnet_wind_def_01 (2 part models) | 2 | 2
+
+no nameae14c0c5parts: seasparrow_weap_rf1, valkyrie_chassis_mount2, valkyrie_weap_lf1, valkyrie_weap_lf2 … (8 part models) | 2 | 2
+
+roof_spoiler word searchbe7ef588parts: airgator_rudder_dmg, elegy_roof_spoiler_histr_01 (2 part models) | 2 | 2
+
+no namec057654aparts: seasparrow_weap_lf2, valkyrie_chassis_mount1, valkyrie_turret_mount_lf, valkyrie_turret_mount_rf (4 part models) | 2 | 2
+
+no nameLightmod Interior Cockpit Ceiling Lightsd50a60df | 2 | 2
+
+no nameAnimScript Boat Wind6da00764 | 2 | 1
+
+no nameEngine Rotor Hub Cap Respraydc11df63 | 2 | 1
+
+no nameInterior Primary Textile Coloura00e9bb6 | 1 | 346
+
+no nameTruckbed Panels/Walls0a36e558 | 1 | 80
+
+no name0e13a5cb | 1 | 59
+
+respray_truckbed_frame guessde43a4a7 | 1 | 55
+
+no nameTruckbed Chassis3101a733 | 1 | 51
+
+no nameTruckbed Side Guardsa16c65a6 | 1 | 51
+
+no nameExhaust Heatwrap Respray8a376729 | 1 | 48
+
+no name2bdd3a10 | 1 | 47
+
+no name833768c3 | 1 | 47
+
+no nameEngine Cage Respray257f3440 | 1 | 43
+
+no nameFor rear wheel spacing adjustment7c20a488 | 1 | 42
+
+no nameTruckbed Metal Pipingdb53d7ff | 1 | 41
+
+no nameFor spacing adjustments2709d15c | 1 | 38
+
+no nameFor front wheel spacing adjustment45331854 | 1 | 38
+
+no name84fc20a8 | 1 | 37
+
+no name33e73700 | 1 | 31
+
+no nameFor rear wheel width adjustments3e67c803 | 1 | 31
+
+no nameFor front wheel width adjustments5b3d6626 | 1 | 31
+
+no name87367f06 | 1 | 30
+
+no namePREFAB WINDOW TINTS8fa5bfc6 | 1 | 28
+
+no nameFor front wheel radius adjustments011a656d | 1 | 26
+
+no nameFor rear wheel radius adjustmentsf58f0e57 | 1 | 26
+
+no namee2cc7268 | 1 | 25
+
+lights_bonnet_lightbars guess05eea80a | 1 | 24
+
+no nameFor camber adjustments22102152 | 1 | 23
+
+no nameFor rear axle camber adjustments96c92330 | 1 | 21
+
+no nameFor front axle camber adjustmentsf75a745a | 1 | 21
+
+no nameSteering Wheel Configuration1d2d47b8 | 1 | 20
+
+plaques name lista49e0f7d | 1 | 20
+
+no name8148c386 | 1 | 19
+
+no nameExterior Roof Material21905617 | 1 | 17
+
+no nameTrain Route Stickers7fb0f9cc | 1 | 17
+
+wear word search75939b79 | 1 | 16
+
+no nameBody Cover Respray284d228f | 1 | 15
+
+no nameTruckbed Interior Side Panelsa7088dc4 | 1 | 15
+
+no nameRoll Cage Padding Resprayb19d1d1c | 1 | 15
+
+no nameChassis Bolts Respray04666208 | 1 | 14
+
+no nameSeat Configuration52572aad | 1 | 14
+
+no nameTruckbed Curtain4db8d124 | 1 | 13
+
+no nameTruckbed Curtain Strap Lines5ff2da19 | 1 | 13
+
+no name874c9bc2 | 1 | 13
+
+no nameRadiator Fins Respray8d131e1f | 1 | 13
+
+no namePontoon Respray03e81640 | 1 | 11
+
+no name6c5a65df | 1 | 11
+
+no nameManufacturer Truckbed Layout5a6d7716 | 1 | 10
+
+no nameUNIFIER FOR SIDEWALL HEIGHTS142f3ecc | 1 | 9
+
+no nameSnorkel Body Respray5dca04fb | 1 | 9
+
+no nameUNIFIER FOR SIDEWALL HEIGHTS9ff02482 | 1 | 9
+
+no nameUNIFIER FOR SIDEWALL HEIGHTSfd903eb7 | 1 | 9
+
+no nameInterior Mod Seat Center Respray128ad272 | 1 | 8
+
+no nameLower Hull Resprayfcfd9326 | 1 | 7
+
+headlights name listHeadlight Covers4f76bd87parts: tulip2_dmg_mod_headlightcase_lf_001, tulip2_dmg_mod_headlightcase_lf_002, tulip2_dmg_mod_headlightcase_lf_003, tulip2_dmg_mod_headlightcase_rf_001 … (6 part models) | 1 | 6
+
+no nameTruckbed wear state582e3d32 | 1 | 6
+
+livery_wheel_rims guess607f6345 | 1 | 6
+
+tyres_front word searcha5fd0d42 | 1 | 6
+
+no nameWheel Arch Coversc62a212aparts: tempesta_offr_arches, tempesta_offr_arches_wing_l, tempesta_offr_arches_wing_r, tempesta_offr_fbum_arches … (8 part models) | 1 | 5
+
+no nameTruckbed Interior Cross Bracesd1e526fb | 1 | 5
+
+no namea4ad2aca | 1 | 4
+
+stickers_wheel_rims guess12b3c14c | 1 | 3
+
+respray_truckbed_doors guess2eb1f5c8 | 1 | 3
+
+no nameTorque + Weight Reduction3850b474 | 1 | 3
+
+no nameFront Bumper Stickers511b683b | 1 | 3
+
+no nameLightmod Exterior Ceiling Lightsa9f7760a | 1 | 3
+
+no namedc1cc282 | 1 | 3
+
+no nameNerfbars Respray088a316a | 1 | 2
+
+no nameBullbars Respray28beff76 | 1 | 2
+
+no nameTruckbed Accessories Livery Options6aa21b5aparts: pontoon_grime_overlay (1 part models) | 1 | 2
+
+neons name list971da1a1 | 1 | 2
+
+no nameNerfbar Strap2 Respraya0e24659 | 1 | 2
+
+no nameNerfbar Strap1 Respraybfda0468 | 1 | 2
+
+no nameTruckbed Lights Coversd2a05e53 | 1 | 2
+
+no namee2d1fcb7 | 1 | 2
+
+no nameLightmod Reversinglightsffaa811f | 1 | 2
+
+no name04060f02 | 1 | 1
+
+no nameSteering Rod Respray0bab5a80 | 1 | 1
+
+no nameFull Body Damage Stamps24cff432 | 1 | 1
+
+no name2c78798fparts: blazer4_fairing_f_01 (1 part models) | 1 | 1
+
+doorcard name list32b9a4e1parts: spritz_cargo_doorcard_pside_m_mod2 (1 part models) | 1 | 1
+
+flag name list3ba81545 | 1 | 1
+
+no name4d2e23eaparts: dibnah_ladder_mesh2 (1 part models) | 1 | 1
+
+no nameWind Deflectors55d7632dparts: elegy_wind_deflector_histr_01 (1 part models) | 1 | 1
+
+no nameHeadlight Covers59635323parts: polmav_rotor_dmg (1 part models) | 1 | 1
+
+no nameLightmod Lights Roof Mod608b6c57 | 1 | 1
+
+no nameBrake Lines Respray73124811 | 1 | 1
+
+no name748cd311 | 1 | 1
+
+no nameEngine Chain Respray91fe3728 | 1 | 1
+
+no nameac70878eparts: ambulance2_emg_ext_body_r_01 (1 part models) | 1 | 1
+
+no nameBoot Lip Spoilerc56221acparts: elegy_boot_spoiler_histr_03 (1 part models) | 1 | 1
+
+glass name listd9f8c9bf | 1 | 1
+
+turret1 name liste91087d1parts: valkyrie_nose_cam (1 part models) | 1 | 1
+
+no nameScale damage modifierseebef1a2 | 1 | 1
+
+no nameMod used to add an extra damage feature to chassis.f6d94904parts: ambulance_dmg_bodyshell_01 (1 part models) | 1 | 1
+
+Source
+
+Unique vehicles, collection cards, liveries (stickers, parts, traffic chances, which unique vehicles use them), shop lists and slot labels come from the vehicle data files in the game files of GTA VI (version 1.0.2.1, Xbox Series), with the Spanish (Spain) names from the same files. Part model names are matched by their hash and are exact. The body colour reading, the slot names recovered by dictionary search, the paint and respray grouping, the shown group keys and the layout are ours. More on customisation names: Customization; unique vehicle list: Unique cars.
+
+Spotted a mistake? Tell us on Discord.
+

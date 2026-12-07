@@ -1,0 +1,533 @@
+PAGE: Arcade perks (zombie survival)
+Source: https://six.mics.dev/extras/arcade-perks
+========================================================================
+GTA VI · From the game's own text
+
+Arcade perks (zombie survival)
+
+The 76 perk cards of the zombie-survival arcade game in GTA VI, with each card's text. The arcade game's title is not in the text.
+
+Open the searchable list
+
+The full list (76)
+
+666 Mode Modo 666
+
+Always in your opening Perk selection. Massively increases difficulty.
+
+Siempre en tus ventajas iniciales. Aumenta la dificultad.
+
+Adrenaline Rush Subidón de adrenalina
+
+Infinite Stamina for X seconds.
+
+Resistencia infinita durante X segundos.
+
+Armor Blindaje
+
+Armor X% > Y%
+
+Blindaje: X % > Y %
+
+Asbestos Vest Chaleco de amianto
+
+Protection from explosions and immunity to fire.
+
+Protección ante explosiones e inmunidad al fuego.
+
+Auto Shotgun Escopeta automática
+
+Equip an Automatic Shotgun for X seconds.
+
+Escopeta automática durante X segundos.
+
+Blind Fury Furia ciega
+
+Deal +X% damage but you can't see your Health and Stamina.
+
+Infliges +X % de daño, pero no ves tu salud y resistencia.
+
+Blood Money Saber y matar
+
+XP from Kills X% > Y%
+
+EXP por bajas: X % > Y %
+
+Boomstick Escoba de fuego
+
+Replace weapon with a Shotgun.
+
+Cambias tu arma por una escopeta.
+
+Brace for Impact Compostura
+
+Incoming damage drains Stamina first before Health.
+
+Al sufrir daño, pierdes resistencia antes que salud.
+
+Brute Force Fuerza bruta
+
+Weapon Damage X% > Y%
+
+Daño con armas: X % > Y %
+
+Built Different Bestia parda
+
+Maximum Health X% > Y%
+
+Salud máxima: X % > Y %
+
+Bunker Buster Revientabúnkeres
+
+Replace weapon with a Rocket Launcher.
+
+Cambias tu arma por un lanzacohetes.
+
+Burnout Buffer Fuerzas de flaqueza
+
+Reduced incoming damage at low Health X% > Y%
+
+Sufres menos daño con poca salud. X % > Y %.
+
+Cardio Training Ejercicio de cardio
+
+Maximum Stamina X% > Y%
+
+Resistencia máxima: X % > Y %
+
+Dead Eye Dead eye
+
+Critical Chance X% > Y%
+
+Probabilidad de crítico: X % > Y %
+
+Developer Debug Debug del desarrollador
+
+Begin the game at maximum Level with maximum Perk Upgrades.
+
+Comienzas con nivel y ventajas al máximo.
+
+Double or Nothing Doble o nada
+
+Receive double XP but double Damage Received.
+
+Doble de EXP, pero sufres el doble de daño.
+
+Emergency Protocols Protocolos de emergencia
+
+Use Med Kit when at low Health.
+
+Usas un botiquín cuando te queda poca salud.
+
+Executive Override Orden ejecutiva
+
+For the remainder of the Run choose two Perks instead of one.
+
+Durante el resto del intento, eliges dos ventajas en lugar de una.
+
+Extra Chaos Caos extra
+
+Your next Chaos Card lasts X seconds longer.
+
+La siguiente carta de caos dura X segundos más.
+
+Extra Heal Curación extra
+
+Fully restore your Health and remove Status Effects.
+
+Restablece toda tu salud y elimina los efectos de estado.
+
+Extra Health Salud extra
+
+Restore X% of your Health.
+
+Restablece un X % de tu salud.
+
+Extra Time Tiempo extra
+
+Add X seconds to the Timer.
+
+Añade X segundos al contador.
+
+Extra XP Exp extra
+
+Add X to your current XP.
+
+Añade X a tu EXP actual.
+
+Extra XP Exp extra
+
+Add X to your current XP.
+
+Añade X a tu EXP actual.
+
+Extract Faster Extracción más rápida
+
+Remove X seconds from the Extraction Timer.
+
+Resta X segundos al contador de extracción.
+
+Fatal Precision Precisión letal
+
+Critical Damage X% > Y%
+
+Daño crítico: X % > Y %
+
+Field Medic Médico de campaña
+
+Permanently start with a Med Kit.
+
+Empiezas permanentemente con un botiquín.
+
+Fortified Entereza
+
+While Stationary: Damage Resistance X% > Y%
+
+Resistencia al daño sin moverte: X % > Y %
+
+Fresh Start Empezar de cero
+
+Reset all active Perks and set your current level to 0.
+
+Reinicia todas las ventajas activas y fija tu nivel actual en 0.
+
+Full Heal Curación completa
+
+Fully restore your Health and remove Status Effects.
+
+Restablece toda tu salud y elimina los efectos de estado.
+
+Fully Vaxxxed Vacunación completa
+
+Invulnerability for X seconds.
+
+Invulnerabilidad durante X segundos.
+
+Glass Cannon El todo por el todo
+
+Double Damage Dealt but double Damage Received.
+
+Doble de daño infligido, pero sufres el doble de daño.
+
+Gun and Run Disparo raudo
+
+Increase Movement Speed while aiming X% > Y%
+
+Velocidad de movimiento apuntando: X % > Y %
+
+Hand Cannon Cañón de mano
+
+Replace weapon with a Revolver.
+
+Cambias tu arma por un revólver.
+
+Handgun Specialist Especialista en pistolas
+
+Damage from Handguns X% > Y%
+
+Daño con pistolas: X % > Y %
+
+Health Gains Mejoría de salud
+
+Permanently increase Maximum Health X% > Y%
+
+Salud máxima: X % > Y % permanentemente.
+
+Hit and Run A tortas y a locas
+
+Gain Stamina on hitting an enemy X% > Y%
+
+Adquieres resistencia al darle a un enemigo. X % > Y %
+
+Iron Lungs Pulmones de acero
+
+Permanently increase Maximum Stamina X% > Y%
+
+Resistencia máxima: X % > Y % permanentemente.
+
+Knockback Rounds Munición con empuje
+
+Weapons do X% less damage but provide additional knockback.
+
+Las armas infligen -X % de daño, pero producen empuje adicional.
+
+Lead Spitter Escupeplomo
+
+Replace weapon with an Assault Rifle.
+
+Cambias tu arma por un fusil de asalto.
+
+Leg Day Día de piernas
+
+Movement Speed X% > Y%
+
+Velocidad de movimiento: X % > Y %
+
+Longarm Specialist Especialista en armas largas
+
+Damage from Longarm Weapons X% > Y%
+
+Daño con armas largas: X % > Y %
+
+Lucky Bastard Día de suerte
+
+Chance of Pickup Drops
+
+Posibilidad de que aparezcan artículos.
+
+Maxed Out Al máximo
+
+Upgrade all Active Perks for X seconds.
+
+Mejora todas las ventajas activas durante X segundos.
+
+Mean Streak Racha chunga
+
+Increase damage the higher your Kill Streak is X% > Y%
+
+Aumenta el daño a mayor racha de bajas. X % > Y %
+
+Med Kit Botiquín
+
+Full Health and removes Status Effects.
+
+Restablece toda la salud y sana los efectos de estado.
+
+Nuclear Option Opción nuclear
+
+Heavily damage all enemies on screen.
+
+Daño grave a todos los enemigos en pantalla.
+
+Nutritionist Nutricionista
+
+Give more health from pickups X% > Y%
+
+Los objetos te curan más salud. X % > Y %
+
+Ol' Trusty Vieja confiable
+
+Replace weapon with a Hunting Rifle.
+
+Cambias tu arma por un fusil de caza.
+
+Overkill Daño excesivo
+
+Excess damage applies to nearby enemies X% > Y%
+
+El daño sobrante se aplica a los enemigos cercanos. X% > Y %
+
+Perfect Start Arranque perfecto
+
+Choose a Perk at the start of each Run.
+
+Eliges una ventaja al principio de cada intento.
+
+Permanent Redraw Cambio extra permanente
+
+Permanently get +1 Redraw.
+
+Obtienes +1 cambio de ventajas permanente.
+
+Plague Shield Escudo de plaga
+
+Poison Resistance X% > Y%
+
+Resistencia al veneno: X % > Y %
+
+Pocket Capper Rematadora de bolsillo
+
+Replace weapon with a Micro SMG.
+
+Cambias tu arma por un microsubfusil.
+
+Point Blank A quemarropa
+
+Deal X% extra damage when close but Y% less at a distance.
+
+Infliges +X % de daño desde cerca, pero - Y % desde lejos.
+
+Pro Grinder Trituradora profesional
+
+Permanently increase XP gained from kills X% > Y%
+
+EXP por bajas: X % > Y % (permanente).
+
+Pro Looter As del saqueo
+
+Enemies have a chance to drop pickups X% > Y%
+
+Los enemigos pueden soltar objetos. X % > Y %
+
+Random Al azar
+
+Receive a Perk at random.
+
+Recibes una ventaja al azar.
+
+Redraw Cambios de ventajas
+
+Get +3 Redraws.
+
+Obtienes +3 cambios de ventajas.
+
+Regeneration Regeneración
+
+Health Regeneration X% > Y%
+
+Regeneración de salud: X % > Y %
+
+Rocket Launcher Lanzacohetes
+
+Equip a Rocket Launcher for X seconds.
+
+Lanzacohetes durante X segundos.
+
+Scattershot Dispersión
+
+Weapon Bullet Spread X% > Y%
+
+Dispersión de los proyectiles: X % > Y %
+
+Second Wind Otro asalto
+
+Respawn once with limited Health X% > Y%
+
+Reapareces una vez con salud limitada. X % > Y %
+
+Sniper's Calm Puntería sosegada
+
+While Stationary: Critical Chance X% > Y%
+
+Probabilidad de crítico sin moverte: X % > Y %
+
+Specialist Especialista
+
+Increase chance of drawing Upgrade Perks.
+
+Más probabilidad de ventajas de mejora.
+
+Streaker En racha
+
+Receive additional XP for Kill Streaks X% > Y%
+
+Recibes EXP adicional por rachas de bajas. X% > Y %
+
+Street Sweeper Barredora
+
+Replace weapon with an Auto Shotgun.
+
+Cambias tu arma por una escopeta automática.
+
+The Collector Coleccionista
+
+Perks and Levels don't reset on your next death.
+
+Las ventajas y los niveles no se reinician al morir.
+
+Thick Skin Piel de acero
+
+Damage Resistance X% > Y%
+
+Resistencia al daño: X % > Y %
+
+Time to Farm Cursillo intensivo
+
+Double XP for X seconds.
+
+EXP doble durante X segundos.
+
+Tooled Up Hasta los dientes
+
+Select from three Loadout Perks at the start of each Run.
+
+Eliges entre tres ventajas de arsenal en cada intento.
+
+Triggered De gatillo fácil
+
+Double your Rate of Fire for X seconds.
+
+Duplica tu cadencia de disparo durante X segundos.
+
+Trust the Process Confía en el proceso
+
+Increased chance of Rare Perks but Perks are hidden until selected.
+
+Más ventajas inusuales, pero están ocultas hasta elegirlas.
+
+Vampire Vampirismo
+
+Gain Health by damaging zombies but Health Pickups no longer spawn.
+
+Ganas salud por dañar zombis, pero no habráobjetos curativos.
+
+Wild Card Comodín
+
+Receive a perk at random.
+
+Recibes una ventaja aleatoria.
+
+The game's blurb (1)
+
+A description of a zombie survival game. The text doesn't name the game, but it fits the perk cards above.
+
+The Korax-66 outbreak is ravaging Freedom City, and with work-from-home canceled, you've been promoted to Essential Survivor. Fight your way out of the zombie nightmare: every run is a fresh chance to build your character, creating powerful, unpredictable synergies the devs didn't dare focus test.El brote de Korax-66 está asolando Freedom City y, con el teletrabajo suspendido, te han ascendido a superviviente esencial. Ábrete camino a través de la pesadilla zombi: cada partida es una nueva oportunidad para desarrollar a tu personaje, creando poderosas e impredecibles sinergias que ni los desarrolladores se atrevieron a probar.
+
+Another game's blurb (1)
+
+A blurb for a different game: a twin-stick shooter starring Captain Jack Hoffman. The text doesn't say whether it's an arcade cabinet or a game played somewhere else.
+
+Play as Captain Jack Hoffman in a top-down, twin-stick, retro future shooter with time manipulation powers. Race against the clock, defeat enemies, and collect Chronos shards to save your squad and defeat the evil DominiCorp.
+
+More game blurbs (4)
+
+Four more game blurbs: a second DominiCorp one, one for a zombie DLC, and two that fit Tenebrae Lux, the indie puzzle game. The text doesn't name the games; matching them is our reading. In alphabetical order.
+
+A walking simulator created by elusive designer Johannes "GØITR" Zuch, where you must solve mind-bending puzzles on a mysterious island to reach a distant lighthouse.
+
+Blast your way through DominiCorp's evil forces using your newly discovered time manipulation powers to save your squad and secure a brighter future for all of humanity.Ábrete paso entre las malvadas fuerzas de DominiCorp usando tus recién descubiertos poderes de manipulación del tiempo para salvar a tu equipo y proporcionar un futuro mejor a toda la humanidad.
+
+The zombie DLC nobody asked for but shareholders begged for has finally crawled from its grave. Blast your way through undead hordes to earn your one-way ticket out of the apocalypse.
+
+Washed ashore on frigid lands, with a past entangled in a wreckage of sorrow and torment. On a treacherous isle cloaked in near perpetual darkness a solitary beacon pierces the shadows.Has naufragado en las costas de unas gélidas tierras con un pasado en el que se entremezclan el dolor y el tormento. En una traicionera isla sumida en una oscuridad casi perpetua, un faro solitario perfora las sombras.
+
+Tenebrae Lux dev log (1)
+
+A dev log for Tenebrae Lux.
+
+Tenebrae Lux - Dev Log Currently focus testing time limited version Plans for long term player engagement idea: a secret ending where the player character becomes self-aware, discovering he is in fact an avatar within a video game... upon entering the lodge he reads the various notes scattered around until finally he discovers the one he's reading right now...Tenebrae Lux: registro de desarrollo Testeando ahora la versión con tiempo limitado Planes para la retención de jugadores a largo plazo Idea: un final secreto en el que el personaje jugable hace introspección y cae en la cuenta de que es, en realidad, un avatar de videojuego... Al entrar en la cabaña, lee notas dispersas hasta que por fin se apercibe de lo que está leyendo justo ahora.
+
+Extraction goals (5)
+
+Five challenge goals about extracting. Three mention 666, and 666 Mode is one of the perk cards above. The text doesn't name the game; linking them to it is our reading. In alphabetical order.
+
+Extract After a 666 Kill Streak
+
+Extract In 666 Mode
+
+Extract In 666 Mode While 'Trusting The Process'
+
+Extract Using Only The Pistol and Without Using RedrawsExtracción solo con pistola y sin cambios
+
+Extract While 'Trusting The Process'
+
+Three challenge goals (3)
+
+Not counted in the 76 in the title. Goals to finish without failing a puzzle, without using "Uplink Chambers", and to reach a "Data Vault Uplink" and back. The text doesn't name a game; that they're arcade game goals (the puzzle one for Tenebrae Lux, the uplink ones for the DominiCorp shooter) is our guess. In alphabetical order.
+
+Complete Without Failing a Puzzle
+
+Complete Without Using Uplink Chambers
+
+Make It To The Data Vault Uplink And BackLlegar al repositorio de datos y volver
+
+Source
+
+Names and descriptions come from the text in the game files of GTA VI (version 1.0.2.1, Xbox Series), with the Spanish (Spain) text where the game has it. Groups are ours, made from the wording.
+
+Spotted a mistake? Tell us on Discord.
+
+More lists
+
+More challengesStunt jumpsDrug labsMore placesMissing personsHome lifeRacesGarages and vehiclesMore unique carsBuckMe bankMemesPetsWellnessMore tipsCryptoFurriesMagazinesNavy ORCAsPranks and challengesBooksJournals and notesWinesComicsBurg IndustriesAhol Sniffs GlueCamila FuentesKirk and Mr MangroveAbandoned placesBeefslapValentinaKilltelligencePreppersMattia and KatPresident RussoDodos Rising1010 muralsFire tower logsHalifaxGiorgioPeeweesTyroneNavarro familyWymanKordellAbeCalRaulBrian and DonnieBoobieDunkFOILEDReal DimezBillyKentonNo FlushersCellericaPapa AudacityRules and quick tipsGangs and gang operationsGyms and fitnessCar thefts and robbery jobsSide activitiesWAiNK app descriptionsFishing guideControls: every buttonCheatsUnique cars and where to find themWildlife field guideTrading cardsNews articlesTV news broadcastsTreasure: doubloons and meteoritesHow to play, in the game's own wordsRobbery targets and gang hideoutsBars, food and storesChallengesFood and drinksActivities: races, mini golf, shooting ranges and moreShops and what they sell
+

@@ -1,0 +1,345 @@
+PAGE: Gyms and fitness
+Source: https://six.mics.dev/extras/fitness
+========================================================================
+GTA VI · From the game's own text
+
+Gyms and fitness
+
+Working out in GTA VI as its text explains it: the gyms and where to find them, how strength and cardio change health, stamina and body shape, and the goals and story lines around the gym.
+
+How fitness works
+
+The game's own help text on workouts, the workout window, protein, sleep and body shape.
+
+Cardio workouts can permanently extend your stamina bar and burn calories to help with weight loss. The best place to do cardio exercises is in a gym via running, cycling, and using the punching bag. Use the Fitness app to track your workouts, body shape, and overall progression. If you miss your workout window enough times, you'll risk going down a level. Tip: Make sure you're well-rested before a workout. If you're tired, it will impact your stamina recovery.El entrenamiento de cardio puede aumentar permanentemente tu barra de resistencia y quemar calorías para ayudarte a perder peso. El mejor lugar para entrenar cardio es el gimnasio, con actividades como correr, practicar ciclismo o usar el saco de boxeo. Usa la aplicación Fitness para hacer un seguimiento de tus entrenamientos, complexión física y progreso general. Si dejas pasar la ventana de entrenamiento varias veces, te arriesgas a bajar de nivel. Consejo: Asegúrate de descansar antes de hacer ejercicio. El cansancio afectará a la recuperación de resistencia.
+
+Consuming protein after a workout will reduce the recovery period by 50%Consumir proteínas después de entrenar reducirá el periodo de recuperación un 50 %.
+
+Finish the workout to lock in your gains
+
+Improve your stamina to unlock harder programs.
+
+Improve your stamina with cardio exercises either at the gym or outdoors. Gym workouts: Treadmill Cycle machines Punching bag Outdoors: Running Swimming Cycling Kayaking Stay consistent and hit the gym during your workout window. If you miss a window, or don't complete a full workout, you'll lose your gains. After a successful workout, make sure to eat some food and rest up. Eating and being well-rested before a workout will also help with performance. If you're tired, it will impact your stamina recovery.Mejora tu resistencia entrenando cardio en el gimnasio o en el exterior. Entrenamientos en el gimnasio: Cinta de correr Bicicletas estáticas Saco de boxeo Exterior: Salir a correr Natación Ciclismo Hacer kayak Sé constante y ve al gimnasio durante tu ventana de entrenamiento. Si te saltas una ventana o no completas un entrenamiento entero, perderás los resultados obtenidos. Después de entrenar correctamente, asegúrate de comer y descansar. Haber comido y descansado bien antes de entrenar también te ayudará a obtener un mejor rendimiento. Tu cansancio afecta a la recuperación de resistencia.
+
+Improve your strength to unlock heavier kettlebells.Mejora tu fuerza para desbloquear kettlebells más pesadas.
+
+Jason or Lucia's body shape will change depending on their fitness levels and calorie intake. Cardio and a balanced diet will lead to a leaner physique, while strength exercises will lead to an increase in muscle mass. Consuming a surplus of calories without working out will increase weight and reduce definition. Tip: Check the Fitness app to keep track of your calorie intake and body shape.La complexión física de Jason y Lucía cambiará según los niveles de aptitud física y la ingesta de calorías. Hacer cardio y llevar una dieta equilibrada ayudan a mantener una complexión esbelta, mientras que realizar ejercicios de fuerza ayuda a aumentar la masa muscular. Consumir un exceso de calorías sin hacer ejercicio hará que ganes peso y reducirá tu definición física. Consejo: Consulta la aplicación Fitness para controlar tu ingesta de calorías y tu forma física.
+
+Leveling up strength and cardio will lead to increased health and stamina Keep a healthy routine to maintain your fitness.Subir de nivel en fuerza y cardio aumentará tu salud y resistencia. Sigue una rutina saludable para mantenerte en forma.
+
+Perform a different exercise to continue your workout.
+
+Sleep at your safehouse to move time forward. Sleeping also restores your health and focus, and temporarily buffs your stamina. Tip: Make sure to get some sleep before and after a workout. It will help with stamina performance and general recovery.Duerme en el piso franco para hacer avanzar el tiempo. Durmiendo también recuperas salud y concentración y aumentas temporalmente la resistencia. Consejo: Asegúrate de dormir antes y después de entrenar. Esto mejorará la función de tu resistencia y tu recuperación en general.
+
+Stamina recovery is affected until rested.
+
+Strength exercises, like weight training and pull-ups, improve your health and build muscle. Stay consistent and hit the gym during your workout window. If you miss a window, or don't complete a full workout, you'll lose your gains. After a successful workout, make sure to eat some protein and rest up. Eating and being well-rested before a workout will also help with performance. If you're tired, it will impact your stamina recovery.
+
+Strength workouts can permanently extend your health bar while building muscle. The best place to do strength exercises is in a gym via bench presses, chest flys, deadlifts, and more. Use the Fitness app to track your workouts, body shape, and overall progression. If you miss your workout window enough times, you'll risk going down a level. Tip: Make sure you're well-rested before a workout. If you're tired, it will impact your stamina recovery.
+
+Tip: Consistently exercise during your workout window to get results. Check the Fitness app for more info.
+
+Tip: Running, swimming, cycling, and kayaking can all help improve your stamina
+
+Use the Fitness app to track how close you are to leveling up and for info to maximize gains.Utiliza la aplicación Fitness para ver cuánto te queda para subir de nivel y ver información sobre cómo maximizar los resultados.
+
+While in the anabolic window, you have one day to eat or drink some protein in order to build muscle.Cuando estés en la ventana anabólica, dispondrás de un día para comer o beber proteína y aumentar tu musculatura.
+
+Work out at a gym to improve your stats and change your body shape. To use a gym, buy a membership at the front desk. Leonida's gyms range from basic to high-end, with different facilities and equipment. Use the Fitness app to track your workouts, calorie intake, and overall progress. Tip: You can also find workout equipment like weight benches around Leonida.Entrena en un gimnasio para mejorar tus estadísticas y cambiar tu complexión física. Para acceder al gimnasio, hazte miembro en recepción. En Leónida hay toda clase de gimnasios: desde algunos muy básicos hasta otros de alto nivel, cada uno con sus distintas instalaciones y máquinas. Usa la aplicación Fitness para llevar un seguimiento de tu entrenamiento, tu ingesta de calorías y tu progreso en general. Consejo: También encontrarás equipamiento para entrenar por todo Leónida, como bancos de pesas.
+
+Work out on the punching bag to improve your stamina
+
+Your body shape is based on both your fitness levels and calorie intake. Your health, diet, and workout routine can all influence your body shape.
+
+Health, stamina and focus
+
+Consumables like food and drinks can restore and temporarily extend your focus bar When buffed, your focus bar will remain extended until you get wasted or start a new session. Tip: Take adrenaline to significantly overpower your stats, filling your focus and reducing the rate it drains.Los consumibles, como comida o bebida, pueden rellenar y aumentar temporalmente tu barra de concentración. Al aumentarla, tu barra de concentración permanecerá así hasta que mueras o empieces una nueva sesión. Consejo: Toma adrenalina para potenciar significativamente tus estadísticas, rellenar la barra de concentración y reducir la velocidad a la que se consume.
+
+Consumables like food and drinks can restore and temporarily extend your health bar When buffed, your health capacity will increase and regenerate fully until you get wasted or start a new session. Tip: Take adrenaline to significantly overpower all of your stats for a short time, filling your health and reducing damage taken.
+
+Consumables like food and drinks can restore and temporarily extend your stamina bar When buffed, your stamina capacity will increase until you get wasted or start a new session. Tip: Take adrenaline to significantly overpower your stats, filling your stamina and reducing the rate it drains.
+
+Some items and actions will temporarily extend your health stamina or focus
+
+Tip: Adrenaline will temporarily make stamina and focus drain slower and reduce damage taken.Consejo: Usar adrenalina hará que tu resistencia y concentración se gasten más despacio y reducirá el daño recibido temporalmente.
+
+Tip: Check the Fitness app for information on how to extend your health, stamina, and focus.
+
+Tip: Use the Fitness app to track your health. It will let you know if you need to eat or get some sleep.Consejo: Usa la aplicación Fitness para hacer un seguimiento de tu salud. Te ayudará a saber si necesitas comer o dormir.
+
+Your health bar is shown in the top left of the HUD. You'll lose health if you take damage, but your health bar will partially recover over time. Recover it fully by taking Zombix, consuming certain food and drinks, and sleeping at your safehouse Zombix is available to buy at local grocery stores but can also be found around Leonida. Tip: Keep some extra Zombix in your loadout in case you ever need it.Tu barra de salud está en la esquina superior izquierda de la interfaz. Perderás salud cuando recibas daño, pero la barra se rellenará parcialmente con el tiempo. Para recuperarla por completo puedes tomar Zombix, consumir algunas comidas y bebidas, o dormir en tu piso franco. Puedes comprar Zombix en los supermercados locales, pero también lo encontrarás por todo Leónida. Consejo: Guarda también un poco de Zombix en tu arsenal por si lo necesitas.
+
+Your stamina bar is shown in the top left of the HUD. Stamina drains when you sprint or exert yourself. It will recover fully when you take a break. Recover stamina faster or temporarily extend it by consuming certain food and drinks, like protein bars and sodas. Sleeping at your safehouse will also buff your stamina capacity. Tip: Manage your stamina. If it's fully drained, you'll be too tired to perform some actions for a short time.La barra de resistencia está en la esquina superior izquierda de la interfaz. La resistencia se va consumiendo cuando esprintas o realizas esfuerzos físicos. La recuperarás al completo cuando descanses. Recuperarás tu resistencia más rápido o la aumentarás temporalmente si consumes cierta comida y bebida, como barritas proteicas y refrescos. Al dormir en el piso franco, también aumentarás la resistencia. Consejo: Usa tu resistencia con cabeza. Si la agotas, el cansancio no te permitirá realizar ciertas acciones durante un breve periodo de tiempo.
+
+Gyms (8 with a membership)
+
+The game's text names 8 gyms where you can buy a membership, and where each one is. The descriptions below are the game's short texts for gyms; it doesn't say which gym each one belongs to.
+
+Gym | Where
+
+Aichi | Washington Beach
+
+Ajax Gym | Catalan Bay
+
+Dynamix Fitness | Bayside
+
+Majestic Hotel | Tequesta
+
+Venus Fitness | Ocean Beach
+
+Vice Seven | Tequesta
+
+Zenith | Downtown
+
+Y Hotel gym | Washington Beach
+
+The game's membership lines
+
+Buy a membership for the Aichi gym in Washington Beach.
+
+Buy a membership for the Ajax Gym in Catalan Bay.Compra una suscripción al gimnasio Ajax en la bahía Catalana.
+
+Buy a membership for the Dynamix Fitness gym in Bayside.
+
+Buy a membership for the Majestic Hotel gym in the Tequesta neighborhood.Compra una suscripción al gimnasio del hotel Grand Majestic en el barrio de Tequesta.
+
+Buy a membership for the Venus Fitness gym in Ocean Beach.
+
+Buy a membership for the Vice Seven gym in the Tequesta neighborhood.
+
+Buy a membership for the Zenith gym in the Downtown area.Compra una suscripción al Zenith en la zona del centro.
+
+Buy a membership for the gym in the Y Hotel in Washington Beach.
+
+Gym descriptions
+
+Condo gym with strength and cardio equipment.Gimnasio en unos apartamentos con equipamiento de cardio y fuerza.
+
+Gym tailored for women, with the latest strength and cardio equipment.Gimnasio para mujeres con el equipamiento de cardio y fuerza más novedoso.
+
+Gym with the latest strength and cardio equipment.Gimnasio con el equipamiento de cardio y fuerza más novedoso.
+
+Hotel gym with strength and cardio equipment.
+
+Large open-air gym with the latest strength equipment.
+
+Multi-level fitness center with a pool, smoothie bar, and the latest strength and cardio equipment.
+
+Multi-level luxury fitness center with a spa, smoothie bar, and the latest strength and cardio equipment.Centro de fitness multinivel de lujo con balneario, bar de zumos, y el equipamiento de cardio y fuerza más novedoso.
+
+Ocean Beach gym and fitness studio. Tone YOUR inner goddess.Gimnasio y estudio de tonificación en Ocean Beach. Esculpe la diosa que llevas dentro.
+
+Outdoor gym in Ocean Beach, famous among bodybuilders.Gimnasio al aire libre en Ocean Beach, famoso entre los culturistas.
+
+Trendy gym with the latest strength and cardio equipment.Gimnasio de moda con el equipamiento de cardio y fuerza más novedoso.
+
+Rules
+
+Ajax Gym has locked up due to a disturbance. Come back when things cool down.
+
+Buy a membership to gain access to the equipment.Paga la suscripción para acceder al equipo.
+
+Jason can't enter the gym as Lucia is undercover.
+
+You can't enter Ajax Gym while the cops are nearby or in pursuit.No puedes entrar en el gimnasio Ajax mientras la policía te persiga o esté cerca.
+
+Other gym names in the text
+
+Aichi Condominiums Outdoor Gym
+
+Vice Seven Condominiums Gym
+
+Fitness goals and the Ajax Gym story
+
+Goals that need workouts, and the story lines where Lucia trains with Kordell's crew at Ajax Gym.
+
+Become a member at any gym.
+
+Complete a workout on each type of gym equipment in a day.
+
+Maintain Cardio Level 4 with Jason and Lucia simultaneously for 5 consecutive days.
+
+Maintain Strength Level 4 with Jason and Lucia simultaneously for 5 consecutive days.Mantén un nivel de fuerza de 4 con Jason y Lucía simultáneamente durante 5 días consecutivos.
+
+You've unlocked a new gym tattoo design that's available at any parlor
+
+Story
+
+Get to know Kordell's crew by working out at the gym.Entrena en el gimnasio para ganarte la confianza de la banda de Kordell.
+
+Hang out at the Muscle Sands gym with Nate and continue to gain his trust.
+
+Hoping to earn their trust, Lucia works out with Kordell's crew in their private space at Ajax Gym.Lucía entrena con la banda de Kordell en su espacio privado del gimnasio Ajax para intentar ganarse su confianza.
+
+Kordell said to meet him at Ajax Gym.
+
+Work out on the Trauma Floor, Kordell's private space at the Ajax gym, and earn the crew's trust.Entrena en la sala del trauma, el espacio privado que tiene Kordell en el gimnasio Ajax, para ganarte la confianza de su banda.
+
+Gym magazine and ads
+
+Texts from an in-game fitness magazine and gym adverts.
+
+BEAST MODE Nolan Crockett's ORCA Morning Workout OPEN CARRY An Up-Close Peek at the Barely Concealed Bodies of Muscle Sands UNDO YOUR TWILIGHT YEARS West Coast Yoga Teacher Fabien LaRouche on Giving Geriatrics a Glow-Up SHREDIQUETTE How to Conduct Yourself in Vice City's Hottest Gym PUMP ACTION AMERICA PROTEIN PRINCESSES, ROID RAGERS & BOOMER JUICERS
+
+MORNING GLORY Nolan Crockett jacks you with his early workoutCUANDO AMANECE, APETECE Nolan Crockett te lo pone todo duro con su rutina matutina
+
+OUR TOP LEONIDA GYMS 1. DYNAMIX FITNESS Witness Stockyard's post-gentrification cycle unfold in real time from the comfort of a treadmill. 2. VENUS FITNESS An elite workout zone. Here the only acceptable response to "body fat is essential for cellular function" is "challenge accepted." 3. Y HOTEL A who's who of health-conscious, wealth-conscious VC socialites, so it's the only gym where bodyworking = networking.
+
+SHREDIQUETTE Receptionist Jalen Wang on proper bodybuilding decorum at Ajax Gym
+
+What's goodie Olympians? As Ajax Gym's unofficial manager and self-appointed mascot, I've seen even the biggest dudes and the baddest chicks fall off thanks to bad gym etiquette! Don't limit your potential: let your boy J-Wang clue you up.¿Qué hay, olímpicos y olímpicas? Siendo el gerente extraoficial y mascota autoproclamada del gimnasio Ajax, he visto con estos ojitos más de un armario empotrado y auténticas princesas guerreras que tenían atrofiado un músculo fundamental: ¡el de la etiqueta gimnástica! No coartéis vuestro potencial; vuestro compadre J-Wang os marca las pautas.
+
+Gym ads
+
+Mind. Body. Swole. Join Vice City's hottest gym today.Mente. Cuerpo. Músculo. Únete ya al gimnasio más potente de Vice City.
+
+Soreness is the only KPI that matters. Start your gym journey today.Sin agujetas no hay progreso. Empieza hoy en el gimnasio.
+
+Sponsored A gym primarily for mothers, daughters, sisters and most importantly NO CREEPS! #vicecitygyms #workout #venusPatrocinado Un gimnasio pensado para madres, hijas, hermanas... Y lo más importante: ¡SIN CERDOS! #gimnasiosdevicecity #entrenamiento #venus
+
+Sponsored Make something of yourself. Head to Zenith at the Y Hotel, our state of the art gym. Your destination: FITNESS. Apply for membership today. #zenithgyms #zenithattheYPatrocinado Haz algo con tu vida. Ve a Zenith en el Hotel Y, nuestro vanguardista gimnasio. Tu destino: el EJERCICIO. Apúntate hoy mismo. #gimnasioszenith #zenithenelY
+
+Sponsored Members are snatching up the new Key Lime cake flavor Ultra Premium Protein Shake. Be sure to pick one up next time to max out those gains. #protein #jackhammer #zenithgyms #wellnessPatrocinado Nuestros socios ya están probando el nuevo batido proteico Prémium Ultra con sabor a tarta de lima de los cayos. No dejéis escapar la ocasión de rendir al máximo. #proteína #comoarmarios #gimnasioszenith #físico
+
+Sponsored Our #Cycle Class is NO JOKE. You'll burn 900 calories and your will to live! #VenusGymPatrocinado Nuestra clase de #Spinning no es NINGUNA BROMA. ¡Quemarás 900 calorías y las ganas de vivir! #GimnasioVenus
+
+Sponsored You read it right: Quit being lazy and go make something of yourself at Zenith's sleek outpost at Y Hotel. Apply for membership today. #zenithgyms #zenithattheY Image Text: MAKE SOMETHING OF YOURSELF Y HOTEL X ZENITHPatrocinado Has leído bien: deja de hacer el vago y haz algo con tu vida en el elegante local de Zenith en el Hotel Y. Apúntate hoy mismo. #gimnasioszenith #zenithenelY Texto de la imagen: HAZ ALGO CON TU VIDA HOTEL Y X ZENITH
+
+More workout help and texts (11)
+
+Help text on workouts and the kettlebell, gym invites between Jason and Lucia, and a bootcamp plan. In alphabetical order.
+
+Complete more workouts to unlock heavier weights.
+
+Exercising while hungry or tired will make workouts harder and reduce potential gains.Hacer ejercicio con hambre o fatiga hará que los entrenamientos sean más duros y reducirá sus posibles beneficios.
+
+Get into a rhythm of holding and releasing and to continuously swing the kettlebell.
+
+Get into a rhythm of pressing or to swing the kettlebell.
+
+Jason invited you to go to the gym.
+
+Lucia invited you to go to the gym.Lucía te ha invitado a ir al gimnasio.
+
+MEGA MUSCLE BOOTCAMP MON UPPER BODY DYNAMIC WARMUP 30MINS 20 BARBELL CURLS 20 KETTLEBELL SWINGS 10 BENCH PRESS 20 HAMMER CURLS 15 WRIST CURLS X4 SETS (IT'S GONNA HURT!!!) CARDIO X 50 PUSH UPS X 50 BURPEES TUE LEG DAY DYNAMIC WARMUP 30MINS 10 DEADLIFTS 20 KETTLEBELL SWINGS 20 GOBLET SQUATS 20 LUNGES 10 JUMPING SQUATS X4 SETS CHALLENGE OF THE DAY! X 100 CRUNCHES WED BICEPS + TRICEPS DYNAMIC WARM UP 30 MINS 10 BICEP CURLS 10 BENCH PRESS 10 HAMMER CURLS 10 PUSH UPS 10 TRICEP DIPS X5 SETS (SHOW US THOSE GUNS!) TO FINISH X 100 BURPEES THU BACK + SHOULDERS DYNAMIC WARMUP 30MINS 30 PULL UPS 20 BENCH PRESS 20 LATERAL RAISE 10 SHOULDER PRESS X4 SETS UNLEASH THE BEAST!! TO FINISH X 100 PUSH UPS FRI UPPER BODY DYNAMIC WARMUP 30MINS 20 BARBELL CURLS 20 KETTLEBELL SWINGS 10 BENCH PRESS 20 HAMMER CURLS 15 WRIST CURLS X 4 SETS CARDIO X 50 BURPEES X 50 JUMPING JACKS WORKOUT RULES - NO CRYING - CRYING = 100 BURPEES - NO SLACKING - SLACKING = 50 CRUNCHES FOR EVERYONE - BE ON TIME - LATENESS = 50 PUSHUPS FOR EVERYONE HAVE YOU...? - HAD YOUR CREATINE - ATE 5000 CALORIES - CHECKED YOUR FORM - JUICED UPENTRENO MEGACACHAS LUNES TREN SUPERIOR CALENTAMIENTO DINÁMICO: 30 MIN. 20 CURL CON BARRA 20 BALANCEOS CON KETTLEBELL 10 PRESS DE BANCA 20 CURL MARTILLO 15 CURL DE MUÑECA X 4 SETS (VA A DOLER!!!!) CARDIO 50 FLEXIONES 50 BURPEES MARTES DÍA DE PIERNA CALENTAMIENTO DINÁMICO: 30 MIN. 10 PESO MUERTO 20 BALANCEOS CON KETTLEBELL 20 SENTADILLAS GOBLET 20 ZANCADAS 10 SENTADILLAS CON SALTO X 4 SETS ¡DESAFÍO DEL DÍA! 100 ABDOMINALES MIÉRCOLES BÍCEPS + TRÍCEPS CALENTAMIENTO DINÁMICO: 30 MIN. 10 CURL DE BÍCEPS 10 PRESS DE BANCA 10 CURL MARTILLO 10 FLEXIONES 10 FONDOS X 5 SETS (¡A VER ESOS BRAZACOS!) PARA TERMINAR 100 BURPEES JUEVES ESPALDA Y HOMBROS CALENTAMIENTO DINÁMICO: 30 MIN. 30 DOMINADAS 20 PRESS DE BANCA 20 ELEVACIONES LATERALES 10 PRESS DE HOMBROS X 4 SETS ¡DESATA A LA BESTIA! PARA TERMINAR 100 FLEXIONES VIERNES TREN SUPERIOR CALENTAMIENTO DINÁMICO 30 MIN. 20 CURL CON BARRA 20 BALANCEOS CON KETTLEBELL 10 PRESS DE BANCA 20 CURL MARTILLO 15 CURL DE MUÑECA X 4 SETS CARDIO 50 BURPEES 50 JUMPING JACKS REGLAS DEL ENTRENAMIENTO - PROHIBIDO LLORAR - SI LLORAS = 100 BURPEES PROHIBIDO VAGUEAR - VAGUEAR = 50 ABDOMINALES PARA TODO EL MUNDO - SÉ PUNTUAL - SI LLEGAS TARDE = 50 FLEXIONES PARA TODO EL MUNDO ¿HAS...? - TOMADO CREATINA - COMIDO 5000 CALORÍAS -VIGILADO TU TÉCNICA -PINCHADO
+
+Strength training and cardio impacts your health and stamina Track progress in the Fitness app
+
+Went for a workout. Getting back now.
+
+Work out to improve your health, stamina, and focus.Haz ejercicio para mejorar tu salud, resistencia y concentración.
+
+Workout complete. Rest and recover.
+
+Protein and gym texts (3)
+
+Two protein notices and a text inviting someone to Muscle Sands. The text doesn't name the sender. In alphabetical order.
+
+It's time grab a protein shake!¡Hora de tomar un batido de proteínas!
+
+Juice, we gotta hang over at Muscle Sands. Goals and gains bby. No quit all-out sessions.
+
+Protein reduced your recovery time
+
+Focus and adrenaline (7)
+
+Help text about the focus bar and adrenaline. In alphabetical order.
+
+Adrenaline temporarily reduces damage taken and your stamina and focus drain slower.La adrenalina reduce temporalmente el daño sufrido y hace que la resistencia y la concentración se agoten más lentamente.
+
+Focus now highlights when someone is carrying a large amount of cash.
+
+Focus to examine vehicles and discover more information.
+
+Focus to help find locals with more information.Concéntrate para localizar a lugareños que puedan darte información.
+
+Focus to help spot cops and keep a low profile.Concentrarte te ayuda a localizar policías y pasar desapercibido.
+
+Focus to locate the source of noises.Concéntrate para encontrar la fuente de los ruidos.
+
+Thoughtful actions will increase your focus bar depending on your criminal profile.Las acciones de bondad aumentarán tu barra de concentración según tu perfil criminal.
+
+Calorie balance (4)
+
+Three labels for calorie balance, deficit and surplus, and one line about eating and health recovery. The text doesn't say which screen shows them. In alphabetical order.
+
+Calorie Balance You will maintain weight
+
+Calorie Deficit You will lose weightDéficit de calorías Perderás peso
+
+Calorie Surplus You will gain weight
+
+Health recovery is affected until fed.La recuperación de salud queda afectada hasta que te alimentes.
+
+When gains stop (2)
+
+Two messages about gains: one says hunger and tiredness affect them, one says the punching bag has no more to give for now. In alphabetical order.
+
+Hunger and tiredness affecting gains
+
+You've maxed out any gains from the punching bag for now. Come back later.Has agotado tus posibilidades con el saco de boxeo por ahora. Vuelve más adelante.
+
+Physique notices (3)
+
+Help texts saying regular workouts improve your physique and stats, telling you to work out daily to keep it, and noting it has changed from inactivity. In alphabetical order.
+
+Physique has changed due to inactivity.El físico ha cambiado debido a la inactividad.
+
+Work out daily to maintain your physiqueEntrena a diario para mantenerte en forma.
+
+Working out regularly will help improve your physique and stats.Hacer ejercicio de manera habitual te ayudará a mejorar tu físico y tus estadísticas.
+
+After the gym (4)
+
+Texts about being at or just back from a workout. The text doesn't say who sends them. In alphabetical order.
+
+Done working out. Just heading back.
+
+Getting in a quick a work out.Visita rápida al gimnasio.
+
+Got in a good pump and got out. Didn't waste no time
+
+Just got back from a working out.Entrenamiento del día completado.
+
+Eating warning (1)
+
+The warning about eating more than usual, next to the calorie balance texts above.
+
+You're consuming more than usual. If you continue, you may gain weight.Estás comiendo más de lo habitual. Si sigues, podrías ganar peso.
+
+Training, changing room, tanning rooms (3)
+
+Three texts that mention training, a changing room and tanning rooms. The text doesn't say where they are; that they're about a gym is our guess. In alphabetical order.
+
+Hey, in the changing room. Might throw up. Head spinninggg
+
+Lu's out training. Head on over.Lu ha salido a entrenar. En camino.
+
+Waiting by the tanning rooms, hurry upTe espero donde las salas de bronceado, date prisa
+
+Something at the gym (2)
+
+Two texts that use the gym as a meeting point: one asks you to come and "take care of" something, one says "one of them" just left. Like the gym texts above, the text doesn't name the gym or the sender. In alphabetical order.
+
+Come to the gym, I've got something I want you to take care of.Vente al gimnasio. Te quiero encargar un asunto.
+
+You done yet? Just saw one of them leave the gym.
+
+Traps and delts (2)
+
+Two short gym texts: an invite to train traps and delts, and a tip to do push-ups to burn it off. The senders aren't named. In alphabetical order.
+
+Girl just do some push-ups or something. Burn it off.
+
+Yo, still here? Traps and delts, you down?Eh, ¿sigues aquí? Trapecios y deltoides, ¿qué me dices?
+
+Source
+
+Every line comes from the text in the game files of GTA VI (version 1.0.2.1, Xbox Series), with the Spanish (Spain) text where we could pair it. The sections, headings, grouping and the gym table are ours (the table is read from the "Buy a membership…" lines). The texts give no map positions.
+
+Spotted a mistake? Tell us on Discord.
+
+More lists
+
+More challengesStunt jumpsDrug labsMore placesMissing personsHome lifeRacesGarages and vehiclesMore unique carsBuckMe bankMemesPetsWellnessMore tipsCryptoFurriesMagazinesNavy ORCAsPranks and challengesBooksJournals and notesWinesComicsBurg IndustriesAhol Sniffs GlueCamila FuentesKirk and Mr MangroveAbandoned placesBeefslapValentinaKilltelligencePreppersMattia and KatPresident RussoDodos Rising1010 muralsFire tower logsHalifaxGiorgioPeeweesTyroneNavarro familyWymanKordellAbeCalRaulBrian and DonnieBoobieDunkFOILEDReal DimezBillyKentonNo FlushersCellericaPapa AudacityRules and quick tipsGangs and gang operationsRobberiesSide activitiesWAiNK app descriptionsFishing guideControls: every buttonCheatsUnique cars and where to find themWildlife field guideTrading cardsNews articlesTV news broadcastsTreasure: doubloons and meteoritesHow to play, in the game's own wordsBars, food and storesArcade perks (zombie survival)ChallengesFood and drinksActivities: races, mini golf, shooting ranges and moreShops and what they sell
+

@@ -1,0 +1,379 @@
+VEHICLES (326)
+Source: https://six.mics.dev/vehicles
+========================================================================
+
+## Super (7)
+Emerus (emerus) - Track-ready supercar easily recognized by its massive spoiler. Blisteringly fast, and usually has advanced security.
+Furia (furia) - Ultra-modern supercar with stylish Italian curves and plenty of power. Usually protected by advanced security.
+Itali RSX (italirsx) - Cutting-edge supercar with a sleek silhouette designed for optimum aerodynamics. Often has advanced security.
+Tempesta (tempesta) - Powerful, modern supercar with an aggressive silhouette. Often has advanced security features.
+Thrax (thrax) - State-of-the-art, track-ready supercar, recognizable by its hydraulic spoiler. Often has advanced security.
+Vitello (vitello) - High-end supercar with scissor doors and enough power for any track race. Likely to have advanced security.
+Zorrusso (zorrusso) - Luxury Italian supercar, recognizable by its large hood vents. Fast, agile, and usually has advanced security.
+
+## Sports (13)
+Banshee (banshee) - One of America's most popular sports cars. Swift, maneuverable, and often protected by advanced security.
+'07 Buffalo (buffalo) - Aggressively-styled sports sedan with a bullish profile and plenty of muscle.
+Carbonizzare (carbonizzare) - Flashy, convertible sports car with stylish Italian design. Nimble and aerodynamic, usually with advanced security features.
+Comet S2 (comet7) - A modern update on a classic sports car, retaining the signature curves of its ancestor. May have advanced security.
+Coquette (coquette) - Streamlined, low-slung American sports car with a sleek silhouette. Usually has advanced security features.
+Coquette (coquette4) - Powerful modern sports car with a bold, predatory profile. Often fitted with advanced security features.
+'90 Elegy (elegy) - Low-slung, aerodynamic, 1990s sports coupe. Sometimes has modern security features.
+'85 Futo (futo) - Traditional, lightweight sports coupe with classic 1980s styling.
+Growler (growler) - Compact sports car with a rounded, aerodynamic design. May be protected by advanced security.
+Neon (neon) - Modern electric sports car. Speedy, responsive, and quiet. May come with advanced security features.
+Paragon (paragon) - Luxury coupe. Powerful and stylish, and may come with advanced security features.
+Schafter V12 (schafter3) - Luxury sports sedan, combining power and agility with comfort and space. Likely to have modern security.
+Sultan (sultan) - Chunky sports sedan. Fast, agile, and versatile, with more space than most cars in its class.
+
+## Sports classics (9)
+'95 Cheetah (cheetah2) - Classic 1990s supercar. Its laid-back demeanor belies its power. Typically comes with advanced security.
+Coquette (coquette2) - Compact muscle car with distinctive 1960s curves. Likely to have modern security.
+'50 Hermes (hermes) - Retro muscle car with smooth curves and low clearance. Often protected by modern security.
+'96 Infernus (infernus2) - Iconic 1990s supercar, recognizable by its signature scissor doors. Likely to have advanced security.
+'77 Manana (manana) - Pure 1970s style. Sleek, straight lines with a bold, elongated hood and a spacious trunk.
+'55 Stanier (stanier55) - Classic 1950s sedan, with a chrome-heavy, retro-futurist design. Vintage Vice City Pack reward.
+'72 Tulip (tulip) - Classic American coupe with iconic 1970s styling. May have modern security features.
+'78 Tulip M-100 (tulip2) - Effortlessly stylish muscle car with plenty under the hood. Sometimes protected by modern security.
+'74 Vamos (vamos) - Angular 1970s muscle car, recognizable by its clean, straight lines and aggressive posture.
+
+## Muscle (15)
+'65 Buccaneer (buccaneer) - Iconic 1960s roadster blending style with brute power. An American classic.
+'65 Chino (chino) - Elegant 1960s sedan with a lengthy, angular design. May be protected by modern security.
+'72 Deviant (deviant) - Stylish 1970s muscle car with bulging curves and a bold, aggressive posture. Ultimate Edition reward.
+Dominator (dominator) - Popular muscle car with an imposing profile backed up by plenty of power.
+Dominator GT (dominator9) - Modern convertible with a bold, muscular design. May have modern security features.
+Gauntlet Hellfire (gauntlet4) - Modern muscle car with retro styling. Likely to come with modern security features.
+'69 Gauntlet Custom (gauntlet5) - Classic American muscle car with an unmistakable silhouette. Sometimes has modern security.
+'32 Golfer (golfcarthotrod) - Quirky golf cart, customized to resemble a miniature vintage roadster.
+'32 Hustler (hustler) - Timeless American classic with elegant curves. Some may have modern security features.
+'80 Impaler (impaler6) - Large sedan that achieved popularity in the 1980s, with an angular design typical of the era.
+Montagne (montagne) - Dependable midsize SUV that can meet the demands of a broad range of roles. Solid and spacious.
+'77 Phoenix (phoenix) - Enduringly popular 1970s muscle car. Sleek and powerful. Sometimes has modern security.
+'82 Ruiner (ruiner) - Iconic coupe with unmistakable 1980s design and pop-up headlights.
+'56 Slamvan (slamvan) - Distinctive muscle pickup. Classic 1950s styling, sometimes protected by modern security.
+'67 Yosemite (yosemite) - Antique muscle truck designed with distinctively clean lines. May have modern security.
+
+## Coupes (14)
+Cypher (cypher) - Sporty, responsive coupe with modern styling. May have modern security features.
+'59 Devanity (devanity) - An icon of 1950s Americana. Flamboyant and stylish. May have modern security features.
+Dominator ASP (dominator7) - Sleek, streamlined take on the popular Dominator series. Likely to have modern security features.
+8F Drafter (drafter) - Sleek, sporty, three-door coupe with above average space. Often protected by modern security.
+FR36 (fr36) - Luxury sports coupe with a contoured, organic profile.
+'90 Lasso (lasso) - Classic convertible coupe with pop-up headlights. Some have modern security.
+Penumbra (penumbra) - Agile, modern sports coupe with rounded styling. Perfect for tight corners.
+'97 Penumbra FF (penumbraff) - Classic sports coupe. Aggressively styled with low ground clearance.
+Sugoi (sugoi) - Aggressively-styled four-door sports coupe. May have modern security.
+'61 Sungrazer (sungrazer) - Chic, compact sedan with an unmistakably 1960s silhouette. Sometimes has modern security features.
+Vectre (vectre) - Compact, nimble sports coupe with muscular design. Usually has modern security.
+Vigero ZX (vigero3) - Modern convertible muscle car. Powerful, with a dominating profile. Likely to have modern security.
+Windsor Drop (windsor2) - Luxury convertible coupe with a commanding design, often protected by advanced security.
+APOC (zion2) - High-end modern coupe with a sleek, aerodynamic profile. Agile and responsive.
+
+## Sedans (34)
+Animus (animus) - Modern luxury sedan with a smooth design. Spacious and dependable.
+'93 Arcturus (arcturus) - 1990s coupe with a sleek profile and a longer wheelbase than many cars in its class.
+Asterope GZ (asterope2) - Midsize sedan from the turn of the century. A functional multipurpose ride.
+Bogan (bogan) - Sporty, midsize sedan from the 2000s. Comfortable and reliable.
+'19 Buffalo (buffalo6) - Sporty sedan with a muscular silhouette, often protected by modern security features.
+Chavos XS (chavosxs) - Capable multipurpose sedan with plenty of space. Sleek and comfortable.
+'88 Comet (cometretro) - Iconic sports car with a rounded profile and compact 1980s design. Often has advanced security.
+'67 Dominator Buggy (dominatorbuggy) - Classic muscle car, converted for off-roading with lifted suspension.
+'65 Dominator (dominatorclassic) - Antique convertible muscle car with a iconic 1960s silhouette. A timeless classic.
+'85 Emperor (emperor) - A classic symbol of 1980s America. Recognizable by its broad silhouette and bold, angular design.
+Greta (greta) - Compact sports sedan with a reserved, minimalist design. Ideal for inner-city driving.
+'92 Grouse (grouse) - Sleek 1990s sedan with a distinctive wedge-shaped silhouette. Comfortable and spacious.
+'95 Impaler SZ (impaler5) - Popular, spacious sedan designed with comfort in mind, dating back to the 1990s.
+Intruder (intruder) - Modern luxury sedan with a clean, rounded profile. Spacious, comfortable, and dependable.
+Jugular (jugular) - Powerful, aggressively designed sedan with the looks of a touring car. Usually protected by modern security.
+Lowline (lowline) - Common, modern sedan with a robust design and space to spare. Solid and reliable.
+mambagt
+'20 Impaler (meritlx) - Roomy modern sedan, designed with comfort and versatility in mind.
+'71 Parkland (parkland) - Luxury 1970s station wagon. Spacious and very popular with families. An American classic.
+'92 Patriot (patriot3) - Tough multipurpose military truck, adept at handling various terrains. Fitted with modern security features.
+PMP 700 (pmp700) - Solidly-constructed luxury sedan. Versatile and capable, with a bold, modern silhouette.
+Primo (primo) - Luxury sedan designed for a comfortable ride. Recognizable by its sharp, angular profile.
+Schafter S (schafters) - Compact sedan. Nimble and versatile, and may have modern security features.
+Schutzen (schutzen) - Luxury convertible coupe with sleek, futuristic bodywork. Often has advanced security.
+'85 Sentinel (sentinelclassic2) - Convertible sports car that rose to prominence as a status symbol in the 1980s.
+'68 Stallion (stallion) - Powerful antique muscle car. Aggressively styled, and often has modern security features.
+'98 Stanier (stanier) - Large 1990s sedan with a spacious interior and a design typical of the period.
+Stanier G2 (stanierg2) - Spacious modern sedan, popular for its comfort and reliability.
+Tailgater S (tailgater2) - Compact modern sedan. Agile, versatile, and well-suited to urban driving.
+'67 Transgressor (transgressor) - Quintessential American muscle car. Unmistakable, thanks to its signature hood scoop. Ultimate Edition reward.
+V-STR (vstr) - Sporty luxury sedan with an aerodynamic profile, often protected by modern security.
+Transient (willard) - Popular luxury sedan with a modern, sporty design and plenty of passenger space.
+'85 Woodland (woodland) - Quintessential 1980s station wagon. Sturdy, angular, and very spacious.
+wymankitcar
+
+## Compacts (4)
+Akane (akane) - Compact and sporty, ideal for navigating crowded, inner-city streets.
+Blista (blista2) - Small, three-door hatchback. Nimble and aerodynamic, with a low profile.
+'98 Feroci (feroci) - Sporty, midsize sedan. Popular since the 1990s for its reliability, versatility, and space.
+Raiden (raiden) - Electric sedan that has grown in popularity. Agile, quiet, and often protected by modern security features.
+
+## SUVs (19)
+Aleutian (aleutian) - Large, robust SUV with ample horsepower and plenty of space. Suitable for a broad range of roles.
+Allander (allander) - Compact, aerodynamic SUV, well-suited to both urban trips and rougher terrain.
+Astron (astron) - Sporty, compact SUV with a smooth, rounded silhouette. Likely to have modern security.
+Baller (baller2) - Premium sports SUV. Comfortable, spacious, and ideal for both urban journeys and rural trips.
+Baller ST-D (baller8) - Smooth, streamlined, luxury SUV blending style with performance. Often has modern security features.
+Cavalcade XL (cavalcade3) - Flashy, full-size SUV with a powerful, dominating profile. Usually comes with modern security.
+Dorado '00 (dorado) - Durable SUV with a rounded profile and raised suspension for more challenging terrain.
+Granger (granger) - Full-size SUV with a long wheelbase and unparalleled interior space. Comfortable and versatile.
+Granger 3600LX (granger3600lx) - Large, luxury SUV with a spacious interior and a bold, aggressive profile. Thrives in a variety of roles.
+Gresley XT (gresleyxt) - Powerful, sporty SUV with ample interior space. Often comes with modern security.
+'95 Hellion (hellion) - Classic 1990s SUV with a simple, rugged design and raised suspension. Equally at home both on and off-road.
+Jubilee (jubilee) - Luxurious SUV with a solid, authoritative profile. Often comes fitted with advanced security features.
+Landstalker XL (landstalker2) - Roomy SUV that blends comfort and luxury with size and practicality. May be fitted with modern security.
+'20 Marshall (marshall) - Monster truck that can roll over almost anything. Typically protected by modern security.
+Mesa (mesa) - Compact, sturdy SUV that excels on challenging, uneven terrain. Versatile, practical, and agile.
+Montagne XL (montagnexl) - Compact SUV from the turn of the century. What it lacks in heft, it makes up for in maneuverability.
+Rebla GTS (reblagts) - Sporty, luxurious SUV with an aggressive posture. Likely to have modern security features.
+Toros (toros) - High-end SUV with an aerodynamic design and a sportier look than many cars in its class. Often has advanced security.
+XLS (xls) - Roomy, multipurpose SUV that doesn't compromise on luxury or power. Likely to have modern security.
+
+## Off-road (6)
+'77 Bandito (bandito) - Light, low-slung, off-road buggy. Specifically designed for mud, sand, and similar surfaces.
+'73 Injection (bfinjection4) - Compact car converted for off-roading. Its signature curves sit over raised suspension.
+Street Blazer (blazer4) - Light ATV, ideal for off-roading. Agile, sure-footed, and great at getting air.
+Guardian TX2 (guardiantx2) - Multipurpose midsize truck, used in many commercial sectors. May be protected by modern security features.
+Outlaw (outlaw) - Nimble off-road buggy. Its specialized suspension makes it ideal for off-roading and getting air.
+Swamp Blaster (swamp) - Highly-specialized off-road vehicle. Designed to carry multiple passengers through wet terrain at speed.
+
+## Pickups (24)
+Bison (bison) - Reliable pickup with a decent-size cargo area. Smooth and streamlined.
+Bison 3800 (bison3800) - Heavy-duty pickup with a long bed and dual rear wheels. Often protected by modern security features.
+'95 Bison (bison4) - Popular pickup with lifted suspension and oversize wheels for handling uneven terrain.
+'95 Bison 900 (bison900) - Traditional American pickup with proven durability. Simple and dependable.
+'84 Bobcat XL (bobcatxl) - Classic 1980s truck with a long bed. Its durability and rugged design have stood the test of time.
+Caracara 4x4 (caracara4x4) - Muscular pickup with a broad silhouette, usually protected by modern security features.
+Contender (contender) - Modern pickup with a robust design and high ground clearance, sometimes protected by advanced security.
+'82 Crawler (crawler) - Compact two-seater with a rugged 1980s design. A true workhorse.
+'55 Bobcat 500 (declasse500) - Antique 1950s pickup with muscle and heft to spare. Sometimes protected by modern security.
+Dubsta (dubsta) - Modern SUV that combines luxury and practicality in a robust package. May come with modern security.
+'70 Ganado (ganado) - Distinctive muscle truck with an aggressive profile and a long pickup bed.
+Kamacho (kamacho) - Rugged, military-inspired SUV with raised suspension for effortless off-roading. Likely to have modern security.
+Montagne Pickup (montagnepu) - Popular midsize truck with a modest bed. Versatile and reliable.
+'72 Picador (picador) - Classic muscle truck with a long pickup bed, often protected by modern security features.
+'86 Rancher (rancher) - Iconic 1980s pickup, easily recognizable by its tall, angular profile and thick wheels.
+'84 Rebel (rebel) - Compact, rugged truck with a lean, functional design. Simple, but gets the job done.
+Reclaimer (reclaimer) - Slim modern pickup, often protected by modern security features. Agile but tough.
+'70 Reclaimer (reclaimerclassic) - Rugged American pickup that has stood the test of time. Tough and versatile.
+Riata (riata) - Compact modern truck with a tall, sturdy profile. May be protected by modern security features.
+'70 Riata (riataclassic) - Classic 1970s two-seater with a tall cab and a neat, compact design. May be fitted with modern security features. Ultimate Edition reward.
+Sandking XL (sandking_4dr) - Modern, heavy-duty truck with a broad, bullish silhouette and a large bed. May have modern security features.
+Sandking XT (sandkingxt) - Heavy-duty pickup with dual rear wheels and large bed. Often protected by modern security.
+'81 Walton (walton) - Nimble, no-frills truck with distinctive 1980s styling. Compact and functional.
+Yosemite 1500 (yosemite1500) - Straightforward modern pickup, tough and well suited to a variety of roles.
+
+## Vans (14)
+Boxville (boxville) - Popular step van used for a range of deliveries. Its full-length doors allow the driver a swift entry and exit.
+'98 Burrito (burrito) - Reliable multipurpose van with ample cargo space. Used for various commercial purposes.
+'78 Journey (journey) - Retro 1970s motorhome, recognizable by its boxy, angular design and cozy living space.
+Sojourn (minivan) - Comfortable, versatile minivan with plenty of passenger space. Popular with families.
+'83 Moocher (moocher) - Heavy 1980s RV, with generous living quarters and an angular design typical of the era. May have modern security.
+Rumpo (rumpo) - Dependable commerical van with a fully-enclosed cargo bay and a range of commerical uses.
+Shifter (shifter) - Modern commerical van with rear and side cargo bay doors. Practical and versatile.
+Shuttle (shuttle) - Multipurpose vehicle designed for transporting small groups of passengers.
+Speedo (speedo) - Midsize commercial van, popular with small businesses and contractors. Spacious and reliable.
+Spritz (spritz) - Luxury minivan with a roomy, well furnished interior and high roof. May come with modern security features.
+taco - Large food truck, with service windows and a generous preparation area.
+Vivanite (vivanite) - Premium taxi with extra passenger space.
+'74 Youga (youga2) - Retro van with a rounded, 1970s silhouette. Practicality meets nostalgia.
+'79 Youga XL (yougaxl) - Robust commercial van, popular since the 1970s for its durability and ease of use.
+
+## Motorcycles (19)
+Alvino V1 (alvinov1) - Agile Italian superbike with plenty of power, and enough maneuverability to keep it in check.
+Avarus (avarus) - Heavy-duty chopper with an extended fork, a low seat, and an extra-thick rear wheel.
+Carbon RS (carbonrs) - High-performance superbike. Sleek, loud, and incredibly fast. May come with modern security features.
+'72 Cliffhanger (cliffhanger) - Antique 1970s dirtbike. Heavier than many modern equivalents, with a chunkier frame.
+'03 Double-T (double) - Powerful superbike manufactured around the turn of the century, ideal for track racing.
+FAN-E (eboost) - Lightweight electric scooter, popular with commuters for its convenience and affordability.
+'72 Enduro (enduro) - Antique motorcycle with a classic 1970s design. Handles well, both off-road and on asphalt.
+Donnie's '85 Blista (esskey) - Retro-styled sports bike, built with modern technology. Speedy and stylish.
+FCR 1000 (fcr) - 1960s-inspired sports bike. Rugged yet stylish, with an aggressive posture.
+Lectro (lectro) - Comfortable, modern sports bike. Agile, responsive, and easy to control.
+Manchez (manchez) - Lightweight dirt bike ideal for cross-country racing. Highly maneuverable.
+Nightblade (nightblade2) - Compact, muscular chopper with an extra-thick rear wheel. Fast and heavy.
+Nimbe (nimbe) - Light motor scooter, ideal for navigating crowded city streets and tight alleyways.
+pulsebike
+Ragno (ragno) - Chic motor scooter with retro styling, well-suited to city living.
+Sanchez (sanchez) - Popular dirt bike that excels on uneven terrain like mud and sand. Tough and reliable.
+SFB 1000 (sfb1000) - Sleek, high-performance sports bike with an aerodynamic silhouette.
+Sovereign 107 (sovereign107) - Elegant modern chopper with retro 1950s styling. Comfortable and curvaceous.
+Zombie Bobber (zombieb) - Distinctive chopper. Loud, showy, and popular with biker gangs.
+
+## Bicycles (8)
+Aphid (aphid) - Ultra-lightweight dirt bike suitable for off-roading. As simple as a motorcycle gets.
+BMX (bmx) - Classic BMX, perfect for tricks and stunts.
+Cruiser (cruiser) - Vintage 1970s cruiser bike. Heavily constructed for a comfortable ride.
+Crusher (crusher) - Iconic 1970s bicycle, famous for its high handlebars, long seat, and small front wheel.
+Erode (erode) - Modern, thick-framed mountain bike, well-suited to uneven terrain and steep inclines.
+Lombike (lombike) - Bicycle available for rental at locations around Leonida as part of a public transit programme.
+Scorcher (scorcher) - Mountain bike designed for negotiating challenging off-road routes.
+Aerobike (tribike) - Triathlon bicycle designed for speed, with an aerodynamic frame to minimize wind resistance.
+
+## Emergency (4)
+Ambulance (ambulance) - Ambulance used by the emergency services to treat and transport patients. Fitted with advanced security.
+Ambulance (ambulance2) - Heavy-duty ambulance often dispatched to serious incidents. Has advanced security features.
+Fire Truck (firetruk2) - Fire truck equipped with a powerful water cannon. Fitted with advanced security measures.
+Police Riot (riot) - Armored police transport used primarily for major incident response. Fitted with advanced security.
+
+## Military (5)
+APC (apc)
+P-996 LAZER (lazer) - Supersonic fighter jet. Heavily armed, and capable of extreme speeds.
+Rhino Tank (rhino) - Modern battle tank capable of launching explosive shells in a 360 degree arc. Extremely durable.
+Ridgway (ridgway)
+traincar2
+
+## Service (5)
+Airport Bus (airbus) - Airport bus used to ferry passengers between terminals.
+Bus (bus2) - City bus in service as part of Leonida's mass transit system.
+Dashound (coach) - Long-distance coach used for cheap cross-country journeys.
+Rental Bus (rentalbus) - Small rental bus, used by institutions including churches, hospitals, and prisons.
+'95 Trotter (trotter) - Luxury motorhome, popular for its spacious living quarters. Ideal for exploring in comfort and may have modern security.
+
+## Commercial (11)
+'97 Benson (benson) - Midsize commercial truck used for everything from construction to commerce. Seen all over Leonida.
+Biff (biff) - Rugged, heavy-duty truck, often found doing the dirtiest, most hazardous freight jobs.
+Brigade (brigade) - Heavily-armored transport used by law enforcement agencies. Comes with advanced security.
+Hauler (hauler) - Cabover semi-truck with a flat nose, and the engine positioned beneath the driver. Sturdy and resilient.
+Iota (iota) - Compact mini truck, able to transport heavy loads to destinations inaccessible by bulkier vehicles.
+MB2-10 (mb210) - Adaptable midsize truck, with uses ranging from trash collection to freight.
+Mule (mule) - Mini truck used primarily for short runs, particularly popular with small businesses.
+Packer (packer) - Modern semi-truck with a streamlined design and a large sleeper for extended journeys.
+'81 Phantom Custom (phantom3) - Classic 1980s semi-truck with a long hood, and a sleeper for cross-country cargo runs.
+'99 Stockade (stockade) - Armored van used by law enforcement to transport personnel to major incidents. Has advanced security features.
+Wastelander (wastelander) - Uncommon off-road truck. Powerful and resilient, with a large bed in the back.
+
+## Industrial (10)
+Bison 1800 (bison1800) - Sturdy modern pickup with a large cab, ideal for a broad range of roles.
+Blast (blast) - Versatile off-road utility vehicle. Small but rugged, and highly maneuverable.
+Bulldozer (bulldozer) - Heavy bulldozer used for demolition. Slow but tough, with enormous horsepower.
+CR5013 (crane) - Tall crawler crane used in construction, with an articulated arm for lifting heavy loads.
+B3000 Excavator (digger) - Crawler excavator with a powerful articulated arm. Used in various heavy industries.
+Dump (dump) - Massive industrial dump truck primarily used for mining and heavy excavation.
+muckspreader
+Rubble (rubble) - Dependable semi-truck, designed for hauling heavy loads. Used in large numbers across Leonida.
+D7700 (tiptruck) - Highly versatile heavy-duty truck, used in a huge range of commercial and industrial roles. May have modern security features.
+Verus (verus) - Tough, solidly-constructed ATV designed for use in agriculture and rural industries. Ideal for off-roading.
+
+## Utility (14)
+Airtug (airtug) - Airport tug used for towing long baggage trains. Compact and heavy, with plenty of pulling power.
+Caddy (caddy) - Nimble cart designed for transporting golfers and their clubs around the course.
+'82 Caddy (caddy2) - Long-serving cart, used to ferry passengers around Leonida's golf courses since the 1980s.
+Lifta (forklift) - Pneumatic forklift used for lifting and moving heavy loads. Often seen in warehouses.
+Furrow TC 2350 (furrowtc2350) - Rugged tractor used in the agricultural sector. Often seen in Leonida's fields.
+Boomazoom (mobilityscooter) - Three-wheeled electric scooter designed as a mobility aid.
+Ripley (ripley) - Highly specialized vehicle designed for towing large aircraft around a runway.
+Sprayer (sprayer)
+Spreader (spreader)
+TH42 Telehandler (telehandler) - Heavy-duty telehandler with a telescopic lifting arm. Used in construction, agriculture, and other industries.
+'80 Yankee (towtruck) - Popular midsize truck. Many are used for towing by Leonida's garages and impound businesses.
+'99 Fieldmaster (tractor2) - Reliable tractor with an enclosed cab, a popular choice in the farming industry.
+Voyager (voyager)
+Wheelchair (wheelchair)
+
+## Trailers (28)
+Bale Trailer (baletrailer)
+freighttrailer
+graintrailer
+Quad Trailer (quadtrailer)
+traileradvert
+trailerbaggage1
+trailerbaggage2
+trailerboats1
+trailerboats2
+trailerboats3
+trailerboats4
+trailerboats5
+trailerbox
+trailercar
+trailerfood
+trailerfuel
+trailergenerator
+trailergooseneck
+trailerjetfuel
+trailerlivestock
+trailermotorbike
+trailers
+trailersmall
+trailersmoker
+trailertip
+traileruld1
+traileruld2
+trailerwyman
+
+## Trains (8)
+airmule
+Freight Train (freight)
+freightcar
+freightgrain
+Metromule (metromule)
+Metrotrain (metrotrain2)
+tankercar
+train
+
+## Boats (32)
+Airboat 09 (airgator) - Flat-bottomed, fan-powered boat. The best way to navigate the wetlands.
+Azure (azure) - Compact, lightweight personal watercraft. Speedy and nimble.
+Blade (blade500) - Powerful, twin-engine catamaran speedboat. Best suited to open water.
+Bombora (bombora) - Small, flat-bottomed passenger boat. Perfect for fishing in shallow waters.
+CB69 (calder) - Luxury catamaran yacht. Spacious and elegant, with a sizeable aft deck. Typically has advanced security features.
+Clarion (clarion) - Aerodynamic, twin-engine speedboat manufactured by Clarion. Its narrow profile is ideal for racing.
+Garda (coastguard) - High-performance rigid inflatable boat, often used by the coast guard for patrol and rescue operations. Typically has advanced security.
+Cretacean (cretacean) - Large commercial fishing vessel, specially designed for catching shrimp.
+Dibnah (dibnah) - Luxury superyacht with roomy crew quarters. A status symbol usually protected by advanced security.
+Como (dinghy) - Rigid inflatable boat with twin engines. Agile and versatile, with a good turn of speed.
+Flatdeck (flatdeck) - Massive vessel used for transporting heavy loads such as vehicles and cargo containers.
+Fortune (fortune) - Antique 1950s fishing vessel that has stood the test of time. Surprisingly versatile.
+'85 Hemming (hemming) - Midsize powerboat originally designed for lobster fishing. A common sight in Leonida's waters since the 1980s.
+inflatableflamingo
+inflatabletowring
+Kayak (kayak) - Single person, sit-on-top kayak. One of the quietest ways to travel Leonida's waterways.
+L35P (lurepredator) - Speedy, twin-engine powerboat. Small but reliable, often used for sport fishing.
+Marquis (marquis) - Slim, elegant yacht, recognizable by its tall mast and wooden deck.
+Nepa (nepa) - Powerful rigid inflatable boat with an aerodynamic silhouette. Ideal for speeding through the Keys.
+Pontoon (pontoon) - Large, flat-bottomed freight barge used for transporting heavy cargo.
+Rhode (rhode) - Luxury, quad-engine powerboat, perfect for either fishing or leisure cruising.
+Seacab (seacab) - Water taxi designed for ferrying passengers across short distances.
+Sea Enchantress (seaenchantress) - Midsize powerboat commonly used for diving expeditions off the Leonida coast.
+Hydroblast (seashark) - High-performance personal watercraft, ideal for traversing narrow channels at speed.
+Sedna (sedna) - High-end personal watercraft with ample seating and power to spare.
+Shasa (shasa) - Compact yacht, ideal for leisure trips and relaxation. Small but luxurious.
+L20S (skivvy) - Small, flat-bottomed boat designed for navigating shallow waters. Ideal for short fishing trips.
+700 GT (speeder700gt) - High-end speedboat that combines raw power with tasteful refinement.
+Squalo (squalo) - Small, well-furnished powerboat, perfectly suited to recreational cruising.
+Tao (tao) - Fast, nimble, and uncommonly spacious for a powerboat of its size.
+torlan - Well-appointed compact yacht. Sleek, sporty, and elegant.
+Yakuruna (yakuruna) - Sleek superyacht with a stylish interior. Usually has advanced security features.
+
+## Helicopters (12)
+Buzzard (buzzard) - Maneuverable light helicopter used by the military for several decades. Comes with advanced security.
+Cargobob (cargobob) - Heavy-duty military helicopter, capable of lifting massive loads. Protected by advanced security features.
+Crake (crake) - Versatile light helicopter in service across Leonida in a range of private and commercial roles.
+DZY (dzy200)
+DZY (dzy80)
+Maverick (maverick) - Light helicopter with a stretched cabin to accommodate more passengers. A common sight in the region's skies.
+Police Maverick (polmav) - Light helicopter used by the cops for search and pursuit. Comes with advanced security features.
+Sea Sparrow (seasparrow) - Amphibious helicopter capable of landing on water. Recognizable by its distinctive bubble cockpit.
+SuperVolito (supervolito) - Modern, midsize passenger helicopter. Fast and maneuverable with a range of uses.
+Swift (swift) - Twin-engine light passenger helicopter with a sleek, streamlined fuselage.
+Valkyrie (valkyrie) - Large-capacity military helicopter, used for deploying troops to combat zones. Equipped with advanced security features.
+Volatus (volatus) - High-end, midsize helicopter. Its wide body gives it capacity for multiple passengers.
+
+## Planes (10)
+Streamer 216-C (216cstreamer) - Twin-propellor light aircraft, commonly used to transport cargo or small passenger groups.
+Dodo (dodo) - Light, single-propellor seaplane, capable of landing on water. Ideally suited to Leonida's geography.
+Duster (duster) - Antique biplane with an iconic twin-wing design. Perfect for precision stunts, thanks to its superb maneuverability.
+duster2 - Agile, single-propellor light aircraft. Designed for dusting crops, but also excels at aerial acrobatics.
+020 (jet) - Massive jumbo jet used by commercial airlines. Has two passenger decks for extra capacity.
+jet2 - Commercial passenger jet used to fly passengers to domestic and foreign destinations.
+Mallard (mallard) - Small, single-propellor plane. Its responsive handling and sleek frame make it ideal for stunt flights.
+Mammatus (mammatus) - Popular light aircraft used by private pilots across Leonida to move cargo and passengers.
+Nimbus (nimbus) - Elegant twin-engine jet with space for small passenger groups. Typically used for private charter by Leonida's elite.
+Shamal (shamal) - Midsize jet, often used for privately chartered flights. A favorite of Leonida's wealthiest for decades.
+
+## Other (1)
+DZY (dzy)

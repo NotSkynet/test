@@ -1,0 +1,189 @@
+PAGE: Stunt jumps and their challenges
+Source: https://six.mics.dev/extras/stunt-jumps
+========================================================================
+GTA VI · From the game's own text
+
+Stunt jumps and their challenges
+
+Each stunt jump in GTA VI has its own challenge; the game points you to the Exploration section of the map index for them. Here are the chain-jump and flip challenges and the help text, plus base jumps, knife flights and the Berserker sponsorship messages.
+
+Chain both jumps (8)
+
+Stunt jumps that come in pairs, where the challenge is to clear both in one go. Each line names its own spot. In alphabetical order.
+
+Chain both jumps by the Waste Transfer ServicesEncadena los dos saltos que están al lado de Waste Transfer Services.
+
+Chain both jumps from 7777 Ocean Beach to the Nolan Center while listening to Honey FMEncadena los dos saltos desde 7777 Ocean Beach hasta el Nolan Center mientras escuchas Honey FM.
+
+Chain both jumps from Sixth & Harper to Ocean Beach PlusEncadena los dos saltos desde Sixth & Harper hasta Ocean Beach Plus.
+
+Chain both jumps in the National Park TrailEncadena los dos saltos del sendero del parque nacional.
+
+Chain both jumps on Key Lento BridgeEncadena los dos saltos del puente de Cayo Lento.
+
+Chain both jumps on Saltrock BridgeEncadena los dos saltos del puente de Saltrock.
+
+Chain both jumps on the Manifest Canyon TrailEncadena los dos saltos del sendero del cañón de Manifest.
+
+Chain both jumps south of Lake LeonidaEncadena los dos saltos al sur del lago Leónida.
+
+Flip challenges (8)
+
+Challenges that ask for a flip or a jump over something, in alphabetical order.
+
+Land a backflip over Calderone Avenue
+
+Land a backflip over Gellhorn International Raceway
+
+Land a backflip through the Black Holes sign
+
+Land a double backflip using a Maibatsu SanchezCompleta un mortal doble hacia atrás con una Maibatsu Sanchez.
+
+Land a front flip over a train
+
+Land a front flip over the Visitor CenterCompleta un mortal hacia delante sobre la oficina de turismo.
+
+Land a front flip while listening to Symphony FMCompleta un mortal hacia delante mientras escuchas Symphony FM.
+
+Land your jump over a metro train
+
+The "Land the jump ..." bonus goals (speeds, vehicles, wanted levels and distances) are on Side activities, and more stunt jump challenges are on Challenges.
+
+How stunt jumps work (4)
+
+The game's help text on stunt jumps, in alphabetical order. The launch-site tip could also be about base jumps; the text doesn't say.
+
+Focus near the launch site to see an example of how to do the jump.Concéntrate cerca de la zona de despegue para ver un ejemplo de cómo hacer la acrobacia.
+
+Jump a vehicle using this ramp and land successfully.
+
+Jump off ramps, bridges, construction sites, and more. Test your skills using specific vehicles, and attempt aerial tricks. Check the map to see details of each challenge.
+
+Look for places to perform stunt jumps around Leonida. These include ramps, construction sites, and more. Track how many you've completed in the Progress menu. While jumping, use to control your vehicle in the air. Use to change the speed of the cinematic camera, or press to exit it. Tip: Each stunt jump has a unique challenge to complete. View the challenge in the map after the jump is discovered.
+
+The stunt jump notices and map labels are on Activities.
+
+Jumping onto a train (2)
+
+A jump challenge, once in meters and once in feet.
+
+Jump a motorcycle 23 meters or more and land on a moving train twice in 20 minutes.
+
+Jump a motorcycle 75 feet or more and land on a moving train twice in 20 minutes.
+
+Base jumps (4)
+
+The game's help text on base jumps, in alphabetical order.
+
+Equip a parachute to attempt this base jump Focus to see the cones that mark the jumping-off point.
+
+Focus to see the base jump checkpoints you need to hit.
+
+Leap off the tallest peaks and buildings in Leonida, and drop through checkpoints as fast as possible before parachuting onto the target.Salta desde los picos y edificios más altos de Leónida, y atraviesa puntos de control lo más rápido posible antes de abrir tu paracaídas y aterrizar en el objetivo.
+
+Perform base jumps from towers, clifftops, and other high places. Any you've discovered or completed can be viewed in the Progress menu. Press to deploy your parachute at the right moment. Press or to make sharp turns. Hold to descend faster or to slow down. Tip: You'll usually find a parachute at the site of a base jump.
+
+Base jump and stunt flight names are on Activities.
+
+Knife flights (2)
+
+A plane stunt description and the knife flight reward. That the first line describes the knife flights is our reading.
+
+Flip your airplane 90 degrees and slip through narrow gaps between tall buildings around Vice City.Inclina tu aeronave 90 grados y pasa por huecos estrechos entre edificios altos de Vice City.
+
+Lapwing Mallard with a unique livery. Awarded for completing knife flight stunts.
+
+Berserker sponsorship (6)
+
+Messages from the Berserker energy drink team and the rewards they unlock, in alphabetical order.
+
+Hey! This is the Brand Partnerships team over at BERSERKER energy drinks. We've been talking to some people in the MX space and you came up a few times as someone who's been getting some crazy air. We don't think you're sponsored right now? Think about reaching out if you're interested. We've sent you a unique Sanchez, be great to see you pull some air with it on Snapmatic!
+
+Hey! This is the Brand Partnerships team over at BERSERKER energy drinks. We've been talking to some people in the MX space and you're someone basically everyone is talking about as CRAZY prospect right now. We don't think you're sponsored at the moment? Think about reaching out if you're interested. We've sent you a unique Sanchez and a lump sum advance, no strings attached. Let us know!
+
+Hey! This is the Brand Partnerships team over at BERSERKER energy drinks. We've been talking to some people in the extreme sports space and you came up a few times as someone who's pulling some CRAZY base jumps right now. Are you sponsored at the moment? We've sent you some merch and a cash advance, no strings attached. Just call us if you're interested!
+
+The Berserker team are EXTREME fans of EXTREME people, but we assure you it is almost entirely NONSEXUAL for us! Thank you for STAYING BERSERK!El equipo Berserker adora ver a la gente EXTREMA, pero te aseguramos que no nos pone prácticamente nada cachondos. ¡Gracias por unirte al club de los BERSERKERS!
+
+You've unlocked Beserker parachutes at the Sundown Private Airfield in Waning Sands.Has desbloqueado los paracaídas Beserker en el aeródromo privado de Sundown de Waning Sands.
+
+You've unlocked a Beserker Sanchez at the Sundown Private Airfield in Waning Sands.Has desbloqueado un Beserker Sanchez en el aeródromo privado de Sundown de Waning Sands.
+
+More spot names (32)
+
+Place names in one style: overpasses, railroads, bridges, towers, parking structures and condos, many split by compass point. The text doesn't say what they label; that they are stunt flight or base jump spots is our guess. In alphabetical order.
+
+Dolly and Darrel Zimmermann Parking
+
+Fuzzard Drain Canal Railroad EastVía férrea del canal del desagüe de Fuzzard (este)
+
+Fuzzard Drain Canal Railroad WestVía férrea del canal del desagüe de Fuzzard (oeste)
+
+Goliath Global Quarry Railroad
+
+Harbor Environmental Center Tower
+
+LPL Tortoise Head Power Station
+
+Mile Zero Air Station South
+
+Mile Zero Air Station Southeast
+
+Mile Zero Air Station Southwest
+
+North Kelly County Overpass EastPaso elevado del condado de Kelly Norte (este)
+
+North Kelly County Overpass WestPaso elevado del condado de Kelly Norte (oeste)
+
+North Leonard County Overpass
+
+North Leonard County Overpass North
+
+North Mariana County Railroad SoutheastVía férrea del condado de Mariana Norte (sureste)
+
+North Mariana County Railroad SouthwestVía férrea del condado de Mariana Norte (suroeste)
+
+North Mariana County Railroad WestVía férrea del condado de Mariana Norte (oeste)
+
+Peacock Bay Luxury Condominiums EastLuxury Condominiums Bahía de Peacock (este)
+
+Peacock Bay Luxury Condominiums North
+
+Peacock Bay Luxury Condominiums SouthLuxury Condominiums Bahía de Peacock (sur)
+
+Richard Barebone Overpass East
+
+Richard Barebone Overpass NorthPaso elevado de Richard Barebone (norte)
+
+Richard Barebone Overpass South
+
+Richard Barebone Overpass West
+
+South Leonard County Railroad NorthVía férrea del condado de Leonard Sur (norte)
+
+South Leonard County Railroad South
+
+South Vice-Dale County OverpassPaso elevado del condado de Vice-Dale Sur
+
+Tisha-Wocka Flea Market Bridge
+
+Tucker's Citrus Farms Water TowerTorre de agua de la granja de cítricos Tucker's
+
+Valdemar on the River Parking NorthAparcamiento de Valdemar on the River (norte)
+
+Valdemar on the River Parking South
+
+Vice City Shopping Plaza Parking
+
+West Vice-Dale County Broken BridgePuente destrozado del condado de Vice-Dale Oeste
+
+Source
+
+Every line comes from the text in the game files of GTA VI (version 1.0.2.1, Xbox Series), with the Spanish (Spain) text where we could pair it. The summary at the top, the sections, the order of the objectives and the headings are ours. Some posts contain strong language, as in the game.
+
+Spotted a mistake? Tell us on Discord.
+
+More lists
+
+More challengesRobberiesDrug labsMore placesMissing personsHome lifeRacesGarages and vehiclesMore unique carsBuckMe bankMemesPetsWellnessMore tipsCryptoFurriesMagazinesNavy ORCAsPranks and challengesBooksJournals and notesWinesComicsBurg IndustriesAhol Sniffs GlueCamila FuentesKirk and Mr MangroveAbandoned placesBeefslapValentinaKilltelligencePreppersMattia and KatPresident RussoDodos Rising1010 muralsFire tower logsHalifaxGiorgioPeeweesTyroneNavarro familyWymanKordellAbeCalRaulBrian and DonnieBoobieDunkFOILEDReal DimezBillyKentonNo FlushersCellericaPapa AudacityRules and quick tipsGangs and gang operationsGyms and fitnessCar thefts and robbery jobsSide activitiesWAiNK app descriptionsFishing guideControls: every buttonCheatsUnique cars and where to find themWildlife field guideTrading cardsNews articlesTV news broadcastsTreasure: doubloons and meteoritesHow to play, in the game's own wordsBars, food and storesArcade perks (zombie survival)ChallengesFood and drinksActivities: races, mini golf, shooting ranges and moreShops and what they sell
+

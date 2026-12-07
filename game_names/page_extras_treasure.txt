@@ -1,0 +1,409 @@
+PAGE: Treasure: doubloons and meteorites
+Source: https://six.mics.dev/extras/treasure
+========================================================================
+GTA VI · From the game's own text
+
+Treasure: doubloons and meteorites
+
+45 treasures from the game's item list, grouped as doubloons, meteorites and shipwreck and ancient treasure, with the game's own descriptions.
+
+Open the searchable list
+
+Doubloons 6
+
+Gold Doubloon Doblón de oro
+
+Shiny Doubloon Doblón brillante
+
+A shiny gold piece.
+
+Una moneda de oro reluciente.
+
+Worn Doubloon Doblón gastado
+
+A worn gold piece.
+
+Una moneda de oro deslucida.
+
+Stained Doubloon Doblón sucio
+
+A stained gold piece.
+
+Una moneda de oro sucia.
+
+Rusty Doubloon Doblón oxidado
+
+A rusted gold piece.
+
+Una moneda de oro oxidada.
+
+Battered Doubloon Doblón estropeado
+
+A battered gold piece.
+
+Una moneda de oro estropeada.
+
+Meteorites 3
+
+Martian Meteorite Meteorito marciano
+
+Lunar Meteorite Meteorito lunar
+
+Iron Meteorite Meteorito de hierro
+
+Shipwreck and ancient treasure 36
+
+Ancient Bracelet Pulsera antigua
+
+A solid gold bracelet.
+
+Una pulsera de oro macizo.
+
+Ancient Ceremonial Mask Máscara ceremonial antigua
+
+A golden death mask depicting a deity.
+
+Una máscara funeraria de oro que evoca a una divinidad.
+
+Ancient Ingot Lingote antiguo
+
+Ancient Snuff Box Caja de rapé antigua
+
+An ancient gold container used for tobacco.
+
+Un antiguo recipiente de oro que servía para guardar tabaco.
+
+Antique Candlestick Candelero antiguo
+
+A solid silver candle holder.
+
+Una estructura de plata maciza concebida para sujetar velas.
+
+Astrolabe Astrolabio
+
+A solid gold instrument used in astronomy.
+
+Antiguo instrumento astronómico de oro macizo.
+
+Avian Plate Plato aviar
+
+A solid gold plate shaped like a pelican.
+
+Un plato de oro macizo con forma de pelícano.
+
+Brass Spyglass Catalejo de latón
+
+A small brass spyglass, manufactured in England.
+
+Un pequeño catalejo de azófar manufacturado en Inglaterra.
+
+Captains Whistle Silbato del capitán
+
+A solid brass whistle, used to arouse seamen.
+
+Un silbato de latón robusto con el que el capitán enardecía a sus marineros.
+
+Ceramic Pirate Pirata de cerámica
+
+A ceramic figurine of a skeletal pirate.
+
+Figurilla en cerámica de un pirata esquelético.
+
+Ceremonial Bowl Cuenco ceremonial
+
+A solid gold bowl.
+
+Un cuenco de oro macizo.
+
+Ceremonial Knife Cuchillo ceremonial
+
+A solid gold knife with a warrior-shaped handle.
+
+Un puñal de oro macizo con un soldado tallado en la empuñadura.
+
+Ceremonial Plate Plato ceremonial
+
+A large golden plate depicting a grinning face.
+
+Un gran plato de oro con un rostro sonriente grabado.
+
+Ceremonial Spoon Cuchara ceremonial
+
+A large serving spoon with a decorative handle.
+
+Una gran cuchara para servir con la empuñadura ornamentada.
+
+Dividing Compass Compás
+
+A solid brass tool used for navigation.
+
+Herramienta de latón macizo que se utilizaba en navegación.
+
+Dragon Pipe Pipa de dragón
+
+An ivory pipe engraved with a dragon and scales.
+
+Una piza de marfil con grabados de dragones y escamas.
+
+Golden Chalice Cáliz de oro
+
+Golden Fish Pez dorado
+
+Golden Glove Guante dorado
+
+A solid gold glove adorned with a jade ring.
+
+Un guantelete de oro macizo engalanado con un anillo de jade.
+
+Golden Llama Llama dorada
+
+A solid gold figurine of a llama.
+
+Una llama esculpida en oro macizo.
+
+Golden Pendant Colgante dorado
+
+A pendant believed to bring wealth and fortune to the wearer.
+
+Se creía que este colgante traía riquezas y fortuna a su portador.
+
+Golden Statuette Estatuilla de oro
+
+A small gold statue of a bearded man.
+
+Pequeña estatua en oro de un hombre barbudo.
+
+Ivory Saint Santo de marfil
+
+An ivory figurine of an unknown saint.
+
+Figurilla de marfil que representa a un santo sin identificar.
+
+Ivory Sundial Reloj solar de marfil
+
+An ivory diptych dial used to tell the time.
+
+Reloj díptico de marfil que indicaba la hora.
+
+Jade-Eye Cup Grial con jade
+
+A solid gold cup adorned with jade.
+
+Una copa de oro macizo adornada con jade.
+
+Jade-Lobe Tankard Jarra con dilataciones de jade
+
+A gold tankard shaped like a human head.
+
+Un vaso de oro con forma de cabeza humana.
+
+Lover's Grail Grial del amante
+
+Naval Hourglass Reloj de arena naval
+
+A solid brass hourglass.
+
+Un reloj de arena de latón macizo.
+
+Ornate Pocket Watch Reloj de bolsillo adornado
+
+A solid gold and intricately engraved pocket watch.
+
+Un reloj de bolsillo de oro macizo con intrincadas filigranas.
+
+Pewter Gauntlet Guantelete de estaño
+
+An antique pewter gauntlet.
+
+Un antiguo guantelete de peltre.
+
+Pirate's Buckle Hebilla de pirata
+
+A solid silver belt buckle depicting two pirates, presumably lovers.
+
+Hebilla de plata maciza para el cinto que representa a una pareja de piratas, amantes seguramente.
+
+Purple Gemstone Gema morada
+
+A large chunk of purple sapphire.
+
+Una roca grande de zafiro púrpura.
+
+Sacred Necklace Collar ceremonial
+
+A golden ceremonial necklace.
+
+Un collar de oro con fines ceremoniales.
+
+Santa Sierra Bell Campana de Santa Sierra
+
+A brass bell belonging to the sunken Santa Sierra ship.
+
+Una campana de latón sustraída de la naufragada urca de Santa Sierra.
+
+Serpentine Statue Estatua de serpiente
+
+An ivory statue of a serpent with amethyst eyes.
+
+Una serpiente de marfil con amatistas en los ojos.
+
+Silver Hip Flask Petaca de plata
+
+A solid silver hip flask, manufactured in England.
+
+Una petaca de plata maciza manufacturada en Inglaterra.
+
+Shipwrecks and dive sites 18
+
+Descriptions and objectives for the wrecks and dive sites you search. The text doesn't say which description goes with which objective. In alphabetical order.
+
+A Spanish cargo shipwreck in the Leonida coast.
+
+A popular Leonidan shipwreck of Imperial Spanish origin.Un naufragio muy popular en Leónida que se remonta a los tiempos del Imperio español.
+
+A prominent Leonidan dive site between Bobcat Key and Belpoint Island.Un popular destino de buceo en Leónida enclavado entre Cayo Lince y la Isla de Belpoint.
+
+A sunken Spanish galleon off the Leonida Keys.
+
+A wrecked Spanish cargo vessel off the coast of Key Lento.
+
+A wrecked Spanish treasure ship in the Keys.
+
+An iconic Leonidan dive spot situated just off Bobcat Key.
+
+Find all 11 ocean black hole wrecks.
+
+Return to this shipwreck and search for any remaining treasure.Regresa a este naufragio y busca los tesoros que puedan quedar.
+
+Scuba gear can sometimes be found at docks
+
+Search a 17th century shipwreck for old maritime instruments and equipment.Busca un naufragio del siglo XVII que transportaba equipo e instrumentos marítimos antiguos.
+
+Search a shipwreck that was known to be carrying part of a haul of Incan gold.
+
+Search a shipwreck with a hoard of relics from across the world.
+
+Search a sunken ship off the coast of Key Lento, rumored to have been carrying gold relics.
+
+Search another ship from the sunken armada carrying Incan gold treasures.Busca otro barco hundido que transportaba tesoros de oro incas para la Armada.
+
+Search the dive site for treasure.Busca tesoros en los puntos de buceo.
+
+Search the shipwreck found at this dive site near Belpoint.
+
+Search this dive site in the depths of Leonida Bay.Explora este punto de buceo en aguas profundas de la bahía de Leónida.
+
+Who buys your finds 3
+
+Labels for the places that buy treasure and meteorites. In alphabetical order.
+
+Owner of Island Dreams Boat Charters in Key Lento. Buys treasure discovered on the ocean floor.Propietario del servicio de alquiler de barcos Island Dreams, en Cayo Lento. Compra tesoros sacados del fondo del océano.
+
+Pawn shop that buys collectibles, like cards and meteorites
+
+Pawn shop that buys meteorites
+
+Texts about the wrecks 19
+
+Messages about doubloons, meteorites and clearing the wrecks. One names the shop, Island Dreams; the text doesn't say who sends the rest, but they talk about the same finds and the same shop, so we think most come from its owner. The order is our best guess; the text doesn't number them.
+
+Hey Jason! Was good meeting u man. My shop's called Island Dreams, come by when u can n we talkHola Jason! Me encantó conocerte tío. Mi tienda se llama Island Dreams, pásate cuando puedas y hablamos
+
+Ey stop by the shop man. Got some info on these doubloons
+
+Eh thats probably a piece of meteorite. You'll find a bunch of those all over. I'll buy what u find. There's people on Lifeinvader Marketplace pay GOOD money for them. Supposed to boost ur vitality. Probably bullshit but the $$$ is real, yuh know? And I'll take any doubloons too don't forget.
+
+Eyyyy, I'll take more of them doubloons for sure. Oh and keep an eye out for pieces of meteorite too. They're all over. I'll buy what u find. There's people on Lifeinvader Marketplace pay GOOD money for them. Supposed to boost ur vitality. Probably bullshit but the $$$ is real, yuh know?Eyyy, venga para acá esos doblones, claro que sí. Ah, y al loro con los fragmentos de meteorito, que los hay a puñados. Te compro lo que encuentres. En la sección de compraventa de Lifeinvader hay gente dispuesta a soltar un pastizal por ellos, se creen que dan vitalidad. Una gilipollez seguramente, pero los $$$ sí que son de verdad.
+
+Hey Lucia! We gettin to the money eh? I'll take more of them doubloons for sure. Bring it down to my shop and I'll take a look! Oh and keep an eye out for pieces of meteorite too. They're all over. I'll buy what u find. There's people on Lifeinvader Marketplace pay GOOD money for them. Supposed to boost ur vitality. Probably bullshit but the $$$ is real, yuh know?Hola Lucía! Nos vamos a montar en el dólar eh? Venga para acá esos doblones, claro que sí. Tráelos a la tienda y les echo un ojo. Ah, y al loro con los fragmentos de meteorito, que los hay a puñados. Te compro lo que encuentres. En la sección de compraventa de Lifeinvader hay gente dispuesta a soltar un pastizal por ellos, se creen que dan vitalidad. Una gilipollez seguramente, pero los $$$ sí que son de verdad.
+
+Hey Lucia! We gettin to the money eh? Thats probably a piece of meteorite. They're all over. I'll buy what u find. There's people on Lifeinvader Marketplace pay GOOD money for them. Supposed to boost ur vitality. Probably bullshit but the $$$ is real, yuh know? And I'll take any doubloons yuh find on wrecks too don't forget.Hola Lucía! Nos vamos a montar en el dólar eh? Eso va a ser un cacho de meteorito. Te vas a hartar de encontrarlos, y yo te los compro todos. En la sección de compraventa de Lifeinvader hay gente dispuesta a soltar un pastizal por ellos, se creen que dan vitalidad. Una gilipollez seguramente, pero los $$$ sí que son de verdad. También me interesan los doblones que encuentres en naufragios, acuérdate.
+
+Oh n if u find any more of dem doubloons, I'll take em! Meteorites too. Think we could get a gooood priceAh y si pillas más doblones, tráemelos! Y meteoritos también. Seguro q sacamos un pastón
+
+Still can't believe u found them doubloons. U got that luck boy. Need u out there on these wrecks man.Todavía no me creo que te toparas con esos doblones. Menuda suerte tienes. Te necesito ahí fuera, entre naufragios.
+
+How u gettin on with those wrecks? Stop by the shop so we can look at what u found
+
+No rush, the wrecks not going nowhere
+
+Dropped off scuba to yuh boat man. Happy hunting!
+
+All the goods from the bobcat dive site sold easy. Heres yuh $Se ha vendido enseguida todo lo del sitio de buceo del lince. Toma tu pasta
+
+Hey hey, I got all the wrecks cleared.
+
+Eyyyy u done good so far guys. Need to pause them wrecks til I find summore. Gonna look out for buyers on the haul we got so far.Chavales os estáis luciendo. Pararemos un tiempo hasta dar con nuevos naufragios. Estaré pendiente de posibles compradores para el botín que hemos reunido
+
+U done good so far man. Need to pause them wrecks til I find summore. Gonna look out for buyers on the haul we got so far.
+
+Eyyy wuz good bredda? Still on the hunt eh? Good man, lemme see what u found. I'll take care of itEyyy q te cuentas tío? Sigues cazando eh? Bien tío, a ver q has encontrado. Yo me encargo
+
+Long Lost Lu, where u been girl? Glad u still on the hunt. Lemme see what u got n I'll get us someCuánto tiempo Lu, dónde has estado tía? Me alegra q sigas cazando. Enséñame q tienes y yo nos consigo
+
+King of the treasure hunters! Bring me what u got
+
+Jason! I bought shithead's old boat. The Reaper's Fortune. God rest his soul. A real fine ship but I figure she make a worthy gift for my treasure hunting partner!! She's at mine when u ready to collectJason! He comprado el viejo barco de ese pobre infeliz. La Fortuna de la Parca. Descanse en paz. Es un barquito estupendo, y me pareció muy buen regalo para mi socio cazatesoros!! Cuando quieras recogerlo, está en mi casa
+
+More buyer lines 3
+
+Not counted in the 45 in the title. A shorter wording of the buyer's "We gettin to the money" text, a "get rich" text in the same style (that it's the same buyer is our reading), and a description of a solid gold cup with rubies; the Golden Chalice above has no description, and that this is it is our guess. In alphabetical order.
+
+A solid gold cup adorned with rubies.
+
+Alright Lucia! We gettin to the money eh? Bring it down to my shop and I'll take a look.
+
+Bring me what u got n we get rich!!Tráeme lo que tengas que nos vamos a forrar!!
+
+A gold bar 1
+
+One more item description in the same style as the treasure descriptions above. The text doesn't name the item, and whether it is one of the treasures is our guess. Not counted in the 45 in the title.
+
+A crude and roughly shaped bar of solid gold.Un tosco lingote de oro macizo.
+
+One more buyer reply 1
+
+A reply to Jason calling him "bredda", like the buyer texts above, saying he'll see what he can get. That it's the same buyer is our reading. Not counted in the 45 in the title.
+
+Jason! Good to hear from u bredda! I'll see what I can get for sureJason! Me alegra saber de ti! A ver q puedo sacar
+
+A reply to Lu 1
+
+One more reply in the buyer's style ("Eyyy"), this time to Lu. That it's the same buyer is our reading. Not counted in the 45 in the title.
+
+Eyyy happy to hear from u Lu! U know what to do. We got money to get!Eyyy me alegra saber de ti Lu! Ya sabes q hacer. Ha sacar dinerito!
+
+More buyer texts 4
+
+Four more texts in the buyer's style ("eh", "u"): one sold "the whole collection from belpoint strait" (Belpoint Island is near a dive site above), the rest ask you to keep bringing finds. That it's the same buyer is our reading. Not counted in the 45 in the title. In alphabetical order.
+
+Eyyyy got a present for u. Sold the whole collection from belpoint strait!
+
+Lu, u a stranger now eh? All good girl, u drop it off n I take care of the rest
+
+Lucia! Still doin yuh thing eh? Guess I gotta do my thing now I'll get it sold!
+
+Thx amigo! U find anything else AND I MEAN ANYTHING u bring it 2 meGracias colega! Si encuentras otra cosa CUALQUIER COSA me la traes
+
+Sent yuh $ 1
+
+One more short text in the buyer's style ("u", "yuh"): got everything, money sent. That it's the same buyer is our reading. Not counted in the 45 in the title.
+
+Got everything, u solid! Sent yuh $Lo tengo todo, crack. Te envío la pasta
+
+A reward found 1
+
+A notice that you've found one of the rewards for a location and can leave or search for more. Putting it with treasure is our guess; the text doesn't say what kind of location. Not counted in the 45 in the title.
+
+You've found one of the rewards for this location. You can leave the area or search for more.Has encontrado una de las recompensas de esta ubicación. Puedes abandonar la zona o seguir buscando.
+
+Source
+
+Names and descriptions come from the text in the game files of GTA VI (version 1.0.2.1, Xbox Series), with the Spanish (Spain) text where the game has it. Groups are ours, made from the wording.
+
+Spotted a mistake? Tell us on Discord.
+
+More lists
+
+More challengesStunt jumpsDrug labsMore placesMissing personsHome lifeRacesGarages and vehiclesMore unique carsBuckMe bankMemesPetsWellnessMore tipsCryptoFurriesMagazinesNavy ORCAsPranks and challengesBooksJournals and notesWinesComicsBurg IndustriesAhol Sniffs GlueCamila FuentesKirk and Mr MangroveAbandoned placesBeefslapValentinaKilltelligencePreppersMattia and KatPresident RussoDodos Rising1010 muralsFire tower logsHalifaxGiorgioPeeweesTyroneNavarro familyWymanKordellAbeCalRaulBrian and DonnieBoobieDunkFOILEDReal DimezBillyKentonNo FlushersCellericaPapa AudacityRules and quick tipsGangs and gang operationsGyms and fitnessCar thefts and robbery jobsSide activitiesWAiNK app descriptionsFishing guideControls: every buttonCheatsUnique cars and where to find themWildlife field guideTrading cardsNews articlesTV news broadcastsHow to play, in the game's own wordsRobbery targets and gang hideoutsBars, food and storesArcade perks (zombie survival)ChallengesFood and drinksActivities: races, mini golf, shooting ranges and moreShops and what they sell
+

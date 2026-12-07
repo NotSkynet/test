@@ -1,0 +1,681 @@
+PAGE: More tips from the game
+Source: https://six.mics.dev/extras/tips
+========================================================================
+GTA VI · From the game's own text
+
+More tips from the game
+
+More of the help texts and button prompts GTA VI shows, beyond those on How to play, Controls and Rules. The text in the game files leaves out the button icons, so where a line reads "press to ..." or "hold to ..." the game shows a button there; we keep the lines as they are. Many come in two near-identical versions (for example "Hold" and "Hold and release"); we show both. The topic groups are ours, and lines are in alphabetical order within each group.
+
+Robberies (4)
+
+Approach a counter and press to smash the glass and grab the jewelry.
+
+Banks and payday loans are high-value robbery targets, and can be found across Leonida. Check the map index for a list of known locations. Plan your approach, make sure you're well equipped, and consider bringing your partner. Some larger banks have vaults which can be accessed as you progress further into Jason and Lucia's story. Tip: Coordinate with your partner to handle crowds, carry more stash bags, or tactically plan a getaway.
+
+Press to threaten the tellerPulsa para amenazar al personal de caja.
+
+Use to aim at the teller
+
+During missions (8)
+
+Approach the guard from behind
+
+Hold and release to look at JoeyMantén pulsado y suelta para mirar a Joey.
+
+Hold to interact with Andrew
+
+Hold to look at Joey
+
+Press to check your cash and BuckMe balance and use the app to send cash to Lorena.Pulsa para ver tus saldos de efectivo y BuckMe, y usa la aplicación para enviar dinero a Lorena.
+
+Press to greet JoeyPulsa para saludar a Joey.
+
+Press to scope out the deal
+
+Use Kyle's duster to spray the farm's strawberry crop.Usa la avioneta fumigadora de Kyle para rociar la plantación de fresas de la granja.
+
+Jason, Lucia and your partner (14)
+
+Check in on your partner by messaging them on WhatUp Staying in touch regularly can help with your relationship. When Jason and Lucia are together, you can often use to also check in and have a conversation. Tip: You can sometimes hold hands with to show affection.
+
+Hold and release then press to meet back up with your partner.Mantén pulsado y suelta. Luego, pulsa para volver a reunirte con tu pareja.
+
+Hold and release then press to switch to.
+
+Hold and release to interact with your partner.
+
+Hold then press next to your partner to hand over a bag.
+
+Hold then press to meet back up with your partner.
+
+Hold then press to switch to.
+
+Hold to ask Jason to join you for activities like mini golf.Mantén pulsado para pedirle a Jason que se una a actividades como el minigolf.
+
+Hold to ask Lucia to join you for activities like mini golf.Mantén pulsado para pedirle a Lucía que se una a actividades como jugar al minigolf.
+
+Hold to interact with someone near you.
+
+Hold to interact with your partner.Mantén pulsado para interactuar con tu pareja.
+
+Hold to meet up with your partner and access other partner actions.
+
+Use to switch to Jason. Each character may have different tasks and opportunities.
+
+Use to switch to Lucia. Each character may have different tasks and opportunities.
+
+Health and focus (6)
+
+Hold and press to heal
+
+Hold and release then press to healMantén pulsado y suelta. Luego, pulsa para curarte.
+
+Press to stop focusing
+
+Press to view your current health stamina and focus and check your cash balance.
+
+Use the shower or sink at your safehouse to restore and temporarily buff your focus. You can also freshen up in restrooms or stores around Leonida. Tip: Having bloodstains on you may raise suspicion from the cops. You can shower to clean yourself up.
+
+Use to select pills
+
+Money, shops and clothes (10)
+
+Hold then press to buy items when near the clerk.Mantén pulsado y luego pulsa para comprar objetos cuando estés cerca del dependiente.
+
+Hold to talk to the clerk
+
+Press to begin browsing clothing items.Pulsa para ver prendas de vestir.
+
+Press to browse the shop menu
+
+Press to view your BuckMe account balance at any time.
+
+Use an ATM to deposit pocket cash into your BuckMe checking account, or to make a withdrawal. You can lose all your pocket cash if you're busted or wasted. BuckMe is more secure, so make regular deposits at an ATM. Tip: The BuckMe app has an ATM Finder, which will set a destination to the nearest ATM.
+
+Use the index or BuckMe to find nearby ATMsArmería Prestige
+
+Use the wardrobe in your safehouse to change your clothes. It contains any clothing you've bought at stores. While choosing your clothes, examine your appearance by using to spin around or to zoom in. While zoomed in, use to focus on different items of clothing. Tip: You can also change clothes in the changing room at some stores.
+
+Use the wardrobe to access your clothes and outfits.Usa el armario para acceder a tu ropa y tus indumentarias.
+
+Use the wardrobe to manage accessories, like masks, headwear, and eyewear. You can put on or take off accessories in your loadout. You can also add up to three of each type of accessory to the trunk of your personal vehicle to change on the go. Change your accessories to prevent the cops from recognizing you after a crime. Be sure to change all the accessories you're wearing Tip: Save any found accessories in the wardrobe so you don't lose them when changing outfits.
+
+Police (4)
+
+Hold and ask to distract the cops while you escape.
+
+Hold and release and ask to distract the cops while you escape.Mantén pulsado y suelta para pedirle a que distraiga a la policía mientras huyes.
+
+Killing cops will provoke a more aggressive police response. Aim at non-lethal areas or body armor to incapacitate them without raising the stakes. You can also hold off the cops with suppressing fire, slowing their approach without hitting them. Tip: Fire your sidearm while driving by pressing
+
+Press to climb or vault over walls and fences to help lose the cops.Pulsa para trepar o saltar por encima de muros y vallas cuando intentas escapar de la policía.
+
+Breaking into vehicles (9)
+
+Hold to open WAiNK on your phone to check a vehicle's specs and info.Mantén pulsado para abrir WAiNK en tu teléfono y ver las especificaciones e información de un vehículo.
+
+Hold to quickly open WAiNK then hold to scan a vehicle. Scanning will show a vehicle's stats, condition, and what kind of security it has installed, including alarms and trackers You can also approach the hood of a vehicle you've been in and press to check the engine and view its details. Tip: View a vehicle's info while driving it by holding
+
+Hold to quickly open WAiNK then hold to scan a vehicle. Scanning will show a vehicle's stats, condition, and what kind of security it has installed, including alarms and trackers You can also approach the hood of a vehicle you've been in and press to check the engine and view its details. Tip: View a vehicle's info while driving it by holding and releasing
+
+Use WAiNK to check a vehicle's securityUsa WAiNK para comprobar la seguridad de un vehículo.
+
+Use the WAiNK app to scan vehicles and points of interest for additional info.
+
+Use to fill the semi-circle and hotwire the vehicle.
+
+Use to find the right spot to fill the circle quickly and break the lock.Usa para encontrar el punto ideal para llenar el círculo rápidamente y romper la cerradura.
+
+Use to line up and fill the circle to clone the key and break into the car.Usa para alinear y llenar el círculo, y así clonar la llave y entrar en el coche.
+
+Use to match the speed of the moving bar and break open the lock faster.
+
+Fishing (12)
+
+Hold and press to attract fish. Press when you feel a bite.
+
+Hold and pull down to attract fish. Press when you feel a bite.
+
+Hold for longer before releasing to cast the line further.
+
+Hold to grip the reel
+
+Hold to grip the rod
+
+Hold to pull the rod backMantén pulsado para echar la caña hacia atrás.
+
+Press to attract fish then press when you feel a bitePulsa para atraer peces y luego pulsa cuando piquen.
+
+Press to grip the reelPulsa para sujetar el carrete.
+
+Press to grip the rod
+
+Use a boat and fish in deeper water to increase your chances of catching large oceanic fish.Usa un barco y pesca en aguas más profundas para aumentar tus probabilidades de capturar peces grandes del océano.
+
+Use to control the fish while it's strugglingUsa para dominar al pez mientras forcejea.
+
+Use to control the fish while it's struggling.Usa para controlar al pez mientras está forcejeando.
+
+Hunting (4)
+
+Hold to show info about the speciesMantén pulsado para ver información sobre la especie.
+
+Hold to study the deer
+
+Press while looking at a trail to track an animalPulsa al mirar un rastro para seguir a un animal.
+
+Use the to get a perfect kill on this animal. Study animals to see if a weapon is recommended.Usa tu para abatir a este animal limpiamente. Analiza bien a los animales para ver si se recomienda alguna arma en concreto.
+
+Swimming and diving (4)
+
+Approach a body of water and press to dive in, or hold to perform a trick. When in the water, hold to dive deeper or to surface. Tip: While underwater, hold to strafe in the water or swim backwards.
+
+Approach a body of water and press to dive in, or hold to perform a trick. When in the water, hold to dive deeper or to surface. Tip: While underwater, press to strafe in the water or swim backwards.
+
+Hold to slow down as you descend and approach the water.
+
+Use scuba gear to dive down to the shipwreck and search the seabed for treasure.Usa equipo de buceo para sumergirte hasta el naufragio y buscar tesoros en el lecho marino.
+
+Flying (4)
+
+Hold to hover down and up.
+
+Hold to take off and climb
+
+Use to descend
+
+Use to take off
+
+Driving, cycling and vehicles (23)
+
+Approach a vehicle from the front or the back and use to push it. Hold to shove it harder. This can be handy if your vehicle is out of fuel or otherwise immobilized. Tip: If your vehicle lands on its side or roof, approach it and hold to try and shove it back onto its wheels.
+
+Approach the speaker to order from the drive-thru.
+
+Hold and release to access the radio and vehicle controls.Mantén pulsado y suelta para acceder a la radio y a los controles del vehículo.
+
+Hold and release to view and adjust your camera settings in a vehicle.
+
+Hold and release to view your vehicle optionsMantén pulsado y suelta para ver tus opciones de vehículo.
+
+Hold to access the radio and vehicle controls.
+
+Hold to activate KERS for a speed boost. Recharge KERS by braking.Mantén pulsado para activar el freno regenerativo y conseguir un acelerón temporal. Recárgalo frenando.
+
+Hold to activate nitrous
+
+Hold to bring up the quick options, then press to access the vehicle controls menu.
+
+Hold to exit cinematic camera.Mantén pulsado para salir de la cámara cinematográfica.
+
+Hold to paddle. Repeatedly tap to speed up.
+
+Hold to pedal. Repeatedly tap or hold to speed up.Mantén pulsado para pedalear. Pulsa repetidamente o mantén pulsado para acelerar.
+
+Hold to pedal. Repeatedly tap to speed up.Mantén pulsado para pedalear. Pulsa repetidamente para acelerar.
+
+Hold to reverse.Mantén pulsado para dar marcha atrás.
+
+Hold to view and adjust your camera settings in a vehicle.
+
+Hold to view your vehicle options
+
+Press to activate nitrous
+
+Press to focus on vehicle trails when your weapon is unequipped while driving.
+
+Press while in a vehicle to give the middle finger. Press to yell at nearby pedestrians or drivers.
+
+Use near the roof of your vehicle then hold to try shoving it back on its wheels.
+
+Use the Scooter Bros app or check the engine to tow and repair your vehicle.
+
+Use the Scooter Bros app to tow and repair your vehicle.Usa la aplicación Scooter Bros para remolcar y reparar tu vehículo.
+
+Use to choose a radio station
+
+Gym workouts (18)
+
+Hold and and press to lift and flip the tire.
+
+Hold and to lift the bar and gradually release to lower.Mantén pulsados y para levantar la barra y suelta poco a poco para bajarla.
+
+Hold and to lift the weight and gradually release to lower.Mantén pulsados y para levantar el peso y suelta poco a poco para bajarlo.
+
+Hold and to lift yourself and gradually release to lower.
+
+Hold and to pull the bar and gradually release to return.
+
+Hold and to pull the handles and gradually release to return.Mantén pulsados y para tirar de los agarres y suelta poco a poco para devolverlos a su posición inicial.
+
+Hold and to push the handles and gradually release to return.
+
+Hold and to swing the kettlebell up and release at the top of the rep to lower.Mantén pulsados y para balancear la kettlebell y suelta en lo más alto de la repetición para bajarla.
+
+Hold and/or to lift a dumbbell and gradually release to lower.Mantén pulsado y/o para levantar una mancuerna y suelta poco a poco para bajarla.
+
+Press or to lift a dumbbell and press again to lower.Pulsa o para levantar una mancuerna y pulsa otra vez para bajarla.
+
+Press or to lift and flip the tire.Pulsa o para levantar y bajar el neumático.
+
+Press or to lift and lower the bar.
+
+Press or to lift the bar and press again to lower.Pulsa o para levantar la barra y pulsa otra vez para bajarla.
+
+Press or to lift the weight and press again to lower.Pulsa o para levantar el peso y pulsa otra vez para bajarlo.
+
+Press or to lift yourself and press again to lower.
+
+Press or to pull the bar and press again to lower.
+
+Press or to pull the handles and press again to return.
+
+Press or to push the handles and press again to return.
+
+Activities and gear (16)
+
+Hold to aim when near the table
+
+Hold to grip the putter
+
+Hold to start dancing
+
+Press to add flair.Pulsa para contonearte.
+
+Press to aim when near the table
+
+Press to equip your binoculars
+
+Press to equip your metal detector
+
+Press to grip the putter
+
+Press to pull the cue back
+
+Use or hold to pull the cue backUsa o mantén pulsado para preparar el golpe.
+
+Use or hold to swing the putter
+
+Use or to select your binoculars
+
+Use or to select your metal detectorUsa o para seleccionar el detector de metales.
+
+Use to hit the ball
+
+Use to select your binoculars
+
+Use to select your metal detectorUsa para seleccionar el detector de metales.
+
+Weapons, combat and loadout (27)
+
+Hold and release then press to access your helmet from your loadout.
+
+Hold and release then press to view your items
+
+Hold then press to access your helmet from your loadout.
+
+Hold then press to view your itemsMantén pulsado y luego pulsa para ver tus objetos.
+
+Press to access your itemsPulsa para acceder a tus objetos.
+
+Press to aimPulsa para apuntar.
+
+Press to attack
+
+Press to close your loadoutPulsa para cerrar el arsenal.
+
+Press to crouch. While crouched, you'll be harder to detect and moving slowly will reduce the amount of noise you make. Hold when you sneak up behind an enemy to grab them, then repeatedly press to perform a stealth takedown. Tip: If you notice an enemy is starting to detect your location, find cover quick and get out of their line of sight.
+
+Press to equip a weapon
+
+Press to equip the gun
+
+Press to go back to your weapons and equipmentPulsa para volver a tus armas y equipo.
+
+Press to pick up weapon.
+
+Press to quickly equip or holster your gun.
+
+Press to shootPulsa para golpear.
+
+Press to switch to the weapon just picked up.
+
+Press to take cover.
+
+Press while aiming a firearm to use combat focus. Combat focus sharpens your senses, slows time, and highlights vulnerable spots on enemies. Shots to red areas are lethal. Shots to yellow areas are non-lethal but will incapacitate the target. Combat focus drains your focus bar and will end when it's fully depleted. Tip: Your focus bar will refill over time. Restore or buff it by showering or freshening up at a sink.
+
+Press while aiming to quickly swap between weapons.
+
+Press while aiming to toggle your tactical flashlight.Pulsa mientras apuntas para activar la linterna táctica.
+
+Use combat focus while aiming to see vulnerable areas to target on vehicles.
+
+Use gas cans to start fires. Hold to pour the fuel.
+
+Use to fireUsa para disparar.
+
+Use to select a gun
+
+Use to shootUsa para golpear.
+
+Use your flashlight to look around.Usa la linterna para mirar a tu alrededor.
+
+While unarmed or equipped with a melee weapon, press to attack, or hold for a heavy attack. Hold to grapple your opponent. While grappling, press to perform a follow-up attack. Hold to put your opponent in a vulnerable position. Tip: Melee attacks drain your stamina bar If it's completely drained, your attacks will be less effective until you recover.
+
+Phone, map and HUD (33)
+
+Hold and release to quickly view nearby tasks and locations.Mantén pulsado y suelta para ver rápidamente las tareas y ubicaciones cercanas.
+
+Hold and release to view nearby locations and set a new destination.
+
+Hold and release to view the drop locations and set your first destination.
+
+Hold to quickly view nearby tasks and locations.
+
+Hold to see all points of interest and blips for active tasks.
+
+Hold to view nearby locations and set a new destination.
+
+Hold to view the drop locations and set your first destination.
+
+Hold to view the map.Mantén pulsado para ver el mapa.
+
+Open the map from the Pause menu
+
+Open the map from the Pause menu or hold and release to check what's nearby.
+
+Open the map from the Pause menu or hold to check what's nearby.
+
+Open the map or hold and release to check what's nearby.
+
+Open the map or hold to check what's nearby.
+
+Open the map using the Pause menu then press to set a destination You can also set a destination while using quick navigation by holding and pressing on an in-world marker. Tip: You can only set one destination at a time, but can add multiple markers to the map to help remember useful locations.
+
+Open the map using the Pause menu then press to set a destination You can also set a destination while using quick navigation by holding and releasing and pressing on an in-world marker. Tip: You can only set one destination at a time, but can add multiple markers to the map to help remember useful locations.
+
+Press to go back to the indexPulsa para volver al índice.
+
+Press to open the Story tab
+
+Press to open the indexPulsa para abrir el índice.
+
+Press to open the map
+
+Press to open the map, then press to set a destination You can also set a destination while using quick navigation by holding and pressing on an in-world marker. Tip: You can only set one destination at a time, but can add multiple markers to the map to help remember useful locations.
+
+Press to open the map, then press to set a destination You can also set a destination while using quick navigation by holding and releasing and pressing on an in-world marker. Tip: You can only set one destination at a time, but can add multiple markers to the map to help remember useful locations.
+
+Press to pass time until this opportunity is available again.
+
+Press to reveal the HUD and view your current objective.Pulsa para que se muestre la interfaz y ver tu objetivo actual.
+
+Press to set a destinationPulsa para fijar un destino.
+
+Press to set destination
+
+Press to use phone shortcuts
+
+Press to use your phonePulsa para usar el teléfono.
+
+Press to use your phone. Keep track of any important notifications or calls you may have missed by checking your Reminders Stay in touch with people via the Contacts app and on WhatUp. Keep an eye on the News app and Snapmatic for the latest around Leonida. Tip: Each app offers specific features worth checking out, and more will unlock as you progress.
+
+Use the map or hold and release to set a new destination at any time.
+
+Use the map or hold to set a new destination at any time.
+
+Use to go back to the map
+
+Use to navigate to the Story tab
+
+Use to select ContactsUsa para seleccionar Contactos.
+
+Moving around, camera and other prompts (21)
+
+Hold and ask to help you out.
+
+Hold and release and ask to help you out.
+
+Hold and release if you want to call for backup.Mantén pulsado y suelta si quieres llamar a para que venga a ayudarte.
+
+Hold and release to view and adjust your camera settings on foot.
+
+Hold if you want to call for backup.Mantén pulsado si quieres pedir refuerzos a.
+
+Hold or and aim around until you locate a signalMantén pulsado o y apunta hasta que localices una señal.
+
+Hold to change your camera.Mantén pulsado para cambiar la cámara.
+
+Hold to look at the target.
+
+Hold to view and adjust your camera settings on foot.
+
+Press immediately after climbing an obstacle to jump again. Chain your jumps together to keep momentum. Tip: Chaining jumps allows faster traversal, especially when you're being pursued.
+
+Press or and aim around until you locate a signal
+
+Press to climb or vault.Pulsa para trepar o saltar.
+
+Press to jump or climb.Pulsa para trepar o saltar.
+
+Press to lock the camera onto the target.Pulsa para centrar la cámara en el objetivo.
+
+Press to sprint.
+
+Press to stay low and move quietly
+
+Press to take them
+
+Press to talk
+
+The default controls for GTAVI now use to run and sprint, but can be changed at any time. The UI and gameplay are also highly customizable to suit your preferences. Explore settings before you begin, or press to continue.
+
+Use to zoom in
+
+While running towards a vehicle, press at the right moment to slide over the hood. Tip: This can be useful while being pursued by the cops, and allows you to keep moving without losing momentum.
+
+Map and story reminders (8)
+
+Not counted in the title: reminders to check the map, two while Lucia is waiting to be released, and two about finishing the story. In alphabetical order.
+
+Continue Jason and Lucia's story to learn more.Prosigue con la historia de Jason y Lucía para saber más.
+
+Finish Jason and Lucia's story to unlock 100% Completion.
+
+View the task on the map in the Pause menu to check what you need to buy.
+
+View the task on the map to check what you need to buy.Consulta la tarea en el mapa para ver qué tienes que comprar.
+
+You have discovered several new locations Open the map to check them out.
+
+You have some downtime right now. Check the map for locations and areas around Leonida to explore.
+
+You have some time ahead of Lucia's release. Check the map in the Pause menu for any tasks to do.
+
+You have time ahead of Lucia's release. Check the map index for any tasks to do.Tienes tiempo antes de que Lucía salga de la cárcel. Consulta el índice del mapa para ver qué tareas puedes hacer.
+
+Placeholder objectives (9)
+
+Not counted in the title: task objectives written with the general word "entity", where the game seems to fill in what you're moving; the (/) is where it puts a count. That reading is ours. In alphabetical order.
+
+Attach the entities (/) to the towing vehicleEngancha las entidades (/) al vehículo de remolque.
+
+Help deliver the entity to the destination
+
+Move the entities (/) from the area
+
+Move the entities (/) to the destination
+
+Move the entity to the destination
+
+Pick up and deliver the entities (/) to the destination
+
+Pick up and deliver the entity to the destinationRecoge y entrega la entidad en el destino.
+
+Pick up the entities (/) and interact with prompt
+
+Pick up the entity and interact with prompt
+
+General objectives (11)
+
+Not counted in the title: objectives about targets, enemies and a group, with no names in them. The text doesn't say which jobs use them. In alphabetical order.
+
+Escort the targets to the destinationEscolta a los objetivos hasta el destino.
+
+Escort the targets to the destinations (/)Escolta a los objetivos hasta los destinos (/).
+
+Go to the location with the group
+
+Help the group go to the locationAyuda al grupo a llegar a la ubicación.
+
+Incapacitate or take out the enemies
+
+Interact with any of the targets
+
+Interact with each of the targets
+
+Knock the target out of the vehicleTira al objetivo del vehículo.
+
+Pursue and take out the targetPersigue y elimina al objetivo.
+
+Remove the target from the trunkSaca al objetivo del maletero.
+
+Take out all targets using meleeElimina a todos los objetivos usando ataques cuerpo a cuerpo.
+
+Group chat notices (11)
+
+Not counted in the title: phone notices about group chats, notifications and a contact. ANON stands where a name would be; that the game puts one in there is our reading. In alphabetical order.
+
+ANON has been removed as a group admin
+
+ANON removed ANON from the chatANON ha expulsado a ANON del chat.
+
+ANON was added to the group chatSe ha añadido a ANON al chat del grupo.
+
+Jason has notifications turned off.Jason ha desactivado las notificaciones.
+
+Jason was added to the group chat
+
+Lucia added Jason to the group chatLucía ha añadido a Jason al chat de grupo
+
+Lucia has notifications turned off.
+
+Lucia was added to the group chatSe ha añadido a Lucía al chat del grupo.
+
+Lucretia Law Group started a group chatBufete de abogados Lucretia ha creado un chat de grupo
+
+This contact is no longer available.Este contacto ya no está disponible.
+
+Vape and Smoke Shop started a group chatTienda Vape & Smoke ha creado un chat de grupo
+
+Limits (4)
+
+Not counted in the title: notices about how many sticky bombs can be active and which stolen vehicles won't be taken. In alphabetical order.
+
+Global maximum of active sticky bombs
+
+Maximum of active sticky bombs
+
+Vehicles near the planning room can't be stolen.
+
+Won't take vehicles stolen nearby
+
+Two more help texts (2)
+
+Not counted in the title: help texts about a reported crime and about how much pocket cash you can carry. In alphabetical order.
+
+A crime has been reported to the cops, and they're on their way to the scene. Tip: If you've committed a crime, this is your best chance to escape without incident. Flee the scene fast and you may avoid the cops entirely.
+
+Jason and Lucia can each carry up to $20,000 in pocket cash and it's accepted by most businesses for smaller purchases. Tip: You can lose all your pocket cash if you're wasted or busted, so it's a good idea to not carry too much.
+
+Task notices (6)
+
+Not counted in the 217 in the title. Notices about tasks: none available, one only available between set hours (left blank in the text), one you have to come back to as the other character, one locked until you complete more events, a note that partnering up earns more money, and staff who won't serve you right now. In alphabetical order.
+
+Complete more events to unlock this one.
+
+Earn more money by partnering up
+
+No tasks are currently available.No hay tareas disponibles en este momento.
+
+Return as another character to start this task.Vuelve con otro personaje para iniciar esta tarea.
+
+Task available between :00 and :00.
+
+The staff here won't provide services right now.
+
+Three more chat notices (3)
+
+Two "added to the group" notices and the notice for a Pester message, like the chat notices above. Not counted in the 217 in the title. In alphabetical order.
+
+You have been added to the groupSe te ha añadido al grupo.
+
+You have been added to the group chat
+
+You have received a Pester message. Open the Pester app on your cell phone to respond.
+
+Non-lethal shots (1)
+
+One more combat help line, about taking targets out with non-lethal shots. Not counted in the 217 in the title.
+
+Incapacitating targets with non-lethal shots will take them out without killing them.
+
+WhatUp system alert (1)
+
+A system alert that disconnects a WhatUp chat for breaking its safety rules. It sits next to the chat notices above; the text doesn't say when it shows. Not counted in the 217 in the title.
+
+SYSTEM ALERT. Our automated filters have detected content that violates our security and safety protocols. As a result, this WhatUp session is being disconnected. All members will be reported for violation of termsALERTA DEL SISTEMA. Nuestros filtros automatizados han detectado contenido que viola los protocolos de seguridad. En consecuencia, se va a desconectar esta sesión de WhatUp. Se denunciará a todos los miembros por violación de las condiciones.
+
+Who's in the chat (2)
+
+Two lines naming a contact plus Jason and Lucia, next to the "started a group chat" notices above. That they list who's in a group chat is our reading. Not counted in the 217 in the title. In alphabetical order.
+
+Dodos Rising Contact, Jason, LuciaContacto de Dodos Rising, Jason, Lucía
+
+Vape and Smoke Shop, Jason, Lucia
+
+Checked out (1)
+
+A notice that you've chosen to check out, and can change it by setting a new destination, like the destination tips above. The text doesn't say what you're checking out of. Not counted in the 217 in the title.
+
+You've chosen to check out You can change this at any time by setting a new destination.Has escogido echar un vistazo a. Puedes cambiar esto en cualquier momento fijando un nuevo destino.
+
+More objectives (8)
+
+Not counted in the title: eight more objectives like the general ones above (pick-up spots, a vehicle with enough seats, a plane near the marina, a protest, facial hair). One has a gap where the game fills in a name. The text doesn't say which jobs use them. In alphabetical order.
+
+(Optional) Change your facial hair
+
+Find a vehicle with enough seats
+
+Find him before he leaves town
+
+Land the plane near the marina
+
+Meet Jason at the pick-up location.Reúnete con Jason en la ubicación de recogida.
+
+Meet Lucia at the pick-up location.
+
+See what the protest is about.Averigua el motivo de la protesta.
+
+Too close to, increase your distance
+
+Two phone hints (2)
+
+Not counted in the title: two hints like the phone ones above, about liking posts and a vehicle button. The text doesn't say which app they're in. In alphabetical order.
+
+Like any post to view again laterDale «Me gusta» a cualquier publicación para volver a verla más tarde
+
+Shows the character's vehicle.
+
+Source
+
+Every line comes from the text in the game files of GTA VI (version 1.0.2.1, Xbox Series), with the Spanish (Spain) text where we could pair it. The summary at the top, the sections, the order of the objectives and the headings are ours. Some posts contain strong language, as in the game.
+
+Spotted a mistake? Tell us on Discord.
+
+More lists
+
+More challengesStunt jumpsDrug labsMore placesMissing personsHome lifeRacesGarages and vehiclesMore unique carsBuckMe bankMemesPetsWellnessRobberiesCryptoFurriesMagazinesNavy ORCAsPranks and challengesBooksJournals and notesWinesComicsBurg IndustriesAhol Sniffs GlueCamila FuentesKirk and Mr MangroveAbandoned placesBeefslapValentinaKilltelligencePreppersMattia and KatPresident RussoDodos Rising1010 muralsFire tower logsHalifaxGiorgioPeeweesTyroneNavarro familyWymanKordellAbeCalRaulBrian and DonnieBoobieDunkFOILEDReal DimezBillyKentonNo FlushersCellericaPapa AudacityRules and quick tipsGangs and gang operationsGyms and fitnessCar thefts and robbery jobsSide activitiesWAiNK app descriptionsFishing guideControls: every buttonCheatsUnique cars and where to find themWildlife field guideTrading cardsNews articlesTV news broadcastsTreasure: doubloons and meteoritesHow to play, in the game's own wordsBars, food and storesArcade perks (zombie survival)ChallengesFood and drinksActivities: races, mini golf, shooting ranges and moreShops and what they sell
+

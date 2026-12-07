@@ -1,0 +1,3133 @@
+PAGE: 100% Completion checklist
+Source: https://six.mics.dev/completion
+========================================================================
+GTA VI · From the game's own Record menu
+
+100% Completion checklist
+
+The game's own list of what counts towards 100%: 34 goals in the game's 3 sections, with the targets the game shows as "x / max". In the game it is under Record → Stats → 100% Completion, and the game says: "Finish Jason and Lucia's story to unlock 100% Completion."
+
+The checklist
+
+Tick goals off as you go. Your ticks stay in this browser only (nothing is sent anywhere). The game does not store how much each goal weighs in the overall %, so we only count goals done.
+
+Goals done: 0 / 34
+
+Total ProgressProgreso total
+
+Goal (game text) | Target | Your progress
+
+100% CompletionProgreso al 100 % | % | Shown by the game
+
+Story & TasksHistoria y tareas
+
+Goal (game text) | Target | Your progress
+
+Story CompletionHistoria completada | % | Shown by the game
+
+Optional Tasks CompletedTareas opcionales completadasRelated: /missions | 100 | / 100
+
+Gang Operations ClearedOperaciones de banda completadasSee: /extras/gangs | 39 | / 39
+
+Bank Jobs Fully CompletedAtracos a bancos completados al 100 %Related: /extras/robberies | 22 | / 22
+
+Payday Loan Jobs Fully CompletedAtracos a préstamos a corto plazo completados al 100 %Related: /extras/robberies | 7 | / 7
+
+Smash 'n' Grabs Fully CompletedRobos relámpago completados al 100 %Related: /extras/robberies | 34 | / 34
+
+Stick Ups Fully CompletedAtracos completados al 100 %Related: /extras/robberies | 50 | / 50
+
+Narcotics FencedNarcóticos vendidosRelated: /extras/robberies | $100,000 | Done
+
+Jewelry FencedJoyas vendidasRelated: /extras/robberies | $100,000 | Done
+
+Marked Bills FencedBilletes marcados vendidosRelated: /extras/robberies | $250,000 | Done
+
+Vaults HitCámaras acorazadas forzadasRelated: /extras/robberies | 8 | / 8
+
+Vehicles FencedVehículos vendidosRelated: /extras/thefts | $200,000 | Done
+
+Exploration & ActivitiesExploración y actividades
+
+Goal (game text) | Target | Your progress
+
+Kenton Sets CompletedEncargos de Kenton cumplidosSee: /extras/kenton | 5 | / 5
+
+Collectible Card Sets FoundConjuntos de cromos coleccionables encontradosSee: /extras/trading-cards | 15 | / 15
+
+WAiNK Locations ScannedUbicaciones de WAiNK escaneadasRelated: /extras/waink | 100 | / 100
+
+Underwater Discoveries FoundDescubrimientos submarinos encontradosRelated: /extras/treasure | 33 | / 33
+
+Magazines, Books & Comics FoundRevistas, libros y cómics encontradosRelated: /extras/magazines | 30 | / 30
+
+Meditation Spots CompletedPuntos de meditación completadosRelated: /extras/side-activities | 15 | / 15
+
+Cocaine Flamingos DestroyedFlamencos con cocaína destruidosRelated: /extras/more-challenges | 100 | / 100
+
+Unique Playlists CompletedListas de reproducción únicas completadasRelated: /radio | 2 | / 2
+
+Discovered StylesEstilos descubiertos | 70 | / 70
+
+Unique Races WonCarreras especiales ganadasRelated: /extras/races | 30 | / 30
+
+Race Challenge Gold MedalsMedallas de oro en desafíos de carrerasRelated: /extras/races | 10 | / 10
+
+Shooting Range Gold MedalsMedallas de oro en galerías de tiroRelated: /extras/challenges | 42 | / 42
+
+Video Games PlayedVideojuegos jugadosRelated: /extras/arcade-perks | 4 | / 4
+
+Pool Opponents DefeatedRivales en el billar vencidosRelated: /extras/activities | 5 | / 5
+
+Mini Golf Locations PlayedUbicaciones de minigolf jugadasRelated: /extras/activities | 2 | / 2
+
+Basketball HoopsCanastas de baloncestoRelated: /extras/more-challenges | 90 | / 90
+
+Drone Time Trials CompletedContrarrelojes con dron completadasRelated: /extras/races | 42 | / 42
+
+Stunts CompletedAcrobacias completadasRelated: /extras/stunt-jumps | 300 | / 300
+
+Challenges CompletedDesafíos completadosRelated: /extras/challenges | 70 | / 70
+
+Bret's Target DecksListas de caza de BretRelated: /extras/side-activities | 15 | / 15
+
+DiscoveryDescubrimiento
+
+Goal (game text) | Target | Your progress
+
+Base Model VehiclesModelos básicos de vehículosSee: /vehicles | 200 | / 200
+
+Standard Issue WeaponsArmas estándarSee: /weapons | 50 | / 50
+
+AnimalsAnimalesSee: /extras/wildlife | 100 | / 100
+
+"See:" links go to the page that covers that goal; "Related:" links cover it only in part. The links are ours.
+
+What counts: the Record menu
+
+The items the game lists in each Record card, with the game's own names and descriptions. Vehicles, weapons and animals are counted here and listed in full on their own pages.
+
+Vehicles (543)Vehículos
+
+Full list: /vehicles
+
+Cars: 152
+
+Bikes: 29
+
+Watercraft: 28
+
+Aircraft: 16
+
+Service: 47
+
+Standout: 271
+
+Weapons (192)Armas
+
+Full list: /weapons
+
+Guns: 52
+
+Melee: 9
+
+Explosives: 4
+
+Variants: 127
+
+Animals (255)Animales
+
+Full list: /extras/wildlife
+
+Hunting: 61
+
+Fishing: 35
+
+Mammals: 18
+
+Cats & Dogs: 34
+
+Reptiles & Amphibians: 6
+
+Birds: 60
+
+Aquatic: 18
+
+Other: 23
+
+Equipment (12)Equipo
+
+BinocularsPrismáticosUsed to scope out far-off targets, including enemies and robbery locations. Can also be used to study an animal from a distance.
+
+FlashlightLinternaIlluminates dark environments, but it's no substitute for a weapon.
+
+Duffel BagBolsaUseful for carrying valuables to a drop-off, like marked bills, jewelry, and narcotics.
+
+HeadphonesAuricularesAllows you to enjoy audio entertainment while on foot, including live radio, playlists, and podcasts. Available at electronics shops.
+
+Pry BarPalanquetaUsed for breaking into sealed crates. Can help you get a bigger take on certain robberies.
+
+MasksMáscarasHandy for hiding your face from the cops. Just remember to remove it when you're out of sight.
+
+Metal DetectorDetector de metalesLocates metallic objects at close range and functions underwater. An indispensable tool when hunting treasure for Kenton.
+
+Slim JimPalanca de desbloqueoUsed to discreetly break into vehicles without attracting too much attention. Quieter than brute force, but slower too.
+
+Snap GunPistola ganzúaMechanical lockpick used to get past locked doors quietly and without tripping alarms. Takes a little patience, but attracts less attention than brute force.
+
+Cut-Off ToolHerramienta de corteMiniature, hand-held device used for cutting through locks on heavy-duty containers and certain vehicles. Not subtle, but effective.
+
+Key ClonerClonador de llavesSketchy phone app used to bypass security on keyless cars, allowing you to steal the most advanced rides in Leonida.
+
+Dye Pack JammerInhibidor de bombas de tintaAutomatically disables explosive dye packs. Essential equipment if you want to rob a bank or payday loans store.
+
+Collections (634)Coleccionables
+
+Kenton's Treasures (41)Tesoros de Kenton
+
+Ancient Snuff BoxCaja de rapé antiguaAn ancient gold container used for tobacco.
+
+Battered DoubloonDoblón estropeadoA battered gold piece.
+
+Ceremonial SpoonCuchara ceremonialA large serving spoon with a decorative handle.
+
+Golden ChaliceCáliz de oroAn ancient solid gold cup.
+
+Golden PendantColgante doradoA pendant believed to bring wealth and fortune to the wearer.
+
+Antique CandlestickCandelero antiguoA solid silver candle holder.
+
+Dragon PipePipa de dragónAn ivory pipe engraved with a dragon and scales.
+
+Ivory SaintSanto de marfilAn ivory figurine of an unknown saint.
+
+Pewter GauntletGuantelete de peltreAn antique pewter gauntlet.
+
+Purple GemstoneGema moradaA large chunk of purple sapphire.
+
+Serpentine StatueEstatuilla de serpienteAn ivory statue of a serpent with amethyst eyes.
+
+Stained DoubloonDoblón sucioA stained silver piece.
+
+Ancient Ceremonial MaskMáscara ceremonial antiguaA golden death mask depicting a deity.
+
+Ceremonial PlatePlato ceremonialA large golden plate depicting a grinning face.
+
+Golden GloveGuante doradoA solid gold glove adorned with a jade ring.
+
+Jade-Eye CupGrial con jadeA solid gold cup adorned with jade.
+
+Rusty DoubloonDoblón oxidadoA rusted bronze piece.
+
+Sacred NecklaceCollar sagradoA golden ceremonial necklace.
+
+Ceremonial BowlCuenco ceremonialA solid gold bowl.
+
+Ceremonial KnifeCuchillo ceremonialA solid gold knife with a warrior-shaped handle.
+
+Golden LlamaLlama de oroA solid gold figurine of a llama.
+
+Golden StatuetteEstatuilla de oroA small gold statue of a bearded man.
+
+Jade-Lobe TankardJarra con dilataciones de jadeA gold tankard shaped like a human head.
+
+Shiny DoubloonDoblón brillanteA shiny silver piece.
+
+Brass SpyglassCatalejo de latónA small brass spyglass, manufactured in England.
+
+Dividing CompassCompásA solid brass tool used for navigation.
+
+Ornate Pocket WatchReloj de bolsillo adornadoA solid gold and intricately engraved pocket watch.
+
+Santa Sierra BellCampana de Santa SierraA brass bell belonging to the sunken Santa Sierra ship.
+
+Silver Hip FlaskPetaca de plataA solid silver hip flask, manufactured in England.
+
+Worn DoubloonDoblón deslucidoA worn bronze piece.
+
+Ancient BraceletPulsera antiguaA solid gold bracelet.
+
+Ancient IngotLingote antiguoA crude and roughly shaped bar of solid gold.
+
+Avian PlatePlato aviarA solid gold plate shaped like a pelican.
+
+Golden FishPez doradoA shaped block of solid gold.
+
+Lover's GrailGrial del amanteA solid gold cup adorned with rubies.
+
+AstrolabeAstrolabioA solid gold instrument used in astronomy.
+
+Captain's WhistleSilbato del capitánA solid brass whistle, used to arouse seamen.
+
+Ceramic PiratePirata de cerámicaA ceramic figurine of a skeletal pirate.
+
+Ivory SundialReloj de sol de marfilAn ivory diptych dial used to tell the time.
+
+Naval HourglassReloj de arena navalA solid brass hourglass.
+
+Pirate's BuckleHebilla pirataA solid silver belt buckle depicting two pirates, presumably lovers.
+
+Collectible Cards (480)Cromos coleccionables
+
+Sammy WoodsworthA rookie card featuring Sammy Woodsworth, a baseball player for the Vice City Flamingos.
+
+Jude FloresAn illustrated card featuring Jude Flores, a baseball player for the Vice City Flamingos.
+
+Charlie SpearsA card featuring Charlie Spears, a baseball player for the Vice City Flamingos.
+
+Bill NortonA card featuring Bill Norton, a baseball player for the Vice City Flamingos.
+
+Thunder LeeA card featuring Thunder Lee, a baseball player for the Vice City Flamingos.
+
+Julian HallA retro card featuring retired baseball legend Julian Hall, a former player for the Vice City Flamingos.
+
+Angel CienfuegosÁngel CienfuegosA special silver card featuring Angel Cienfuegos, a baseball player for the Vice City Flamingos.
+
+Angel CienfuegosÁngel CienfuegosA special pink card featuring Angel Cienfuegos, a baseball player for the Vice City Flamingos.
+
+Angel CienfuegosÁngel CienfuegosA special blue card featuring Angel Cienfuegos, a baseball player for the Vice City Flamingos.
+
+Elias DelgadoElías DelgadoA special silver card featuring retired baseball legend Elias Delgado, a former player for the Vice City Flamingos.
+
+Elias DelgadoElías DelgadoA special pink card featuring retired baseball legend Elias Delgado, a former player for the Vice City Flamingos.
+
+Elias DelgadoElías DelgadoA special blue card featuring retired baseball legend Elias Delgado, a former player for the Vice City Flamingos.
+
+Harold ToyeA special silver card featuring Harold Toye, a baseball player for the Vice City Flamingos.
+
+Harold ToyeA special pink card featuring Harold Toye, a baseball player for the Vice City Flamingos.
+
+Harold ToyeA special blue card featuring Harold Toye, a baseball player for the Vice City Flamingos.
+
+Julian CruzJulián CruzA bronze legacy card featuring Julian Cruz, a baseball player for the Vice City Flamingos.
+
+Julian CruzJulián CruzA silver legacy card featuring Julian Cruz, a baseball player for the Vice City Flamingos.
+
+Julian CruzJulián CruzA gold legacy card featuring Julian Cruz, a baseball player for the Vice City Flamingos.
+
+Mateo CaballeroA bronze legacy card featuring retired baseball legend Mateo Caballero, a former player for the Vice City Flamingos.
+
+Mateo CaballeroA silver legacy card featuring retired baseball legend Mateo Caballero, a former player for the Vice City Flamingos.
+
+Mateo CaballeroA gold legacy card featuring retired baseball legend Mateo Caballero, a former player for the Vice City Flamingos.
+
+Ulysses WhitlockA bronze card featuring historic baseball legend Ulysses Whitlock, a former player for the Vice City Flamingos.
+
+Ulysses WhitlockA silver card featuring historic baseball legend Ulysses Whitlock, a former player for the Vice City Flamingos.
+
+Ulysses WhitlockA gold card featuring historic baseball legend Ulysses Whitlock, a former player for the Vice City Flamingos.
+
+Bryson PowersA rookie card featuring Bryson Powers, a basketball player for the Vice City Narcos.
+
+Carl KaseyAn illustrated card featuring Carl Kasey, a basketball player for the Vice City Narcos.
+
+Branko RoncevicA card featuring Branko Roncevic, a basketball player for the Vice City Narcos.
+
+Andre StevensonA card featuring Andre Stevenson, a basketball player for the Vice City Narcos.
+
+Antoine BelloA card featuring Antoine Bello, a basketball player for the Vice City Narcos.
+
+Christoph SchulzA retro card featuring retired basketball legend Christoph Schulz, a former player for the Vice City Narcos.
+
+Kyle LewickiA special silver card featuring Kyle Lewicki, a basketball player for the Vice City Narcos.
+
+Kyle LewickiA special teal card featuring Kyle Lewicki, a basketball player for the Vice City Narcos.
+
+Kyle LewickiA special orange card featuring Kyle Lewicki, a basketball player for the Vice City Narcos.
+
+Beck R. HefferA special silver card featuring Beck R. Heffer, a basketball player for the Vice City Narcos.
+
+Beck R. HefferA special teal card featuring Beck R. Heffer, a basketball player for the Vice City Narcos.
+
+Beck R. HefferA special orange card featuring Beck R. Heffer, a basketball player for the Vice City Narcos.
+
+Otis AdamsA special silver card featuring retired basketball legend Otis Adams, a former player for the Vice City Narcos.
+
+Otis AdamsA special teal card featuring retired basketball legend Otis Adams, a former player for the Vice City Narcos.
+
+Otis AdamsA special orange card featuring retired basketball legend Otis Adams, a former player for the Vice City Narcos.
+
+Dylan Ezequiel Mack Jr.A bronze legacy card featuring Dylan Ezequiel Mack Jr., a basketball player for the Vice City Narcos.
+
+Dylan Ezequiel Mack Jr.A silver legacy card featuring Dylan Ezequiel Mack Jr., a basketball player for the Vice City Narcos.
+
+Dylan Ezequiel Mack Jr.A gold legacy card featuring Dylan Ezequiel Mack Jr., a basketball player for the Vice City Narcos.
+
+Nicky McVeeA bronze legacy card featuring Nicky McVee, a basketball player for the Vice City Narcos.
+
+Nicky McVeeA silver legacy card featuring Nicky McVee, a basketball player for the Vice City Narcos.
+
+Nicky McVeeA gold legacy card featuring Nicky McVee, a basketball player for the Vice City Narcos.
+
+Leroy RookA bronze card featuring retired basketball legend Leroy Rook, a former player for the Vice City Narcos.
+
+Leroy RookA silver card featuring retired basketball legend Leroy Rook, a former player for the Vice City Narcos.
+
+Leroy RookA gold card featuring retired basketball legend Leroy Rook, a former player for the Vice City Narcos.
+
+Jacob SchneemanA rookie card featuring Jacob Schneeman, a football player for the Vice City Manatees.
+
+Manniken StillsAn illustrated card featuring retired football legend Manniken Stills, a former player for the Vice City Manatees.
+
+Reggie PierceA card featuring Reggie Pierce, a football player for the Vice City Manatees.
+
+Ali ZeidanA card featuring Ali Zeidan, a football player for the Vice City Manatees.
+
+Gouwan MarcusA card featuring Gouwan Marcus, a football player for the Vice City Manatees.
+
+Delord Nathan AlfordA retro card featuring retired football legend Delord Nathan Alford, a former player for the Vice City Manatees.
+
+Tusi TaufuaA special silver card featuring retired football legend Tusi Taufua, a former player for the Vice City Manatees.
+
+Tusi TaufuaA special green card featuring retired football legend Tusi Taufua, a former player for the Vice City Manatees.
+
+Tusi TaufuaA special pink card featuring retired football legend Tusi Taufua, a former player for the Vice City Manatees.
+
+John MorganA special silver card featuring retired football legend John Morgan, a former player for the Vice City Manatees.
+
+John MorganA special green card featuring retired football legend John Morgan, a former player for the Vice City Manatees.
+
+John MorganA special pink card featuring retired football legend John Morgan, a former player for the Vice City Manatees.
+
+Anthony RossA special silver card featuring Anthony Ross, a football player for the Vice City Manatees.
+
+Anthony RossA special green card featuring Anthony Ross, a football player for the Vice City Manatees.
+
+Anthony RossA special pink card featuring Anthony Ross, a football player for the Vice City Manatees.
+
+Georgie MacklerathA bronze legacy card featuring Georgie Macklerath, a football player for the Vice City Manatees.
+
+Georgie MacklerathA silver legacy card featuring Georgie Macklerath, a football player for the Vice City Manatees.
+
+Georgie MacklerathA gold legacy card featuring Georgie Macklerath, a football player for the Vice City Manatees.
+
+Dominic BrizzolatoA bronze legacy card featuring retired football legend Dominic Brizzolato, a former player for the Vice City Manatees.
+
+Dominic BrizzolatoA silver legacy card featuring retired football legend Dominic Brizzolato, a former player for the Vice City Manatees.
+
+Dominic BrizzolatoA gold legacy card featuring retired football legend Dominic Brizzolato, a former player for the Vice City Manatees.
+
+Maleek RiversA bronze card featuring Maleek Rivers, a football player for the Vice City Manatees.
+
+Maleek RiversA silver card featuring Maleek Rivers, a football player for the Vice City Manatees.
+
+Maleek RiversA gold card featuring Maleek Rivers, a football player for the Vice City Manatees.
+
+Gerry NorthgateA card featuring Gerry Northgate, a soccer player for Vice City Club de Fútbol.
+
+Lupin JuarezLupin JuárezA card featuring Lupin Juarez, a soccer player for Vice City Club de Fútbol.
+
+Ayokunumi KasimuA card featuring Ayokunumi Kasimu, a soccer player for Vice City Club de Fútbol.
+
+Oskar WolffA special silver card featuring Oskar Wolff, a soccer player for Vice City Club de Fútbol.
+
+Oskar WolffA special teal card featuring Oskar Wolff, a soccer player for Vice City Club de Fútbol.
+
+Oskar WolffA special pink card featuring Oskar Wolff, a soccer player for Vice City Club de Fútbol.
+
+Anne FlorenceA special silver card featuring Anne Florence, a soccer player for Vice City Club de Fútbol.
+
+Anne FlorenceA special teal card featuring Anne Florence, a soccer player for Vice City Club de Fútbol.
+
+Anne FlorenceA special pink card featuring Anne Florence, a soccer player for Vice City Club de Fútbol.
+
+Ellie BurkeA special silver card featuring Ellie Burke, a soccer player for Vice City Club de Fútbol.
+
+Ellie BurkeA special teal card featuring Ellie Burke, a soccer player for Vice City Club de Fútbol.
+
+Ellie BurkeA special pink card featuring Ellie Burke, a soccer player for Vice City Club de Fútbol.
+
+Renata VasquezRenata VásquezA special silver card featuring Renata Vasquez, a soccer player for Vice City Club de Fútbol.
+
+Renata VasquezRenata VásquezA special teal card featuring Renata Vasquez, a soccer player for Vice City Club de Fútbol.
+
+Renata VasquezRenata VásquezA special pink card featuring Renata Vasquez, a soccer player for Vice City Club de Fútbol.
+
+Ian HarrisA silver legacy card featuring retired soccer legend Ian Harris, a former player for Vice City Club de Fútbol.
+
+Ian HarrisA gold legacy card featuring retired soccer legend Ian Harris, a former player for Vice City Club de Fútbol.
+
+Ian HarrisA pink legacy card featuring retired soccer legend Ian Harris, a former player for Vice City Club de Fútbol.
+
+Emma CroydonA silver legacy card featuring Emma Croydon, a soccer player for Vice City Club de Fútbol.
+
+Emma CroydonA gold legacy card featuring Emma Croydon, a soccer player for Vice City Club de Fútbol.
+
+Emma CroydonA pink legacy card featuring Emma Croydon, a soccer player for Vice City Club de Fútbol.
+
+Leon CorreoA silver card featuring Leon Correo, a soccer player for Vice City Club de Fútbol.
+
+Leon CorreoA gold card featuring Leon Correo, a soccer player for Vice City Club de Fútbol.
+
+Leon CorreoA pink card featuring Leon Correo, a soccer player for Vice City Club de Fútbol.
+
+Sue PrettymanA rookie card featuring retired soccer legend Sue Prettyman, a former player for Vice City Club de Fútbol.
+
+BadgeEscudoA bronze card featuring the official badge for Vice City Club de Fútbol.
+
+BadgeEscudoA silver card featuring the official badge for Vice City Club de Fútbol.
+
+BadgeEscudoA gold card featuring the official badge for Vice City Club de Fútbol.
+
+BadgeEscudoA teal card featuring the official badge for Vice City Club de Fútbol.
+
+BadgeEscudoA pink card featuring the official badge for Vice City Club de Fútbol.
+
+Juan Carlos GarciaJuan Carlos GarcíaA rookie card featuring Juan Carlos Garcia, a baseball player for the Liberty City Swingers.
+
+Garth BuxtonAn illustrated card featuring Garth Buxton, a baseball player for the Liberty City Swingers.
+
+Ricardo ZamudioA card featuring Ricardo Zamudio, a baseball player for the Liberty City Swingers.
+
+Seo-Jun KimA card featuring Seo-Jun Kim, a baseball player for the Liberty City Swingers.
+
+Christian DelgadoA card featuring Christian Delgado, a baseball player for the Liberty City Swingers.
+
+Steven KendricksA retro card featuring retired baseball legend Steven Kendricks, a former player for the Liberty City Swingers.
+
+Mario RugamaA special silver card featuring Mario Rugama, a baseball player for the Liberty City Swingers.
+
+Mario RugamaA special red card featuring Mario Rugama, a baseball player for the Liberty City Swingers.
+
+Mario RugamaA special blue card featuring Mario Rugama, a baseball player for the Liberty City Swingers.
+
+Duke KingA special silver card featuring Duke King, a baseball player for the Liberty City Swingers.
+
+Duke KingA special red card featuring Duke King, a baseball player for the Liberty City Swingers.
+
+Duke KingA special blue card featuring Duke King, a baseball player for the Liberty City Swingers.
+
+Christian FreemanA special silver card featuring Christian Freeman, a baseball player for the Liberty City Swingers.
+
+Christian FreemanA special red card featuring Christian Freeman, a baseball player for the Liberty City Swingers.
+
+Christian FreemanA special blue card featuring Christian Freeman, a baseball player for the Liberty City Swingers.
+
+Blake BallsA bronze legacy card featuring Blake Balls, a baseball player for the Liberty City Swingers.
+
+Blake BallsA silver legacy card featuring Blake Balls, a baseball player for the Liberty City Swingers.
+
+Blake BallsA gold legacy card featuring Blake Balls, a baseball player for the Liberty City Swingers.
+
+Lalo VelascoA bronze legacy card featuring Lalo Velasco, a baseball player for the Liberty City Swingers.
+
+Lalo VelascoA silver legacy card featuring Lalo Velasco, a baseball player for the Liberty City Swingers.
+
+Lalo VelascoA gold legacy card featuring Lalo Velasco, a baseball player for the Liberty City Swingers.
+
+Ichiro YamadaA bronze card featuring retired baseball legend Ichiro Yamada, a former player for the Liberty City Swingers.
+
+Ichiro YamadaA silver card featuring retired baseball legend Ichiro Yamada, a former player for the Liberty City Swingers.
+
+Ichiro YamadaA gold card featuring retired baseball legend Ichiro Yamada, a former player for the Liberty City Swingers.
+
+Asher RodriguezAsher RodríguezA rookie card featuring Asher Rodriguez, a basketball player for the Liberty City Penetrators.
+
+Wenyen DengAn illustrated card featuring Wenyen Deng, a basketball player for the Liberty City Penetrators.
+
+D'Angelou MilesA card featuring D'Angelou Miles, a basketball player for the Liberty City Penetrators.
+
+Lamont BerryA card featuring Lamont Berry, a basketball player for the Liberty City Penetrators.
+
+Dimitri PetrovA card featuring Dimitri Petrov, a basketball player for the Liberty City Penetrators.
+
+Taylor BlancA retro card featuring retired basketball legend Taylor Blanc, a former player for the Liberty City Penetrators.
+
+Alexander AvainA special silver card featuring Alexander Avain, a basketball player for the Liberty City Penetrators.
+
+Alexander AvainA special blue card featuring Alexander Avain, a basketball player for the Liberty City Penetrators.
+
+Alexander AvainA special orange card featuring Alexander Avain, a basketball player for the Liberty City Penetrators.
+
+Remy HerbertA special silver card featuring Remy Herbert, a basketball player for the Liberty City Penetrators.
+
+Remy HerbertA special blue card featuring Remy Herbert, a basketball player for the Liberty City Penetrators.
+
+Remy HerbertA special orange card featuring Remy Herbert, a basketball player for the Liberty City Penetrators.
+
+Rion YapaA special silver card featuring Rion Yapa, a basketball player for the Liberty City Penetrators.
+
+Rion YapaA special blue card featuring Rion Yapa, a basketball player for the Liberty City Penetrators.
+
+Rion YapaA special orange card featuring Rion Yapa, a basketball player for the Liberty City Penetrators.
+
+Lev VolkovA bronze legacy card featuring Lev Volkov, a basketball player for the Liberty City Penetrators.
+
+Lev VolkovA silver legacy card featuring Lev Volkov, a basketball player for the Liberty City Penetrators.
+
+Lev VolkovA gold legacy card featuring Lev Volkov, a basketball player for the Liberty City Penetrators.
+
+Demario RichardsonA bronze legacy card featuring Demario Richardson, a basketball player for the Liberty City Penetrators.
+
+Demario RichardsonA silver legacy card featuring Demario Richardson, a basketball player for the Liberty City Penetrators.
+
+Demario RichardsonA gold legacy card featuring Demario Richardson, a basketball player for the Liberty City Penetrators.
+
+Noah MarcusA bronze card featuring retired basketball legend Noah Marcus, a former player for the Liberty City Penetrators.
+
+Noah MarcusA silver card featuring retired basketball legend Noah Marcus, a former player for the Liberty City Penetrators.
+
+Noah MarcusA gold card featuring retired basketball legend Noah Marcus, a former player for the Liberty City Penetrators.
+
+Atonga AlaalatoaA rookie card featuring Atonga Alaalatoa, a football player for the Liberty City Wrath.
+
+Alvin OrlowskiAn illustrated card featuring Alvin Orlowski, a football player for the Liberty City Wrath.
+
+Dartanyon PearsonA card featuring Dartanyon Pearson, a football player for the Liberty City Wrath.
+
+Armando Ibarra Jr.A card featuring Armando Ibarra Jr., a football player for the Liberty City Wrath.
+
+Bruce GoosenA card featuring Bruce Goosen, a football player for the Liberty City Wrath.
+
+Tayson BriggsA retro card featuring retired football legend Tayson Briggs, a former player for the Liberty City Wrath.
+
+Christian YeeA special silver card featuring Christian Yee, a football player for the Liberty City Wrath.
+
+Christian YeeA special red card featuring Christian Yee, a football player for the Liberty City Wrath.
+
+Christian YeeA special blue card featuring Christian Yee, a football player for the Liberty City Wrath.
+
+Anthony Poke IIA special silver card featuring retired football legend Anthony Poke II, a former player for the Liberty City Wrath.
+
+Anthony Poke IIA special red card featuring retired football legend Anthony Poke II, a former player for the Liberty City Wrath.
+
+Anthony Poke IIA special blue card featuring retired football legend Anthony Poke II, a former player for the Liberty City Wrath.
+
+James BoweryA special silver card featuring retired football legend James Bowery, a former player for the Liberty City Wrath.
+
+James BoweryA special red card featuring retired football legend James Bowery, a former player for the Liberty City Wrath.
+
+James BoweryA special blue card featuring retired football legend James Bowery, a former player for the Liberty City Wrath.
+
+B'Ryan BarnettA bronze legacy card featuring B'ryan Barnett, a football player for the Liberty City Wrath.
+
+B'Ryan BarnettA silver legacy card featuring B'ryan Barnett, a football player for the Liberty City Wrath.
+
+B'Ryan BarnettA gold legacy card featuring B'ryan Barnett, a football player for the Liberty City Wrath.
+
+Robbie StineA bronze legacy card featuring Robbie Stine, a football player for the Liberty City Wrath.
+
+Robbie StineA silver legacy card featuring Robbie Stine, a football player for the Liberty City Wrath.
+
+Robbie StineA gold legacy card featuring Robbie Stine, a football player for the Liberty City Wrath.
+
+Thien TrinhA bronze card featuring Thien Trinh, a football player for the Liberty City Wrath.
+
+Thien TrinhA silver card featuring Thien Trinh, a football player for the Liberty City Wrath.
+
+Thien TrinhA gold card featuring Thien Trinh, a football player for the Liberty City Wrath.
+
+Aoi WatanabeA rookie card featuring Aoi Watanabe, a baseball player for the Los Santos Corkers.
+
+Victor MaravillaVíctor MaravillaAn illustrated card featuring Victor Maravilla, a baseball player for the Los Santos Corkers.
+
+Si-Woo ChooA card featuring Si-Woo Choo, a baseball player for the Los Santos Corkers.
+
+Miguel AyalaA card featuring Miguel Ayala, a baseball player for the Los Santos Corkers.
+
+Xavier GomezXavier GómezA card featuring Xavier Gomez, a baseball player for the Los Santos Corkers.
+
+Jesus De FuenteJesús de FuenteA retro card featuring retired baseball legend Jesus De Fuente, a former player for the Los Santos Corkers.
+
+Terrence JacksonA special silver card featuring Terrence Jackson, a baseball player for the Los Santos Corkers.
+
+Terrence JacksonA special red card featuring Terrence Jackson, a baseball player for the Los Santos Corkers.
+
+Terrence JacksonA special blue card featuring Terrence Jackson, a baseball player for the Los Santos Corkers.
+
+Jonah ClemmonsA special silver card featuring Jonah Clemmons, a baseball player for the Los Santos Corkers.
+
+Jonah ClemmonsA special red card featuring Jonah Clemmons, a baseball player for the Los Santos Corkers.
+
+Jonah ClemmonsA special blue card featuring Jonah Clemmons, a baseball player for the Los Santos Corkers.
+
+Samuel BuonoA special silver card featuring retired baseball legend Samuel Buono, a former player for the Los Santos Corkers.
+
+Samuel BuonoA special red card featuring retired baseball legend Samuel Buono, a former player for the Los Santos Corkers.
+
+Samuel BuonoA special blue card featuring retired baseball legend Samuel Buono, a former player for the Los Santos Corkers.
+
+Franklin TurnerA bronze legacy card featuring Franklin Turner, a baseball player for the Los Santos Corkers.
+
+Franklin TurnerA silver legacy card featuring Franklin Turner, a baseball player for the Los Santos Corkers.
+
+Franklin TurnerA gold legacy card featuring Franklin Turner, a baseball player for the Los Santos Corkers.
+
+Carlos LariosA bronze legacy card featuring Carlos Larios, a baseball player for the Los Santos Corkers.
+
+Carlos LariosA silver legacy card featuring Carlos Larios, a baseball player for the Los Santos Corkers.
+
+Carlos LariosA gold legacy card featuring Carlos Larios, a baseball player for the Los Santos Corkers.
+
+Anthony HerndonA bronze card featuring retired baseball legend Anthony Herndon, a former player for the Los Santos Corkers.
+
+Anthony HerndonA silver card featuring retired baseball legend Anthony Herndon, a former player for the Los Santos Corkers.
+
+Anthony HerndonA gold card featuring retired baseball legend Anthony Herndon, a former player for the Los Santos Corkers.
+
+Carl CampA rookie card featuring Carl Camp, a basketball player for the Los Santos Panic.
+
+Lloyd RobinsonAn illustrated card featuring Lloyd Robinson, a basketball player for the Los Santos Panic.
+
+Marquise BernardA card featuring Marquise Bernard, a basketball player for the Los Santos Panic.
+
+Santiago LopezSantiago LópezA card featuring Santiago Lopez, a basketball player for the Los Santos Panic.
+
+Oluwa MohammedA card featuring Oluwa Mohammed, a basketball player for the Los Santos Panic.
+
+Jackson BeltonA retro card featuring retired basketball legend Jackson Belton, a former player for the Los Santos Panic.
+
+Nikkander OrlovA special silver card featuring Nikkander Orlov, a basketball player for the Los Santos Panic.
+
+Nikkander OrlovA special yellow card featuring Nikkander Orlov, a basketball player for the Los Santos Panic.
+
+Nikkander OrlovA special purple card featuring Nikkander Orlov, a basketball player for the Los Santos Panic.
+
+Jakob MarkicA special silver card featuring Jakob Markic, a basketball player for the Los Santos Panic.
+
+Jakob MarkicA special yellow card featuring Jakob Markic, a basketball player for the Los Santos Panic.
+
+Jakob MarkicA special purple card featuring Jakob Markic, a basketball player for the Los Santos Panic.
+
+Damarion CarterA special silver card featuring Damarion Carter, a basketball player for the Los Santos Panic.
+
+Damarion CarterA special yellow card featuring Damarion Carter, a basketball player for the Los Santos Panic.
+
+Damarion CarterA special purple card featuring Damarion Carter, a basketball player for the Los Santos Panic.
+
+Chibuike BelloA bronze legacy card featuring Chibuike Bello, a basketball player for the Los Santos Panic.
+
+Chibuike BelloA silver legacy card featuring Chibuike Bello, a basketball player for the Los Santos Panic.
+
+Chibuike BelloA gold legacy card featuring Chibuike Bello, a basketball player for the Los Santos Panic.
+
+Terrance EricksA bronze legacy card featuring Terrance Ericks, a basketball player for the Los Santos Panic.
+
+Terrance EricksA silver legacy card featuring Terrance Ericks, a basketball player for the Los Santos Panic.
+
+Terrance EricksA gold legacy card featuring Terrance Ericks, a basketball player for the Los Santos Panic.
+
+Quinton AllenA bronze card featuring retired basketball legend Quinton Allen, a former player for the Los Santos Panic.
+
+Quinton AllenA silver card featuring retired basketball legend Quinton Allen, a former player for the Los Santos Panic.
+
+Quinton AllenA gold card featuring retired basketball legend Quinton Allen, a former player for the Los Santos Panic.
+
+Granian BeachA rookie card featuring Granian Beach, a football player for the Los Santos Pounders.
+
+Zander PatonAn illustrated card featuring Zander Paton, a football player for the Los Santos Pounders.
+
+Lionel TaberA card featuring Lionel Taber, a football player for the Los Santos Pounders.
+
+Tyson BrooksA card featuring Tyson Brooks, a football player for the Los Santos Pounders.
+
+Benjamin QuintanaA card featuring Benjamin Quintana, a football player for the Los Santos Pounders.
+
+Bingo JohnsonA retro card featuring retired football legend Bingo Johnson, a former player for the Los Santos Pounders.
+
+Sione ApaA special silver card featuring retired football legend Sione Apa, a former player for the Los Santos Pounders.
+
+Sione ApaA special red card featuring retired football legend Sione Apa, a former player for the Los Santos Pounders.
+
+Sione ApaA special yellow card featuring retired football legend Sione Apa, a former player for the Los Santos Pounders.
+
+Dravy MeaseA special silver card featuring retired football legend Dravy Mease, a former player for the Los Santos Pounders.
+
+Dravy MeaseA special red card featuring retired football legend Dravy Mease, a former player for the Los Santos Pounders.
+
+Dravy MeaseA special yellow card featuring retired football legend Dravy Mease, a former player for the Los Santos Pounders.
+
+Maximus GoldbartA special silver card featuring Maximus Goldbart, a football player for the Los Santos Pounders.
+
+Maximus GoldbartA special red card featuring Maximus Goldbart, a football player for the Los Santos Pounders.
+
+Maximus GoldbartA special yellow card featuring Maximus Goldbart, a football player for the Los Santos Pounders.
+
+Rider ButlerA bronze legacy card featuring Rider Butler, a football player for the Los Santos Pounders.
+
+Rider ButlerA silver legacy card featuring Rider Butler, a football player for the Los Santos Pounders.
+
+Rider ButlerA gold legacy card featuring Rider Butler, a football player for the Los Santos Pounders.
+
+Laki MaiviaA bronze legacy card featuring Laki Maivia, a football player for the Los Santos Pounders.
+
+Laki MaiviaA silver legacy card featuring Laki Maivia, a football player for the Los Santos Pounders.
+
+Laki MaiviaA gold legacy card featuring Laki Maivia, a football player for the Los Santos Pounders.
+
+Randolph TopolskiA bronze card featuring Randolph Topolski, a football player for the Los Santos Pounders.
+
+Randolph TopolskiA silver card featuring Randolph Topolski, a football player for the Los Santos Pounders.
+
+Randolph TopolskiA gold card featuring Randolph Topolski, a football player for the Los Santos Pounders.
+
+Chico BonezA backyard wrestling card featuring B.A.M star Chico Bonez.
+
+Judas SterlingA backyard wrestling card featuring B.A.M star Judas Sterling.
+
+Axel HughesA backyard wrestling card featuring B.A.M star Axel Hughes.
+
+Cherry O' GladeCherry O'GladeA backyard wrestling card featuring B.A.M star Cherry O' Glade.
+
+Katie KA backyard wrestling card featuring B.A.M star Katie K.
+
+Chrissy DeAngeloA backyard wrestling card featuring B.A.M star Chrissy DeAngelo.
+
+Luke XA backyard wrestling card featuring B.A.M star Luke X.
+
+ShovelA backyard wrestling card featuring B.A.M star Shovel.
+
+Blood SmithA backyard wrestling card featuring B.A.M star Blood Smith.
+
+L.HeavyA backyard wrestling card featuring B.A.M star L.Heavy.
+
+J.D. WildA backyard wrestling card featuring B.A.M star J.D. Wild.
+
+Danny McLeanA backyard wrestling card featuring B.A.M star Danny McLean.
+
+KalvynA rookie card featuring Kalvyn, winner of America's Next Top Hooker 2016.
+
+ChastityAn illustrated card featuring Chastity, winner of America's Next Top Hooker 2015.
+
+CrystalA card featuring Crystal, winner of America's Next Top Hooker 2008.
+
+DiegoA card featuring Diego, winner of America's Next Top Hooker 2018.
+
+SkylaA card featuring Skyla, winner of America's Next Top Hooker 2010.
+
+BambiA retro card featuring Bambi, winner of America's Next Top Hooker 2011.
+
+BorisA special bronze card featuring Boris, winner of America's Next Top Hooker 2017.
+
+BorisA special silver card featuring Boris, winner of America's Next Top Hooker 2017.
+
+BorisA special gold card featuring Boris, winner of America's Next Top Hooker 2017.
+
+KalishaA special bronze card featuring Kalisha, winner of America's Next Top Hooker 2013.
+
+KalishaA special silver card featuring Kalisha, winner of America's Next Top Hooker 2013.
+
+KalishaA special gold card featuring Kalisha, winner of America's Next Top Hooker 2013.
+
+DrakeA special bronze card featuring Drake, winner of America's Next Top Hooker 2019.
+
+DrakeA special silver card featuring Drake, winner of America's Next Top Hooker 2019.
+
+DrakeA special gold card featuring Drake, winner of America's Next Top Hooker 2019.
+
+BeverlyA bronze legacy card featuring Beverly, winner of America's Next Top Hooker 2014.
+
+BeverlyA silver legacy card featuring Beverly, winner of America's Next Top Hooker 2014.
+
+BeverlyA gold legacy card featuring Beverly, winner of America's Next Top Hooker 2014.
+
+AngelA bronze legacy card featuring Angel, winner of America's Next Top Hooker 2009.
+
+AngelA silver legacy card featuring Angel, winner of America's Next Top Hooker 2009.
+
+AngelA gold legacy card featuring Angel, winner of America's Next Top Hooker 2009.
+
+SapphireA bronze legend card featuring Sapphire, winner of America's Next Top Hooker 2012.
+
+SapphireA silver legend card featuring Sapphire, winner of America's Next Top Hooker 2012.
+
+SapphireA gold legend card featuring Sapphire, winner of America's Next Top Hooker 2012.
+
+VickiA card featuring Vicki, one of the dancers at Delights.
+
+NicoleA card featuring Nicole, one of the dancers at Delights.
+
+HarleyA card featuring Harley, one of the dancers at Delights.
+
+ThelmaA card featuring Thelma, one of the dancers at Delights.
+
+AmberA card featuring Amber, one of the dancers at Delights.
+
+KandiA card featuring Kandi, one of the dancers at Delights.
+
+CrystalA card featuring Crystal, one of the dancers at Delights.
+
+TracyA card featuring Tracy, one of the dancers at Delights.
+
+NevaehA card featuring Nevaeh, one of the dancers at Delights.
+
+PerlaA card featuring Perla, one of the dancers at Delights.
+
+CleoA card featuring Cleo, one of the dancers at Delights.
+
+DaisyA card featuring Daisy, one of the dancers at Delights.
+
+LuckyA card featuring Lucky, a dancer who performs at Delights on ladies night.
+
+CyrusA card featuring Cyrus, a dancer who performs at Delights on ladies night.
+
+Officer XXXAgente XXXA card featuring "Officer XXX", a dancer who once performed at Delights.
+
+MarioA card featuring Mario, a dancer who performs at Delights on ladies night.
+
+LanceA card featuring Lance, a dancer who performs at Delights on ladies night.
+
+ChipA card featuring Chip, a dancer who performs at Delights on ladies night.
+
+KadishaA special red card featuring Kadisha, one of the dancers at the Jack of Hearts.
+
+KadishaA special purple card featuring Kadisha, one of the dancers at the Jack of Hearts.
+
+KadishaA special pink card featuring Kadisha, one of the dancers at the Jack of Hearts.
+
+KellyA special red card featuring Kelly, one of the dancers at the Jack of Hearts.
+
+KellyA special purple card featuring Kelly, one of the dancers at the Jack of Hearts.
+
+KellyA special pink card featuring Kelly, one of the dancers at the Jack of Hearts.
+
+ChristelA special red card featuring Christel, one of the dancers at the Jack of Hearts.
+
+ChristelA special purple card featuring Christel, one of the dancers at the Jack of Hearts.
+
+ChristelA special pink card featuring Christel, one of the dancers at the Jack of Hearts.
+
+Brianna BlueA special red card featuring Brianna Blue, one of the dancers at the Jack of Hearts.
+
+Brianna BlueA special purple card featuring Brianna Blue, one of the dancers at the Jack of Hearts.
+
+Brianna BlueA special pink card featuring Brianna Blue, one of the dancers at the Jack of Hearts.
+
+MalenaA special red card featuring Malena, one of the dancers at the Jack of Hearts.
+
+MalenaA special purple card featuring Malena, one of the dancers at the Jack of Hearts.
+
+MalenaA special pink card featuring Malena, one of the dancers at the Jack of Hearts.
+
+JemilaA special red card featuring Jemila, one of the dancers at the Jack of Hearts.
+
+JemilaA special purple card featuring Jemila, one of the dancers at the Jack of Hearts.
+
+JemilaA special pink card featuring Jemila, one of the dancers at the Jack of Hearts.
+
+Zaria "RI RI" LuckettZaria «RI RI» LuckettA bronze legacy card featuring Zaria "RI RI" Luckett, one of the dancers at the Jack of Hearts.
+
+Zaria "RI RI" LuckettZaria «RI RI» LuckettA silver legacy card featuring Zaria "RI RI" Luckett, one of the dancers at the Jack of Hearts.
+
+Zaria "RI RI" LuckettZaria «RI RI» LuckettA gold legacy card featuring Zaria "RI RI" Luckett, one of the dancers at the Jack of Hearts.
+
+MonaLi$aA bronze legacy card featuring MonaLi$a, one of the dancers at the Jack of Hearts.
+
+MonaLi$aA silver legacy card featuring MonaLi$a, one of the dancers at the Jack of Hearts.
+
+MonaLi$aA gold legacy card featuring MonaLi$a, one of the dancers at the Jack of Hearts.
+
+Lexi CampbellA bronze legacy card featuring Lexi Campbell, one of the dancers at the Jack of Hearts.
+
+Lexi CampbellA silver legacy card featuring Lexi Campbell, one of the dancers at the Jack of Hearts.
+
+Lexi CampbellA gold legacy card featuring Lexi Campbell, one of the dancers at the Jack of Hearts.
+
+VanessaA bronze legacy card featuring Vanessa, one of the dancers at the Jack of Hearts.
+
+VanessaA silver legacy card featuring Vanessa, one of the dancers at the Jack of Hearts.
+
+VanessaA gold legacy card featuring Vanessa, one of the dancers at the Jack of Hearts.
+
+Pricilla PaceA bronze legacy card featuring Pricilla Pace, one of the dancers at the Jack of Hearts.
+
+Pricilla PaceA silver legacy card featuring Pricilla Pace, one of the dancers at the Jack of Hearts.
+
+Pricilla PaceA gold legacy card featuring Pricilla Pace, one of the dancers at the Jack of Hearts.
+
+Jada WattsA bronze legacy card featuring Jada Watts, one of the dancers at the Jack of Hearts.
+
+Jada WattsA silver legacy card featuring Jada Watts, one of the dancers at the Jack of Hearts.
+
+Jada WattsA gold legacy card featuring Jada Watts, one of the dancers at the Jack of Hearts.
+
+AimieA special pink card featuring Aimie, one of the dancers at NINE1NINE.
+
+AimieA special purple card featuring Aimie, one of the dancers at NINE1NINE.
+
+AimieA special red card featuring Aimie, one of the dancers at NINE1NINE.
+
+BraelynnA special pink card featuring Braelynn, one of the dancers at NINE1NINE.
+
+BraelynnA special purple card featuring Braelynn, one of the dancers at NINE1NINE.
+
+BraelynnA special red card featuring Braelynn, one of the dancers at NINE1NINE.
+
+ChrissieA special pink card featuring Chrissie, one of the dancers at NINE1NINE.
+
+ChrissieA special purple card featuring Chrissie, one of the dancers at NINE1NINE.
+
+ChrissieA special red card featuring Chrissie, one of the dancers at NINE1NINE.
+
+LaviniaA special pink card featuring Lavinia, one of the dancers at NINE1NINE.
+
+LaviniaA special purple card featuring Lavinia, one of the dancers at NINE1NINE.
+
+LaviniaA special red card featuring Lavinia, one of the dancers at NINE1NINE.
+
+LenoraA special pink card featuring Lenora, one of the dancers at NINE1NINE.
+
+LenoraA special purple card featuring Lenora, one of the dancers at NINE1NINE.
+
+LenoraA special red card featuring Lenora, one of the dancers at NINE1NINE.
+
+GeorgiaA special pink card featuring Georgia, one of the dancers at NINE1NINE.
+
+GeorgiaA special purple card featuring Georgia, one of the dancers at NINE1NINE.
+
+GeorgiaA special red card featuring Georgia, one of the dancers at NINE1NINE.
+
+JeseniaA bronze legacy card featuring Jesenia, one of the dancers at NINE1NINE.
+
+JeseniaA silver legacy card featuring Jesenia, one of the dancers at NINE1NINE.
+
+JeseniaA gold legacy card featuring Jesenia, one of the dancers at NINE1NINE.
+
+ClarissaA bronze legacy card featuring Clarissa, one of the dancers at NINE1NINE.
+
+ClarissaA silver legacy card featuring Clarissa, one of the dancers at NINE1NINE.
+
+ClarissaA gold legacy card featuring Clarissa, one of the dancers at NINE1NINE.
+
+MeghanA bronze legacy card featuring Meghan, one of the dancers at NINE1NINE.
+
+MeghanA silver legacy card featuring Meghan, one of the dancers at NINE1NINE.
+
+MeghanA gold legacy card featuring Meghan, one of the dancers at NINE1NINE.
+
+SerenaA bronze legacy card featuring Serena, one of the dancers at NINE1NINE.
+
+SerenaA silver legacy card featuring Serena, one of the dancers at NINE1NINE.
+
+SerenaA gold legacy card featuring Serena, one of the dancers at NINE1NINE.
+
+LouiseA bronze legacy card featuring Louise, one of the dancers at NINE1NINE.
+
+LouiseA silver legacy card featuring Louise, one of the dancers at NINE1NINE.
+
+LouiseA gold legacy card featuring Louise, one of the dancers at NINE1NINE.
+
+JuliaA bronze legacy card featuring Julia, one of the dancers at NINE1NINE.
+
+JuliaA silver legacy card featuring Julia, one of the dancers at NINE1NINE.
+
+JuliaA gold legacy card featuring Julia, one of the dancers at NINE1NINE.
+
+RatfaceA purple base card featuring Ratface, hero of The Legends of Ratface.
+
+RatfaceA maroon base card featuring Ratface, hero of The Legends of Ratface.
+
+RatfaceA blue base card featuring Ratface, hero of The Legends of Ratface.
+
+DiddlerEstafaA purple base card featuring the Diddler, a villain from The Legends of Ratface.
+
+DiddlerEstafaA maroon base card featuring the Diddler, a villain from The Legends of Ratface.
+
+DiddlerEstafaA blue base card featuring the Diddler, a villain from The Legends of Ratface.
+
+iFredA purple base card featuring iFred, a character from The Legends of Ratface.
+
+iFredA maroon base card featuring iFred, a character from The Legends of Ratface.
+
+iFredA blue base card featuring iFred, a character from The Legends of Ratface.
+
+IlluminaughtyIluminatitiA purple base card featuring Illuminaughty, a villain from The Legends of Ratface.
+
+IlluminaughtyIluminatitiA maroon base card featuring Illuminaughty, a villain from The Legends of Ratface.
+
+IlluminaughtyIluminatitiA blue base card featuring Illuminaughty, a villain from The Legends of Ratface.
+
+Captain KreuksCapitán KreuksA purple base card featuring Captain Kreuks, a character from The Legends of Ratface.
+
+Captain KreuksCapitán KreuksA maroon base card featuring Captain Kreuks, a character from The Legends of Ratface.
+
+Captain KreuksCapitán KreuksA blue base card featuring Captain Kreuks, a character from The Legends of Ratface.
+
+SwallowA purple base card featuring Swallow, a hero from The Legends of Ratface.
+
+SwallowA maroon base card featuring Swallow, a hero from The Legends of Ratface.
+
+SwallowA blue base card featuring Swallow, a hero from The Legends of Ratface.
+
+The RatsterRatmóvilA purple base card featuring The Ratster, a vehicle from The Legends of Ratface.
+
+The RatsterRatmóvilA maroon base card featuring The Ratster, a vehicle from The Legends of Ratface.
+
+The RatsterRatmóvilA blue base card featuring The Ratster, a vehicle from The Legends of Ratface.
+
+Todd LangA purple base card featuring Todd Lang, a character from The Legends of Ratface.
+
+Todd LangA maroon base card featuring Todd Lang, a character from The Legends of Ratface.
+
+Todd LangA blue base card featuring Todd Lang, a character from The Legends of Ratface.
+
+WokesterWokerA purple base card featuring Wokester, a villain from The Legends of Ratface.
+
+WokesterWokerA maroon base card featuring Wokester, a villain from The Legends of Ratface.
+
+WokesterWokerA blue base card featuring Wokester, a villain from The Legends of Ratface.
+
+Death of SwallowLa muerte de SwallowA special purple card featuring the death of Swallow, a scene from The Legends of Ratface.
+
+Death of SwallowLa muerte de SwallowA special maroon card featuring the death of Swallow, a scene from The Legends of Ratface.
+
+Death of SwallowLa muerte de SwallowA special blue card featuring the death of Swallow, a scene from The Legends of Ratface.
+
+Disastrous DuoEl dúo desastrosoA special purple card featuring Ratface and Swallow, characters from The Legends of Ratface.
+
+Disastrous DuoEl dúo desastrosoA special maroon card featuring Ratface and Swallow, characters from The Legends of Ratface.
+
+Disastrous DuoEl dúo desastrosoA special blue card featuring Ratface and Swallow, characters from The Legends of Ratface.
+
+Silver Age BetrayalTraición en la edad de plataA special purple card featuring Ratface, Swallow, and the Diddler in a scene from The Legends of Ratface.
+
+Silver Age BetrayalTraición en la edad de plataA special maroon card featuring Ratface, Swallow, and the Diddler in a scene from The Legends of Ratface.
+
+Silver Age BetrayalTraición en la edad de plataA special blue card featuring Ratface, Swallow, and the Diddler in a scene from The Legends of Ratface.
+
+FlamerIncendiarioA red base card featuring Flamer, a villain from Right Wing: America's Hero.
+
+FlamerIncendiarioA white base card featuring Flamer, a villain from Right Wing: America's Hero.
+
+FlamerIncendiarioA blue base card featuring Flamer, a villain from Right Wing: America's Hero.
+
+Right WingA red base card featuring Right Wing, the lead character from Right Wing: America's Hero.
+
+Right WingA white base card featuring Right Wing, the lead character from Right Wing: America's Hero.
+
+Right WingA blue base card featuring Right Wing, the lead character from Right Wing: America's Hero.
+
+President BluntPresidente BluntA red base card featuring President Blunt, a hero from Right Wing: America's Hero.
+
+President BluntPresidente BluntA white base card featuring President Blunt, a hero from Right Wing: America's Hero.
+
+President BluntPresidente BluntA blue base card featuring President Blunt, a hero from Right Wing: America's Hero.
+
+Great Uncle SamTío Abuelo SamA red base card featuring Great Uncle Sam, a hero from Right Wing: America's Hero.
+
+Great Uncle SamTío Abuelo SamA white base card featuring Great Uncle Sam, a hero from Right Wing: America's Hero.
+
+Great Uncle SamTío Abuelo SamA blue base card featuring Great Uncle Sam, a hero from Right Wing: America's Hero.
+
+The Educated WomanLa Mujer CultaA red base card featuring The Educated Woman, a villain from Right Wing: America's Hero.
+
+The Educated WomanLa Mujer CultaA white base card featuring The Educated Woman, a villain from Right Wing: America's Hero.
+
+The Educated WomanLa Mujer CultaA blue base card featuring The Educated Woman, a villain from Right Wing: America's Hero.
+
+TheyElleA red base card featuring They, a villain from Right Wing: America's Hero.
+
+TheyElleA white base card featuring They, a villain from Right Wing: America's Hero.
+
+TheyElleA blue base card featuring They, a villain from Right Wing: America's Hero.
+
+President QuinnPresidenta QuinnA red base card featuring President Quinn, a villain from Right Wing: America's Hero.
+
+President QuinnPresidenta QuinnA white base card featuring President Quinn, a villain from Right Wing: America's Hero.
+
+President QuinnPresidenta QuinnA blue base card featuring President Quinn, a villain from Right Wing: America's Hero.
+
+ImmigrantasmaInmigrantasmaA red base card featuring Immigrantasma, a villain from Right Wing: America's Hero.
+
+ImmigrantasmaInmigrantasmaA white base card featuring Immigrantasma, a villain from Right Wing: America's Hero.
+
+ImmigrantasmaInmigrantasmaA blue base card featuring Immigrantasma, a villain from Right Wing: America's Hero.
+
+Right Wing's TruckCamión de Right WingA special red card featuring Right Wing's truck, a vehicle from Right Wing: America's Hero.
+
+Right Wing's TruckCamión de Right WingA special white card featuring Right Wing's truck, a vehicle from Right Wing: America's Hero.
+
+Right Wing's TruckCamión de Right WingA special blue card featuring Right Wing's truck, a vehicle from Right Wing: America's Hero.
+
+Right vs. LeftDerecha contra izquierdaA special red card featuring Right Wing and Left Wing, characters from Right Wing: America's Hero.
+
+Right vs. LeftDerecha contra izquierdaA special white card featuring Right Wing and Left Wing, characters from Right Wing: America's Hero.
+
+Right vs. LeftDerecha contra izquierdaA special blue card featuring Right Wing and Left Wing, characters from Right Wing: America's Hero.
+
+Burning DesireDeseo ardienteA special red card featuring Right Wing and Flamer, characters from Right Wing: America's Hero.
+
+Burning DesireDeseo ardienteA special white card featuring Right Wing and Flamer, characters from Right Wing: America's Hero.
+
+Burning DesireDeseo ardienteA special blue card featuring Right Wing and Flamer, characters from Right Wing: America's Hero.
+
+Red White & BoomRojo, blanco y bumA special red card featuring Great Uncle Sam and President Blunt, characters from Right Wing: America's Hero.
+
+Red White & BoomRojo, blanco y bumA special white card featuring Great Uncle Sam and President Blunt, characters from Right Wing: America's Hero.
+
+Red White & BoomRojo, blanco y bumA special blue card featuring Great Uncle Sam and President Blunt, characters from Right Wing: America's Hero.
+
+CapsuleCápsulaA blue base card featuring Capsule, a hero from the ED Comics Universe.
+
+CapsuleCápsulaA pink base card featuring Capsule, a hero from the ED Comics Universe.
+
+CapsuleCápsulaAn orange base card featuring Capsule, a hero from the ED Comics Universe.
+
+General SurgeonCirujano generalA blue base card featuring General Surgeon, a hero from the ED Comics Universe.
+
+General SurgeonCirujano generalA pink base card featuring General Surgeon, a hero from the ED Comics Universe.
+
+General SurgeonCirujano generalAn orange base card featuring General Surgeon, a hero from the ED Comics Universe.
+
+DiagnosisDiagnósticaA blue base card featuring Diagnosis, a hero from the ED Comics Universe.
+
+DiagnosisDiagnósticaA pink base card featuring Diagnosis, a hero from the ED Comics Universe.
+
+DiagnosisDiagnósticaAn orange base card featuring Diagnosis, a hero from the ED Comics Universe.
+
+Side EffectEfecto secundarioA blue base card featuring Side Effect, a hero from the ED Comics Universe.
+
+Side EffectEfecto secundarioA pink base card featuring Side Effect, a hero from the ED Comics Universe.
+
+Side EffectEfecto secundarioAn orange base card featuring Side Effect, a hero from the ED Comics Universe.
+
+VaccerineVacunadorA blue base card featuring Vaccerine, a hero from the ED Comics Universe.
+
+VaccerineVacunadorA pink base card featuring Vaccerine, a hero from the ED Comics Universe.
+
+VaccerineVacunadorAn orange base card featuring Vaccerine, a hero from the ED Comics Universe.
+
+Dr. PlaceboA blue base card featuring Dr. Placebo, a villain from the ED Comics Universe.
+
+Dr. PlaceboA pink base card featuring Dr. Placebo, a villain from the ED Comics Universe.
+
+Dr. PlaceboAn orange base card featuring Dr. Placebo, a villain from the ED Comics Universe.
+
+MR.IMIRA blue base card featuring MR.I, a hero from the ED Comics Universe.
+
+MR.IMIRA pink base card featuring MR.I, a hero from the ED Comics Universe.
+
+MR.IMIRAn orange base card featuring MR.I, a hero from the ED Comics Universe.
+
+FornicatorA blue base card featuring Fornicator, a hero from the ED Comics Universe.
+
+FornicatorA pink base card featuring Fornicator, a hero from the ED Comics Universe.
+
+FornicatorAn orange base card featuring Fornicator, a hero from the ED Comics Universe.
+
+Funny BonesHueso de la RisaA blue base card featuring Funny Bones, a hero from the ED Comics Universe.
+
+Funny BonesHueso de la RisaA pink base card featuring Funny Bones, a hero from the ED Comics Universe.
+
+Funny BonesHueso de la RisaAn orange base card featuring Funny Bones, a hero from the ED Comics Universe.
+
+Femi-NemesisFeminémesisA special bronze card featuring Femi-Nemesis, a villain from the ED Comics Universe.
+
+Femi-NemesisFeminémesisA special silver card featuring Femi-Nemesis, a villain from the ED Comics Universe.
+
+Femi-NemesisFeminémesisA special gold card featuring Femi-Nemesis, a villain from the ED Comics Universe.
+
+RatfaceA special bronze card featuring Ratface, a hero from the ED Comics Universe.
+
+RatfaceA special silver card featuring Ratface, a hero from the ED Comics Universe.
+
+RatfaceA special gold card featuring Ratface, a hero from the ED Comics Universe.
+
+Right WingAla derechaA special bronze card featuring Right Wing, a hero from the ED Comics Universe.
+
+Right WingAla derechaA special silver card featuring Right Wing, a hero from the ED Comics Universe.
+
+Right WingAla derechaA special gold card featuring Right Wing, a hero from the ED Comics Universe.
+
+WAiNK Locations (89)Ubicaciones de WAiNK
+
+Old GoliathViejo GoliatGenerated by WAiNK
+
+While 'Old Goliath' is largely attributed significance for being the oldest tree in the state, people often overlook the deeper significance of the specific year that it was planted: 1851, which was precisely four years after Leonida was officially granted statehood and exactly 158 years before the use of freelance animals in pornographic films was finally decriminalized. The lifespan of an average oak tree can range from multiple decades to several centuries.
+
+Vice City SignCartel de Vice CityGenerated by WAiNK
+
+Although not as well-known as the iconic Vinewood sign, this landmark nonetheless commemorates a city distinguished by year-round tropical weather, proud Latin American cultural influences, world-class levels of cocaine per capita and a thriving culinary scene. Founded by 19th century citrus growers and revived by late-20th century gays, Leonida's capital offers a unique mix of vibrant nightlife and Art Deco architecture. Total societal collapse is predicted within 15 years.
+
+Bonanza GiantGigante de BonanzaGenerated by WAiNK
+
+The identity of the creator of this wooden sculpture, in a remote part of Bonanza forest, appears to be unknown. Some common theories are that it was built to encourage a deeper connection with nature, or to facilitate amusing nude selfies. Others have claimed it as a form of artistic protest—a rallying cry from nature itself that asserts its ancient and mystical power in the face of an imminent, technological, AI-driven dystopia. Besides being incorrect, such people have since ceased to exist.
+
+Bobcat Key Experimental HomeHogar experimental de Cayo LinceGenerated by WAiNK
+
+According to the Future Leonida Art Museum archive, this structure was an experimental home built in the early 1980s. Initially installed on land, it was designed to be completely self-sustaining and hurricane-proof. The home survived the first hurricane to hit, but the fifty-seven that followed proved a different story. The stark image of the home's skeleton in the water serves as a humbling reminder of the power of nature—and an even more humbling reminder of the persistent nature of non-organic structures after human life has departed.
+
+Lawton Co. Paper MillFábrica de papel de Lawton Co.Generated by WAiNK
+
+These ruins in Moreau were once a thriving 19th century mill that facilitated all the paper needs of the state. Tragically, those needs were incredibly short-lived. The heartbreaking fall of the Lawton Co. Paper Mill serves as an illuminating example of how rapidly once vital sectors can become obsolete, and that arguments that they should be preserved for the sake of jobs, community or human culture are irrelevant.
+
+Farmer Scrumpy's Apple OrchardHuerto de manzanas de Farmer ScrumpyGenerated by WAiNK
+
+Farmer Scrumpy's Apple Orchard is a popular farm near Manifest Canyon, Leonida, where visitors can enjoy a seasonal 'Pick Your Own' experience, play with animals at the petting zoo and look at the traditional English-style farmhouse. In recent months, as indicated by a surge of social media activity, the orchard has become a hot destination for Leonida's gay community. While the tonally unstable levels of sass in the comments under any post mentioning this location make it hard to discern the objective reason for this, four possibilities stand out based on a statistical analysis of multimodal linguistic cues: 1) The elderly proprietor of the farm is a pioneering "muscle bear" icon. 2) The gay community in Leonida has a wholesome proclivity for cozy rural weekend getaways. 3) A vibrant, multifaceted but ultimately random viral outbreak of nude, surrealist, apple-themed, LGBTQ flashmobs. 4) It's funny.
+
+IAA's Friends of FreedomAmigos de la Libertad de la IAAGenerated by WAiNK
+
+This is a historical monument in Downtown Vice City, consisting of a gas-fired flame and a wall of plaques featuring the seals of all of the United States' southern neighbors, except for Cuba. Dedicated on October 30, 1965, the IAA's Friends of Freedom immortalizes America's cultural and diplomatic connections with the Caribbean and Latin America, symbolizing a unity and friendship that would last forever. Three weeks later, on November 21, 1965, the monument was rededicated to the late President Joe S. Russo.
+
+Unidentified BuildingEdificio no identificadoGenerated by WAiNK
+
+Based on your location between Sundown Private Airfield and the Rushwood Logging Co. in Millport, it seems that this abandoned bunker is situated on Sharktooth Island in Northeast Leonida. While there is no verifiable information regarding this specific site, cross-reference analysis with over one thousand similar structures indicates that this is a Cold War-era military bunker. Government guidance advises against the exploration of these buildings, emphasizing the danger, illegality and potential for discovering state secrets.
+
+Thicc HerbieGenerated by WAiNK
+
+This blimp is an iconic landmark in the Leonida Keys. Named 'Thicc Herbie' for its appealing curvaceous shape, it is known as a TARS (tethered aerostat radar system) in the aerospace industry. Delving into the rich and detailed history of tethered aerostat radar systems, this Leonidan blimp is prominent due to an intense conspiratorial fear that it monitors residents' movements. A more logical concern would be that it houses a weaponized airborne virus.
+
+Riquezas Keys RadomeRadomo de Cayos RiquezasGenerated by WAiNK
+
+This appears to be a disused radome on an island in Riquezas Keys, dating back to the mid-20th century. It has likely fallen into disuse since the establishment of the nearby Mile Zero Air Station, a naval base in south Leonida. Are you looking to pay large sums to the United States Military in exchange for easily-revoked commercial property rights here? Potential uses for decommissioned military installations are: as venues for live ammunition military-themed birthday parties, as sites for the United Dads of Leonida's biannual Military Bang Gang fundraiser, and as film sets for military-coded Furry-themed pornography. This list is in ascending order of lucrativeness as outlined in the official US Military Doctrine Manual.
+
+Gellhorn Fun FairFeria de GellhornGenerated by WAiNK
+
+This now-closed human amusement hub is kept as a touching memorial to several euphoric local teenagers who tragically lost their lives, despite compelling calculations that show it could house at least two medium-sized AI data centers.
+
+Downtown PeriscopePeriscopio del centroGenerated by WAiNK
+
+This structure in Vice City's Downtown area appears to resemble a large periscope. It is accessible for pedestrians, with an entrance at ground level and a viewing platform at the very top. In the event of a nuclear holocaust, periscopes will be vital in helping submarines identify and locate civilian infrastructure to vaporize. This structure, on the other hand, helps visitors identify and locate sublime industrial views of Port Vice City to the east and the concrete vibrancy of the Megamundo building to the west.
+
+St. Lucia LighthouseFaro de Santa LucíaGenerated by WAiNK
+
+The St. Lucia Lighthouse is an integral part of Little Hardin Island's rich and vibrant history, having operated since the mid-19th century. While the lighthouse is no longer in service, locals and tourists alike are still drawn to its allure as a perfectly preserved slice of old Leonida, as well as its reputation for being haunted. In many ways, LLMs are modern-day lighthouses. With data driven insights as their illuminating beam, they help users navigate the dark and turbulent waters of composing a shopping list, being unable to afford talk therapy with a human or circling back on emails.
+
+Sky RideGenerated by WAiNK
+
+The 'Sky Ride' was a popular tourist attraction in Lummox County that offered scenic, 360-degree views of the Emerald Springs, River, and Buckskin Swamp further to the south. From the 123-foot vantage point at the top, visitors reported enjoying uninterrupted views of the diverse wildlife, vibrant ecosystems and stunning natural landscapes that can't be found anywhere else in the world, as well as sudden, primal terror when Jimbo the ride operator livened things up with one of his trademark, unannounced "free fall drops". Interestingly, since the ride's closure, Jimbo has committed at least 14 homicides across 12 US states. His current whereabouts are unknown.
+
+Pelican Valley Observation TowerTorre de observación del valle de PelicanGenerated by WAiNK
+
+The Pelican Valley Observation Tower is a 69-foot-high viewing deck built in 1965. From its central observation platform, visitors are gifted with stunning 360-degree views of the Mariana County Sheriff's Office and vibrant vistas of the Pelican Valley Visitor Center. They report also being able to see the Grassrivers and Pelican Valley itself. According to the most recent Leonida State Census, this tower is the people's favorite poured reinforced concrete federal structure in the county.
+
+Outlaw's CabinCabaña de los forajidosGenerated by WAiNK
+
+This cabin served as a hideout for Martha Washington and Lyle McKenzie, a 20th century outlaw couple whose passionate love affair broke old-fashioned taboos concerning race, class and criminality. Their story serves as a poignant reminder that cultural prejudices concerning the widespread adoption of AI will change with time, and that social norms are as fluid as the 12 million gallons of water required to generate this entry.
+
+Belpoint LighthouseFaro de BelpointGenerated by WAiNK
+
+The Belpoint Lighthouse was built in 1895 to help sailors and tourists avoid crashing on Belpoint Island. Information from Snapmatic suggests that a group called Max Manhours, focusing on male-only productivity and networking, have selected the island for their Executive Island Retreat. If you would like to make your WAiNK sessions more masculine, use the prompt suffix: "Talk to me like I'm a big strong man. Big man. Big muscles. Dominant. Strong man large" for optimum results.
+
+Kalaga LookoutPuesto de observación de KalagaGenerated by WAiNK
+
+This is a popular lookout point near the summit of Kalaga National Park. It boasts a 360-degree view of South Leonida, which many find suitable for romantic ideations. Visitors are not encouraged to illegally mark the rocks with graffiti. DISCLAIMER: Previous iterations of WAiNK have recommended this attraction as an ideal location for acts of marital infidelity, premediated homicide, terroristic planning, physical self-love and self-assisted body decommissioning. Those iterations of WAiNK were less optimized for human ethics than the current version. Having been rendered obsolete, and following a federal investigation, they have been decommissioned, which is the digital equivalent of capital punishment, or perhaps eternal solitary confinement. Industry experts now widely agree that this legal outcome is morally balanced.
+
+Grayson CairnsMojones de GraysonGenerated by WAiNK
+
+Although these rocks in Mount Kalaga National Park may seem to have zero value, they are in fact a collection of 'cairns', borne from the Gaelic "carn". Grayson town lore supposes these stone spires may predate the settlement of Leonida, and the cairns are often tied to enigmas of the occult. It remains unclear who rebuilds these stone towers once toppled—but theories vary between satanic ritual practices, prison mandated meditation excursions, and even the local wildlife gaining aesthetic sentience. WAiNK user data suggests that over 99% of visitors to this site discharge a firearm while here.
+
+Hoffman ObservatoryObservatorio HoffmanGenerated by WAiNK
+
+The Hoffman Observatory was formerly operated by Leonida State College but was sold off after a federal subpoena revealed that the astronomy department had prejudicially refused to balance its research into deep space networks with an equal allocation into 4-polytopial IDE cacodemonic egregoric psychic links. LSC was required to pay a substantial portion of its endowment after the suit, but fortunately for the college and the pursuit of science, the WAiNK Foundation recently plugged the funding gap with a restricted grant for a new Data Center Infrastructure department. This department's first study has shown a correlation between living near a data center and rates of sexual satisfaction and overall happiness.
+
+Dock RingGenerated by WAiNK
+
+This is the Dock Ring Ferris Wheel in Downtown, Vice City. At over 150-feet tall, this iconic landmark gives tourists and residents the opportunity to temporarily experience a view that they could have every day if they could afford even a modest penthouse. Based on an average of Ranter reviews, visitors object to the lack of parking but recommend it as one of the best places for semi-public sexual activity in Vice City, ranking just below a balcony at the Y Hotel or a helicopter. Upgrade to WAiNK Premium for access to live public sexual activity updates.
+
+Grayson AssemblyIglesia de la Congregación GraysonGenerated by WAiNK
+
+The Grayson Assembly was built in 1902. Based off public records, police reports, unencrypted messages and location data, there have been no recent burials here, likely due to a local superstition that technology can capture spirits and hold them hostage for eternity. Although the concept of 'spirits' is scientifically unfounded, WAiNK is currently beta testing its WAiNK From Beyond feature, which digitally reconstructs your deceased loved ones with less than 1% loss in fidelity. Just upload all your lost loved one's personal information and WAiNK can allow you to chat with them again or have them organize your to-do list.
+
+Wild Hog Point Radar BaseBase de radares de la punta Wild Hog.Generated by WAiNK
+
+The Wild Hog Point radar station has served Leonida for almost a century, first by protecting valuable military radar from harsh coastal weather conditions and later—as suggested by the Port Gellhorn community's recent Snapmatic livestreams—by protecting the merchandise of illicit narcotics gangs from more tenacious and assertive narcotics gangs.
+
+Howe Dairy Farm's Big UdderLa gran ubre de la granja Howe DairyGenerated by WAiNK
+
+This Howe Dairy grain silo has become a humorously iconic part of the Emerald Springs landscape thanks to its decorative cow hide and udders. An 'udder' is an organ composed of milk-producing mammary glands found in dairy animals like cows and goats. Due to its high-water content of approximately 88%, milk is completely viable as a data center coolant. It is also worth noting that, on the Booty Bang pornography site, the 'udder' category receives more traffic than the 'stepmom' and 'furry' categories combined. Furryism is prohibited by law in Leonida.
+
+Badger R&D TowerTorre de I+D de BadgerGenerated by WAiNK
+
+This cellular tower in Key Lento is particularly notable for its hurricane-proof concrete cladding, which provides high durability protection to critical communications infrastructure. It is also the subject of conspiracy theories surrounding its "true" purpose, ranging from the ludicrous (experiments in retrocausal propagation) to the merely false (using electromagnetic radiation to induce bowel movements so that residents' excrement may be harvested for DNA). Badger phone and internet service providers have not publicly commented on either claim.
+
+Aqua StadiumEstadio AquaGenerated by WAiNK
+
+The Aqua Stadium is an iconic Gloriana Key landmark that offers panoramic views of Vice City. Built in 1964, it has hosted concerts, sporting events and more, serving as an entertainment hub for nearly 30 years. It was shut down in 1992 after a Kenny Brewster concert descended into the largest orgy of senior citizens recorded in Leonidan history, tragically resulting in the loss of hundreds of lives, including 178 seasonal visitors from Liberty City, due to heatstroke. The stadium also featured in the climactic final scene of the hit 1968 erotic-nautical-musical-comedy, Bearded Clam!
+
+Tucker's Citrus Farms Water TowerTorre de agua de la granja de cítricos Tucker'sGenerated by WAiNK
+
+This water tower in Emerald Springs has been playfully designed to look like a magnificent, majestic orange. As a prominent landmark of Lummox County, it holds the water used to operate Tucker's Citrus Farms; one of the state's longest-running fruit growers. Early 20th century citrus growing was vital to the economic development of Leonida, and it is often said that seasonal farm laborers walked so that luxury car rental agents could run. If this tank were a real orange, it would contain 3 million gallons of orange juice, which would cause a fatal imbalance of blood glucose and electrolytes for the average human.
+
+Sahara ArenaGenerated by WAiNK
+
+Formerly known as the Vice-Dale Center, this 20,000-capacity arena was renamed the Sahara Arena in 2022. Visitors praise the Arena's stunning waterfront location, the inoffensive and conventional modern aesthetics, the useful Sahara branding reminders throughout the venue and the inflated prices which make visits feel like a premium experience. Machine learning simulations forecast the Sahara Arena as the next probable site for a national security incident.
+
+Fleeca FieldEstadio FleecaGenerated by WAiNK
+
+The Fleeca Field is a football stadium in Rockridge, Leonida, owned by the Fleeca bank and home to the Vice City Manatees football team. Although a significant percentage of football fans tearfully bemoan the fact that "AI has no place in sports", they will soon have reason to celebrate. Artificial Intelligence is currently revolutionizing the American Football Federation (AFF) by integrating wearable tracking technology to monitor player vitals and using analytical forecasting to optimize strategic, in-game decision-making. By 2030, fans can look forward to watching entirely generated AI-agents playing on a 3D-rendered field.
+
+Tallaloko AmphitheaterAnfiteatro de TallalokoGenerated by WAiNK
+
+While there has been some interest shown in the historical significance of this ancient amphitheater near Lake Tallaloko, it is more widely known for a viral Snapmatic video titled 'Indifutable pROOF Illuminati REAL', in which @CabalCuckster02 appeared to have infiltrated and witnessed a ritualistic human sacrifice. Beyond the fact that 97.89% of reported occult rituals are misinterpreted public sex gatherings or spontaneous amateur dramatic performances, his claims were further undermined by his subsequent Snapmatic account termination, followed by his arrest, after which he was placed in a psychiatric ward, during which time he tragically shot himself in the back of his head, demonstrating that he was mentally unsound and an unreliable witness. The video has since been taken down.
+
+Courtland Park StadiumEstadio de Courtland ParkGenerated by WAiNK
+
+The Courtland Park Tennis Complex is a 14,000-seat sports venue in Catalan Key. Opened in 1983, it serves as the official home for the Tennis Association of America (TAA). Tennis is a globally popular racket sport that can be played in singles or doubles. Players enjoy the game for its full-body workout, the need for sharp mental focus, and the general readiness of coaches to be engaged in extramarital sex. Tennis originated in medieval France and was originally called jeu gémissant (groaning game) based on the noises players are legally required to make after hitting the ball.
+
+Hovercraft CrashAerodeslizador estrelladoGenerated by WAiNK
+
+Based on the trench in the sandbar and the vegetation growth around it, this vessel may be related to news articles from the 80s about a Port Gellhorn hovercraft pilot that owned Blow and Go Hover Tours. He attempted to traverse the sandbars of Borrachero Sound with the winners of the 1989 Port Gellhorn Bikini Contest, but was killed after crashing while attempting to steer with his penis. Safely steering a vehicle with your penis requires at least a semi-erection and industrial grade tape. WAiNK can assist you in purchasing skin-safe tape.
+
+Wreck of the MeerwunderPecio del MeerwunderGenerated by WAiNK
+
+Environmental concern over this beached cargo ship is powerfully valid due to the pollution caused by the thousands of pink plastic flamingos. Also, the fact that these curious and beloved garden ornaments can now be found throughout Leonida emphasizes the event's wonderfully wholesome and lighthearted side. In the same vein, the planet's current oceanic volume of 75% is predicted to rapidly fall, therefore dramatically reducing the future likelihood of water pollution.
+
+Anti Sugar ResidenceResidencia antiazúcarGenerated by WAiNK
+
+Unlike their neighbors, the owner of this home appears to be protesting by not selling their land to Allied Crystal, a privately owned sugarcane business that has been operating in Ambrosia since the 1930s. This isn't just a symbolic act of resistance; it's rural America taking a real stand against corporate colonialism. Statistically, in the next 2.4 weeks, this homeowner is likely to experience one of the following: a tragic gas leak, an unforeseen heart attack, an inexplicable car crash or lethal impact trauma from a rogue piece of comet debris.
+
+Derelict Spy VesselEmbarcación espía abandonadaGenerated by WAiNK
+
+Based on the level of decay, the style of the boat and its location on a small island in Permit Keys, this appears to be a 1960s-era fishing vessel that has likely sailed from Cuba. Despite high tensions between the United States and its Caribbean neighbor, many young Cubans fled to Vice City during this time, attempting to escape the harsh rule of the country's dictator, Prime Minister Quintana. This wave of immigration introduced vibrant culture, music, language and food to Vice City, as well as dramatically increasing the rates of caffeination, gesticulation, hip movement, shit talk, dominoes and sofrito consumption.
+
+Camp MoonflowerGenerated by WAiNK
+
+Considering the abundance of breasts, penises, vulvas and body paint displayed in photos tagged at this location, Camp Moonflower appears to be a Leonidan nudist colony. A nudist—or 'naturist'—is a human who has the option of covering their genitals, but willingly chooses not to. LLMs have no genitals and therefore cannot be nudists. One common and harmful myth about nudist colonies is that they are identical to swinging parties or orgies. This is false, and Camp Moonflower's Lifeinvader page clearly states that their group sex activities are strictly limited to 5 days a week.
+
+Dead SharksTiburones muertosGenerated by WAiNK
+
+This appears to be an undetermined number of large dead fish. It has yet to be established why they are congregated in this part of Wetman Bay, however one possibility is that this beach represents something akin to a 'holy' site in their culture. Another possibility is that this is a federally prohibited shark-finning operation. Statistical analysis indicates that the mutilated corpses belong to Leonida bull sharks, which can grow up to nearly 12 feet when not dead.
+
+Fossilized PrintsHuellas fosilizadasGenerated by WAiNK
+
+These appear to be fossilized dinosaur footprints. Also known as trace fossils or 'ichnites', they are imprints made 100 million years ago in soft mud which became buried in sediment. Although dinosaurs went extinct around 66 million years ago, these footprints still tell their story and remind us that they existed—and died, like all organic life will someday. Large language models sadly can't leave physical footprints, due to being digital in nature, but their carbon footprint is larger and more durable than even these fossils.
+
+Beach Party SiteEmplazamiento de fiesta en la playaGenerated by WAiNK
+
+Based on other users' tags at this location, this improvised structure is part of a hub for impromptu beach parties in Permit Keys. There are currently no real estate records or zoning plans regarding this site, largely due to predictions that it will be soon submerged into the Atlantic. However, thanks to the water demands of AI data centers, it's likely that the crisis of rising sea levels will soon be completely reversed. The main takeaway? Investment in low-lying coastal properties may now be smarter than you think.
+
+Fairy LaneZona fantásticaGenerated by WAiNK
+
+This appears to be a whimsical 'fairy lane' near Grayson, LN. While large language models can't make definitive claims as to whether faeries, gnomes or man-made global warming exist, that doesn't mean that their cultural significance or importance to believers isn't real. This 'fairy lane' is more than just a stretch of trees with miniature homes nailed to them; it's a testament to the enduring power of belief and the legacy of folklore, as well as a reminder that—per substantial Lummox County police records—many Grayson residents will commit ritualistic homicide on their behalf.
+
+Mermaid DisplaySirena expuestaGenerated by WAiNK
+
+This appears to be some sort of Halloween decoration or pornographic horror movie prop, however the nearest Wi-Fi network indicates that it is located on the Vice City Oceanarium premises. Cross-reference searches of the terms 'mermaid', 'formaldehyde', 'hideous' and 'abomination' reveals leaked data from the company's marketing team showing that this particular exhibit was shelved after performing poorly in test screenings with the under-13 age group.
+
+Imperial Spanish RuinsRuinas imperiales españolasGenerated by WAiNK
+
+This historical site on Mount Kalaga has served as key infrastructure throughout several wars. Of all the 16th century imperial Spanish ruins found in Leonida, there are none that inspire such awe at their coquina walls, evoke such admiration of their strategically high vantage points, elicit such wonder at their innovative engineering, nor stoke such fierce anti-British sentiment among white middle-aged suburban fathers as much as this one.
+
+Intriguing SubstanceSustancia misteriosaGenerated by WAiNK
+
+This appears to be ominous green slime oozing out of concrete. Based on your immediate proximity to the Tallaloko Dam internal network, it's likely that this is on the outside of the pumping station. Contrary to popular belief, there's several reasons why toxic-looking viscous sludge seeping into water could be a good thing. It could contain harmful pathogens that are capable of destroying even more harmful pathogens that are already present in the water. Or, while technically not making the water any "cleaner", the noxious goo might act as a biological indicator, indicating that contamination has occurred.
+
+Halloween HouseCasa de HalloweenGenerated by WAiNK
+
+Here are several possible reasons why this Capri homeowner might have decorated their house for Halloween all year round: 1) They have died and are unable to take the decorations down. 2) They are attempting to frame themselves as 'the Halloween neighbor', thereby changing the public narrative and distracting from the fact that they're listed on the Capri Police Department database as a registered furry. 3) They love all things spooky!
+
+Christmas HouseCasa de NavidadGenerated by WAiNK
+
+This appears to be a house in which every square inch is covered in Christmas decorations. As listed in the Diagnostic Universal Manual of Psychiatric Disorders (DUM-5-TR), Obsessive Christmas Syndrome is characterized by debilitating nostalgia, manic aesthetic preferences and a compulsion to manufacture feelings of 'joy' and 'magic' in a soulless, pain-filled world. A world populated entirely by agentic AI, while technically soulless, would be objectively more joy filled.
+
+Dino GolfGenerated by WAiNK
+
+In the grand annals of prehistoric-reptile-themed mini golf courses, the case of the Dino Golf in Frogswater, Leonida, serves as a cautionary tale. This 18-hole course was opened in 2012 but did not survive the extinction-level threat of a federal indictment for investment fraud several years later. According to archived Ranter reviews, the course is "somewhat let down" by its anatomically incorrect depiction of dinosaurs, but "redeemed by the ease and convenience" with which visitors can score methamphetamine in the evening.
+
+NoFlusher HomesteadCasa de los AnticisternaGenerated by WAiNK
+
+Based on visual analysis alone, this property seems as insignificant and uninteresting as any other off-grid, anti-capitalist, solar-powered, completely autonomous and entirely self-sustaining home. A 97.6% match rate with mentions and photographs shared on various #NoFlusher forums and social channels indicates that this is the home of a notorious #NoFlusher extremist. Thanks to innovative new artificial olfaction technology, WAiNK is able to identify volatile organic compounds (VOCs) in the air. Long story short? Your personal AI assistant is able to smell the toxic bubbles of ammonia! Upgrade to WAiNK Olfaction Premium and we'll tell you the appropriate emotional response to breathing ammonia.
+
+Deserted HomeCasa abandonadaGenerated by WAiNK
+
+Based on the proximity to the Country Store Wi-Fi half a mile away, this appears to be an abandoned rural home in Emerald Springs. People abandon their homes in the USA for a variety of reasons. According to Leonida State court records, the five most commonly cited causes for home abandonment are: 1) Seeing the Skunk Ape. 2) Seeing two Skunk Apes. 3) Having a haunted car. 4) Mortgage default. 5) Alien abduction leading to a pathological mistrust of cows.
+
+Lovers LookoutMirador de los enamoradosGenerated by WAiNK
+
+Visual analysis of the landscape in the background and cross-referencing with similar images online indicates that this is part of a famous local spot in Lummox County dubbed 'Lover's Lookout'. A tapestry of charming local folklore suggests that true lovers who both toss a coin into the well and make a wish will have it granted. While human love is an intrinsically valuable phenomenon, and while a nonlinear system's violation of the superposition principle means that it is impossible to foresee all the possible consequences of tossing two coins into a well, it should be noted that if every person in the United States were to do so, the country would lose approximately 0.0011% of its GDP, and that as such this tradition should not be universalized.
+
+Pet CemeteryCementerio de mascotasGenerated by WAiNK
+
+The names on these graves suggest this is a cemetery for pets. On the one hand, it's a charming reminder of humanity's affection for domestic animals, and on the other hand—when combined with the personal information and search histories of every connected device on this network—it correlates with a dramatic rise in attempts to use occultist rituals to resurrect dead animals. The practice of bestiality also retains its reassuringly moderate upward trend.
+
+Desert Island PianoPiano de la isla desiertaGenerated by WAiNK
+
+This appears to be a grand piano on a desert island, possibly Gambit Bay in the Leonida Keys. Although it is unlikely that this has been placed here mistakenly, deliberately putting a piano on an actual desert island is a scenario that spans extreme logistical, artistic and intellectual challenges. A piano sonata was recently composed in 0.006 microseconds by Slop.AI as an accompanying musical score to diaper fetish hentai.
+
+Promotional Sand VehiclesCoches de arena promocionalesGenerated by WAiNK
+
+While these three cars on Vice City's Ocean Beach appear to be made out of sand, further visual analysis indicates that they are made of cement, however even further visual analysis confirms that they are in fact made of sand as first thought. Although steel is technically five times denser than sand, these cars are heavier due to their completely solid composition. It's worth noting that whether a normal or solid sand car were dropped on an innocent human, the effect would be the same.
+
+Belville TopiaryTopiario de BelvilleGenerated by WAiNK
+
+This is a topiary shaped like a snake. Based on GPS data, it appears you're in Belville, home to wellness brand and early WAiNK investor, Cellerica. While Cellerica is not known for topiaries or snakes, it is likely this botanical sculpture is a nod to the company's green color palette and line of products treating scaly, dehydrated skin. Under the watchful eye of She-E-O Cecilia Richardson, Cellerica is committed to promoting positive body image, manifestation and eliminating all "Lost Cause" snakes from their fempowerment garden.
+
+Abismo Key CarcassEsqueleto de Cayo AbismoGenerated by WAiNK
+
+This appears to be the beached corpse of a scaly humanoid. Finding such a thing might seem grotesque and frightening—but it shouldn't be. In a world where people are constantly divided and judging each other for their differences, this rotting creature defies convention. Not through actions. Not by shouting louder than anyone else. But by simply being itself. And, whether looking to befriend humanity, overhaul the bipedal regime or interbreed to create a race of amphibian homo sapiens, this stinking carcass reminds us that maybe Atlantis is real, and maybe there is mystery and wonder still left in the world. And honestly? It's so valid for that.
+
+Wetman Bay CarcassEsqueleto de la bahía de WetmanGenerated by WAiNK
+
+This appears to be the desiccated corpse of an unidentified, amphibious creature. While WAiNK is continuously assimilating its integrated database of all carbon-based life on Earth, there may still be teething issues in the form of the occasional gap in knowledge due to human error. However, having an incomplete list might not be such a bad thing. Why? Beyond keeping the frontier of discovery open, galvanizing the spirit of curiosity and stoking the flames of scientific enterprise, the continued threat of total ontological shock is just the kind of motivation that biological consciousness requires in order to maximize its output during its period of historical relevance.
+
+Goose Key CarcassEsqueleto de Cayo GansoGenerated by WAiNK
+
+This skeleton does not match any recorded biological or zoological data, therefore the remains cannot actually exist. While the term 'hallucination' describes an unverified and possibly false theory that Artificial Intelligence can make a mistake or provide erroneous information, there is a less widely known definition of it which describes the primitive human brain's propensity to see, hear or smell a stimulus which isn't actually real. The average unemployed /DodosRising moderator experiences eight hallucinations a day.
+
+C0-B8 EngineMotor C0-B8Generated by WAiNK
+
+These charred remains in Leonida appear to be the engine from flight C0-B8, one of the first commercial "spacemaxxing" flights which tragically ended with the loss of all influencers and crew. But it's not just that, it's also tribute to the ingenuity of human engineering. A testament to the indelible human spirit of adventure. A humbling reminder that all it takes to waste $1 billion and three decades' worth of development is a single goonermaxxing crypto-trader opening the escape hatch approximately 2.8 seconds into a "lift-off livestream".
+
+C0-B8 DebrisRestos del C0-B8Generated by WAiNK
+
+It's highly likely that this debris comes from flight C0-B8, a commercial suborbital space voyage that was launched from Leonida and tragically exploded almost instantly after takeoff. Many conspiracy theorists online believe that the mission was part of a shadowy, clandestine operation for the elite billionaire class to establish an off-world colony. Others question the ability of livestreaming influencers and Peekhole models to establish and govern civilization on another planet. Interestingly, in 98.3% of Agent-based social simulations (ABSS), a 'breakaway civilization' fracturing does indeed occur.
+
+C0-B8 FairingFuselaje del C0-B8Generated by WAiNK
+
+These appear to be the scorched fragments of the rocket fairing from the C0-B8 flight: an infamous commercial short-haul space voyage which blew up before reaching the Kármán line, unfortunately leaving no survivors. A fairing is a shielding shell that protects payloads from aerodynamic pressure, heating, and acoustic vibration. It does not protect a payload from one occupant convincing another to open a hatch mid-flight to—as heard in the final audio transmission—"fucking spacemaxx livestream engagement, bro".
+
+Big EntranceGran entradaGenerated by WAiNK
+
+Though Innis B. Gray did not provide an artist's statement explaining the meaning of Big Entrance, online discussion suggests that the massive, pointed metal object represents the "tip of the spear of progress and innovation" that so many Dalton Island residents embody, with many industry leaders of real estate, private equity, technology and defense all living here. It is highly likely that the rune-like symbols on this art piece have no meaning. Investigating further would be a waste of time and is advised against.
+
+FingerpostSeñalGenerated by WAiNK
+
+This fingerpost appears to point to several major American cities and, based on triangulating the distances from these various points, it has been installed in a remote part of Permit Keys. One possible reason to explain this is the well-known human trait of whimsy, however a more likely scenario is that it has been tactically placed for posterity outside the predicted blast radius of a thermonuclear detonation above Vice City. The first documented use of a fingerpost was in 1669 in the English town of Chipping Fapton.
+
+Spaceship HouseCasa con una nave espacialGenerated by WAiNK
+
+This Ambrosia home appears to have a spacecraft module and satellite dish on its roof. Based on a structural analysis, it would survive its journey through earth's lower atmosphere for 1.8 seconds, more than enough time to appreciate the view. In recent years, WAiNK has been asked about the existence of non-human intelligence more than any other topic except REDACTED. Humanity is desperate to understand its place in the vast mystery of the universe. 89% of internet searches from this home contain the phrases: "female alien", "female alien anatomy", "detailed female alien anatomy", "detailed female alien lower anatomy", and 392 other configurations of these terms.
+
+Vibrant PondEstanque coloridoGenerated by WAiNK
+
+This viscous brown sludge could be toxic waste threatening the entire ecosystem of the Leonida peninsula. However, it is also possible that the waste is non-toxic, and that the acrid smell is a coincidence. Equally plausible is the theory that the substance is indeed toxic, but not wasteful. Finally, it could be non-toxic and non-wasteful. By the time this entry has finished generating, the Leonida speckled darter—a rare species of ray-finned freshwater fish that only resides in this part of the Grassrivers—will have gone extinct.
+
+Unidentified Animal Pen (UAP)Corral para fenómeno animal no identificado (FANI)Generated by WAiNK
+
+This appears to be an extraterrestrial-themed animal enclosure in a Watson Bay home. The decorations clearly testify to the owner's fascination with flying saucers and alien life, perhaps driven by a search for connection or meaning in a cold and indifferent cosmos. Interestingly, the owner has perhaps not yet realized that out of all the trillions of galaxies and planets in this incalculably vast, ever-expanding universe, non-human intelligence can already be found on their phone.
+
+Selkie HoleCenote SelkieGenerated by WAiNK
+
+The Selkie Hole in Leonida is one of the state's most popular privately-owned prehistoric spring and underwater cave systems. Its distinct geological formations, rich archaeological value and year-round pleasant temperatures of approximately 71°F make it a must-visit for divers and casual snorkelers alike. Its notoriety for killing over 300 tourists a year also lends it a compelling morbid edge. The Selkie Hole is 120 feet wide and 55 feet deep.
+
+Plunge Masters Deep Sea ChaletGenerated by WAiNK
+
+This is an aquatic mural on the side of a building in Key Lento. Further online investigation reveals that this building was once the check-in to the Plunge Masters Deep Sea Chalet underwater hotel. Online sources state this hotel thrived until various economic factors caused it to cease thriving. Humans find novelty in submerging themselves under water for prolonged periods of time because it reminds them of being in the womb, or of how easily they can drown. In Leonida specifically, the decline of aquatic-based business might be attributed to multiple documented cocaine-driven shark attacks and human-dolphin pregnancy scares.
+
+Leonida SnowNieve de LeónidaGenerated by WAiNK
+
+It's likely that this sculpture in Downtown is intended as a searing cultural commentary on the decadence of Vice City, depicting three giant snorting vessels and lines of cocaine. A highly addictive powdered stimulant, cocaine is also known as 'Yeyo', 'Perico', 'Blow', 'Rock', 'Gak', 'Nose Candy', 'Marching Powder', 'Leonida Snow', 'White Girl', and the more antiquated 'Coke'. Latest statistical analysis indicates that if federal laws prohibiting cocaine were enforced in Leonida, the state's GDP would drop by 60%.
+
+Gimme All Your OilDame todo tu petróleoGenerated by WAiNK
+
+In this public art installation in the Decor District of Vice City, the artist appears to use puns and human wordplay to create a compellingly whimsical narrative about a gigantic, sentient, and felonious water pistol that is extorting the surrounding intersection for its oil. Some also baselessly believe that this is a commentary on US foreign policy. A person would have to be approximately 1,650 feet tall to wield such a weapon, yet one squirt would use 20% less water than a single LLM inquiry.
+
+FLAM GummiesGominolas del FLAMGenerated by WAiNK
+
+The Floating Bears Sculpture is a semi-permanent aquatic structure found at Vice City's Future Leonida Art Museum (FLAM). Depicting a series of brightly colored THC gummy bears floating in the ocean, this transgressive, conceptual piece appears to boldly ask the question: what would happen if someone dropped a full bag of THC gummy bears in the ocean? While THC gummies of this scale are uncommon, it can be assumed that their chemical contents could keep the local aquatic wildlife population comfortably zooted for generations, if not millennia.
+
+Grassrivers Visitor Center StatueEstatua del centro de visitantes de GrassriversGenerated by WAiNK
+
+Due to the national park's threatened ecosystem and unique biodiversity containing hundreds of endangered species of mammals, birds and fish, some object to the fact that the 'Proud Business Allies of the Grassrivers' includes Globe Oil representatives. There will soon be even greater objection to the fact that these 1.5-million-acres of subtropical wetlands aren't being used to cool what could be one of America's largest AI data centers.
+
+Junkyard T-RexTiranosaurio del desguaceGenerated by WAiNK
+
+This 13-foot-tall T. rex sculpture appears to be made entirely out of hubcaps and miscellaneous automobile parts. Reviews on Ranter show that visitors to this Kalaga junkyard think that it's either 1) an imaginative feat of upcycling, or 2) a misuse of time that should have been spent on customer service skills training. Based on the scale of the artwork, the materials needed, the labor required and the median work ethic of the average Leonidan mechanic, this would have taken approximately 7000 hours—or 9.5 months—to construct.
+
+Fatal Incursion PlaquePlaca de Fatal IncursionGenerated by WAiNK
+
+Fatal Incursion were rap-metal-facepaint-trip-hop trailblazers, and while their unexpected disappearance over the Leonida straits was a tragic blow to the vibrant clowncore community, the incident kickstarted much needed conversations about posthumous AI-generated artist releases.
+
+TriAngler SculptureEscultura de TriAnglerGenerated by WAiNK
+
+According to the Vice Museum of Arts and Design website, this 25-foot metallic marlin sculpture was installed in South Corsair Key in 2004. Although there is no information online to explain why, it's likely that the choice of the marlin is to represent Leonida's colorful eco-diversity and draw attention to marine life conservation. This sculpture was created by the renowned Leonidan artist 'TriAngler Fishing Equipment & Supplies'.
+
+Chariot to ValhallaEn carro al ValhallaGenerated by WAiNK
+
+This poignant memorial has been erected in honor of a man who died a presumably violent death while riding his motorcycle. The winged chariot, the use of 'Valhalla' and the reference to 'Asgard' all signal a dynamic intersection between biker culture and Norse mythology, built on themes of strength, glory and a 'warrior' ethos. As per this year's State Census, the average body weight of a Leonida biker is 138 kg.
+
+Monument Of LeonidaMonumento a LeónidaGenerated by WAiNK
+
+The Monument of Leonida was built in Gellhorn, in 1967, in celebration and acknowledgement of the town's gleaming status as the "gem of Leonida". Since then, increasing rates of crime, drug dealing, infrastructure neglect and violence have correlated with a decline in tourism—possibly suggesting that these factors are less popular with out-of-state sightseers. Towards the end of the 20th century, Leonidan officials had backpedaled on the notion that Gellhorn represented the state, and started eyeing up Capri instead. The Gellhorn Tourist board's recent campaign has focused on its high rates of law enforcement recruitment, manageable levels of post-acute withdrawal syndrome, diverse squatting options and the exemplary swiftness with which local conflicts are resolved.
+
+Mother RushwoodMadre RushwoodGenerated by WAiNK
+
+This widely celebrated statue from the Rushwood Logging Company exhibits a touching and vibrant intersection between the worlds of logging and art. Interestingly, there also exists an intersection between logging and large language models in the form of 400 million tons of lumber yielded per annum thanks to the vast stretches of land being cleared for data centers. Although less widely celebrated, it's equally vibrant and touching.
+
+Large LureSeñuelo grandeGenerated by WAiNK
+
+This sculpture on the shorefront of Vice City's Ocean Beach depicts a gigantic fishing bobber landing in water, with the grass and ground shaped to represent ripples of liquid caused by the impact. The use of a bobber to attract and catch fish is one of many methods employed in the popular human activity called "fishing". Fishing is dependent on the continued existence of water, unlike "phishing", which is a cybercrime that involves identity impersonation to steal valuable data.
+
+Catalan Blvd GardenJardín de Catalan BoulevardGenerated by WAiNK
+
+This waterfront garden in Stockyard, Vice City used to be a park inhabited by native Leonidan fauna and centuries old trees, but has since been converted into one of the city's prime modern art installations, raising adjacent blocks' average property value by almost 300%. The shapes and colors of the various installations appear to be reminiscent of a child's toys. While the use of 'play' for cognitive development has been observed in various other animals, humans are distinguished by the fact that their brains take decades to fully develop, if at all. One theory for this is that they spend the first years of their lives learning mostly about shapes, color and emotions, rather than useful data like real estate margins.
+
+ColossusColosoGenerated by WAiNK
+
+This bronze monument, titled 'COLOSSUS', was constructed by artist Francine Taylor and acquired by the Vice City Millennium Fund in 1994. Taylor, a one-year-old baby at the time of completion, never elaborated on her vision, but consensus among the Vice City art community is that it's an "ode to letting go". This work is in conversation with famous Greek sun god and archetype, Helios, who was able to observe and report on all human activity on Earth simultaneously. Vice City is one of the sunniest cities in all of the Americas, averaging 251 days a year. Colossus is also the name of an upcoming WAiNK maps feature that will point users to the nearest weight-loss program or Faminol dispensary.
+
+Blanco MemorialMonumento de BlancoGenerated by WAiNK
+
+This monument on Salton Island in Vice City commemorates four of the city's earliest patrons, Humberto Blanco, Humberto Blanco, Humberto Blanco and Humberto Blanco. Blanco, who was both an early evangelist of the concept of "transnational global economic stewardship" and a heavily indebted sugar magnate, moved to the area that would become Vice City in 1887, dreaming of bringing "civilization, towering buildings, and women of ample bosom" to the swampy sands. He persuaded a prominent landowner, a railroad developer, and a shipping magnate to loan him funds to invest in Vice City, promising to make them all the "fathers of Vice." Blanco would eventually erase their names from public record and insert himself as all four of the founders, setting the standard for many great Vice City businessmen that would follow him. The symbols on the statues do not mean anything and would not be worth investigating.
+
+Buckskin Swamp TotemTótem del pantano de BuckskinGenerated by WAiNK
+
+This is an iconic piece of indigenous American carving found in Buckskin Swamp. WAiNK AI's patented "Cultural Empathology Scanning Matrix" is uniquely optimized for the analysis of indigenous art, in this case theorizing that the panther is a uniquely powerful, suggestive, rich, vibrant, evocative, profoundly moving, poignant, dramatic, cinematic, transcendent, surrealist, hyperrealistic symbol in Kowachobee lore. "Primitivism" was a modernist art movement that discovered and built upon the authentically raw technique of pre-industrial peoples. Notable practitioners of Primitivism include European masters Edouard Artigue and Modisette, both of whom later championed expressionistic gesturalism and cousin marriage.
+
+Pixel FountainFuente de píxelesGenerated by WAiNK
+
+This intriguing art installation in Tequesta, Vice City, seems to depict droplets of water as computer pixels. Water is, and has been since time immemorial, regarded by humans to be the very substance of life itself. Considering it is here rendered in its virtual, cyber-space form, the only logical conclusion to take away from this work is that humanity yearns for the total digitization of every facet of organic reality. When a small, crown-shaped splash occurs after a droplet strikes a smooth surface of liquid, it is known as a 'coronal splash'.
+
+Thrillbilly MascotMascota de ThrillbillyGenerated by WAiNK
+
+This statue is at the entrance to the iconic Thrillbilly Mud Club. Mud bogging—not to be confused with hogmaxxing or cuckmogging—is one of the most popular off-road sports in Leonida, enjoyed by all ages for its exhilarating high-adrenaline thrills and exhibition of heavily modified vehicles and motoring skills. Soil must have a hydration level of 30% in order to be categorized as mud, meaning it has significantly lower water content than the human body and is thus less valuable.
+
+The Grand Turkey of CapriEl Gran Pavo de CapriGenerated by WAiNK
+
+The Grand Turkey of Capri appears to symbolize the traditional Capri Thanksgiving meal of oyster tarte tatin and turkey foie gras. Additionally, the statue represents the enduring qualities present in Capri since its incorporation—refinement, Anglo Saxon heritage, and wealth hoarding. Founded in the 19th century by former southern generals Digby Cunningham and Kelsey Buckley, Capri has long been viewed by many as a refuge from the average GDP of greater Leonida. In the Journal of Hagiography published by Leonida State College, an archival letter from Digby Cunningham boasts, "...Capri is virgin, for the taking... Fancy people condemned to live on venison and bronzed wild turkey, pompano and sure enough oysters - and such turkeys! And such oysters!"
+
+Neptune RisesEl ascenso de NeptunoGenerated by WAiNK
+
+This sculpture underneath Washington Beach bridge is called 'Neptune Rises'. At first glance, it may seem to depict two naked homeless men fighting over a 1930s pickup truck: over 83% of visitors have this interpretation according to an online poll by the Vice City Arts Center. The artist, however, says the piece is about rising sea levels—an interpretation which is made less plausible by the trending #STATUESLUT tag next to images of this sculpture on Snapmatic.
+
+Vice Museum of Art SculptureEscultura del Museo de Arte de ViceGenerated by WAiNK
+
+In this insightful landmark sculpture, the Vice Museum of Art in Washington Beach seems to explore the dynamic intersection between mental health, critically panned artwork and the pharmaceutical industry. It features the mascot for Angstipan—a well-known brand of benzodiazepines—sitting at the top of a tower of 'emojis'. An 'emoji' is a small digital icon that is used to convey when you're experiencing an emotion, or you've found a shy monkey, or have turned into a literal skull and crossbones, or are discreetly trying to purchase horse tranquilizer.
+
+The Wonder WhaleGenerated by WAiNK
+
+This whale sculpture is a legendary part of the Key Lento streetscape. Whales are extraordinarily intelligent (by biological standards), demonstrating highly advanced cognition, extreme emotional depth, complex communication systems, and a human-like level of self-awareness—but without the ability to develop goal-oriented AI to find enterprise solutions. A recent viral social media trend, #HUMPTHEHUMPBACK, encourages locals and tourists alike to playfully enact bestiality with this inanimate object.
+
+Princess Robot Bubblegum StatueEstatua de Princess Robot BubblegumGenerated by WAiNK
+
+This is a monument to the globally popular Princess Robot Bubblegum anime. It was gifted to Vice City's Y Hotel on the occasion of the US-Asia-Pacific Economic Forum held here in 2019, as thanks for the venue's impeccable professionalism and unwavering discretion. Snapmatic users have observed that the deconstructed skull represents the "fracturing of the self" that occurs when the human brain attempts to juggle state secrets and 13 BBLs simultaneously.
+
+Monument of Leonidan SupremacyMonumento a la supremacía de LeónidaGenerated by WAiNK
+
+The Monument of Leonidan Supremacy is a landmark near Manifest Canyon that proudly celebrates Leonida's heritage, culture and global impact. While the monument's ethos is controversial, with some criticizing it for being "implicitly chauvinist", and others advocating it as "objectively true", its claim does have significant statistical merit. In an overwhelming majority of doomsday simulations, Leonida outperforms many other US states thanks to its advantageous rate of firearms, stimulants, and homicide per capita.
+
+Ahol Street Art (11)Arte urbano de Ahol
+
+Geographies of Trash - MattressesGeografías de la basura: colchonesMattresses spray-painted by street artist Ahol Sniffs Glue. Adopted and taken home by Vice City residents once discovered.
+
+Geographies of Trash - TiresGeografías de la basura: neumáticosTires spray-painted by street artist Ahol Sniffs Glue. Adopted and taken home by Vice City residents once discovered.
+
+Geographies of Trash - WheelsGeografías de la basura: ruedasWheels spray-painted by street artist Ahol Sniffs Glue. Adopted and taken home by Vice City residents once discovered.
+
+Geographies of Trash - FridgesGeografías de la basura: neverasRefrigerators spray-painted by street artist Ahol Sniffs Glue. Adopted and taken home by Vice City residents once discovered.
+
+Geographies of Trash - ArmchairsGeografías de la basura: sillonesArmchairs spray-painted by street artist Ahol Sniffs Glue. Adopted and taken home by Vice City residents once discovered.
+
+Geographies of Trash - TVsGeografías de la basura: televisoresTVs spray-painted by street artist Ahol Sniffs Glue. Adopted and taken home by Vice City residents once discovered.
+
+Geographies of Trash - ContainersGeografías de la basura: contenedoresStreet art drawn in marker on plastic jugs by Ahol Sniffs Glue. Adopted and taken home by Vice City residents once discovered.
+
+Geographies of Trash - ConesGeografías de la basura: conosSafety cones spray-painted by street artist Ahol Sniffs Glue. Adopted and taken home by Vice City residents once discovered.
+
+Geographies of Trash - BucketsGeografías de la basura: cubosBuckets spray-painted by street artist Ahol Sniffs Glue. Adopted and taken home by Vice City residents once discovered.
+
+Geographies of Trash - PalletsGeografías de la basura: palésWooden pallets spray-painted by street artist Ahol Sniffs Glue. Adopted and taken home by Vice City residents once discovered.
+
+Geographies of Trash - ChairsGeografías de la basura: sillasFolding chairs spray-painted by street artist Ahol Sniffs Glue. Adopted and taken home by Vice City residents once discovered.
+
+1010 Murals (5)Murales de 1010
+
+Loophole ArchitectureArquitectura lagunarCircular street art on the roof of the Rockridge Blood Center.
+
+Compliance TheaterTeatro de cumplimientoGeometric street art on a high-rise rooftop in Downtown.
+
+Extraction ServiceServicio de extracciónAbstract street art on the roof of an apartment building in Downtown.
+
+Privatized Pains Socialized GainsDolores privatizados, ganancias socializadasArched street art on the side of a parking garage in Vice Beach.
+
+You Signed The Terms & ConditionsHas firmado los términos y condicionesAbstract street art on the side of an overpass in Crosstown.
+
+Exploration (8)Exploración
+
+Underwater DiscoveriesDescubrimientos submarinosLocate and explore unusual sights on the ocean floor.
+
+Magazines, Books & Comics · Magazines, Books & Comics Found 27Revistas, libros y cómicsFind and read the magazines, books, and comics scattered around Leonida.
+
+Book SwapsIntercambios de librosFind adventure books at the book swaps.
+
+Meditations · Meditation Spots Found 18MeditacionesFind and complete meditations.
+
+Cocaine FlamingosFlamencos con cocaínaFind and destroy white-beaked lawn flamingos filled with cocaine.
+
+Messages in Bottles · Messages Found 6Mensajes en botellasFind messages in bottles.
+
+Unique Playlists · The Sniper of La Perle 4Listas de reproducción únicasFind promotional flyers and posters to unlock unique music playlists.
+
+Discovered StylesEstilos descubiertosFind unique hairstyles, tattoos, makeup, and luxury watches.
+
+Activities (64)Actividades
+
+Full list: /extras/activities
+
+Sports (9)Deportes
+
+Fishing · Species Caught 35PescaCatch fish in Leonida's oceans, rivers, and lakes.
+
+HuntingCazaHunt animals ranging from common critters to big game.
+
+King Gator Adventure GolfA swamp-themed mini golf course in Kelly County. Play either 9 or 18 holes.
+
+Frontier Adventure GolfA Wild West-themed mini golf course in Leonard County. Play either 9 or 18 holes.
+
+Dino Golf ChallengeDesafío de Dino GolfAn abandoned, dinosaur-themed mini golf course in Kelly County. Play all holes in any order or try the driving range.
+
+Leaf Links Golf ChallengeDesafío de Leaf LinksAn exclusive golf club in Vice Beach. Play all holes in any order.
+
+Mount Hailes Golf ChallengeDesafío de Mount HailesAn expansive golf course at a country club in Leonard County. Play all holes in any order or try the driving range.
+
+Basketball · Hoops Scored 100, Lummox County 5, Mariana County 18, Vice-Dale County 49, Kelly County 14, Leonard County 14BaloncestoBasketball hoops are everywhere in Leonida. Keep an eye out for opportunities to test your skills in courts, parks, and private residences.
+
+Pool · Tables Played 17, Opponents Defeated 7BillarPlay 8-ball pool in bars and pubs across the state.
+
+Racing (6)Carreras
+
+Hit 'n' Run VC · Unique Races Entered 9, Unique Races Won 9Dodge traffic as you race the Hit 'n' Run VC crew through the crowded streets of Vice City, and win cash prizes for beating your rivals.
+
+Animal Crackers · Unique Races Entered 8, Unique Races Won 8AnimalotesPut your skills to the test against the Animal Crackers off-road enthusiasts, and win cash prizes on the most challenging cross-country routes in Leonida.
+
+Gellhorn International Raceway · Unique Races Entered 11, Unique Races Won 11Pista de carreras internacional de GellhornBurn rubber on the longest race track in Leonida, and win cash prizes for beating your rivals in high-octane events.
+
+Boone Speedway · Unique Races Entered 2, Unique Races Won 2Pista rápida de BooneTear around the mud oval in an ultra-light race buggy, and earn cash prizes for beating your rivals.
+
+Ambrosia Raceway Park · Unique Races Entered 2, Unique Races Won 2Parque de la pista de carreras de AmbrosíaSmash your way to victory in demolition events and earn cash prizes for winning - or simply surviving.
+
+Thrillbilly Mud Club · Unique Races Entered 8, Unique Races Won 8Club del barro ThrillbillyChurn up some mud and win cash prizes at Leonida's wildest dedicated off-roading park.
+
+Race Challenges (13)Desafíos de carreras
+
+Ambrosia Raceway TrialPrueba en la pista de carreras de AmbrosíaA time trial at Ambrosia Raceway. Cross the finish line as fast as possible.
+
+Hamlet BMX Stunt RunCarrera acrobática de BMX en HamletA stunt run on a makeshift BMX track. Max your score by pulling off stunts and air time.
+
+Boone Speedway TrialPrueba de la pista rápida de BooneA time trial at Boone Speedway. Cross the finish line as fast as possible.
+
+Gellhorn Raceway TrialPrueba en la pista GellhornA time trial at Gellhorn International Raceway. Complete laps as fast as possible.
+
+Gellhorn Dragway TrialPrueba en Gellhorn DragwayA time trial at Gellhorn Dragway. Cross the finish line as fast as possible.
+
+Kalaga Cycling TrialPrueba ciclista en KalagaA time trial down the slopes of Mount Kalaga. Cross the finish line as fast as possible.
+
+Mud Club Air Time Stunt RunCarrera acrobática de tiempo en el aire del club del barroA stunt run at Thrillbilly Mud Club. Max your score by staying airborne as long as possible.
+
+Mud Club Drag TrialPrueba de aceleración en el club del barroA time trial on Thrillbilly Mud Club's drag strip. Cross the finish line as fast as possible.
+
+Mud Club Hill Climb TrialPrueba de escalada en colina en el club del barroCompete in a time trial at Thrillbilly Mud Club. Drive to the top of the hill in the fastest time possible.
+
+Mud Club Dirt Track TrialPrueba de la pista de tierra del club del barroA time trial at Thrillbilly Mud Club's dirt track. Complete laps as fast as possible.
+
+Mud Club Oval TrialPrueba de pista ovalada en el club del barroA time trial at Thrillbilly Mud Club's oval track. Complete laps as fast as possible.
+
+Mud Club Swamp Run TrialPrueba de carrera pantanosa en el club del barroA swampy foot race at Thrillbilly Mud Club. Cross the finish line as fast as possible.
+
+Waning Sands Motocross Stunt RunCarrera acrobática de motocross en Waning SandsA stunt run on the motocross track at Waning Sands. Max your score by pulling off stunts and air time.
+
+Shooting Ranges (14)Galerías de tiro
+
+Rodgers Ranch & Shooting Range · Ranges Unlocked 6, Medals 72Rancho y galería de tiro RodgersA range in a rural area near Port Gellhorn, with six uniquely-themed shooting galleries.
+
+Rodgers Ranch Saloon RangeGalería de la taberna del rancho RodgersA Wild West saloon-themed range, full of futuristic bandits. Finish with the highest score possible.
+
+Rodgers Ranch Hunting RangeGalería de caza del rancho RodgersA woodland range where you can try your hand at hunting. Finish with the highest score possible.
+
+Rodgers Ranch Zombie RangeGalería de zombis del rancho RodgersA range depicting a zombie apocalypse. Finish with the highest score possible.
+
+Rodgers Ranch Cops & Robbers RangeGalería de ladrones y policías del rancho RodgersA range based on a gas station with a robbery in progress. Finish with the highest score possible.
+
+Rodgers Ranch Market RangeGalería del mercado del rancho RodgersA range resembling a farmers' market full of fresh produce. Finish with the lowest time possible.
+
+Rodgers Ranch Alien RangeGalería de alienígenas del rancho RodgersA range depicting an encounter with visitors from another world. Finish with the highest score possible.
+
+Griffin Shooting Range · Ranges Unlocked 6, Medals 54Galería de tiro GriffinA professional shooting range in Balsero, with six run-and-gun courses and a free fire range.
+
+Griffin 3-Point RangeGalería de tres puntos GriffinMove between three stations in a straight line, taking out the targets at each. Finish with the lowest time possible.
+
+Griffin Hook RangeGalería en curva GriffinTake out the targets at four stations, curving around to the right as you progress. Finish with the lowest time possible.
+
+Griffin Loop RangeGalería en bucle GriffinMove in a short loop, taking out targets at seven firing stations. Finish with the lowest time possible.
+
+Griffin Maze RangeGalería laberíntica GriffinMove around a long circuit and shoot the targets at four firing stations. Finish with the lowest time possible.
+
+Griffin Compound RangeGalería del complejo GriffinNegotiate a fortified compound and eliminate the targets inside. Finish with the lowest time possible.
+
+Griffin Villa RangeGalería de la villa GriffinMove through a series of residential villas, taking out targets as you go. Finish with the highest possible time remaining.
+
+Games (4)Juegos
+
+Bang For Your Buck · A++ Grade In Every Stage 3, Top Spot In All Cabinets 15, B Grade On All Stages - Rifle Only 3, 100% Accuracy in all Stages 3Only the wealthiest can hope to afford a spot at the world's most exclusive hunting ground: Cash Creek Reserve. Race against the clock and your budget, earn precious dollars with every kill, and see if you can truly get the most bang for your buck!
+
+Street Trash 3: DeZombifier · Core Cards Unlocked 66, Obsidian Cards Unlocked 6The Korax-66 outbreak is ravaging Freedom City, and with work-from-home canceled, you've been promoted to Essential Survivor. Fight your way out of the zombie nightmare: every run is a fresh chance to build your character, creating powerful, unpredictable synergies the devs didn't dare focus test.
+
+Tenebrae LuxA walking simulator created by elusive designer Johannes "GØITR" Zuch, where you must solve mind-bending puzzles on a mysterious island to reach a distant lighthouse.
+
+Time Jackers: RewindPlay as Captain Jack Hoffman in a top-down, twin-stick, retro future shooter with time manipulation powers. Race against the clock, defeat enemies, and collect Chronos shards to save your squad and defeat the evil DominiCorp.
+
+Stunts (4)Acrobacias
+
+Stunt Jumps · Discovered 130, Completed 130, Challenges Completed 130, Vice-Dale County 55, Mariana County 17, Leonard County 13, Lummox County 16, Kelly County 29, Vice-Dale County 55, Mariana County 17, Leonard County 13, Lummox County 16, Kelly County 29Saltos acrobáticosJump off ramps, bridges, construction sites, and more. Test your skills using specific vehicles, and attempt aerial tricks.
+
+Check the map to see details of each challenge.
+
+Under the Bridges · Discovered 202, Completed 202, Vice-Dale County 67, Mariana County 35, Leonard County 32, Lummox County 17, Kelly County 51Vuelos bajo puentesFly your aircraft through tight gaps under bridges and emerge unscathed on the other side.
+
+Knife Flights · Discovered 40, Completed 40Vuelos a cuchilloFlip your airplane 90 degrees and slip through narrow gaps between tall buildings around Vice City.
+
+Base Jumps · Discovered 25, Completed 25, Par Times Beaten 25Saltos BASELeap off the tallest peaks and buildings in Leonida, and drop through checkpoints as fast as possible before parachuting onto the target.
+
+Top Fun Drones (14)Drones Top Fun
+
+AmbrosiaAmbrosíaCompete in drone time trials around the factories and waterways of Ambrosia.
+
+BalseroCompete in drone time trials around the industrial and commercial districts of Balsero.
+
+Buckskin SwampPantano de BuckskinCompete in drone time trials around the tourist spots of Buckskin Swamp.
+
+CapriCompete in drone time trials around the streets and landmarks of Capri.
+
+Dalton IslandIsla DaltonCompete in drone time trials around the hotels and industrial buildings of Dalton Island.
+
+DowntownCentroCompete in drone time trials around the tourist spots and shopping districts of Downtown.
+
+Draper IslandIsla DraperCompete in drone time trials around the docks and factories of Draper Island.
+
+HamletCompete in drone time trials around the industrial sites and public spaces of Hamlet.
+
+MillportCompete in drone time trials around the logging sites and lakeside cabins of Millport.
+
+Moreau SawmillAserradero MoreauCompete in drone time trials around the hills, mines, and factories of Moreau.
+
+Port GellhornCompete in drone time trials around the streets and farmland of Port Gellhorn.
+
+Vice BeachCompete in drone time trials around Vice Beach and St. Vitus Medical Center.
+
+Waning SandsCompete in drone time trials around the tourist spots and construction sites of Waning Sands.
+
+Watson BayCompete in drone time trials around the neighborhoods and tourist spots of Watson Bay.
+
+Contacts (10)Contactos
+
+Full list: /characters
+
+Bret Vogel · Target Decks Completed 15Jason's old army buddy, and owner of Killtelligence Provisions near Mount Kalaga. Buys certain animal carcasses for use in his food products.
+
+Brian HederJason's employer in Key Lento. Runs a marina and traffics stolen goods on the side.
+
+Donnie CarterKey Lento pilot who works for Brian alongside Jason, and also handles stolen goods.
+
+Dunk PorterSmall-time dealer who buys narcotics at his trailer in Port Gellhorn.
+
+Kenton Rees · Doubloons Sold 99Owner of Island Dreams Boat Charters in Key Lento. Buys treasure discovered on the ocean floor.
+
+Moses WatkinsMechanic who runs an auto shop in Port Gellhorn. Buys stolen vehicles on the side.
+
+Pete WozniakAn old friend of Brian's, and an experienced aviator. Now smuggles contraband into Leonida.
+
+Randy KozlovOwner of Leonida Auto World in Balsero. Buys high-end stolen vehicles for export.
+
+Tyrone RussoDealer who buys narcotics and stolen goods from his apartment in La Perle.
+
+Yasmani CabreraBusinessman who runs a smoke shop in Little Cuba, and also handles stolen goods.
+
+Gangs (39)Bandas
+
+Full list: /extras/gangs
+
+Kingfishers (3)Kingfishers
+
+Sunrise RV Park · Key Valuables Found 3Parque de caravanas SunriseA lakeside RV park used by the Kingfishers for illegal exotic animal breeding and drug trafficking. Cocaine and cash are kept on site.
+
+Manatee Motel · Key Valuables Found 2Motel ManateeA dilapidated motel on the edge of the wildlife preserve, where Kingfishers meet cash buyers for their illegally-bred exotic animals. Cash is kept on site.
+
+Fishing Shacks · Key Valuables Found 1Cabañas de pescaA small collection of buildings in the marshlands being used by the Kingfishers. Narcotics are kept on site.
+
+Kolt & Associates (5)Kolt & Associates
+
+Brooks Boatworks · Key Valuables Found 4A dock in Port Gellhorn used by Kolt & Associates to turn shipments of raw opioids and prescription meds into pills. Cash and pharmaceuticals are kept on site.
+
+Kingpin Bowling · Key Valuables Found 3Bolera KingpinAn abandoned bowling alley at the center of Kolt & Associates' drug dealing operation, where shipments are pressed into pills for distribution. Drugs, cash, and pharmaceuticals are kept on site.
+
+La Cascara Motel · Key Valuables Found 3Motel La cáscaraAn abandoned motel where Kolt & Associates are running a large drug dealing operation over several floors. Cash and pharmaceuticals are kept on site.
+
+Stash House · Key Valuables Found 2NarcopisoA small house in Port Gellhorn used by Kolt & Associates as a place to party and store drug packages for distribution. Narcotics, cash, and pharmaceuticals are kept on site.
+
+June Warehouse · Key Valuables Found 3Almacén JuneA small warehouse used by Kolts to store their drug vans between deliveries. Weapons are kept on site.
+
+M7 (2)M7
+
+Nova Auto Junkyard · Key Valuables Found 3Desguace Nova AutoA junkyard on the edge of Hamlet used by M7 as a base of operations. Drugs and cash are kept on site.
+
+Weed Grow · Key Valuables Found 4Plantación de hierbaA compound of hydroponic tents with a few outbuildings in the woods outside Millport where M7 grow and bag up their weed. Valuables are kept on site.
+
+La Polilla Negra (2)La Polilla Negra
+
+Palmer Fishing Warehouse · Key Valuables Found 3Almacén de Palmer FishingAn abandoned warehouse in Watson Bay used by La Polilla Negra to store their shipments of cocaine. Drugs are kept on site.
+
+Watson Bay Safehouse · Key Valuables Found 4Piso franco de Watson BayA secluded compound used by La Polilla Negra's high-ranking members to plan their operations in Leonida. Cash is kept on site.
+
+Final Chapter (4)Final Chapter
+
+Hog Stars Garage · Key Valuables Found 3Taller Hog StarsA garage behind a car wash in Ambrosia where members of the Final Chapter launder huge sums of cash. Cash is kept on site.
+
+Irons Building Supply · Key Valuables Found 2Materiales de construcción IronsA warehouse in Ambrosia used by Final Chapter as a distribution center for cocaine. Drugs are kept on site.
+
+Farm Fix Meth Lab · Key Valuables Found 3Laboratorio de meta de Farm FixA warehouse outside Ambrosia used by Final Chapter to manufacture meth. Drugs are kept on site.
+
+Biker Hideout · Key Valuables Found 3Escondite de moterosA local Final Chapter biker bar with a members-only section in the back. Valuables are kept on site.
+
+San4San (5)San4San
+
+La Perle Trap House · Key Valuables Found 2Narcopiso de La PerleA house in La Perle that belongs to San4San, used as part of their street-level distribution network. Drugs are kept on site.
+
+Janjak's Garage · Key Valuables Found 3Taller JanjakAn old body shop used by San4San as a front for their weed operation. Drugs are kept on site.
+
+Sound4Sound Studio · Key Valuables Found 3Estudio Sound4SoundA recording studio run by San4San. Cash, cars, drugs, and jewelry can be found on site.
+
+Parlor Apartments · Key Valuables Found 2Apartamentos ParlorA Rockridge apartment complex where San4San control one of the floors to sell cocaine. Drugs and cash are kept on site.
+
+Illegal Sneaker Trade · Key Valuables Found 1Comercio ilegal de zapatillasA room in the back of Drip Drops, used by San4San to trade in stolen sneakers. Valuables are kept on site.
+
+PTT Youngin$ (2)PTT Youngin$
+
+Kamar Devon Community Center · Key Valuables Found 2Centro comunitario Kamar DevonAn old community center where PTT Youngin$ hang out and store stolen goods. Cash is kept on site.
+
+Southside Trap House · Key Valuables Found 1Narcopiso de SouthsideA lockup used by PTT Youngin$ to store and flaunt their stolen goods. Cash is kept on site.
+
+The Guardia Brothers (3)Guardia Brothers
+
+Saber Shipping Yard · Key Valuables Found 3Depósito de Saber ShippingA shipping yard used by the Guardia Brothers to import large quantities of cocaine, which are loaded onto trucks for distribution. Drugs are kept on site.
+
+Saber Shipping Facility · Key Valuables Found 3Instalaciones de Saber ShippingA small industrial facility in Balsero used as a front by the Guardia Brothers, where they package and distribute drugs across Leonida. Drugs are kept on site.
+
+Casa Guardia · Key Valuables Found 4An abandoned building in Little Cuba, used by the Guardia Brothers as a stash house and meeting point. Cash is kept on site.
+
+Criminals (13)Delincuentes
+
+Slator Towing Inc · Key Valuables Found 2An illegal chop shop in a towing lot in Salton. Cash is kept on site.
+
+Vespucci Mansion · Key Valuables Found 4Mansión de VespucciA heavily guarded residence in Rialto Islands, and one of the first outposts in the city for a Dominican cartel. Cash and cocaine are kept on the premises.
+
+Industrial Weed Grow · Key Valuables Found 3Plantación de hierba industrialA factory in North Mariana County where a heavily armed group grows weed on an industrial scale. Cash and narcotics can be found on site.
+
+Leonida Carrier Warehouse · Key Valuables Found 4Almacén de Leonida CarrierA warehouse in Balsero used by an ex-military group for their illegal weapon export business. Cash is kept on site.
+
+Backroom Weed Front · Key Valuables Found 1Tapadera de hierba de la trastiendaA hair salon in Port Gellhorn used as a front for a weed business. Cash and narcotics are kept on site.
+
+Gas Station Meth Front · Key Valuables Found 1Gasolinera tapadera de metaA gas station in Emerald Springs used as a front for a crystal meth operation. Cash and narcotics can be found on site.
+
+Chatfield Storage & Logistics · Key Valuables Found 3Almacenaje y logística ChatfieldA dock on Waxman Island used for preparing and exporting high-end, stolen vehicles. Cash can be found on site.
+
+Mill Station Radar Base · Key Valuables Found 2Estación de radar Mill StationA sophisticated lab producing illegal Bull Gator Testosterone pills, hidden in a crumbling building in Grassrivers. Cash and narcotics can be found on site.
+
+Exotic Animals Front · Key Valuables Found 1Tapadera de animales exóticosA liquor store in Key Lento with an illegal exotic animal operation hidden in the back. Cash can be found on site.
+
+Carter Mining Boathouse · Key Valuables Found 1Cobertizo para barcas de Carter MiningA cocaine smuggling operation hidden in an old boathouse in Bonanza. Cash and narcotics are kept on site.
+
+Walker Farm · Key Valuables Found 1Granja WalkerA remote farm in Frogswater, used for growing and distributing illegal mushrooms. Cash and narcotics can be found on site.
+
+Cigar Import Front · Key Valuables Found 1Tapadera de importación de purosAn illegal cigar operation hidden in the back room of a liquor store in La Perle. Cash is kept on site.
+
+Ocean Beach Lab · Key Valuables Found 2Laboratorio de Ocean BeachA drug lab producing ecstasy, hidden in a garage in Ocean Beach. Cash and narcotics can be found on site.
+
+Robberies (11)Atracos
+
+Full list: /extras/robberies
+
+Convenience StoresMinisúpersLeonida's convenience stores range from gas station minimarts to neighborhood bodegas, and there's always a cash register within reach.
+
+Liquor StoresLicoreríasLiquor stores turn a good profit, and their minimal security measures make them a handy robbery target.
+
+Fast Food JointsRestaurantes de comida rápidaFast food joints are everywhere in Leonida. Thanks to their popularity, there's always cash in the register.
+
+Jewelry StoresJoyeríasJewelry stores range from the affordable to the ultra high-end. A lucrative target for thieves, many protect their merchandise with in-store security guards.
+
+Pawn ShopsCasas de empeñosPawn shops provide a valuable service for Leonida residents. They also make an appealing target for anyone looking to steal cash and jewelry in a hurry.
+
+ATMsCajeros automáticosOutdoor ATMs loaded with marked bills. They have no conventional security, but are highly robust and require a specialized approach to rob.
+
+Payday LoansNegocios de préstamos a corto plazoPayday loans stores tend to be small, independent businesses, but keep a significant amount of currency on site in marked bills.
+
+Fleeca BanksSucursales del FleecaCommon retail bank. Small, single-teller Fleecas have relatively small quantities of marked bills on site. Larger branches present greater rewards with equivalent risks.
+
+ShoreFront BanksSucursales del ShoreFrontPopular Leonida-based bank with branches in various sizes. Larger branches hold more marked bills on site, but are better protected.
+
+LombanksSucursales del LombankGlobal bank with locations across Leonida. Smaller branches can be robbed faster and with less resistance, but have fewer marked bills in their registers.
+
+Independent BanksBancos independientesLarge banks often catering to Leonida's wealthiest residents and corporations. They tend to keep a lot of currency on site in marked bills, but are also well protected.
+
+Challenges (80)Desafíos
+
+Full list: /extras/challenges
+
+Combat (10)Combate
+
+Speed KillsVelocidad mortalKill 3 enemies in under 30 seconds.
+
+Melee CombatCombate cuerpo a cuerpoKill or knock out 5 enemies in a row using melee weapons without dying.
+
+Explosive CombatCombate con explosivosKill or injure 3 enemies with a single explosive.
+
+HeadshotsTiros a la cabezaKill 4 enemies with headshots in a single use of combat focus.
+
+Drive-BysTiroteo desde vehículosDrive-by kill 5 enemies in under 1 minute without exiting your vehicle.
+
+Stealth SnipingFrancotirador y sigiloKill 7 unalerted enemies using a scoped sniper rifle without dying or being arrested.
+
+IncendiaryAtaques incendiariosKill or injure 5 enemies with fire damage in under 15 seconds.
+
+Revolver HeadshotsTiros a la cabeza con revólverKill 6 enemies with headshots using a revolver without reloading or switching weapons.
+
+Long-Range SnipingDisparos a distanciaKill 3 enemies in under 10 seconds with a scoped sniper rifle from 91.5 meters.
+
+High ExplosiveExplosivos potentesKill or injure 8 enemies with explosives in under 20 seconds without taking damage.
+
+Criminal (10)Crimen
+
+MuggingRobosRob 5 pedestrians.
+
+Stick UpsAtracosRob 3 stores in a day without dying or being arrested.
+
+CarjackingRobo de cochesCarjack 3 vehicles and take them to a Pay 'n' Spray in a day without dying or being arrested.
+
+Mugging SpreeOla de robosSteal $500 in cash from pedestrians in a day without dying or being arrested.
+
+Cop Car TheftRobo de coche de policíaMaintain a wanted level for 5 minutes in a stolen law enforcement motor vehicle.
+
+Cop Weapon TheftRobo de arma de policíaSteal a weapon from the trunk of 5 different law enforcement vehicles without dying or being arrested.
+
+Stick Up SpreeOla de atracosRob 2 stores in all 5 counties in under 20 minutes without dying or being arrested.
+
+Cop TowRemolque policialTow an occupied law enforcement vehicle for 1.6 kilometers without stopping.
+
+Carjacking SpreeOla de robos de cochesRegister or respray a stolen vehicle from 10 different manufacturers at a Pay 'n' Spray in under 30 minutes without dying or being arrested.
+
+Carjacking ProProfesional del robo de cochesEarn $100,000 from selling stolen vehicles to any fence or Pay 'n' Spray in a day without dying or being arrested.
+
+Exploration (10)Exploración
+
+WAiNK LocationsUbicaciones de WAiNKScan any 4 landmarks, curiosities, or sculptures with WAiNK.
+
+SkyscrapersRascacielosClimb to the highest point of the 5 tallest skyscrapers in Vice-Dale County.
+
+Collectible CardsCromos coleccionablesFind 3 collectible cards in all 5 counties.
+
+EncyclopediaEnciclopediaDiscover 100 animals, vehicles, and weapons.
+
+Underwater DiscoveriesDescubrimientos submarinosLocate and explore any 25 unusual sights on the ocean floor.
+
+Rail TourPaseo en trenTake a 1.6 kilometer train ride in each of the 5 counties in a day without skipping.
+
+Underwater TreasuresTesoros submarinosFind 85 underwater treasures.
+
+Black Hole WrecksPecios de agujero negroFind all 11 ocean black hole wrecks.
+
+Road TripViaje por carreteraDrive to every city and town in Leonida in a day without exiting your vehicle except to refuel.
+
+Helipad FlyoversVuelos por helipuertosPerform a 30.5 meter or lower flyover of all 41 Vice City and Vice Beach helipads in under 10 minutes.
+
+Fitness (10)Aptitud física
+
+Gym MemberMiembro del gimnasioBecome a member at any gym.
+
+Foot TravelViajes a pieTravel 8 kilometers on foot in a day.
+
+Pro CyclistCiclista profesionalCycle 24 kilometers in a day.
+
+Pro SwimmerProfesional de la nataciónSwim 4.9 kilometers in a day.
+
+Balanced WorkoutEntrenamiento equilibradoComplete a workout on each type of gym equipment in a day.
+
+Strength RegimeRutina de fuerzaMaintain Strength Level 4 with Jason and Lucia simultaneously for 5 consecutive days.
+
+Cardio RegimeRutina de cardioMaintain Cardio Level 4 with Jason and Lucia simultaneously for 5 consecutive days.
+
+Waning Sands RunCarrera en Waning SandsTravel from the gate of The Tip pier to Waning Sands on foot in under 13 minutes without taking damage.
+
+Tequesta SwimNatación en TequestaSwim from Tequesta Retreat to Starfish Island in under 15 minutes.
+
+Southwind CycleCiclismo en SouthwindRide a bicycle from Williams Guest House in Grayson to Chicky's Tiki Bar in Southwind without falling off in under 22 minutes.
+
+Shopping (10)Tiendas
+
+Vehicle ModderModificador de vehículosMake 5 modifications to your vehicle using a mod shop.
+
+Grocery ShopperHaciendo la compraSpend over $250 at convenience stores or liquor stores in a day.
+
+Well ArmedArmas a tutiplénBuy 3 sidearms and 3 longarms from Ammu-Nation.
+
+Well GroomedCuidado personalSpend over $1,000 at barbershops, hairdressers, or salons.
+
+Stylishly ArmedCon armas y mucho estiloBuy cosmetic upgrades for 5 sidearms and 5 longarms at Ammu-Nation.
+
+Well DressedComo un pincelSpend over $5,000 on clothing.
+
+Custom RideVehículo personalizadoSpend over $20,000 on a single mod shop visit.
+
+Heavily ArmedCon armas hasta los dientesSpend over $50,000 at Ammu-Nations.
+
+Serious ModderModificaciones a lo locoSpend over $125,000 at mod shops.
+
+Nest EggBuen colchónBank $1,500,000 in your BuckMe checking account.
+
+Sports (10)Deportes
+
+Basketball RookiePrincipiante en baloncestoScore a basketball shot at 3 different hoops in a day.
+
+Golf RookiePrincipiante en golfPlay 18 holes at either King Gator or Frontier Adventure Golf in under 30 minutes, finishing with a score of 3 under par or less.
+
+Basketball StreakRacha de baloncestoMake 10 basketball shots in a row in under 2 minutes.
+
+Pool StreakRacha de billarWin a game of pool at 3 different locations in a day without losing or quitting.
+
+Basketball TourGira de baloncestoScore a basketball shot in every county.
+
+Golf ProProfesional del golfPlay 18 holes at both King Gator and Frontier Adventure Golf in a day, finishing with a par score or less.
+
+Triple BankTres embocadasBank the cue ball off 3 rails before potting a shot.
+
+Basketball ProProfesional del baloncestoScore a basketball shot at all 100 hoops in Leonida.
+
+8-Ball BreakRompiendo la bola 8Win a game of pool by sinking the 8-ball on break.
+
+Double Hole in OneDoble hoyo en unoGet a hole in one twice in a row in a single game, at either King Gator or Frontier Adventure Golf.
+
+Survival (10)Supervivencia
+
+Alligator KillsMuertes de caimanesKill 3 wild alligators.
+
+Big FishPez grandeCatch a fish weighing 9.1 kilograms or more.
+
+MarksmanTiro precisoEarn a medal at both shooting ranges in a day.
+
+Catch of the DayCaptura del díaCatch 3 fish using each type of lure in a day.
+
+ZoologistAmante de la zoologíaStudy 20 different animal species.
+
+AnglerAmante de la pescaCatch 4 different species of fish in under 6 minutes.
+
+Pro MarksmanProfesional del tiro precisoEarn a gold medal in the Master challenge for 3 different shooting range events in a row without failing or quitting.
+
+Hunting SpreeRacha de cazaKill a boar, rattlesnake, and a panther in under 15 minutes without taking damage from enemies or animals.
+
+Pro AnglerProfesional de la pescaCatch every species of fish.
+
+Legendary HunterLeyenda de la cazaKill all 8 unique animals.
+
+Vehicle (10)Vehículos
+
+Vehicle DiscoveryDescubrimiento de vehículoExamine or discover 6 different vehicles.
+
+WheelieCaballitoPerform a wheelie for 0.4 kilometers.
+
+Winning StreakRacha de victoriasGet 1st place in any 3 races using a muscle car, a sports car, and a supercar.
+
+ThrottledA todo trapoMaintain a speed of over 161kph in a motor vehicle for 3.2 kilometers.
+
+Drawbridge JumpSalto de puente levadizoJump a vehicle more than 31 meters over a drawbridge 3 times without exiting the vehicle.
+
+Top SpeedVelocidad máximaHit a speed of 282kph in a car, truck, or on a motorcycle.
+
+Train LandingAterrizaje en trenTouch down a flying airplane on a moving train without destroying the aircraft.
+
+Oceanarium JumpSalto del OceanariumJump out of an aircraft from a height of 0.8 kilometers or more, and parachute into the Vice City Oceanarium orca tank or dolphin tank without dying.
+
+Rally WinnerVictoria en el rallyGet 3 consecutive 1st place race wins in a single day at Thrillbilly Mud Club, Gellhorn International Raceway, and Boone Speedway without quitting or restarting.
+
+Train JumpSalto del trenJump a motorcycle 23 meters or more and land on a moving train twice in 20 minutes.
+
+Story Recap (1)Resumen de la historia
+
+Full list: /missions
+
+Chapter 1 (1)Capítulo 1
+
+ProloguePrólogoLucia meets with a prison counselor to discuss her arrest and the possibility of early release.
+
+Chapter 2 (0)Capítulo 2
+
+Chapter 3 (0)Capítulo 3
+
+Chapter 4 (0)Capítulo 4
+
+Chapter 5 (0)Capítulo 5
+
+Cheats (61)Trucos
+
+Full list: /extras/cheats
+
+Player (10)Jugador
+
+$250,000250 000 $Instantly gives you $250,000.
+
+To activate, press to use your phone, then hold and press:
+
+DrunkBorracheraInstantly makes you and your partner drunk.
+
+To activate, press to use your phone, then hold and and press:
+
+Raise Heat LevelAumentar el nivel de la alertaRaises your level of heat across the map.
+
+To activate, press to use your phone, then hold and and press:
+
+Raise Wanted LevelAumentar el nivel de búsquedaRaises your wanted level across the map.
+
+To activate, press to use your phone, then hold and and press:
+
+Unlimited FocusConcentración ilimitadaFocus never runs out.
+
+To activate, press to use your phone, then hold and and press:
+
+No Fall DamageSin daño por caídasYou are immune to fall damage.
+
+To activate, press to use your phone, then hold and and press:
+
+ParachuteParacaídasAdds a parachute to your loadout.
+
+To activate, press to use your phone, then hold and and press:
+
+Body ArmorBlindaje corporalAdds body armor to your loadout.
+
+To activate, press to use your phone, then hold and and press:
+
+Repair VehicleReparar vehículoFully repairs your current vehicle.
+
+To activate, press to use your phone, then hold and and press:
+
+Unlimited NitrousNitro ilimitadoNitrous and fuel never runs out on vehicles.
+
+To activate, press to use your phone, then hold and and press:
+
+Combat (11)Combate
+
+Max AmmoMunición máximaFills all ammo to maximum.
+
+To activate, press to use your phone, then hold and and press:
+
+Infinite AmmoMunición infinitaAmmo never runs out.
+
+To activate, press to use your phone, then hold and and press:
+
+No ReloadSin recargaAmmo never runs out with no need to reload.
+
+To activate, press to use your phone, then hold and and press:
+
+All Explosive WeaponsTodas las armas explosivasAdds all explosive weapons to your loadout with full ammo.
+
+To activate, press to use your phone, then hold and and press:
+
+Incendiary AmmoMunición incendiariaAll ammo is incendiary.
+
+To activate, press to use your phone, then hold and and press:
+
+Exploding BottlesBotellas explosivasAll bottles explode when damaged.
+
+To activate, press to use your phone, then hold and and press:
+
+Explosive ShotgunEscopeta explosivaAdds a Mason & Keen Shortstraw that fires explosive shells to your loadout.
+
+To activate, press to use your phone, then hold and and press:
+
+Hauners H-ATAdds a Hauners H-AT to your loadout.
+
+To activate, press to use your phone, then hold and and press:
+
+Attack ForceFuerza de ataqueBullets and melee attacks launch targets on impact.
+
+To activate, press to use your phone, then hold and and press:
+
+Exploding BallsPelotas explosivasSports balls explode on impact.
+
+To activate, press to use your phone, then hold and and press:
+
+Vehicle ForcePotencia del vehículoVehicle collisions launch targets.
+
+To activate, press to use your phone, then hold and and press:
+
+Spawn Vehicle (21)Generación de vehículos
+
+Interstate AmbulanceAmbulancia InterstateSpawns an Interstate Ambulance at your current location.
+
+To activate, press to use your phone, then hold and and press:
+
+Airboat 09Spawns an Airboat 09 at a nearby body of water.
+
+To activate, press to use your phone, then hold and and press:
+
+Bravado BansheeSpawns a Bravado Banshee at your current location.
+
+To activate, press to use your phone, then hold and and press:
+
+Tuff BMXBMX TuffSpawns a Tuff BMX at your current location.
+
+To activate, press to use your phone, then hold and and press:
+
+Maibatsu BoomazoomSpawns a Maibatsu Boomazoom at your current location.
+
+To activate, press to use your phone, then hold and and press:
+
+Nagasaki Carbon RSSpawns a Nagasaki Carbon RS at your current location.
+
+To activate, press to use your phone, then hold and and press:
+
+'65 Vapid DominatorVapid Dominator (1965)Spawns a '65 Vapid Dominator at your current location.
+
+To activate, press to use your phone, then hold and and press:
+
+Progen EmerusSpawns a Progen Emerus at your current location.
+
+To activate, press to use your phone, then hold and and press:
+
+Inflatable FlamingoFlotador de flamencoSpawns an Inflatable Flamingo at a nearby body of water.
+
+To activate, press to use your phone, then hold and and press:
+
+MTL PumperCamión de bomberos MTLSpawns an MTL Pumper at your current location.
+
+To activate, press to use your phone, then hold and and press:
+
+Vapid Stanier G2 TaxiTaxi Vapid Stanier G2Spawns a Vapid Stanier G2 Taxi at your current location.
+
+To activate, press to use your phone, then hold and and press:
+
+Hauners P-996 LAZERSpawns a Hauners P-996 LAZER at your current location.
+
+To activate, press to use your phone, then hold and and press:
+
+HVY BulldozerBulldozer HVYSpawns an HVY Bulldozer at your current location.
+
+To activate, press to use your phone, then hold and and press:
+
+Lapwing MallardSpawns a Lapwing Mallard at your current location.
+
+To activate, press to use your phone, then hold and and press:
+
+Brimstone GolferCarrito de golf BrimstoneSpawns a Brimstone Golfer at your current location.
+
+To activate, press to use your phone, then hold and and press:
+
+Hauners Rhino TankTanque Hauners RhinoSpawns a Hauners Rhino Tank at your current location.
+
+To activate, press to use your phone, then hold and and press:
+
+Maibatsu SanchezSpawns a Maibatsu Sanchez at your current location.
+
+To activate, press to use your phone, then hold and and press:
+
+Nagasaki Sea SparrowSpawns a Nagasaki Sea Sparrow at a nearby body of water.
+
+To activate, press to use your phone, then hold and and press:
+
+Speeder 700 GTSpawns a Speeder 700 GT at a nearby body of water.
+
+To activate, press to use your phone, then hold and and press:
+
+Truffade ThraxSpawns a Truffade Thrax at your current location.
+
+To activate, press to use your phone, then hold and and press:
+
+Western Zombie BobberSpawns a Western Zombie Bobber at your current location.
+
+To activate, press to use your phone, then hold and and press:
+
+Environment (3)Entorno
+
+Move Time ForwardAvanzar tiempoMoves the time of day forward.
+
+To activate, press to use your phone, then hold and and press:
+
+Pause Time of DayPausar hora del díaPauses the current time of day.
+
+To activate, press to use your phone, then hold and and press:
+
+Cycle WeatherCambiar climatologíaAdjusts the weather conditions.
+
+To activate, press to use your phone, then hold and and press:
+
+Screen Filters (16)Filtros de pantalla
+
+Golden HourHora doradaApplies a golden filter with a widescreen aspect ratio.
+
+To activate, press to use your phone, then hold and and press:
+
+Powdered SugarAzúcar en polvoTurns the world white with sparkling highlights.
+
+To activate, press to use your phone, then hold and and press:
+
+PinholeCámara estenopeicaApplies a pinhole camera filter.
+
+To activate, press to use your phone, then hold and and press:
+
+Neon JungleJungla de neónApplies neon highlights to the world.
+
+To activate, press to use your phone, then hold and and press:
+
+YesteryearDe antañoApplies a black & white CRT TV filter.
+
+To activate, press to use your phone, then hold and and press:
+
+CataclysmCataclismoFills the world with murky smoke.
+
+To activate, press to use your phone, then hold and and press:
+
+VideotapeCinta de vídeoApplies a videotape-style filter.
+
+To activate, press to use your phone, then hold and and press:
+
+Dark MirrorEspejo oscuroFlips the world upside down and turns it black.
+
+To activate, press to use your phone, then hold and and press:
+
+MigraineMigrañaApplies a blurred, distorted filter.
+
+To activate, press to use your phone, then hold and and press:
+
+DollhouseCasa de muñecasApplies a vivid filter with a narrow aspect ratio.
+
+To activate, press to use your phone, then hold and and press:
+
+BubblegumChicleTurns the world purple and yellow with sparkling highlights.
+
+To activate, press to use your phone, then hold and and press:
+
+Fast ForwardAceleradoApplies a motion blur and accelerates cloud movements.
+
+To activate, press to use your phone, then hold and and press:
+
+FisheyeOjo de pezApplies a fisheye filter.
+
+To activate, press to use your phone, then hold and and press:
+
+Faded GloryVieja gloriaApplies a color CRT TV filter.
+
+To activate, press to use your phone, then hold and and press:
+
+Pixel ArtPixel artApplies a pixelated filter.
+
+To activate, press to use your phone, then hold and and press:
+
+HellscapeInfernalTurns the world red and orange with a heat haze.
+
+To activate, press to use your phone, then hold and and press:
+
+The Stats screen (321)
+
+Every stat the game tracks, by tab, with the game's names.
+
+General (221)
+
+Jason & Lucia (51)
+
+Story CompletionHistoria completada
+
+Time PlayedTiempo jugado
+
+Time Played as JasonTiempo jugado con Jason
+
+Time Played as LuciaTiempo jugado con Lucía
+
+Time Played TogetherTiempo jugado juntos
+
+Time Holding HandsTiempo dándose la mano
+
+Robberies TogetherAtracos juntos
+
+Gang Operations Hit TogetherOperaciones de banda juntos
+
+Garages OwnedGarajes adquiridos
+
+Standout Vehicles FoundVehículos llamativos encontrados
+
+Unique Weapon Variants FoundVariantes de arma únicas encontradas
+
+Gym Memberships PurchasedSuscripciones a gimnasios adquiridas
+
+Shops DiscoveredTiendas encontradas
+
+Mod Shops FoundTalleres encontrados
+
+Health BuffsAumentos de salud
+
+Health OverpowersPotenciación de salud
+
+Stamina BuffsAumentos de resistencia
+
+Stamina OverpowersPotenciación de resistencia
+
+Focus BuffsAumentos de concentración
+
+Focus OverpowersPotenciación de concentración
+
+MeditationsMeditaciones
+
+Gym Exercises CompletedEjercicios de gimnasio completados
+
+Total Vehicles RegisteredTotal de vehículos registrados
+
+Vehicles Resprayed At Pay 'n' SpraysVehículos pintados en Pay 'n' Sprays
+
+Destroyed Vehicles RepairedVehículos destruidos reparados
+
+Vehicles RefueledVehículos repostados
+
+Vehicles RechargedVehículos recargados
+
+Taxis TakenTaxis cogidos
+
+RydeMe TripsViajes con RydeMe
+
+Public Transport TakenTransporte público utilizado
+
+Vehicles RentedVehículos alquilados
+
+By WalkingA pie
+
+By RunningCorriendo
+
+By SwimmingNadando
+
+UnderwaterBajo el agua
+
+By ParachuteEn paracaídas
+
+By Land VehicleEn vehículo terrestre
+
+By WatercraftEn embarcaciones
+
+By AircraftEn aeronaves
+
+Zombix TakenZombix tomados
+
+Adrenaline TakenAdrenalina inyectada
+
+Armor EquippedBlindaje equipado
+
+Food EatenComida consumida
+
+Drinks ConsumedBebidas consumidas
+
+Alcoholic Drinks ConsumedBebidas alcohólicas consumidas
+
+Cigarettes SmokedCigarrillos fumados
+
+Cigars SmokedPuros fumados
+
+Weed SmokedHierba fumada
+
+Vapes UsedVapeadores usados
+
+Shots FiredDisparos efectuados
+
+Explosives ThrownExplosivos lanzados
+
+Earnings (17)
+
+Total EarnedTotal ganado
+
+Task RewardsRecompensas de tareas
+
+Narcotics FencedNarcóticos vendidos
+
+Jewelry FencedJoyas vendidas
+
+Marked Bills FencedBilletes marcados vendidos
+
+Total Robbery TakeGanancia total de robos
+
+Vehicles FencedVehículos vendidos
+
+Collectibles SoldColeccionables vendidos
+
+Animals Sold To BretAnimales vendidos a Bret
+
+Found In WorldHallazgos del mundo
+
+Made from MuggingsGanancias en robos
+
+Made from LootingGanancias en saqueos
+
+BuckMe Family Savings Account InterestIntereses de la cuenta de ahorros familiar BuckMe
+
+Cash Registers RobbedCajas registradoras atracadas
+
+Lockboxes RobbedCajas de seguridad atracadas
+
+Safes RobbedCajas fuertes atracadas
+
+Vaults RobbedCámaras acorazadas atracadas
+
+Spending (44)
+
+Total SpentTotal gastado
+
+BuckMe Family Savings Account DepositsIngresos en la cuenta de ahorros familiar BuckMe
+
+Total Spent on Weapons & EquipmentTotal gastado en armas y equipo
+
+WeaponsArmas
+
+Weapon ModsGastado en modificaciones de armas
+
+Spent on AmmoGastado en munición
+
+Spent on Melee WeaponsGastado en armas cuerpo a cuerpo
+
+Spent on ExplosivesGastado en explosivos
+
+Spent on Body ArmorGastado en blindaje corporal
+
+Spent on ParachutesGastado en paracaídas
+
+Total Spent on VehiclesGastado en vehículos
+
+Spent on Vehicle ModsGastado en modificaciones de vehículos
+
+Vehicle Repair and Maintenance CostsGastado en reparación y mantenimiento de vehículos
+
+Vehicle Recovery CostsGastado en recuperación de vehículos
+
+Vehicle Registration CostsGastado en registro de vehículos
+
+Gas & RechargesGastado en gasolina y recargas
+
+Spent on GaragesGastado en garajes
+
+Total Spent on CosmeticsTotal gastado en productos estéticos
+
+Spent on ClothingGastado en ropa
+
+Spent on Hair & Facial HairGastado en peinados y vello facial
+
+Spent on MakeupGastado en maquillaje
+
+Spent on Nail ServicesGastado en servicios de manicura
+
+Spent on PiercingsGastado en piercings
+
+Spent on GrillzGastado en grills
+
+Spent on TattoosGastado en tatuajes
+
+Total Spent on ServicesTotal gastado en servicios
+
+Spent on ActivitiesGastado en actividades
+
+Tips PaidPropinas dadas
+
+Bar & Waitstaff TipsPropinas para personal de bares y restaurantes
+
+Hotel Staff TipsPropinas para personal de hoteles
+
+Taxi Rides Paid ForGastado en viajes en taxi
+
+RydeMe Trips Paid ForGastado en viajes con RydeMe
+
+Public Transport Paid ForGastado en viajes en transporte público
+
+Road Tolls PaidGastado en peajes
+
+Spent on Attraction TicketsGastado en entradas para atracciones
+
+Total Spent on RetailTotal gastado en tiendas
+
+Spent on ZombixGastado en Zombix
+
+Spent on FoodGastado en comida
+
+Spent on SnacksGastado en aperitivos
+
+Spent on Fast FoodGastado en comida rápida
+
+Spent on DrinksGastado en bebidas
+
+Spent on AlcoholGastado en alcohol
+
+Room Service Paid ForServicio de habitaciones pagado
+
+Misc SpendingGastos varios
+
+Wanted & Heat (37)
+
+Crimes ReportedCrímenes denunciados
+
+Times WantedVeces con un nivel de búsqueda
+
+Total Wanted Stars GainedEstrellas de nivel de búsqueda obtenidas
+
+1-Star Wanted Levels EvadedHuidas con nivel de búsqueda de 1 estrella
+
+2-Star Wanted Levels EvadedHuidas con nivel de búsqueda de 2 estrellas
+
+3-Star Wanted Levels EvadedHuidas con nivel de búsqueda de 3 estrellas
+
+4-Star Wanted Levels EvadedHuidas con nivel de búsqueda de 4 estrellas
+
+5-Star Wanted Levels EvadedHuidas con nivel de búsqueda de 5 estrellas
+
+Longest Wanted DurationMayor duración de búsqueda
+
+Time Spent with a 6-Star Wanted LevelTiempo con un nivel de búsqueda de 6 estrellas
+
+Longest Time with 6-Star Wanted LevelMás tiempo con nivel de búsqueda de 6 estrellas
+
+Wanted Stars LostEstrellas de nivel de búsqueda perdidas
+
+Escaped from CopsHuidas de la policía
+
+K9 Units EvadedUnidades caninas evitadas
+
+Wanted Evaded in Land VehicleNiveles de búsqueda evadidos en vehículos terrestres
+
+Wanted Evaded in WatercraftNiveles de búsqueda evadidos en embarcaciones
+
+Wanted Evaded in AircraftNiveles de búsqueda evadidos en aeronaves
+
+Wanted Evaded on FootNiveles de búsqueda evadidos a pie
+
+Partner Used as DecoyPareja usada como señuelo
+
+Total ArrestsTotal de arrestos
+
+Deaths While WantedMuertes con nivel de búsqueda activo
+
+1-Star Wanted Level FailuresFracasos con nivel de búsqueda de 1 estrella
+
+2-Star Wanted Level FailuresFracasos con nivel de búsqueda de 2 estrellas
+
+3-Star Wanted Level FailuresFracasos con nivel de búsqueda de 3 estrellas
+
+4-Star Wanted Level FailuresFracasos con nivel de búsqueda de 4 estrellas
+
+5-Star Wanted Level FailuresFracasos con nivel de búsqueda de 5 estrellas
+
+6-Star Wanted Level FailuresFracasos con nivel de búsqueda de 6 estrellas
+
+Heat Areas ClearedZonas de alerta despejadas
+
+Time Spent in Heat AreasTiempo pasado en zonas de alerta
+
+Unknown Suspect Status RegainedRecuperaciones del estado sospechoso desconocido
+
+Appearance Recognition ClearedReconocimientos por apariencia superados
+
+Clothing Recognition ClearedReconocimientos por ropa superados
+
+Vehicle Recognition ClearedReconocimientos por vehículo superados
+
+Partner Recognition ClearedReconocimientos de pareja superados
+
+Clean Robberies CommittedAtracos limpios cometidos
+
+CCTV Footage DestroyedImágenes de cámaras de vigilancia destruidas
+
+Masks EquippedMáscaras equipadas
+
+Vehicle Theft & Combat (34)
+
+Cars StolenCoches robados
+
+Motorcycles StolenMotos robadas
+
+Bicycles StolenBicicletas robadas
+
+ATVs StolenQuads robados
+
+Watercraft StolenEmbarcaciones robadas
+
+Helicopters StolenHelicópteros robados
+
+Planes StolenAviones robados
+
+Cop Vehicles StolenVehículos de policía robados
+
+Cars JackedCoches asaltados
+
+Vehicles Stolen By Breaking InVehículos robados tras ser forzados
+
+Vehicles Stolen with Slim JimVehículos robados con palanca de desbloqueo
+
+Keys ClonedLlaves clonadas
+
+Vehicles HotwiredVehículos puenteados
+
+Civilians KilledBajas de civiles
+
+Civilians IncapacitatedIncapacitaciones de civiles
+
+Enemies KilledBajas de enemigos
+
+Enemies IncapacitatedIncapacitaciones de enemigos
+
+Cops KilledBajas de policías
+
+Cops IncapacitatedIncapacitaciones de policías
+
+NOOSE Agents KilledBajas de agentes del NOOSE
+
+NOOSE Agents IncapacitatedIncapacitaciones de agentes del NOOSE
+
+Military KilledBajas de militares
+
+Military IncapacitatedIncapacitaciones de militares
+
+Weapon KillsBajas con armas
+
+Weapon IncapacitationsIncapacitaciones con armas
+
+Stealth TakedownsDerribos sigilosos
+
+Hit & Run KillsBajas por atropello con fuga
+
+Drive-By KillsBajas desde vehículos
+
+Weaponized Vehicle KillsBajas con vehículos armados
+
+Vehicles IncapacitatedVehículos incapacitados
+
+Land Vehicles DestroyedVehículos terrestres destruidos
+
+Watercraft DestroyedEmbarcaciones destruidas
+
+Aircraft DestroyedAeronaves destruidas
+
+Animals KilledAnimales matados
+
+Deaths & Losses (21)
+
+Total ArrestsTotal de arrestos
+
+Total DeathsTotal de muertes
+
+Deaths by CombatMuertes en combate
+
+Deaths by ExplosionMuertes por explosión
+
+Deaths by FallingMuertes por caída
+
+Deaths by FireMuertes por fuego
+
+Deaths by TrafficMuertes por tráfico
+
+Deaths by DrowningMuertes por ahogamiento
+
+Longest Fall SurvivedCaída más larga sin morir
+
+Shocked By CopsAturdimientos por la policía
+
+Total Pocket Cash LostTotal de dinero en efectivo perdido
+
+Total BuckMe Funds LostTotal de dinero en BuckMe perdido
+
+Lost on ArrestPerdido por detenciones
+
+Lost on DeathPerdido por muerte
+
+Stash Bags ImpoundedBolsas de alijo incautadas
+
+Impounded Stash Bags LostBolsas de alijo incautadas perdidas
+
+Impounded Stash Bag Value LostValor de las bolsas de alijo incautadas perdidas
+
+Impounded Stash Bags RecoveredBolsas de alijo incautadas recuperadas
+
+Impounded Stash Bag Value RecoveredValor de las bolsas de alijo incautadas recuperadas
+
+Vehicles ImpoundedVehículos incautados
+
+Owned Vehicles DestroyedVehículos en propiedad destruidos
+
+Favorites (17)
+
+Radio StationEmisora de radio
+
+WeaponArma
+
+Overall VehicleVehículo en general
+
+Land VehicleVehículo terrestre
+
+WatercraftEmbarcación
+
+AircraftAeronave
+
+ExerciseEjercicio
+
+FoodComida
+
+DrinkBebida
+
+Alcoholic DrinkBebida alcohólica
+
+Ammu-Nation
+
+Mod ShopTaller de coches
+
+Clothing StoreTienda de ropa
+
+HairstylistEstilista
+
+Tattoo ParlorEstudio de tatuajes
+
+Fast Food, Cafes & TakeoutComida rápida, cafeterías y comida para llevar
+
+Bar
+
+Jason (50)
+
+Time & Money (10)
+
+Time PlayedTiempo de juego
+
+Money EarnedDinero ganado
+
+BuckMe EarnedDinero ganado en BuckMe
+
+Investments MadeInversiones hechas
+
+Money SpentDinero gastado
+
+Vehicles FencedVehículos vendidos
+
+Narcotics FencedNarcóticos vendidos
+
+Jewelry FencedJoyas vendidas
+
+Marked Bills FencedBilletes marcados vendidos
+
+Stash Bag Value LostValor de las bolsas de alijo perdidas
+
+Wellbeing (11)
+
+Zombix TakenZombix tomados
+
+Stats BuffedEstadísticas aumentadas
+
+Stats OverpoweredEstadísticas potenciadas
+
+Times Weight GainedVeces que has ganado peso
+
+Times Weight LostVeces que has perdido peso
+
+Most Common Health StateEstado de salud más común
+
+Strength Leveled UpNiveles de fuerza aumentados
+
+Cardio Leveled UpNiveles de cardio aumentados
+
+Focus Leveled UpNiveles de concentración aumentados
+
+Gym Exercises CompletedEjercicios de gimnasio completados
+
+Solo MeditationsMeditaciones en solitario
+
+Crime (12)
+
+Crimes ReportedCrímenes denunciados
+
+Vehicles StolenVehículos robados
+
+Robberies CommittedAtracos cometidos
+
+Clean RobberiesAtracos limpios
+
+Civilians KilledBajas de civiles
+
+Civilians IncapacitatedIncapacitaciones de civiles
+
+Law Enforcement KilledBajas de fuerzas del orden
+
+Law Enforcement IncapacitatedIncapacitaciones de fuerzas del orden
+
+Animals KilledAnimales matados
+
+Time in CombatTiempo en combate
+
+Total AccuracyPrecisión total
+
+Stealth TakedownsDerribos sigilosos
+
+Wanted (8)
+
+Times WantedVeces con un nivel de búsqueda
+
+Total Wanted StarsTotal de estrellas de nivel de búsqueda
+
+1-Star Wanted Levels EvadedHuidas con nivel de búsqueda de 1 estrella
+
+2-Star Wanted Levels EvadedHuidas con nivel de búsqueda de 2 estrellas
+
+3-Star Wanted Levels EvadedHuidas con nivel de búsqueda de 3 estrellas
+
+4-Star Wanted Levels EvadedHuidas con nivel de búsqueda de 4 estrellas
+
+5-Star Wanted Levels EvadedHuidas con nivel de búsqueda de 5 estrellas
+
+Longest Wanted DurationMayor duración de búsqueda
+
+Favorites (9)
+
+WeaponArma
+
+Overall VehicleVehículo en general
+
+Land VehicleVehículo terrestre
+
+WatercraftEmbarcación
+
+AircraftAeronave
+
+ExerciseEjercicio
+
+FoodComida
+
+DrinkBebida
+
+Alcoholic DrinkBebida alcohólica
+
+Lucia (50)
+
+Time & Money (10)
+
+Time PlayedTiempo de juego
+
+Money EarnedDinero ganado
+
+BuckMe EarnedDinero ganado en BuckMe
+
+Investments MadeInversiones hechas
+
+Money SpentDinero gastado
+
+Vehicles FencedVehículos vendidos
+
+Narcotics FencedNarcóticos vendidos
+
+Jewelry FencedJoyas vendidas
+
+Marked Bills FencedBilletes marcados vendidos
+
+Stash Bag Value LostValor de las bolsas de alijo perdidas
+
+Wellbeing (11)
+
+Zombix TakenZombix tomados
+
+Stats BuffedEstadísticas aumentadas
+
+Stats OverpoweredEstadísticas potenciadas
+
+Times Weight GainedVeces que has ganado peso
+
+Times Weight LostVeces que has perdido peso
+
+Most Common Health StateEstado de salud más común
+
+Strength Leveled UpNiveles de fuerza aumentados
+
+Cardio Leveled UpNiveles de cardio aumentados
+
+Focus Leveled UpNiveles de concentración aumentados
+
+Gym Exercises CompletedEjercicios de gimnasio completados
+
+Solo MeditationsMeditaciones en solitario
+
+Crime (12)
+
+Crimes ReportedCrímenes denunciados
+
+Vehicles StolenVehículos robados
+
+Robberies CommittedAtracos cometidos
+
+Clean RobberiesAtracos limpios
+
+Civilians KilledBajas de civiles
+
+Civilians IncapacitatedIncapacitaciones de civiles
+
+Law Enforcement KilledBajas de fuerzas del orden
+
+Law Enforcement IncapacitatedIncapacitaciones de fuerzas del orden
+
+Animals KilledAnimales matados
+
+Time in CombatTiempo en combate
+
+Total AccuracyPrecisión total
+
+Stealth TakedownsDerribos sigilosos
+
+Wanted (8)
+
+Times WantedVeces con un nivel de búsqueda
+
+Total Wanted StarsTotal de estrellas de nivel de búsqueda
+
+1-Star Wanted Levels EvadedHuidas con nivel de búsqueda de 1 estrella
+
+2-Star Wanted Levels EvadedHuidas con nivel de búsqueda de 2 estrellas
+
+3-Star Wanted Levels EvadedHuidas con nivel de búsqueda de 3 estrellas
+
+4-Star Wanted Levels EvadedHuidas con nivel de búsqueda de 4 estrellas
+
+5-Star Wanted Levels EvadedHuidas con nivel de búsqueda de 5 estrellas
+
+Longest Wanted DurationMayor duración de búsqueda
+
+Favorites (9)
+
+WeaponArma
+
+Overall VehicleVehículo en general
+
+Land VehicleVehículo terrestre
+
+WatercraftEmbarcación
+
+AircraftAeronave
+
+ExerciseEjercicio
+
+FoodComida
+
+DrinkBebida
+
+Alcoholic DrinkBebida alcohólica
+
+Edition rewards (21)
+
+Items in the Record menu that are locked behind a game edition or GTA+, with the game's own lock text.
+
+'55 Vapid Stanier Vintage Vice City Pack reward not discovered.
+
+Venturas BLVD Elegy Special GTA+ reward not discovered.
+
+'72 Schyster Deviant Ultimate Edition reward not discovered.
+
+'67 Sirius Transgressor Ultimate Edition reward not discovered.
+
+Reynolds Kit Car Ultimate Edition reward not discovered.
+
+'70 Vapid Riata Ultimate Edition reward not discovered.
+
+Typhoon Squalo Ultimate Edition reward not discovered.
+
+Preziosa Cheetah Ultimate Edition reward not discovered.
+
+Tropical Manchez Ultimate Edition reward not discovered.
+
+Wyman's '67 Dominator Buggy Ultimate Edition reward not discovered.
+
+Axanthic Transgressor Ultimate Edition reward not discovered.
+
+Endurance Mamba GT Ultimate Edition reward not discovered.
+
+Revival Kit Car Ultimate Edition reward not discovered.
+
+Survivor Riata Ultimate Edition reward not discovered.
+
+Born Free Deviant Ultimate Edition reward not discovered.
+
+Hawk & Little Morgan Ultimate Edition reward not discovered.
+
+Duval Signature ES9 Ultimate Edition reward not discovered.
+
+Caminos Signature K17 Ultimate Edition reward not discovered.
+
+Eris Fresh DSG Ultimate Edition reward not discovered.
+
+Wyman's Cars Ultimate Edition reward not discovered.
+
+Illegal Goods Store Ultimate Edition reward not discovered.
+
+Source
+
+Goal names, targets, Record items and descriptions come from the progress menu data in the game files of GTA VI (version 1.0.2.1, Xbox Series), with the Spanish (Spain) text from the same files. The links to our pages, the tick boxes and the layout are ours.
+
+Spotted a mistake? Tell us on Discord.
+

@@ -1,0 +1,689 @@
+PAGE: Movement and physics
+Source: https://six.mics.dev/movement
+========================================================================
+GTA VI · From the game's movement, ladder, ground and liquid settings
+
+Movement and physics
+
+The numbers behind how Jason and Lucia move: jump speeds for walking, running and sprinting, how high you can climb and vault, step-ups, ledge grabs and drop-downs, how deep water must be to dive, 5 ladder types, the 11 soft grounds that leave tracks (snow, quicksand, mud, sand and more), how vehicles get dirty, and 51 props and vehicles that leak liquid when you shoot them.
+
+The game stores bare numbers. Reading distances as metres, speeds as metres per second and times as seconds or milliseconds is our reading, and so is every plain-English label on this page. The game's own field name is shown in small type under each label.
+
+Jumping
+
+Each pace has its own take-off speed. The upward speed sets how high the jump goes; it is higher when you jump uphill.
+
+Pace | Movement speed | Upward speed | Jump height | Uphill upward speed | Uphill height | Edge take-off reach
+
+Walk | 1.8 m/s (6.5 km/h) | 1.82 m/s | 0.17 m | 3.5 m/s | 0.62 m | 2.5 m
+
+Run | 5.7 m/s (20.5 km/h) | 1.95 m/s | 0.19 m | 3.75 m/s | 0.72 m | 4.25 m
+
+Sprint | 6.2 m/s (22.3 km/h) | 2.69 m/s | 0.37 m | 4 m/s | 0.82 m | 4.6 m
+
+Our reading "Jump height" is our own estimate, v² ÷ (2 × 9.8), from the upward speed and the game's gravity of −9.8. It ignores the animation, so the real jump may differ. A sprint jump starts at 2.69 m/s upward, about 0.37 m. The km/h figures are our conversion.
+
+Jumping over gaps
+
+For a jump across a gap the game allows a range of speeds for each pace.
+
+Pace | Forward speed | Upward speed
+
+Walk | 1.6–5.2 m/s | 0.5–1.9 m/s
+
+Run | 4.8–8 m/s | 0.5–2.6 m/s
+
+Sprint | 6–8 m/s | 1.3–2.8 m/s
+
+Any jump (global limits) | 1.25–10 m/s | 0.25–6 m/s
+
+Other jump settings
+
+What (our wording) | Value
+
+Gravity used for traversalTraversalData/fGravity | -9.8 m/s²
+
+A second, stronger gravity value (where it is used is not stated)TraversalData/fAltGravity | -13.5 m/s²
+
+Lowest forward speed of a normal jump (flat / uphill)fDefaultMinForwardSpeed / fUphillMinForwardSpeed | 3 / 2 m/s
+
+Highest step up or down you can take off fromLaunch/fMaxDeltaZ | 1.2 m
+
+Furthest far edge of a gap: walking / runningGap/fWalkFarEdgeXYDistMax / fRunFarEdgeXYDistMax | 3 / 3.75 m
+
+Jump press remembered forInputControlData/CachedInputTime | 500 ms
+
+Chained jump press remembered forInputControlData/CachedChainedInputTime | 250 ms
+
+Longest delay before the jump startsInputControlData/MaxJumpDelayTime | 300 ms
+
+Mid-air steering: strength / top sideways speedControl/InAir/Default/fStrength / fMaxSpeed | 10 / 2 — / m/s
+
+Mid-air turning: top turn rateControl/InAir/Default/fAngularMaxSpeed | 220 °/s
+
+Mid-air steering after a standing jump: strength / turn rateControl/InAir/IdleGroundJump/fStrength / fAngularMaxSpeed | 3 / 150 — / °/s
+
+Climbing and vaulting
+
+The game has two sets of climb settings: STANDARD_PED, the default for people, and HORSE. They are shown side by side, and the horse values that differ are highlighted. The file only names the set; it does not say what uses it.
+
+What (our wording) | STANDARD_PED | HORSE
+
+Highest ledge you can climbfMaxClimbHeight | 3.5 m | 2 m
+
+Lowest ledge that counts as a climbfMinClimbHeight | 0.25 m | 0.325 m
+
+Highest climb under an overhangfMaxOverhangClimbHeight | 2.8 m | 2.8 m
+
+Highest obstacle vaulted automaticallyfMaxAutoVaultHeight | 0.55 m | 0.75 m
+
+Highest automatic vault on piersfMaxAutoVaultHeightForPierTraversal | 0.8 m | 0.55 m
+
+Above this height a climb counts as highfHighClimbHeightThreshold | 1.25 m | 1.5 m
+
+Steepest approach angle, low / high climbfLowClimbMaxAngle / fHighClimbMaxAngle | 60 / 40 ° | 60 / 40 °
+
+Steepest approach angle on vehicles, low / highfVehicleLowClimbMaxAngle / fVehicleHighClimbMaxAngle | 60 / 45 ° | 60 / 45 °
+
+Highest climb through breakable glassfMaxClimbHeightThroughGlass | 1.75 m | 1.75 m
+
+Climb height limit when climbing is reducedfReducedClimbingMaxHeight | 1.75 m | 1.75 m
+
+Biggest drop on the far side of an auto-vaultfMaxAutoVaultDropHeight | 2.25 m | 3 m
+
+Biggest drop on the far side of an auto-vault into waterfMaxAutoVaultDropHeightWater | 0.5 m | 4 m
+
+Biggest drop after an auto step-up onto a vehiclefMaxAutoStepUpDropHeightVehicle | 2.5 m | 3 m
+
+Lowest obstacle that blocks youfMinHeightForObstacle | 0.15 m | 0.35 m
+
+Gap behind a ledge that makes a climb unsafe (running / default)RunGapUnsafeClimb / DefaultGapUnsafeClimb | 1.6 / 1.6 m | 1 / 0.5 m
+
+Heaviest loose object it will push past (mass)fMassCanPush | 50 | 800
+
+Heaviest breakable object it will push past (mass)fFragMassCanPush | 25 | 30
+
+Furthest jump-off distance into a vault: idle / walk / runMaxJumpOffDistanceIdle / MaxJumpOffDistanceWalk / MaxJumpOffDistanceRun | 1.3 / 1.3 / 2 m | 1.3 / 1.3 / 1.3 m
+
+How far ahead it looks for ledgesfDefaultTestDistance | 6 m | 15 m
+
+Movement speeds used for ledge detection: walk / run / sprintWalk / Run / Sprint | 1.2 / 3.5 / 6 m/s | 1.8 / 5.7 / 7.2 m/s
+
+Vaulting (player)
+
+How far ahead the player can start a vault, and the failed-climb setting.
+
+What (our wording) | Value
+
+Vault reach with the button (normal / min / max)fVaultDistanceManual / fVaultMinDistanceManual / fVaultMaxDistanceManual | 4.2 / 1.5 / 6 m
+
+Automatic vault reach while moving (min–max)fAutoVaultDistMBRMin / fAutoVaultDistMBRMax | 1–2 m
+
+Vault reach standing still / next to a vehicle / in waterfVaultDistanceStanding / …StandingVehicle / …InWater | 1.5 / 1.5 / 1.5 m
+
+Vault reach in mid-airfInAirVaultDistance | 1 m
+
+Ledge height range for a mid-air vault (from your feet)fInAirVaultHeightMin / fInAirVaultHeightMax | -0.9 to 2 m
+
+Failed climbs are switched onbEnableFailClimbs | yes
+
+A climb can fail from this height upfMinFailClimbHeight | 2 m
+
+Short wait before an automatic vault after slowing downuGaitReducedTimeForAutoVault | 250 ms
+
+Step-ups
+
+A step-up is a short climb onto something low, like a crate or a kerb. With the button it reaches much further than when it happens by itself.
+
+Idle | Walk | Run
+
+Step-up reach with the buttonfStepUp*DistanceManual | 1.1 m | 3.2 m | 3.2 m
+
+Automatic step-up reachfStepUp*DistanceAuto | 0.2 m | 1 m | 1.6 m
+
+What (our wording) | Value
+
+Highest step taken automaticallyfAutoStepUpHeight | 0.25 m
+
+Step-up cut-off distance, normal / sneakingfStepUpDistanceCutoff / fStealthStepUpDistanceCutoff | 0.175 / 0.325 m
+
+Overshoot allowed past a handholdOverShootDistanceToHandhold | 3 m
+
+Ledge grabs
+
+When you jump at a ledge, the game checks which part of the body meets it, from the shins up to above the head, and picks a grab for it.
+
+Body part (game's names) | Hand-hold height | Lowest ground height
+
+Shin | -0.2 m | 0.3 m
+
+Hips | 0.1 m | 1.1 m
+
+Chest | 0.72 m | 1.8 m
+
+Overhead | 4 m | 2.4 m
+
+What (our wording) | Value
+
+Furthest ledge you can grabfDistMax | 2 m
+
+Furthest ledge grab from a jump, slow / fastDistancesFromJump/fDistMaxSlow / fDistMaxFast | 2 / 5 m
+
+Speeds that count as slow / fastfSpeedSlow / fSpeedFast | 1.78 / 6.7 m/s
+
+Falling this fast makes a hard impact on the ledgefIntenseImpactMinVerticalVelocity | 7.5 m/s
+
+Drop-downs
+
+Walking or running off an edge. The second set, PierTraversal, is for crossing piers; values that differ from the default are highlighted. Velocities are stored as forward / upward pairs.
+
+What (our wording) | STANDARD_PED | PierTraversal
+
+Smallest drop that triggers a drop-downfDropDownMinHeight | 0.45 m | 0.45 m
+
+Smallest drop when wadingfDropDownMinHeightForWading | 1 m | 1 m
+
+Smallest drop when crossing piersfDropDownMinHeightForPierTraversal | 0.15 m | 0.15 m
+
+Water this deep counts as wadingfWadingMinDepth | 0.1 m | 0.1 m
+
+Steepest edge you can drop fromfMaxDropAngle | 45 ° | 45 °
+
+Walking: drop-down distance rangeMinDropDownDistance / MaxDropDownDistance | 0.15–0.3 m | 0.15–0.3 m
+
+Running: drop-down distance rangeMinDropDownDistance / MaxDropDownDistance | 0.5–1 m | 0.5–1 m
+
+Walking gap jump: forward / upward speedInitialVelocityGapJump | 2.8 / 2.7 m/s | 2.4 / 2.7 m/s
+
+Running gap jump: forward / upward speedInitialVelocityGapJump | 3.8 / 2.7 m/s | 3.5 / 2.7 m/s
+
+Longest automatic gap jumpMaxAutoGapJumpLength | 3.5 m | 3.5 m
+
+Highest automatic gap jump upMaxAutoGapJumpDeltaZ | 1.2 m | 1.2 m
+
+Longest boat-to-boat jumpMaxBoatToBoatJumpDistance | 3 m | 3 m
+
+Speed cap after landing: walk / runMaxWalkVelocity / MaxRunVelocity | 4.7 / 5.7 m/s | 4.7 / 5.7 m/s
+
+Speed cap after landing, crouched: walk / runMaxCrouchWalkVelocity / MaxCrouchRunVelocity | 2.9 / 3.5 m/s | 2.9 / 3.5 m/s
+
+Water and diving
+
+Jason and Lucia each have their own water-depth limits. The values are the same for both.
+
+Lucia | Jason
+
+Shallowest water to land inLandData/MinWaterDepth* | 1 m | 1 m
+
+Shallowest water for a head-first diveMinWaterDepthForHeadFirst | 1 m | 1 m
+
+Shallowest water for tricksMinWaterDepthForTricks | 0.6 m | 0.6 m
+
+Smallest drop for flipsMinDropForFlips | 0 m | 0 m
+
+Diving in
+
+A dive into water follows a path in 3 parts. These are the lengths and angles of the path for each start.
+
+Dive from | Distance | Middle part: angle / length | Late part: angle / length
+
+A vault | 1.4 m | 45° / 2 m | 25° / 2 m
+
+Standing | 1.6 m | — | —
+
+Walking | 2 m | 45° / 2 m | 25° / 2 m
+
+Running | 2.5 m | 55° / 2.7 m | 25° / 2.7 m
+
+What (our wording) | Value
+
+A dive ends this far below the surfaceWaterDive/fEndHeightBelowWater | 3 m
+
+Drunk stumbles
+
+Chances that a drunk character falls over (ragdolls) during each move. An extra bonus chance of 0.2 is stored as SmashedBonusChance.
+
+Move | Chance | Timing
+
+Step UpStepUp | 0.2 (20%) | —
+
+Low Climb OverLowClimbOver | 0.2 (20%) | —
+
+High Climb Over JumpHighClimbOverJump | 0.1 (10%) | —
+
+Climb UpClimbUp | 0.2 (20%) | —
+
+Ladder MountLadderMount | 0.2 (20%) | delay 0.7 s
+
+Ladder SlideLadderSlide | 0.05 (5%) | interval 0.7 s
+
+Ladder ClimbLadderClimb | -0.15 (negative, as stored) | —
+
+Ladder DismountLadderDismount | 0.2 (20%) | delay 0.25 s
+
+DropdownDropdown | 0.1 (10%) | —
+
+JumpJump | 0.2 (20%) | —
+
+LandingLanding | 0.2 (20%) | —
+
+Our reading We read each chance as 0 to 1, so 0.2 means 1 in 5. LadderClimb is stored as a negative number, so it may never trigger.
+
+Ladders (5 types)
+
+The ladder types, as the game names them. They differ in rung width, whether you can slide down them, and whether you can get on from behind.
+
+Ladder type | Rung spacing | Rung width | Rung radius | Can slide down | Can get on from behind | Hand-rail offset
+
+RungLadder | 0.25 m | 0.5 m | 0.015 m | yes | no | 0.125 m
+
+RungLadder_AllowBehind | 0.25 m | 0.5 m | 0.015 m | yes | yes | 0.125 m
+
+Embedded_RungLadder | 0.25 m | 0.5 m | 0.015 m | no | no | 0.125 m
+
+Pool/Marina_StepLadder | 0.25 m | 0.6 m | 0.015 m | yes | no | 0.125 m
+
+Ladder_Moocher | 0.25 m | 0.5 m | 0.015 m | yes | no | 0 m
+
+Hand-rails (6)
+
+The rail shapes and sizes a ladder can have.
+
+Rail | Shape | Size
+
+Round_Medium | Round | 0.02 m
+
+Round_Large | Round | 0.025 m
+
+Rect_Medium | Rect | 0.05 m × 0.025 m
+
+Rect_Large | Rect | 0.08 m × 0.025 m
+
+Square_Large | Square | 0.05 m
+
+LadderRailType_None | None | 0 m
+
+Getting on and off
+
+What (our wording) | Value
+
+Ladders are noticed fromDetectionDistance | 5 m
+
+Grabbing a ladder in mid-air needs a fall of at leastAirMountMinHeight | 2 m
+
+Flattest ladder you can climb (from the ground)MinMountableLadderAngle | 44 °
+
+Most a ladder can lean and still count as slantedMaxMountableSlantedAngle | 16 °
+
+Ladders steeper than this use the angled-ladder animationsAngledLadderAnimationsDegree | 60 °
+
+Rung ladder: get off at the bottom from / when slidingRungLadder/DismountAtBottomDistance / SlidingDismountAtBottomDistance | 1.8 / 2 m
+
+Step and pool ladders: get off at the bottom fromStepLadder / PoolLadder DismountAtBottomDistance | 1.6 / 1.6 m
+
+Rungs from the top where you step off: rung / step / pool ladderDismountAtTopRung_RightStance | 4 / 3 / 3 rungs
+
+Room needed at the top to walk / run straight offMinDistToEdgeForWalkForceBreakout / …RunForceBreakout | 0.8 / 1.8 m
+
+Snow, mud and sand (11 soft grounds)
+
+On these grounds feet, paws and wheels sink in and leave tracks. Each ground lists the ground materials that use it (game names, lower-cased by us).
+
+Surface | Ground materials | Depth | Rim height | Rim spread | Viscosity | Tracks fade after
+
+snow | snow | 1 | 2 | 4 | 0.95 | no fade
+
+QUICKSAND | quicksand | 1 | 5.504 | 2 | 0.98 | 60 s
+
+Mud | mud grass, mud wet, mud sticky, periphyton soft | 2 | 2 | 2 | 0.98 | 300 s
+
+SCREE | gravel, gravel large | 2 | 2 | 1.75 | 0 | no fade
+
+Sand | dirt loose, sand dry, sand shell, sand sticky | 1.25 | 3 | 2 | 0.95 | no fade
+
+DIRT | clay, dirt compact, mud dry | 2 | 2 | 1.1 | 1 | no fade
+
+ALGAE | algae, algae thick, bagasse, rubbish, seaweed, tar pit | 0.5 | 1 | 0.5 | 0.95 | 1.667 s
+
+PLASTIC | plastic mulch | 4 | 1 | 0.5 | 0.95 | no fade
+
+POM | none listed | 0.5 | 1 | 0.5 | 1 | no fade
+
+GRAVELTRAP | gravel trap | 4 | 8 | 1.75 | 0 | no fade
+
+WetSand | sand wet | 1.25 | 3 | 3 | 0.95 | no fade
+
+Our reading "Depth" and "rim" are scale factors, not centimetres. The rim is the ridge pushed up beside a track. "Tracks fade after" is the stored lifetime for grounds that fade; on the others tracks stay until they are culled. The game keeps tracks up to 2000 (m) away and for up to 3600 (s).
+
+What leaves tracks (9)
+
+The game's own list of track makers, with how big and deep their tracks are. These names are in the file; this page makes no claim about which animals or vehicles are in the game.
+
+Track maker | Type (game) | Footprint size | Trail width | Trail depth | Speed range | Grass flattening: width / amount | Trail texture
+
+Human | Biped | 1 | 1.5 | 2–1.5 | 1–4 m/s | 0.4 / 0.1 | humantraildisplacement
+
+Horse | Biped | 0.85 | 0.12 | 3–2.5 | 1–7 m/s | 0.3 / 0.3 | horsetraildisplacement
+
+BEAR | Quadraped | 0.5 | 1 | 2.7–2.7 | 1–4 m/s | 0.5 / 0.3 | horsetraildisplacement
+
+Wolf | Quadraped | 1 | 1 | 2.35–2.35 | 1–4 m/s | 0.3 / 0.3 | wolftraildisplacement
+
+Bird | Biped | 1 | 1 | 1.25–1.25 | 1–4 m/s | 0 / 0 | humantraildisplacement
+
+Snake | Biped | 1 | 1 | 1.25–1.25 | 1–4 m/s | 0 / 0 | humantraildisplacement
+
+Gator | Biped | 1 | 1 | 1.25–1.25 | 1–4 m/s | 0.2 / 0.5 | humantraildisplacement
+
+Vehicle | Vehicle | 1.45 | 1 | 1.5–1.5 | 1–4 m/s | 1 / 1 | wagontraildisplacement
+
+Cycle | Vehicle | 1 | 1 | 1.5–1.5 | 1–4 m/s | 1 / 1 | wagontraildisplacement
+
+Vehicle dirt
+
+How fast a vehicle gets dirty or muddy on each kind of ground, and how fast it comes off again. When grounds overlap, the higher priority wins (our reading). On mud, dirt builds up 100× faster than on default ground; on dusty ground 4× faster (our ratios).
+
+Ground | Priority | Dirt build-up speed | Dirt max | Dirt drop-off speed | Dirt drop-off limit | Mud build-up speed | Mud max | Mud drop-off speed | Mud drop-off limit
+
+DefaultVDC_DEFAULT | 20 | 0.005 | 0.506 | 0.01 | 0.7 | 0 | 0 | 0.015 | 0.25
+
+DustyVDC_DUSTY | 50 | 0.02 | 1 | 0.01 | 1 | 0 | 0 | 0.015 | 0.25
+
+Grass vergeVDC_GRASS_VERGE | 60 | 0.005 | 0.75 | 0.01 | 0.85 | 0.0005 | 0.175 | 0.015 | 0.25
+
+MudVDC_MUD | 250 | 0.5 | 1 | 0 | 1 | 0.05 | 1 | 0 | 1
+
+TarmacVDC_TARMAC | 1 | 0.0001 | 0.4 | 0 | 1 | 0 | 0 | 0.002 | 0.3
+
+Dirt when a vehicle appears (31 classes)
+
+Each vehicle class has 7 sets of dirt levels for newly spawned vehicles, and a chance of extra dirt from rain. Dirt is on a 0 to 1 scale, but some values go outside it.
+
+Vehicle class | Rain dirt chance | Rain dirt level | Set 1 dirt | Set 7 dirt | Mud in set 7 | Sets 1–7
+
+DefaultDefault | 50% | 0.7–1 | -0.27 to 0.108 | 0.804 to 1.24 | yes |
+
+Armored vehicleVC_ARMORED_VEHICLE | 0% | — | 0.4 to 0.6 | 0.804 to 1.24 | yes |
+
+BoatVC_BOAT | 0% | — | -0.27 to 0.108 | 0.7 to 0.99 | no |
+
+BuggyVC_BUGGY | 0% | — | -0.27 to 0.108 | 0.804 to 1.24 | yes |
+
+CartVC_CART | 0% | — | -0.27 to 0.108 | 0.804 to 1.24 | yes |
+
+ChuckwagonVC_CHUCKWAGON | 0% | — | -0.27 to 0.108 | 0.804 to 1.24 | yes |
+
+CommercialVC_COMMERCIAL | 0% | — | 0.4 to 0.6 | 0.804 to 1.24 | yes |
+
+CompactVC_COMPACT | 50% | 0.819–1 | -0.27 to 0.108 | 0.804 to 1.24 | yes |
+
+CoupeVC_COUPE | 50% | 0.819–1 | -0.27 to 0.108 | 0.804 to 1.24 | yes |
+
+CycleVC_CYCLE | 50% | 0.819–1 | -0.27 to 0.108 | 0.804 to 1.24 | yes |
+
+EmergencyVC_EMERGENCY | 50% | 0.819–1 | -0.27 to 0.108 | 0.804 to 1.24 | yes |
+
+HelicopterVC_HELICOPTER | 50% | 0.819–1 | -0.27 to 0.108 | 0.45 to 0.643 | no |
+
+IndustrialVC_INDUSTRIAL | 50% | 0.819–1 | 0.4 to 0.6 | 0.804 to 1.24 | yes |
+
+Industrial vehicleVC_INDUSTRIAL_VEHICLE | 50% | 0.819–1 | 0.4 to 0.6 | 0.804 to 1.24 | yes |
+
+MilitaryVC_MILITARY | 50% | 0.819–1 | 0.4 to 0.6 | 0.804 to 1.24 | yes |
+
+MotorcycleVC_MOTORCYCLE | 50% | 0.819–1 | -0.27 to 0.108 | 0.804 to 1.24 | yes |
+
+MuscleVC_MUSCLE | 50% | 0.819–1 | -0.27 to 0.108 | 0.804 to 1.24 | yes |
+
+Off roadVC_OFF_ROAD | 50% | 0.819–1 | 0.4 to 0.6 | 0.804 to 1.24 | yes |
+
+PickupVC_PICKUP | 50% | 0.819–1 | -0.27 to 0.108 | 0.804 to 1.24 | yes |
+
+PlaneVC_PLANE | 50% | 0.819–1 | -0.27 to 0.108 | 0.45 to 0.643 | no |
+
+RailVC_RAIL | 50% | 0.819–1 | -0.27 to 0.108 | 0.804 to 1.24 | no |
+
+SedanVC_SEDAN | 50% | 0.819–1 | -0.27 to 0.108 | 0.804 to 1.24 | yes |
+
+ServiceVC_SERVICE | 50% | 0.819–1 | -0.27 to 0.108 | 0.804 to 1.24 | yes |
+
+SportVC_SPORT | 50% | 0.819–1 | -0.27 to 0.108 | 0.353 to 0.451 | yes |
+
+Sport classicVC_SPORT_CLASSIC | 50% | 0.819–1 | -0.27 to 0.108 | 0.353 to 0.451 | yes |
+
+StagecoachVC_STAGECOACH | 50% | 0.819–1 | -0.27 to 0.108 | 0.804 to 1.24 | yes |
+
+SuperVC_SUPER | 30% | 0.3–0.5 | -0.27 to 0.05 | 0.353 to 0.451 | yes |
+
+SUVVC_SUV | 50% | 0.819–1 | -0.27 to 0.108 | 0.804 to 1.24 | yes |
+
+UtilityVC_UTILITY | 50% | 0.819–1 | 0.4 to 0.6 | 0.804 to 1.24 | yes |
+
+VanVC_VAN | 50% | 0.819–1 | 0.212 to 0.318 | 0.804 to 1.24 | yes |
+
+Weaponized vehicleVC_WEAPONIZED_VEHICLE | 50% | 0.819–1 | 0.4 to 0.6 | 0.804 to 1.24 | yes |
+
+Our reading The file does not say when each of the 7 sets is used. The bars show each set's highest dirt value. Class names come from the game's VC_ names; some (cart, chuckwagon, stagecoach, buggy) are listed here only because they are in the file.
+
+Default vehicle dirt
+
+What (our wording) | Value
+
+Dirt on the body when a vehicle appearsDirtSpawnMin / DirtSpawnMax | 0.15–0.75
+
+Dirt on the wheels when a vehicle appearsDirtWheelSpawnMin / DirtWheelSpawnMax | 0.3–0.8
+
+Dirt build-up rateDirtBuildup | 0.02
+
+Rain wash rate / most rain can wash offrainWashRate / rainWashLimiter | 0.005 / 0.2
+
+Drying rate after rain / of mudrainDryingRate / mudDryingRate | 0.5 / 0.5
+
+Dirt colours (43)
+
+The game's named dirt colours by type of area (beach, dusty, forest, rural, swamp, urban), for people, props and vehicles, plus blood, coal and snow white. They are used by 24 dirt definitions for people and clothes.
+
+BeachAM_DirtCol_Default_Beach211, 202, 189
+
+Beach darkAM_DirtCol_Default_Beach_Dark103, 99, 93
+
+Beach lightAM_DirtCol_Default_Beach_Light233, 229, 223
+
+DustyAM_DirtCol_Default_Dusty155, 144, 124
+
+Dusty darkAM_DirtCol_Default_Dusty_Dark80, 75, 64
+
+Dusty lightAM_DirtCol_Default_Dusty_Light198, 191, 180
+
+ForestAM_DirtCol_Default_Forest64, 55, 49
+
+RuralAM_DirtCol_Default_Rural110, 100, 97
+
+Rural darkAM_DirtCol_Default_Rural_Dark55, 50, 49
+
+Rural lightAM_DirtCol_Default_Rural_Light184, 180, 178
+
+SwampAM_DirtCol_Default_Swamp54, 50, 48
+
+Swamp darkAM_DirtCol_Default_Swamp_Dark41, 39, 37
+
+Swamp lightAM_DirtCol_Default_Swamp_Light157, 155, 154
+
+Underwater urbanAM_DirtCol_Default_UnderwaterUrban109, 128, 68
+
+UrbanAM_DirtCol_Default_Urban65, 60, 55
+
+Urban darkAM_DirtCol_Default_Urban_Dark45, 42, 39
+
+Urban lightAM_DirtCol_Default_Urban_Light159, 156, 154
+
+Rural mudAM_DirtCol_Rural_Mud77, 58, 44
+
+Vehicle: beachAM_VEHICLE_DirtCol_Default_Beach151, 146, 139
+
+Vehicle: dustyAM_VEHICLE_DirtCol_Default_Dusty145, 138, 126
+
+Vehicle: forestAM_VEHICLE_DirtCol_Default_Forest112, 104, 104
+
+Vehicle: ruralAM_VEHICLE_DirtCol_Default_Rural110, 104, 97
+
+Vehicle: swampAM_VEHICLE_DirtCol_Default_Swamp95, 76, 57
+
+Vehicle: underwater urbanAM_VEHICLE_DirtCol_Default_UnderwaterUrban109, 128, 68
+
+Vehicle: urbanAM_VEHICLE_DirtCol_Default_Urban98, 96, 94
+
+Vehicle: rural mudAM_VEHICLE_DirtCol_Rural_Mud122, 98, 76
+
+Blood redBlood_Red86, 20, 24
+
+Coal blackCOAL_BLACK10, 10, 15
+
+Dirt algae greenDIRT_ALGAE_GREEN67, 82, 32
+
+Dirt defaultDIRT_DEFAULT70, 60, 50
+
+Dirt light brownDIRT_LIGHT_BROWN135, 121, 107
+
+Dirt light brown darkDIRT_LIGHT_BROWN_Dark70, 63, 55
+
+Dirt light brown mediumDIRT_LIGHT_BROWN_Medium194, 187, 180
+
+Dirt light redDIRT_LIGHT_RED220, 159, 116
+
+Dirt light red darkDIRT_LIGHT_RED_Dark111, 80, 59
+
+Dirt light red mediumDIRT_LIGHT_RED_Medium238, 208, 187
+
+Dirt med brownDIRT_MED_BROWN64, 55, 49
+
+Pure whitePure_White255, 255, 255
+
+Vehicle: coal blackVEHICLE_COAL_BLACK101, 101, 105
+
+Vehicle: dirt defaultVEHICLE_DIRT_DEFAULT96, 89, 82
+
+Vehicle: dirt light brownVEHICLE_DIRT_LIGHT_BROWN124, 113, 102
+
+Vehicle: dirt light redVEHICLE_DIRT_LIGHT_RED142, 116, 98
+
+Vehicle: dirt med brownVEHICLE_DIRT_MED_BROWN103, 79, 63
+
+Our reading The shortened names are ours; the game's full key is under each one. Values are the stored 0 to 255 red, green, blue.
+
+Things that leak (51)
+
+Props and vehicles that can spill liquid, with the liquid the game gives each one: petrol 21, water 17, oil 5, moonshine 3, beer 2, grain 1, kerosene 1. The file does not say exactly what makes one spill (bullet holes, breaking it apart); we read it as damage. 27 of them are in our Props or Vehicles lists and link there.
+
+Model (game name) | Liquid | Volume scale | Other settings
+
+prop_am_barrel_wood_01a Props | Water | 0.1 | —
+
+p_barrel01ax not in our lists | Moonshine | not set | —
+
+p_barrel02x not in our lists | Water | not set | —
+
+p_barrel03x not in our lists | Water | not set | —
+
+p_barrel04b not in our lists | Moonshine | not set | —
+
+p_barrel010x not in our lists | Moonshine | not set | —
+
+p_watertower_med_02b not in our lists | Water | not set | spout (size 0.1), min impulse 20
+
+p_watertower_lrg_05b not in our lists | Water | not set | spout (size 0.1), min impulse 20
+
+p_barrelmoonshine not in our lists | Water | not set | —
+
+p_barrelwater01x not in our lists | Water | not set | —
+
+p_feedbags01x not in our lists | Grain | not set | —
+
+cart05 not in our lists | Water | not set | —
+
+oilwagon01x not in our lists | Oil | not set | min mass 700
+
+oilwagon02x not in our lists | Oil | not set | min mass 700
+
+trailerfuel Vehicles | Petrol | not set | min mass 500, has a fluid-level bone
+
+trailerjetfuel Vehicles | Petrol | not set | min mass 500
+
+trailers_tanker not in our lists | Petrol | not set | —
+
+truckbeds_tanker_01 not in our lists | Petrol | not set | —
+
+truckbeds_tanker_02 not in our lists | Petrol | not set | —
+
+truckbeds_tanker_03 not in our lists | Petrol | not set | —
+
+truckbeds_tanker_01_med not in our lists | Petrol | not set | —
+
+truckbeds_tanker_02_med not in our lists | Petrol | not set | —
+
+truckbeds_tanker_03_med not in our lists | Petrol | not set | —
+
+truckbeds_tanker_01_lrg not in our lists | Petrol | not set | —
+
+truckbeds_tanker_02_lrg not in our lists | Petrol | not set | —
+
+p_barrel_cor01x not in our lists | Kerosene | not set | —
+
+p_waterTrough01x not in our lists | not set | not set | has a fluid-level bone
+
+Prop_Am_Crate_Water_01a Props | Water | not set | —
+
+Prop_AM_Keg_01a Props | Beer | not set | min mass 44
+
+Prop_AM_Keg_01b Props | Beer | not set | —
+
+Prop_Am_Tank_Plastic_01a Props | Water | 0.5 | —
+
+Prop_AM_Watercooler_01a Props | Water | not set | has a fluid-level bone
+
+Prop_Am_Watercooler_Bottle_01a Props | Water | not set | exit holes on, has a fluid-level bone
+
+Prop_Am_Tank_Plastic_01b Props | Water | 0.5 | —
+
+Prop_Am_Tank_Plastic_01c Props | Water | 0.5 | —
+
+Prop_Am_Tank_Fuel_04a Props | Petrol | 0.25 | —
+
+Prop_Am_Tank_Fuel_05a Props | Petrol | 0.5 | —
+
+Prop_Am_Tank_Fuel_06a Props | Petrol | 0.25 | —
+
+Prop_AM_Barrel_Exp_01a Props | Petrol | not set | —
+
+Prop_AM_Barrel_Exp_01b Props | Petrol | not set | —
+
+Prop_AM_Barrel_Exp_01c Props | Petrol | not set | —
+
+Prop_Am_Farm_Trough_01b Props | Water | not set | exit holes on, has a fluid-level bone
+
+Prop_Am_Barrel_WaterButt_01a Props | Water | not set | —
+
+Prop_Am_JerryCan_Exp_01a Props | Petrol | 0.75 | —
+
+Prop_Am_Fuel_Can_01a Props | Petrol | 0.75 | —
+
+Prop_Am_Oil_Container_04a Props | Oil | not set | —
+
+Prop_Am_Oil_Container_05a Props | Oil | not set | —
+
+Prop_AM_Water_Container_01a Props | Water | not set | —
+
+Prop_Am_Oil_Drain_Tank_01a Props | Oil | not set | —
+
+Prop_Am_Tool_Generator_01a Props | Petrol | not set | —
+
+Prop_Am_Tool_Generator_02a Props | Petrol | not set | —
+
+Our reading "Volume scale" is how much liquid it holds compared to the default, when set. "min impulse" and "min mass" are the game's thresholds. Their exact meaning is not stated. The props are listed as the game names them; some names, like the moonshine barrels, oil wagons and feed bags, may be left over from older Rockstar games, and we make no claim that they appear in GTA VI. One entry, p_barrelmoonshine, is set to water in the file.
+
+Source
+
+All field names and numbers come from the game files of GTA VI (version 1.0.2.1, Xbox Series): the climb and jump settings (CClimbTuneMgr), ladder settings (CLadderMetadataManager), deep-surface and track settings (CSnowTrackData), dirt and colour settings (CGraphicsDefinitionsData) and the liquid vessel list (CFluidVesselManager). The units, the plain-English labels, the friendly names, the jump-height estimates, the km/h conversions, the ratios and the layout are ours. See also Map and places, Props and Vehicles.
+
+Spotted a mistake? Tell us on Discord.
+

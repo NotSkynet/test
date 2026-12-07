@@ -1,0 +1,1044 @@
+PAGE: How to play, in the game's own words
+Source: https://six.mics.dev/extras/how-to-play
+========================================================================
+GTA VI · From the game's own text
+
+How to play, in the game's own words
+
+136 help texts and tips from GTA VI, grouped by topic. Button names in brackets stand for the game's on-screen prompts.
+
+Open the searchable list
+
+Criminal profile 4
+
+A criminal with a professional profile commits crimes cleanly, avoiding casualties and unnecessary aggression, and doing only what's required to get the job done. Un delincuente con un perfil Profesional delinque de forma limpia, evita causar bajas y la agresividad innecesaria, y solo hace lo indispensable para terminar el trabajo.
+
+Maintain a professional criminal profile by generally avoiding violence unless threatened, and going undetected while committing certain crimes. Making threats won't affect your profile.
+Tip: If your criminal profile is professional, thoughtful actions and non-lethal incapacitations will increase your focus.
+
+Mantén un perfil Profesional evitando la violencia por norma general, salvo bajo amenaza, y procurando que no te detecten al cometer ciertos crímenes. Amenazar a otros no afectará a tu perfil.
+Consejo: Si tu perfil criminal es Profesional, los actos de bondad y las incapacitaciones no letales aumentarán tu concentración.
+
+A criminal with a psycho profile indulges in extreme violence. Un delincuente con perfil Psicópata se entrega a la violencia extrema.
+
+Regularly murdering defenseless civilians, killing a lot of cops, and killing domestic and vulnerable animals will contribute to a psycho profile.
+A psycho criminal profile puts you at risk of becoming irredeemable. If you reach a breaking point you may want to reconsider your actions to avoid a permanent impact to your profile.
+Move back toward professional by using non-lethal tactics, like shooting to incapacitate.
+Tip: If your criminal profile is psycho, headshots will increase your focus but surrendering to the cops is no longer an option.
+
+Matar con frecuencia a civiles indefensos, matar a muchos policías y asesinar a animales domésticos y vulnerables propiciará un perfil Psicópata.
+Si tienes un perfil criminal Psicópata, te arriesgas a volverte Irremediable. Si alcanzas el punto crítico, puedes reconsiderar tus acciones para evitar que tengan consecuencias permanentes en tu perfil.
+Retrocede hacia un perfil Profesional usando tácticas no letales como disparar para incapacitar.
+Consejo: Si tu perfil criminal es Psicópata, los tiros a la cabeza aumentarán tu concentración, pero ya no podrás rendirte ante la policía.
+
+Jason and Lucia's behavior and actions are reflected in their criminal profiles. El comportamiento y las acciones de Jason y Lucía se reflejan en sus perfiles criminales.
+
+Keep track of them in the Jason & Lucia menu in the map via the Pause menu [Pause] or check them quickly on the HUD by holding [Switch character]
+Professional. Hardened. Violent. Psycho. Irredeemable
+Tip: Jason and Lucia's profiles will change over time, and their status may have a lasting impact.
+
+Consulta los perfiles criminales en el menú de Jason y Lucía del mapa en el menú de pausa [Pause] o en la interfaz manteniendo pulsado [Switch character].
+Profesional. Reincidente. Violento. Psicópata. Irremediable
+Consejo: Los perfiles de Jason y Lucía cambiarán con el tiempo y sus estados pueden tener consecuencias a largo plazo.
+
+Tip: If you have a psycho or irredeemable criminal profile, cops may be quicker to fire on sight. Consejo: Si tu perfil criminal es Psicópata o Irremediable, la policía podría dispararte más rápido.
+
+Jason and Lucia 10
+
+Build Jason and Lucia's relationship by spending time together, paying attention to each other, and showing affection. Fortalece la relación con tu pareja pasando tiempo juntos, prestándole atención y demostrándole afecto.
+
+Small things can make a difference, like greeting your partner when you meet up, buying them a drink, or holding hands.
+You can also improve your relationship by completing certain tasks, doing robberies, and enjoying sports and leisure activities as a couple.
+Tip: To have the strongest relationship, both Jason and Lucia need to contribute. Hold and release [Switch character] then press [Switch character] to switch characters.
+
+Las pequeñas cosas pueden marcar la diferencia: saludar cuando os veáis, invitar al otro a una bebida o cogeros de la mano.
+También puedes mejorar vuestra relación haciendo ciertas tareas con tu pareja, yendo a robar juntos y practicar deporte o disfrutar de actividades de ocio como pareja.
+Consejo: Para tener una relación lo más fuerte posible, tanto Jason como Lucía deben contribuir. Mantén pulsado y suelta [Switch character], y luego pulsa [Switch character] para cambiar de personaje.
+
+Hold and release [Switch character] then press [B] next to your partner to hand over a bag. Mantén pulsado y suelta [Switch character].
+
+Luego, pulsa [B] junto a tu pareja para entregarle una bolsa.
+
+Hold and release [Switch character] then press [Y] as a quick way to reach out to your partner. Mantén pulsado y suelta [Switch character], y luego pulsa [Y] para contactar con tu pareja rápido.
+
+You can also call them directly from the Contacts app.
+When together, set a destination to a location to hang out at and spend some time together.
+Tip: After a busy day out together, it can be worth heading home together.
+
+También puedes llamarla directamente desde la aplicación Contactos.
+Cuando estéis juntos, puedes fijar como destino una localización para pasar el rato juntos allí.
+Consejo: Tras pasar un día en pareja, merece la pena volver juntos a casa.
+
+Hold and release [Switch character] to meet up with your partner and access other partner actions. Mantén pulsado y suelta [Switch character] para reunirte con tu pareja y acceder a otras acciones de tu pareja.
+
+If you commit a crime with your partner the cops will be looking for a couple. Si cometéis un delito juntos, la policía buscará a una pareja.
+
+Hold [Switch character] to split up and lose your partner heat.
+Tip: If the cops are in pursuit, hold [Switch character] and ask your partner to distract them. This can help split their attention.
+
+Mantén pulsado [Switch character] para separaros y evitar la alerta de pareja.
+Consejo: Si la policía os persigue, mantén pulsado [Switch character] y pídele a tu pareja que distraiga a los agentes. Así podréis dividir su atención.
+
+Jason and Lucia's relationship will change based on your choices, actions, and time spent together. La relación de Jason y Lucía cambia en función de sus elecciones, sus acciones y el tiempo que pasen juntos.
+
+Track it in the Jason & Lucia menu in the map via the Pause menu [Pause] or by holding and releasing [Switch character]
+Hot Together (4/4). Crazy in Love (3/4). Not So Hot (2/4). Running on Empty (1/4)
+
+Mantente al tanto de su evolución en el menú de Jason y Lucía del mapa en el menú de pausa [Pause] o manteniendo pulsado y soltando [Switch character].
+Al rojo vivo (4/4). Locos de amor (3/4). Sin chispa (2/4). En la cuerda floja (1/4)
+
+Some opportunities, such as large bank robberies, are best tackled with a partner. Hay oportunidades, como atracos a bancos importantes, que es mejor acometerlas en pareja.
+
+Use [Switch character] before or during a robbery to plan your approach and escape.
+You can ask your partner to wait in the car while you go inside to grab the take. If things get heated, you can also call them in for backup. Threaten a guard, and they'll help keep an eye on them.
+Tip: Hold and release [Switch character] to give your partner one of your weapons if they need one in a hurry.
+
+Usa [Switch character] antes de un atraco o durante el mismo para planificar la estrategia y la fuga.
+Puedes pedirle a tu pareja que espere en el vehículo mientras tú entras a por el botín. Si la cosa se complica, también puedes avisar para que acuda a respaldarte. Si amenazas a un guardia, tu pareja no le quitará ojo de encima.
+Consejo: Mantén pulsado y suelta [Switch character] para darle a tu pareja una de tus armas si en un momento de urgencia le hace falta.
+
+Tip: Bring your partner on a bank job to help handle the staff, or find unguarded doors to reach the vault undetected. Consejo: Ve con tu pareja al atracar un banco para que te ayude a contener al personal, o busca una puerta desprotegida para llegar a la cámara sin que te detecten.
+
+Tip: Hold and release [Switch character] to switch characters or interact with your partner. Consejo: Mantén pulsado y suelta [Switch character] para cambiar de personaje o interactuar con tu pareja.
+
+Interaction choices change depending on your situation.
+
+Las opciones de interacción dependen de tu situación en el momento.
+
+When together, hold and release [Switch character] at any time to split up from your partner and go solo again. Cuando estéis juntos, mantén pulsado y suelta [Switch character] en cualquier momento para separaros e ir por tu cuenta.
+
+After a robbery together, if your partner has any stolen goods on them or in their trunk when you split, they will also fence the goods for cash. However, they might not get the full value if you don't go with them.
+Tip: In a police pursuit, you can ask to split up and have them distract the cops to reduce some of the heat on both of you.
+
+Tras un atraco juntos, si tu pareja tiene objetos robados encima o en el maletero cuando os separéis, los venderá en el perista. Sin embargo, puede que no le den el valor total si no vais juntos.
+Consejo: En una persecución policial, podéis separaros y que tu pareja distraiga a la policía para reducir la alerta que tenéis.
+
+Swimming and diving 5
+
+Hold or repeatedly tap [Sprint] to swim faster. Mantén pulsado o pulsa repetidamente [Sprint] para nadar más rápido.
+
+Press [Aim] to strafe in the water or swim backwards.
+
+Pulsa [Aim] para nadar de lado o de espaldas.
+
+Press [Sprint] to swim faster, and press again to speed up further. Pulsa [Sprint] para nadar más rápido y vuelve a pulsar para acelerar aún más.
+
+Press [Aim] to strafe in the water or swim backwards.
+
+Pulsa [Aim] para nadar de lado o de espaldas.
+
+Press or hold [Sprint] to swim faster. Pulsa o mantén pulsado [Sprint] para nadar más rápido.
+
+Press [Aim] to strafe in the water or swim backwards.
+
+Pulsa [Aim] para nadar de lado o de espaldas.
+
+While in water, press or hold [Sprint] to swim faster. En el agua, pulsa o mantén pulsado [Sprint] para nadar más rápido.
+
+Hold [Dive] to dive or [Dive ascend] to surface.
+Tip: While underwater, press [Aim] to strafe in the water or swim backwards.
+
+Mantén pulsado [Dive] para sumergirte o [Dive ascend] para salir a la superficie.
+Consejo: Bajo el agua, pulsa [Aim] para nadar de lado o de espaldas.
+
+While in water, repeatedly tap or hold [Sprint] to swim faster. En el agua, pulsa repetidamente o mantén pulsado [Sprint] para nadar más rápido.
+
+Hold [Dive] to dive or [Dive ascend] to surface.
+Tip: While underwater, hold [Aim] to strafe in the water or swim backwards.
+
+Mantén pulsado [Dive] para sumergirte o [Dive ascend] para salir a la superficie.
+Consejo: Bajo el agua, mantén pulsado [Aim] para nadar de lado o de espaldas.
+
+Flying and boats 7
+
+Perform an under the bridge stunt by flying an aircraft safely under a bridge. Haz acrobacias bajo puentes haciendo volar una aeronave por debajo de un puente sin que se estrelle.
+
+Perform a knife flight by rolling an airplane 90 degrees to slip through a tight gap between tall buildings in Vice City.
+You can review the stunts you've discovered in the Progress menu.
+Tip: Small, agile aircraft are best suited for aerial stunts. Maneuverability is more useful than speed.
+
+Haz vuelos a cuchillo girando 90 grados una aeronave para hacerla pasar entre los huecos estrechos de los edificios altos de Vice City.
+Puedes consultar las acrobacias que has descubierto en el menú Progreso.
+Consejo: Las aeronaves ágiles y pequeñas son más apropiadas para las acrobacias aéreas. La maniobrabilidad es más útil que la velocidad.
+
+Tip: While driving a boat, double tap [Exit vehicle] to leave the steering wheel but maintain course. Consejo: Puedes pulsar [Exit vehicle] dos veces mientras gobiernas una embarcación para soltar el timón sin dejar de mantener el rumbo.
+
+Tip: While flying a helicopter, hold [Fly yaw left] or [Fly yaw right] to perform a turn left or right. Consejo: Cuando pilotas un helicóptero, mantén pulsado [Fly yaw left] o [Fly yaw right] para girar a izquierda o derecha.
+
+Tip: While flying a plane, hold [Plane yaw left] or [Plane yaw right] to yaw left or right. Consejo: Cuando pilotas un avión, mantén pulsado [Plane yaw left] o [Plane yaw right] para virar a izquierda o derecha.
+
+To land safely, hold [Plane throttle down] to reduce your speed and use [Fly] to reduce your altitude steadily. Para aterrizar con seguridad mantén pulsado [Plane throttle down] para reducir la velocidad y usa [Fly] para perder altitud de manera progresiva.
+
+Press [Vehicle ability] to deploy any landing gear if needed. When close to the ground, keep the nose up until you touch down.
+Tip: For an easier landing, choose your angle of approach early and avoid last-minute course corrections.
+
+Pulsa [Vehicle ability] para desplegar el tren de aterrizaje si hiciera falta. Cuando estés cerca del suelo, mantén el morro elevado hasta tocar tierra.
+Consejo: Para aterrizar con suavidad, escoge con antelación el ángulo de aproximación y evita corregir el rumbo a última hora.
+
+While flying a helicopter, hold [Plane throttle up] to gain altitude or hold [Plane throttle down] to descend. En un helicóptero, mantén pulsado [Plane throttle up] para ganar altitud y mantén pulsado [Plane throttle down] para descender.
+
+Hold [Fly yaw left] or [Fly yaw right] to perform a turn left or right. When landing, choose a flat area clear of obstacles and descend gently.
+Tip: Helicopters will hover in midair if no controls are used.
+
+Mantén pulsado [Fly yaw left] o [Fly yaw right] para realizar un giro a la izquierda o a la derecha. A la hora de aterrizar, elige una zona llana y sin obstáculos para descender poco a poco.
+Consejo: Los helicópteros se mantienen suspendidos en el aire si no se usan los controles.
+
+While flying a plane, hold [Plane throttle up] to accelerate and [Plane throttle down] to slow down. Al pilotar un avión, mantén pulsado [Plane throttle up] para acelerar y [Plane throttle down] para reducir la velocidad.
+
+Use [Fly] to roll left or right, or to adjust the pitch of the aircraft.
+Hold [Fly yaw left] or [Fly yaw right] to adjust the yaw and make slight adjustments left and right.
+Hold and release [Loadout] to select a weapon if the aircraft is armed.
+Tip: Getting in an aircraft automatically equips you with a parachute in case you need to make an emergency exit.
+
+Usa [Fly] para girar a izquierda o derecha, o para ajustar el cabeceo del avión.
+Mantén pulsado [Fly yaw left] o [Fly yaw right] para ajustar la guiñada y hacer pequeños ajustes hacia la izquierda y la derecha.
+Mantén pulsado y suelta [Loadout] para elegir arma, en caso de que la aeronave cuente con una.
+Consejo: Al subir a una aeronave, se te equipará automáticamente con un paracaídas, en caso de que debas realizar una salida de emergencia.
+
+Robberies 7
+
+A personal vehicle is your legally registered ride. Un vehículo personal es tu vehículo registrado de forma legal.
+
+Jason and Lucia can each have a vehicle of their own.
+Personal vehicles can always be recovered if lost or destroyed.
+The trunk of a personal vehicle allows you to manage your loadout, change your outfit, and store and transport items like stash bags.
+Tip: The location of your personal vehicle is always marked on the map via the Pause menu [Pause] and can be found in the Personal section.
+
+Jason y Lucía pueden tener su propio vehículo.
+Los vehículos personales pueden recuperarse si se pierden o se destruyen.
+El maletero de tu vehículo personal te permite gestionar el arsenal, cambiarte de indumentaria y guardar y transportar objetos como bolsas de alijo.
+Consejo: En el mapa del menú de pausa [Pause] siempre aparecerá marcada la ubicación de tu vehículo personal y podrás encontrarlo en la sección Personal.
+
+A safe code is sometimes kept at the location or known by staff. En ocasiones, los códigos estarán en el propio sitio y en otras habrá un miembro del personal que los conozca.
+
+Focus [Focus] to see which staff members may know it.
+
+Concéntrate [Focus] para descubrir qué miembros del personal podrían conocerlos.
+
+Certain ATMS can be ripped out of the wall by a vehicle with a winch, so the marked bills inside can be stolen. Puedes arrancar algunos de los cajeros automáticos de la pared con un vehículo con cabrestante para así robar los billetes marcados que contienen.
+
+After you rip it out, drag it around to break it open. When the cash cassettes come out, you'll need to break them open too.
+Tip: You can install a winch on suitable vehicles at a mod shop.
+
+Una vez arrancados, arrástralos por el suelo para que se abran. Cuando las cajas de caudales queden libres, también tendrás que abrirlas.
+Consejo: Puedes instalar un cabrestante en vehículos compatibles en un taller.
+
+Convenience stores, restaurants, and liquor stores will have cash in their registers. Los supermercados, los restaurantes y las licorerías tienen dinero en efectivo en las cajas registradoras.
+
+Aim your weapon at the staff and press [Threaten] to threaten them and demand cash. Keep your gun on them so they don't pull anything.
+Check the Robberies section of the map index for locations to hit.
+Tip: Be on the lookout for CCTV and destroy any footage for a cleaner getaway.
+
+Apunta con tu arma a los empleados y pulsa [Threaten] para amenazar y exigir el dinero. Sigue apuntando con el arma para que no intenten hacer nada.
+Consulta la sección Atracos en el índice del mapa para ver las ubicaciones donde puedes robar.
+Consejo: Presta atención a las cámaras de seguridad y destruye las grabaciones para estar a salvo.
+
+Robbing people on the street is a quick way to make some cash. Robar a la gente en la calle es una forma rápida de ganar dinero en efectivo.
+
+Aim your weapon at them and press [Interact] to demand their valuables.
+Tip: Wear a mask during a mugging, then take it off when you're out of sight so it's harder for cops to recognize you.
+
+Apunta con tu arma a la persona y pulsa [Interact] para exigirle que te dé los artículos de valor que lleve encima.
+Consejo: Ponte una máscara durante el robo y quítatela cuando nadie te vea para que a la policía le resulte más difícil identificarte.
+
+Tip: Keep your eye on any guards during a robbery. Consejo: Presta atención a los guardias durante los atracos.
+
+You can threaten them to keep them in line.
+
+Puedes amenazarles para mantenerles a raya.
+
+Tip: Stun guns are often found in cop vehicles and can be used for a non-lethal approach in robberies.
+
+Police and heat 17
+
+A criminal with a violent profile attacks cops and civilians indiscriminately, ignoring non-lethal options. Un delincuente con un perfil Violento ataca a la policía y a los civiles de forma indiscriminada e ignora opciones no letales.
+
+Killing cops and attacking fleeing civilians can contribute to a violent criminal profile, but acting in self-defense will not.
+Extreme violence may turn your profile from violent to psycho. To move it back toward hardened, avoid unnecessary violence and do only what's required to get the job done.
+Tip: If your criminal profile is violent, headshots will increase your focus.
+
+Matar a policías y agredir físicamente a civiles mientras huyen puede propiciar un perfil criminal Violento, pero actuar en defensa propia no se tendrá en cuenta.
+La violencia extrema puede hacer que tu perfil pase de Violento a Psicópata. Para hacer que retroceda a Reincidente, evita el uso de violencia innecesaria y haz solo lo indispensable para completar el trabajo.
+Consejo: Si tienes un perfil criminal Violento, los tiros a la cabeza aumentarán tu concentración.
+
+An incident has been reported, but the cops don't yet know your identity and you're reported as an unknown suspect. Se ha informado de un incidente.
+
+They will struggle to link you to the crime if you keep a low profile.
+Tip: Leave the scene without drawing attention and you may avoid a pursuit.
+
+La policía aún no conoce tu identidad y la denuncia te describe como sospechoso desconocido. Los agentes tendrán dificultades para relacionarte con el delito si no llamas la atención.
+Consejo: Si abandonas la escena discretamente, podrías evitar una persecución.
+
+Hiding from the cops can be your best bet. Esconderse de la policía puede ser la mejor opción.
+
+Your player arrow will change color if you're hidden or if the cops know your location.
+Use your environment. Climb ladders and slip through unlocked doors. In rural areas, look for woodland and bushes. When in a stationary vehicle, hold [Duck] to duck down and hide.
+Tip: K9 units will track you relentlessly. If they're called in, keep moving or they'll hunt you down.
+
+La flecha de tu personaje cambiará de color si estás escondido o si la policía sabe dónde estás.
+Aprovecha el entorno: sube por las escaleras y cuélate por las puertas que no estén cerradas; en las zonas rurales, busca áreas boscosas y arbustos. Cuando estés en un vehículo estacionado, mantén pulsado [Duck] para agacharte y esconderte.
+Consejo: Las unidades caninas te rastrearán sin tregua. Si acuden, no pares de avanzar para evitar que te atrapen.
+
+If the cops can recognize your vehicle, try getting a quick respray or find a new ride. Si la policía puede reconocer tu vehículo, repíntalo o consigue uno nuevo.
+
+Tip: Pay 'n' Sprays may not service some vehicles depending on the tracker installed.
+
+Consejo: Los Pay 'n' Sprays no trabajan con ciertos vehículos, según el localizador instalado.
+
+If you're wasted or busted by the cops while using your personal vehicle, it may get impounded. Si la policía te elimina o te detiene mientras conduces tu vehículo personal, es posible que te lo incauten.
+
+Check the Personal section of the map index via the Pause menu [Pause] to see where your vehicle is impounded. Any bags you had stashed in your trunk may be lost or locked in a police vehicle nearby.
+Tip: You can try stealing your vehicle and stash bags back from the impound lot, but get out quick before the cops ID you.
+
+Consulta la sección Personal del mapa en el menú de pausa [Pause] para comprobar dónde está incautado el vehículo. Si llevas bolsas de alijo en el maletero, puede que se pierdan o que la policía las guarde en un vehículo policial cercano.
+Consejo: Puedes intentar recuperar tu vehículo y tus bolsas de alijo del depósito, pero vete antes de que te identifiquen.
+
+If you're wasted or busted by the cops, you'll lose your pocket cash plus a small BuckMe maintenance fee. Si la policía te detiene o te elimina, perderás el dinero en efectivo además de una pequeña cuota de mantenimiento de BuckMe.
+
+You'll also lose any unowned weapons, and stash bags you were carrying will most likely be lost.
+Recover owned weapons from the trunk of your personal vehicle or from an Ammu-Nation weapon locker.
+To lessen the risk of losing cash, deposit it at an ATM.
+Tip: Stash bags in your trunk may be lost if you don't escape the cops after hitting a location.
+
+También perderás las armas sin propietario que lleves y es muy probable que también pierdas las bolsas de alijo que lleves.
+Puedes recuperar tus armas en propiedad desde el maletero de tu vehículo personal o desde un armero de Ammu-Nation.
+Para reducir el riesgo de perder dinero en efectivo, deposítalo en un cajero.
+Consejo: Es muy probable que las bolsas de alijo en tu maletero se pierdan si no logras huir de la policía después de un atraco.
+
+If your facial appearance can be recognized by the cops, put on or take off accessories from your loadout [Loadout] to change your look. Si la policía reconoce tu aspecto facial, puedes ponerte o quitarte accesorios desde el arsenal [Loadout] para cambiar tu apariencia.
+
+You can also change hairstyles to adjust your appearance by visiting a salon or barber.
+Tip: Put on a mask to cover your face before committing a crime and remove it when you're out of sight.
+
+También puedes ir a una peluquería o una barbería para cambiar tu peinado y, con ello, tu apariencia.
+Consejo: Ponte una máscara para taparte la cara antes de cometer un delito y quítatela cuando nadie te vea.
+
+The cops have lost visual, but they're still in pursuit and will keep looking for you. La policía ha perdido el contacto visual, pero continúa persiguiéndote y no dejará de buscarte.
+
+If you leave the cops' search radius without getting spotted, your wanted stars will flash and you'll eventually lose the cops.
+Tip: Stay hidden for long enough and they'll lose you completely, but you may still have heat in the area.
+
+Si te alejas del radio de búsqueda sin que te detecten, las estrellas de búsqueda parpadearán y acabarás dándoles esquinazo.
+Consejo: Si te escondes el tiempo necesario, te perderá el rastro por completo, aunque es posible que la alerta siga vigente en la zona.
+
+These icons indicate information the cops can use to identify you after a crime. Estos iconos indican la información que la policía puede utlizar para identificarte tras cometer un delito.
+
+Appearance recognized. Vehicle recognized. Outfit recognized. Visible weapon. Partner recognized. Recorded by CCTV. Recorded by cloud CCTV
+Removing these recognition icons makes it much easier to escape an area that has heat.
+Tip: Other factors can affect recognition, like bloodstains or exploded dye packs.
+
+Aspecto reconocido. Vehículo reconocido. Indumentaria reconocida. Arma visible. Pareja reconocida. Grabación en cámara de seguridad. Grabación en la nube
+Si eliminas estos iconos de reconocimiento, te resultará mucho más fácil escapar de una zona donde esté vigente la alerta.
+Consejo: Otros factores pueden afectar al reconocimiento, como las manchas de sangre o de bombas de tinta que han explotado.
+
+Tip: Break a cop's line of sight by going down side streets, slipping through unlocked doors, or hiding in woodland and bushes. Consejo: Para que la policía te pierda de vista, métete por calles secundarias o puertas abiertas, o escóndete en áreas boscosas o arbustos.
+
+Tip: Cops may have details about your outfit after a crime. Consejo: La policía podría conocer detalles sobre tu indumentaria después de cometer un delito.
+
+Change clothes to keep them off your tail.
+
+Cámbiate de ropa para quitártelos de encima.
+
+Tip: One blow from behind with a melee weapon like a bat or club can knock out an unsuspecting enemy. Consejo: Puedes noquear a enemigos desprevenidos si les atacas por la espalda con un arma cuerpo a cuerpo, como un bate o un palo de golf.
+
+Tip: Pocket cash is more vulnerable if you're busted or wasted. Consejo: Tu dinero en efectivo está más indefenso si te arrestan o mueres.
+
+Deposit cash into your BuckMe account to keep it safer.
+
+Ingresa dinero en tu cuenta de BuckMe para mantenerlo a buen recaudo.
+
+Tip: Unowned weapons will be lost when you're busted or wasted. Consejo: Las armas sin propietario se perderán si te detienen o mueres.
+
+Purchase weapons at Ammu-Nation to guarantee their safety.
+
+Compra armas en Ammu-Nation para garantizar que están a salvo.
+
+Use the wardrobe to create and save up to 10 custom outfits.
+
+You can also add up to five outfits to the trunk of your personal vehicle to change on the go.
+Changing your outfit is a useful way to prevent the cops from recognizing you.
+Tip: If you're wanted by the cops but didn't bring a change of clothes, you can steal an outfit from a clothing store.
+
+Visit a Pay 'n' Spray to have your vehicle resprayed, removing any vehicle heat. Ve a un Pay 'n' Spray para que pinten tu vehículo y librarte así de cualquier alerta de vehículo.
+
+They will also repair any vehicle damage.
+Once unlocked, you will be able to sell any stolen vehicles at a Pay 'n' Spray and register a new personal vehicle as yours for a fee.
+Tip: Lose the cops before visiting a Pay 'n' Spray. You can't enter while they still have a visual on you.
+
+También repararán los daños del vehículo.
+Una vez la opción esté disponible, podrás vender vehículos robados en un Pay 'n' Spray y registrarlos como vehículos personales a cambio de un pago.
+Consejo: Líbrate de la policía antes de acudir a un Pay 'n' Spray. No podrás entrar hasta que te hayan perdido de vista.
+
+When in a vehicle, hold [Duck] to duck down and hide from the cops. Estando en un vehículo, mantén pulsado [Duck] para esconderte de la policía.
+
+Tip: Even if you're on foot, find a parked vehicle and use this tactic to avoid detection.
+
+Consejo: Aunque vayas a pie, podrás usar esta táctica en un vehículo aparcado para evitar que te descubran.
+
+Weapons and combat 29
+
+Ammu-Nations offer equipment for purchase, such as body armor, ammo packs, and explosives packs. En las tiendas Ammu-Nation venden artículos como blindaje corporal, paquetes de munición y paquetes de explosivos.
+
+Ammo and explosives packs will be sent to your personal vehicle trunk on purchase. Taking them out of your trunk will refill your equipped weapon ammunition and explosives.
+Tip: Keep extra equipment in your trunk to restock your supplies on the go or ahead of a job.
+
+Los paquetes de munición y de explosivos se enviarán al maletero de tu vehículo personal al comprarlos. Cuando los saques del arsenal del maletero, se recargará la munición del arma que lleves equipada y los explosivos.
+Consejo: Guarda equipamiento de sobra en el maletero para recargar tus suministros cuando estés en acción o antes de un trabajo.
+
+Ammu-Nations will offer weapon mods to improve its stats and performance. En las tiendas Ammu-Nation te venderán modificaciones de armas que mejoran las estadísticas y el rendimiento.
+
+Attachments include custom grips magazines optics and more. Suppressors and tactical flashlights can be equipped and removed in your loadout. Other attachments can only be managed at an Ammu-Nation.
+Hold and release [Loadout] to check your weapon stats and attached mods anytime in your loadout.
+Tip: Hold and release [Loadout] with a weapon equipped to quickly compare stats with a found weapon on the ground.
+
+Los accesorios incluyen empuñaduras personalizadas, cargadores, miras y más. Los silenciadores y las linternas tácticas se pueden equipar o quitar en tu arsenal. El resto de accesorios solo se pueden administrar en Ammu-Nation.
+Mantén pulsado y suelta [Loadout] para echar un vistazo a las estadísticas del arma y a las modificaciones que tienes equipadas cuando quieras en tu arsenal.
+Consejo: Mantén pulsado y suelta [Loadout] con un arma equipada para comparar rápidamente sus estadísticas con las de un arma que te encuentres en el suelo.
+
+Fish can be caught in Leonida's rivers, lakes, and oceans. Puedes pescar peces en los ríos, lagos y océanos de Leónida.
+
+When you discover the best spots for catching the biggest fish, they'll be marked on the map.
+The best times to catch large fish are sunrise and sunset. Bad weather will make fish harder to catch.
+While fishing, press [Focus] to focus and see where the fish are, then aim your cast at that spot.
+Hold [Right stick] in any direction to stop a hooked fish pulling out more line, but be careful not to snap it.
+Tip: Press [Attack] to flick the lure. This will attract fish, but overuse will scare them away.
+
+Cuando descubras los mejores sitios para pescar, se marcarán en el mapa.
+El mejor momento para atrapar peces grandes es al amanecer y al atardecer. El mal tiempo hará que sea más complicado pescar.
+Al pescar, pulsa [Focus] para concentrarte y ver dónde están los peces. Luego, apunta con la caña hacia ese punto.
+Mantén pulsado [Right stick] en cualquier dirección para impedir que un pez tire del sedal, pero ten cuidado de no romperlo.
+Consejo: Pulsa [Attack] para mover el señuelo. Esto atraerá a los peces, pero si abusas de ello, los espantarás.
+
+Hold [Aim] and slowly rotate [Right stick] to attract fish. Mantén pulsado [Aim] y gira lentamente [Right stick] para atraer a los peces.
+
+Press [Attack] when you feel a bite.
+
+Pulsa [Attack] cuando piquen.
+
+Hold [Aim] to aim a grenade and other explosives.
+
+Press [Attack] to throw a grenade, or hold [Attack] to pull the pin and prime it before throwing.
+Tip: While aiming a firearm, you can hold [Quick throw] to quickly throw your last equipped explosive.
+
+Hold [Loadout] to open your loadout, then press [Next loadout page] to view your items. Mantén pulsado [Loadout] para abrir el arsenal, luego pulsa [Next loadout page] para ver tus objetos.
+
+The loadout will show anything you're carrying, including smokes, accessories, and gear.
+You can press [Quick use] to put on or take off accessories and [Up / down] to swap the wear style of certain items of clothing.
+Tip: Change your accessories to prevent the cops from recognizing your appearance.
+
+El arsenal mostrará todo lo que lleves encima, incluidos los cigarrillos, los accesorios y el equipo.
+Pulsa [Quick use] para ponerte o quitarte accesorios y pulsa [Up / down] para cambiar el estilo a la hora de llevar puestas ciertas prendas de vestir.
+Consejo: Cambia de accesorios para evitar que la policía te reconozca por tu aspecto.
+
+Hold [Melee block] to block melee attacks. Mantén pulsado [Melee block] para bloquear los ataques cuerpo a cuerpo.
+
+Press [Melee block] before an incoming attack to counter, then follow up with [Melee attack] to attack during an opening.
+Tip: Countering requires precise timing. Watch your opponent's movements closely.
+
+Pulsa [Melee block] justo antes de recibir un ataque para contraatacar, luego, continúa atacando con [Melee attack] mientras el oponente esté expuesto.
+Consejo: Contraatacar requiere precisión con los tiempos. Observa los movimientos de tu oponente con atención.
+
+Hold and release [Loadout] to open your loadout, then press [Next loadout page] to view your items. Mantén pulsado y suelta [Loadout] para abrir el arsenal, luego pulsa [Next loadout page] para ver tus objetos.
+
+The loadout will show anything you're carrying, including smokes and drugs, accessories, and gear.
+You can press [Quick use] to put on or take off any accessories and [Up / down] to swap the wear style of certain items of clothing.
+Tip: Change your accessories to prevent the cops from recognizing your appearance.
+
+El arsenal mostrará todo lo que lleves encima, incluidos los cigarrillos y las drogas, los accesorios, y el equipo.
+Pulsa [Quick use] para ponerte o quitarte accesorios y pulsa [Up / down] para cambiar el estilo a la hora de llevar puestas ciertas prendas de vestir.
+Consejo: Cambia de accesorios para evitar que la policía te reconozca por tu aspecto.
+
+Hold and release [Loadout] to open your loadout. Mantén pulsado y suelta [Loadout] para abrir el arsenal.
+
+You can carry two sidearms and two longarms in your loadout at one time. There is also room for explosives, a melee weapon, and equipment like binoculars and a flashlight.
+Tip: Manage your loadout and swap weapons at a weapon locker in an Ammu-Nation, or use your personal vehicle's trunk.
+
+Puedes llevar dos armas cortas y dos armas largas en el arsenal a la vez. También puedes llevar explosivos, un arma cuerpo a cuerpo y equipamiento como prismáticos y una linterna.
+Consejo: Gestiona tu arsenal o cambia de armas en el armero de Ammu-Nation, o usa el maletero de tu vehículo personal.
+
+In trolling mode you do not need to slowly reel in to attract fish. En el modo curricán no necesitas recoger el sedal lentamente para atraer a los peces.
+
+Press [Aim] and wait for a bite.
+
+Pulsa [Aim] y espera a que piquen.
+
+Press [Melee block] as Bush is about to attack to parry him, then follow up with [Melee attack] to counterattack. Pulsa [Melee block] cuando Bush esté a punto de atacarte para desviar el ataque.
+
+Luego, pulsa [Melee attack] para contraatacar.
+
+Press [Melee block] before an incoming attack to parry, then follow up with [Melee attack] to counterattack. Pulsa [Melee block] antes de un ataque para desviarlo y, luego, usa [Melee attack] para contraatacar.
+
+Press [Quick swap weapon] while aiming to swap to another weapon without opening your loadout. Pulsa [Quick swap weapon] al apuntar para cambiar de arma sin abrir el arsenal.
+
+Tip: If you run out of ammo, swapping weapons can be faster than reloading.
+
+Consejo: Si te quedas sin munición, cambiar de arma puede ser más rápido que recargar.
+
+Prove your marksmanship and earn rewards at Leonida's shooting ranges. Demuestra tu puntería y gana recompensas en las galerías de tiro de Leónida.
+
+Visit Rodgers Ranch & Shooting Range near Port Gellhorn and test your aim by taking out stationary and mobile targets.
+Visit Griffin Shooting Range in Balsero and complete its timed run-and-gun ranges. You can also test your weapons at their free fire range.
+Tip: Use combat focus [Focus] to line up your shots and improve your accuracy.
+
+Visita el rancho y galería de tiro Rodgers cerca de Port Gellhorn y pon a prueba tu puntería enfrentándote a objetivos tanto estáticos como móviles.
+Visita la galería de tiro Griffin en Balsero y completa sus circuitos dinámicos cronometrados. También puedes probar tus armas en su galería de tiro libre.
+Consejo: Usa la concentración en combate [Focus] para alinear tus disparos y mejorar tu precisión.
+
+Purchase new weapons, equipment, and mods at any Ammu-Nation.
+
+Owners will notice if you buy up a lot of their stock. They'll eventually expand their range of products and some higher-end items will become available for purchase.
+Tip: Larger stores will sell a wider range of weapons and offer exclusive cosmetic options.
+
+Taking cover makes you harder to hit. Si te pones a cubierto, será más difícil darte.
+
+Press [Cover] to find cover and duck behind the nearest obstacle.
+While in cover, use [Move] to look around. Peer around a corner then press [Cover transition] to move around it without breaking cover.
+Press [Cover] again to leave cover.
+Tip: You can press [Attack] while behind cover to fire your gun, then quickly duck back.
+
+Pulsa [Cover] para ponerte a cubierto y esconderte detrás del obstáculo más cercano.
+Mientras estés a cubierto, usa [Move] para mirar a tu alrededor. Asómate a una esquina y pulsa [Cover transition] para moverte sin dejar de estar a cubierto.
+Pulsa [Cover] otra vez para salir de la cobertura.
+Consejo: Pulsa [Attack] mientras estés a cubierto para disparar tu arma y volver a agacharte rápidamente.
+
+The kill quality of a hunted animal determines the value of the carcass, and depends on your weapon and the accuracy of your shot. La calidad con la que has abatido a la presa determina el valor de su cadáver, y depende de tu arma y de la precisión del disparo.
+
+Pristine condition. Good condition. Ruined condition
+Tip: Use the best weapon for the animal you're hunting, and aim for lethal spots like the head and heart for a clean kill. A ruined carcass is unsellable.
+
+En condición excelente.
+En condición aceptable.
+En condición inutilizable.
+Consejo: Usa la mejor arma para el animal que vayas a cazar, e intenta ir a por los puntos letales como la cabeza y el corazón para conseguir muertes limpias. No podrás vender un cadáver si está destrozado.
+
+Tip: Hold [Loadout] with a weapon equipped to compare its stats with a weapon on the ground. Consejo: Con un arma equipada, mantén pulsado [Loadout] para comparar sus atributos con los de un arma que haya en el suelo.
+
+Tip: Use a weapon locker at an Ammu-Nation to recover owned weapons and manage your loadout. Consejo: Utiliza un armero de Ammu-Nation para sacar armas que tengas y administrar tu arsenal.
+
+Tip: Use combat focus [Focus] while aiming a firearm to slow time and highlight vulnerable areas. Consejo: Usa la concentración en combate [Focus] mientras apuntas con un arma de fuego para ralentizar el tiempo y resaltar zonas vulnerables.
+
+Tip: You can carry two sidearms and two longarms in your loadout [Loadout] at any one time. Consejo: En tu arsenal [Loadout] puedes llevar en todo momento dos armas cortas y dos largas.
+
+Unowned weapons are dropped by enemies or found in the world ambiently. Tanto al abatir enemigos como explorando Leónida encontrarás armas sin propietario.
+
+They cannot be owned or modified.
+If lost, they can't be recovered. They will also be removed if you get wasted or busted.
+Tip: A limited amount of unowned weapons can be stowed in your trunk.
+
+Estas no pueden pasar a ser de tu propiedad ni modificarse.
+Si las pierdes, tampoco podrás recuperarlas, y no las conservarás si mueres o te detienen.
+Consejo: Puedes almacenar todas las armas sin propietario que quieras en tu maletero.
+
+Use the adrenaline from your loadout [Loadout] to overpower your health stamina and focus for a short time.
+
+Use the trunk of your personal vehicle to store and transport items, swap weapons in your loadout, and change outfits. Usa el maletero de tu vehículo personal para almacenar y transportar objetos, cambiar las armas de tu arsenal y cambiar de indumentaria.
+
+You can use the trunk of an unowned vehicle to transport items, but not to manage your loadout or change your outfit.
+Tip: Stash bags in your trunk may be lost if you don't escape the cops after hitting a location.
+
+Puedes usar el maletero de un vehículo que no sea el tuyo para transportar objetos, pero no para gestionar tu arsenal ni para cambiar de indumentaria.
+Consejo: Puedes perder las bolsas de alijo de tu maletero si no consigues escapar de la policía después de un atraco.
+
+While aiming a firearm, press [Accurate aim] to zoom in for greater accuracy. Al disparar un arma, pulsa [Accurate aim] para acercar la vista y apuntar con mayor precisión.
+
+Sustained fire may reduce your accuracy, so firing in shorter bursts can help keep your shots on target.
+Tip: You can shoot from the hip without aiming, and sacrifice accuracy for mobility.
+
+Disparar durante un tiempo prolongado puede reducir la precisión. Disparar en ráfagas más cortas puede ayudarte a darle a los objetivos.
+Consejo: Puedes disparar sin apuntar y sacrificar precisión a cambio de movilidad.
+
+While aiming a firearm, press [Switch shoulder] to swap your view from one shoulder to the other. Al disparar un arma, pulsa [Switch shoulder] para cambiar la vista de un hombro al otro.
+
+Tip: Swapping shoulders can give you a better angle for easier aiming in some situations.
+
+Consejo: Cambiar de hombro puede ofrecerte un mejor ángulo, lo que hace que sea más fácil apuntar en algunas situaciones.
+
+While hidden, misdirect enemies to prevent detection. Cuando los enemigos no te ven, puedes despistarlos para evitar que te descubran.
+
+You can pick up objects like glass bottles, then press or hold [Attack] to throw them and draw enemies away from you.
+Hold [Interact] while looking at an enemy and whistle to lure them towards you. This can help you isolate individual enemies, making them easier to take out.
+Tip: Focus [Focus] to keep a close eye on enemies nearby and check your surroundings for any objects to draw them away.
+
+Recoge objetos como botellas de vidrio y pulsa o mantén pulsado [Attack] para lanzarlos y alejar de ti a los enemigos.
+Mantén pulsado [Interact] mientras miras a un enemigo y silba para atraerlo a tu posición. De esta manera puedes apartar a un enemigo del grupo, haciendo que sea más fácil atacar.
+Consejo: Concéntrate [Focus] para tener controlados a los enemigos cercanos e identificar en los alrededores objetos que te puedan servir para despistarlos.
+
+While in a vehicle, press [Melee attack] to hit someone with your door.
+
+Tip: If you're riding a bike or a scooter, press [Melee attack] to kick anything next to you.
+
+While looking through binoculars or a sniper rifle, hold [Study] to study an animal.
+
+Studying an animal tells you more about the species, including the best weapon to take it down clean.
+Tip: Check the Progress menu to review information about the animals you've studied.
+
+Driving and vehicles 16
+
+[Steer] Control vehicle in air [Steer] Controla un vehículo en el aire.
+
+[Slow motion] Change camera speed
+[Cancel stunt camera] Exit cinematic camera
+
+[Slow motion] Cambia la velocidad de la cámara.
+[Cancel stunt camera] Sal de la cámara cinematográfica.
+
+Bring together [Left stick] and [Right stick] at the right spots to fill the semi-circles and hotwire the vehicle.
+
+Check the map index via the Pause menu [Pause] to locate a buyer for stolen vehicles. Consulta el índice del mapa en el menú de pausa [Pause] para encontrar un comprador para los vehículos robados.
+
+Any fences who are interested in the vehicle you're driving will be marked.
+Whether a buyer wants a vehicle is a based on the tracker installed. Use the WAiNK app to scan a vehicle and check for a tracker before stealing it.
+Tip: The map shows you how much different buyers are willing to pay, so choose the one offering the best price.
+
+Todos los peristas interesados en el vehículo que conduces aparecerán señalados.
+Que un comprador quiera o no un vehículo depende del localizador instalado. Usa la aplicación WAiNK para escanear un vehículo y comprobar si tiene localizador antes de robarlo.
+Consejo: Puedes ver en el mapa cuánto están dispuestos a pagar los diferentes compradores, así que escoge al que te ofrezca el mejor precio.
+
+Displays a prompt on vehicles that can be entered. Muestra un indicador de botón en los vehículos a los que puedes acceder.
+
+On: Prompt will always appear on approach.
+
+Sí: los indicadores siempre se mostrarán al acercarse.
+
+Hold [Enter / exit vehicle] while driving to fully stop your vehicle before getting out. Mantén pulsado [Enter / exit vehicle] mientras conduces para detener por completo el vehículo antes de salir de él.
+
+Double tap [Enter / exit vehicle] to jump out of a parked or moving vehicle and leave the engine running. If you're moving fast enough, this will jam the accelerator and send the vehicle speeding forward.
+Tip: Double tap [Enter / exit vehicle] to leave the engine running on a boat and it will continue on its course, allowing you to move around the vessel freely.
+
+Pulsa dos veces [Enter / exit vehicle] para saltar de un vehículo aparcado o en movimiento dejando el motor encendido. Si vas lo bastante rápido, bloquearás el acelerador y mandarás el vehículo a toda velocidad hacia delante.
+Consejo: Pulsa dos veces [Enter / exit vehicle] para dejar el motor de una embarcación encendido y que siga su curso, lo que te permitirá moverte por la embarcación con libertad.
+
+Hold [Handbrake] while turning at speed to perform a handbrake turn and drift around sharp corners. Mantén pulsado [Handbrake] mientras giras a gran velocidad para tirar del freno de mano y tomar mejor las curvas cerradas.
+
+This is handy for changing directions or making a U-turn in a hurry.
+Tip: You can also do this while driving watercraft when you need to make a tight turn.
+
+Esto es útil para cambiar de dirección o hacer un cambio de sentido rápidamente.
+Consejo: También puedes hacer esto en una embarcación cuando tienes que hacer un giro brusco.
+
+If your vehicle takes enough damage, it will be destroyed and undrivable. Si tu vehículo sufre mucho daño, acabará destruido y no podrás conducirlo.
+
+If this happens to your personal vehicle it can be recovered. Unowned vehicles can't be recovered and are permanently destroyed.
+You can call Joey from your Contacts to have your vehicle repaired or delivered.
+Tip: If your vehicle lands on its side or roof, approach it and hold [Shove] to try and shove it back onto its wheels.
+
+Si ocurre algo así con tu vehículo personal, podrás repararlo. Los vehículos no adquiridos no pueden repararse y quedarán destruidos de forma permanente.
+Puedes llamar a Joey desde Contactos para que te repare o envíe un coche.
+Consejo: Si el vehículo acaba de lado o boca abajo, acércate y mantén pulsado [Shove] para intentar colocarlo sobre las cuatro ruedas.
+
+Pay attention to your surroundings and look out for anything unusual. Presta atención a tu entorno e investiga todo lo que te parezca inusual.
+
+Investigating strange noises, confrontations, and accidents may lead to new opportunities.
+To interact with anyone, hold [Interact] while looking at them. While in a vehicle, hold [Interact] to interact with people.
+You can also focus [Focus] to slow time, highlight nearby items, and to pick up on the direction of unusual noises.
+Tip: Hold [Interact] and press [Inspect] to more closely inspect your surroundings.
+
+Investigar ruidos extraños, enfrentamientos y accidentes puede llevarte hasta nuevas oportunidades.
+Para interactuar con alguien, mantén pulsado [Interact] mientras lo miras. Cuando estés en un vehículo, mantén pulsado [Interact] para interactuar con la gente.
+También puedes concentrarte [Focus] para ralentizar el tiempo, resaltar los objetos cercanos e identificar la procedencia de ruidos extraños.
+Consejo: Mantén pulsado [Interact] y pulsa [Inspect] para inspeccionar más de cerca lo que te rodea.
+
+Press [Enter / exit vehicle] to check the door handle of a parked vehicle to see if it's locked. Pulsa [Enter / exit vehicle] para comprobar si la puerta de un vehículo aparcado está cerrada.
+
+A quick but loud way to break in is to press [Smash window] to smash the window.
+If the engine isn't running, you might need to hotwire it. Keyless vehicles can't be started without a key cloner.
+Tip: Smashing the window is a fast way in, but it can also set off an alarm.
+
+Puedes robar un coche de manera rápida pero ruidosa pulsando [Smash window] para romper la ventana.
+Si el motor no está en marcha, puede que tengas que puentearlo. No podrás arrancar vehículos sin llave sin un clonador de llaves.
+Consejo: Romper la ventana es una forma rápida de hacerte con el vehículo, pero también puede activar las alarmas.
+
+Race tracks, off-roading courses, and illegal street races can be found across Leonida, offering opportunities to compete to earn rewards. Por todo Leónida encontrarás circuitos profesionales, pistas todoterreno y carreras callejeras ilegales donde podrás competir y ganar premios.
+
+To race, you will need a vehicle with a high enough race rating suitable for the course.
+If you don't have a ride, race organizers have vehicles for rent, for a small fee.
+Tip: Different mods can improve or change your vehicle's race rating, like wheel kits, tires, and engine upgrades.
+
+Para competir, tendrás que llevar un vehículo cuya calificación de carrera cuadre con el recorrido en cuestión.
+Si no tienes vehículo, los organizadores de las carreras ofrecen varios que puedes alquilar por un módico precio.
+Consejo: Hay modificaciones que pueden mejorar o alterar la calificación de carrera de tu vehículo, tales como kits de ruedas, neumáticos y mejoras de motor.
+
+The last unowned vehicle you drove will be marked on the map via the Pause menu [Pause]
+
+Unowned vehicles can't be recovered if lost or destroyed. Items will be removed from the trunk if you get wasted or busted.
+You may come across standout vehicles as you explore Leonida. These vehicles have unique parts that can be lost if removed at a mod shop.
+Tip: When breaking into a trunk, hold to clear it out and to stash your own items.
+
+Tip: Add outfits and accessories from the wardrobe to your trunk to quickly change on the go. Consejo: Guarda en tu maletero indumentarias y accesorios que tengas en el armario para cambiarte rápidamente sobre la marcha.
+
+Use the Scooter Bros app to manage, deliver, and repair your owned and stored vehicles. Usa la aplicación Scooter Bros para gestionar, solicitar y reparar los vehículos que tienes en propiedad y almacenados.
+
+Select a vehicle to request a service. They can make roadside repairs, or bring your vehicle to you fully repaired for a fee. If your vehicle is impounded, they'll retrieve it at additional cost.
+Increase your vehicle storage by purchasing more garages around Leonida.
+Tip: Upgrade to Scooter Bros Premium to gain access to up to three free services each day.
+
+Selecciona un vehículo para solicitar un servicio. Pueden arreglártelo en la carretera o entregártelo reparado por un dinero. Si tu vehículo está incautado, lo recuperarán del depósito con un recargo extra.
+Aumenta tu almacenaje de vehículos comprando más garajes por Leónida.
+Consejo: Mejora a la versión prémium de Scooter Bros para obtener acceso a hasta tres servicios gratuitos por día.
+
+Visit a mod shop to modify your vehicle. Visita un taller para modificar tu vehículo.
+
+Mods can affect a vehicle's performance or its appearance.
+While you're driving a vehicle, the mod shop that specializes in your vehicle type will be visible on the map, and will offer specialty parts and services.
+They will also offer pro builds, installing a custom package of mods and cosmetics.
+Tip: Explore mods from different shops to optimize your vehicle's stats.
+
+Las modificaciones afectan al rendimiento o a la apariencia del vehículo.
+Mientras conduces un vehículo, los talleres especializados en ese tipo de vehículo serán visibles en el mapa, y ofrecerán piezas y servicios especializados.
+También pondrán a tu disposición paquetes profesionales e instalarán paquetes personalizado de modificaciones y artículos estéticos.
+Consejo: Explora las modificaciones de distintos talleres para optimizar las estadísticas de tu vehículo.
+
+While driving, press [Draw sidearm] to draw your sidearm and press [Fire] to fire. Mientras conduces, pulsa [Draw sidearm] para desenfundar el arma corta y, luego, pulsa [Fire] para disparar.
+
+Tip: Some vehicles will have weapons installed. Hold and release [Loadout] to select a weapon.
+
+Consejo: Algunos vehículos llevan armas incorporadas. Mantén pulsado y suelta [Loadout] para seleccionar un arma del vehículo.
+
+While in a vehicle, hold and release [Vehicle menu] to open the radio. Mientras estás en un vehículo, mantén pulsado y suelta [Vehicle menu] para usar la radio.
+
+Vehicles will have other functions you can control, like headlights, windows, and more. Hold and release [Vehicle menu] then use [Right stick] to view the available options.
+Tip: You can buy headphones at an electronics shop to listen to the radio on foot.
+
+Los vehículos tendrán más funciones que podrás ajustar, como los faros y las ventanillas, entre otras. Mantén pulsado y suelta [Vehicle menu], y luego usa [Right stick] para ver las opciones disponibles.
+Consejo: Puedes comprar auriculares en una tienda de electrónica para escuchar la radio cuando vayas a pie.
+
+Health, focus and fitness 17
+
+Cardio workouts can permanently extend your stamina bar and burn calories to help with weight loss. El entrenamiento de cardio puede aumentar permanentemente tu barra de resistencia y quemar calorías para ayudarte a perder peso.
+
+The best place to do cardio exercises is in a gym via running, cycling, and using the punching bag.
+Use the Fitness app to track your workouts, body shape, and overall progression. If you miss your workout window enough times, you'll risk going down a level.
+Tip: Make sure you're well-rested before a workout. If you're tired, it will impact your stamina recovery.
+
+El mejor lugar para entrenar cardio es el gimnasio, con actividades como correr, practicar ciclismo o usar el saco de boxeo.
+Usa la aplicación Fitness para hacer un seguimiento de tus entrenamientos, complexión física y progreso general. Si dejas pasar la ventana de entrenamiento varias veces, te arriesgas a bajar de nivel.
+Consejo: Asegúrate de descansar antes de hacer ejercicio. El cansancio afectará a la recuperación de resistencia.
+
+Consumables like food and drinks can restore and temporarily extend your focus bar. Los consumibles, como comida o bebida, pueden rellenar y aumentar temporalmente tu barra de concentración.
+
+When buffed, your focus bar will remain extended until you get wasted or start a new session.
+Tip: Take adrenaline to significantly overpower your stats, filling your focus and reducing the rate it drains.
+
+Al aumentarla, tu barra de concentración permanecerá así hasta que mueras o empieces una nueva sesión.
+Consejo: Toma adrenalina para potenciar significativamente tus estadísticas, rellenar la barra de concentración y reducir la velocidad a la que se consume.
+
+How much you eat will influence your body shape. Lo mucho que comas afectará a tu forma física.
+
+Maintain weight by keeping a calorie balanced diet through eating regularly.
+Undereating or exercising without eating means you can end up in a calorie deficit and will eventually lose weight.
+Eating too much gives a calorie surplus and you will start to gain weight.
+
+Mantén tu peso con una dieta equilibrada y comiendo con asiduidad.
+Si comes poco o haces ejercicio sin comer, acabarás en déficit calórico y perderás peso.
+Si comes demasiado, recibirás un exceso de calorías y aumentarás de peso.
+
+Improve your focus with activities that require concentration, like basketball, fishing, or meditation.
+
+Non-lethal incapacitations will improve your focus if your criminal profile is professional or hardened.
+Headshots will improve it if your profile is violent or psycho.
+Eventually it will permanently level up.
+
+Improve your stamina with cardio exercises either at the gym or outdoors. Mejora tu resistencia entrenando cardio en el gimnasio o en el exterior.
+
+Gym workouts:
+Treadmill
+Cycle machines
+Punching bag
+Outdoors:
+Running
+Swimming
+Cycling
+Kayaking
+Stay consistent and hit the gym during your workout window. If you miss a window, or don't complete a full workout, you'll lose your gains.
+After a successful workout, make sure to eat some food and rest up.
+Eating and being well-rested before a workout will also help with performance. If you're tired, it will impact your stamina recovery.
+
+Entrenamientos en el gimnasio:
+Cinta de correr
+Bicicletas estáticas
+Saco de boxeo
+Exterior:
+Salir a correr
+Natación
+Ciclismo
+Hacer kayak
+Sé constante y ve al gimnasio durante tu ventana de entrenamiento. Si te saltas una ventana o no completas un entrenamiento entero, perderás los resultados obtenidos.
+Después de entrenar correctamente, asegúrate de comer y descansar.
+Haber comido y descansado bien antes de entrenar también te ayudará a obtener un mejor rendimiento. Tu cansancio afecta a la recuperación de resistencia.
+
+Jason or Lucia's body shape will change depending on their fitness levels and calorie intake. La complexión física de Jason y Lucía cambiará según los niveles de aptitud física y la ingesta de calorías.
+
+Cardio and a balanced diet will lead to a leaner physique, while strength exercises will lead to an increase in muscle mass.
+Consuming a surplus of calories without working out will increase weight and reduce definition.
+Tip: Check the Fitness app to keep track of your calorie intake and body shape.
+
+Hacer cardio y llevar una dieta equilibrada ayudan a mantener una complexión esbelta, mientras que realizar ejercicios de fuerza ayuda a aumentar la masa muscular.
+Consumir un exceso de calorías sin hacer ejercicio hará que ganes peso y reducirá tu definición física.
+Consejo: Consulta la aplicación Fitness para controlar tu ingesta de calorías y tu forma física.
+
+Press [Focus] to focus and look for any animal trails. Pulsa [Focus] para concentrarte y buscar rastros de animales.
+
+If you find one, press while looking at it to track the animal.
+Tip: Press [Duck] to crouch and move slowly so you don't spook your prey. Wearing camo gear will also make you harder to detect.
+
+Si encuentras alguno, pulsa para rastrear al animal.
+Consejo: Pulsa [Duck] para agacharte y desplazarte despacio; así evitarás espantar a tu presa. También será más difícil que te detecte si usas camuflaje.
+
+Sleep at your safehouse to move time forward. Duerme en el piso franco para hacer avanzar el tiempo.
+
+Sleeping also restores your health and focus, and temporarily buffs your stamina.
+Tip: Make sure to get some sleep before and after a workout. It will help with stamina performance and general recovery.
+
+Durmiendo también recuperas salud y concentración y aumentas temporalmente la resistencia.
+Consejo: Asegúrate de dormir antes y después de entrenar. Esto mejorará la función de tu resistencia y tu recuperación en general.
+
+Tip: Adrenaline will temporarily make stamina and focus drain slower and reduce damage taken. Consejo: Usar adrenalina hará que tu resistencia y concentración se gasten más despacio y reducirá el daño recibido temporalmente.
+
+Tip: Use the Fitness app to track your health. Consejo: Usa la aplicación Fitness para hacer un seguimiento de tu salud.
+
+It will let you know if you need to eat or get some sleep.
+
+Te ayudará a saber si necesitas comer o dormir.
+
+Tip: While out of sight, focus [Focus] to check if anyone is investigating you or anything suspicious nearby. Consejo: Cuando nadie te vea, utiliza la concentración [Focus] para comprobar si te están investigando o si están investigando algo sospechoso cerca.
+
+View the HUD and current objective at any time by pressing [Reveal HUD] Para ver la interfaz y el objetivo actual en cualquier momento, pulsa [Reveal HUD].
+
+The HUD will display other important info, like health stamina focus and more.
+Tip: The HUD will show relevant information in the moment, like your money before making a purchase. You can adjust what appears on the HUD in the Settings menu.
+
+La interfaz mostrará información importante, como la salud, resistencia y concentración, entre otros.
+Consejo: La interfaz mostrará información relevante en el momento, como el dinero que tienes antes de efectuar una compra. Puedes ajustar qué aparece en la interfaz en el menú Ajustes.
+
+While wearing body armor, your health is protected from gunshots or explosive damage until it fully breaks. Mientras lleves blindaje corporal, tu salud estará protegida frente a disparos y daño explosivo hasta que se destruya.
+
+Body armor is readily available in stock at Ammu-Nation.
+To manage body armor on the move, hold and release [Loadout] then press [Next loadout page] Select the armor and press [Quick use] to equip or unequip the armor.
+
+El blindaje corporal está disponible en las tiendas de Ammu-Nation.
+Para gestionar el blindaje corporal mientras te mueves, mantén pulsado y suelta [Loadout], y luego pulsa [Next loadout page]. Selecciona el blindaje y pulsa [Quick use] para equiparlo o dejar de hacerlo.
+
+Work out at a gym to improve your stats and change your body shape. Entrena en un gimnasio para mejorar tus estadísticas y cambiar tu complexión física.
+
+To use a gym, buy a membership at the front desk. Leonida's gyms range from basic to high-end, with different facilities and equipment.
+Use the Fitness app to track your workouts, calorie intake, and overall progress.
+Tip: You can also find workout equipment like weight benches around Leonida.
+
+Para acceder al gimnasio, hazte miembro en recepción. En Leónida hay toda clase de gimnasios: desde algunos muy básicos hasta otros de alto nivel, cada uno con sus distintas instalaciones y máquinas.
+Usa la aplicación Fitness para llevar un seguimiento de tu entrenamiento, tu ingesta de calorías y tu progreso en general.
+Consejo: También encontrarás equipamiento para entrenar por todo Leónida, como bancos de pesas.
+
+Your focus bar drains when you use combat focus. Tu barra de concentración se consume al usar la concentración en combate.
+
+It will recover fully over time.
+Recover focus faster or extend it by consuming certain drinks, like coffee or tea.
+Tip: Using focus out of combat, like when searching your surroundings, won't drain your focus bar.
+
+Se recuperará por completo con el tiempo.
+Recuperarás la concentración más rápido o la aumentarás si consumes ciertas comidas y bebidas, como café o té.
+Consejo: Tu barra de concentración no se consumirá si usas la concentración fuera del combate, como, por ejemplo, al investigar tu entorno.
+
+Your health bar is shown in the top left of the HUD. Tu barra de salud está en la esquina superior izquierda de la interfaz.
+
+You'll lose health if you take damage, but your health bar will partially recover over time.
+Recover it fully by taking Zombix, consuming certain food and drinks, and sleeping at your safehouse. Zombix is available to buy at local grocery stores but can also be found around Leonida.
+Tip: Keep some extra Zombix in your loadout in case you ever need it.
+
+Perderás salud cuando recibas daño, pero la barra se rellenará parcialmente con el tiempo.
+Para recuperarla por completo puedes tomar Zombix, consumir algunas comidas y bebidas, o dormir en tu piso franco. Puedes comprar Zombix en los supermercados locales, pero también lo encontrarás por todo Leónida.
+Consejo: Guarda también un poco de Zombix en tu arsenal por si lo necesitas.
+
+Your stamina bar is shown in the top left of the HUD. La barra de resistencia está en la esquina superior izquierda de la interfaz.
+
+Stamina drains when you sprint or exert yourself. It will recover fully when you take a break.
+Recover stamina faster or temporarily extend it by consuming certain food and drinks, like protein bars and sodas. Sleeping at your safehouse will also buff your stamina capacity.
+Tip: Manage your stamina. If it's fully drained, you'll be too tired to perform some actions for a short time.
+
+La resistencia se va consumiendo cuando esprintas o realizas esfuerzos físicos. La recuperarás al completo cuando descanses.
+Recuperarás tu resistencia más rápido o la aumentarás temporalmente si consumes cierta comida y bebida, como barritas proteicas y refrescos. Al dormir en el piso franco, también aumentarás la resistencia.
+Consejo: Usa tu resistencia con cabeza. Si la agotas, el cansancio no te permitirá realizar ciertas acciones durante un breve periodo de tiempo.
+
+Money, shops and phone 9
+
+BuckMe is an online banking app used to manage and save your money. BuckMe es una aplicación de banca en línea con la que puedes gestionar tu dinero y ahorrar.
+
+You can view transactions and make and receive payments.
+BuckMe accounts will upgrade over time. Upgraded accounts come with increased balance limits, special perks, and lower fees.
+Tip: If you ever hit your BuckMe balance limit, incoming payments will remain pending until there is space for the full deposit.
+
+Puedes ver las transacciones, así como hacer y recibir pagos.
+Las cuentas de BuckMe mejoran con el tiempo. Las cuentas mejoradas tienen mayor límite de saldo, ventajas especiales y menores comisiones.
+Consejo: Si alguna vez alcanzas el límite de saldo de tu cuenta de BuckMe, los pagos entrantes quedarán pendientes hasta que haya espacio para el depósito completo.
+
+Clothing stores will offer different options for Jason and Lucia.
+
+Try visiting a store as each of them to see what's on offer.
+The different clothing stores you've discovered are categorized in the map index, ranging from thrift to formalwear.
+Tip: Any new clothing you purchase will be added to Jason or Lucia's wardrobe.
+
+Hail a cab or order one from Paradise Taxi by calling them from the Contacts app. Para un taxi o pide uno a Paradise Taxi llamando desde la aplicación Contactos.
+
+You can also order a rideshare on the RydeMe app.
+Cabs and rideshares will drive you to most locations in Leonida, as long as it's reachable by car. You can talk to the driver to speed up the journey or skip it altogether.
+Tip: Browse your phone during a journey by pressing [Phone]
+
+También puedes pedir un viaje compartido en la aplicación RydeMe.
+Podrás llegar a casi todas las ubicaciones de Leónida en taxi o viaje compartido, siempre y cuando sean accesibles en coche. Puedes hablar con los conductores para acelerar el viaje u omitirlo por completo.
+Consejo: Durante el viaje puedes ver tu teléfono usando [Phone].
+
+Jason and Lucia can call [Phone up] each other to meet up and do activities around Leonida. Jason y Lucía pueden llamarse [Phone up] para quedar y hacer actividades por Leónida.
+
+Purchase headphones at any electronics store. Compra auriculares en cualquier tienda de electrónica.
+
+Access them by opening your loadout [Loadout] then pressing [Next loadout page]
+Headphones allow you to listen to the radio on foot. Hold [Player menu] to select a station, and press [Accept] to turn them on or off.
+Tip: Getting into a fight can knock off your headphones. Be sure to pick them up afterwards if you get in an altercation.
+
+Puedes acceder a ellos abriendo el arsenal [Loadout] y pulsando [Next loadout page] después.
+Los auriculares te permiten escuchar la radio cuando vas a pie. Mantén pulsado [Player menu] para seleccionar una emisora, y pulsa [Accept] para encenderlos o apagarlos.
+Consejo: Meterte en una pelea puede hacer que los auriculares se te caigan. Asegúrate de recogerlos del suelo después de un altercado.
+
+Stores and businesses in Leonida take pocket cash for purchases up to $1,000. Las tiendas y los negocios de Leónida aceptan dinero en efectivo para compras de hasta 1000 $.
+
+For more expensive purchases you'll generally need to pay via BuckMe.
+Some services around Leonida are digital only, and will require a BuckMe account.
+Tip: If you're planning a larger purchase, make sure your BuckMe account has enough funds. You can deposit cash at any ATM.
+
+Para realizar compras más caras, generalmente tienes que pagar con BuckMe.
+Algunos servicios de Leónida son estrictamente digitales y requieren una cuenta de BuckMe.
+Consejo: Si piensas hacer una compra grande, asegúrate de que tu cuenta de BuckMe tiene saldo suficiente. Puedes depositar dinero en cualquier cajero automático.
+
+Tip: Visit Options / Store to view info about in-game bonuses from the Ultimate Edition, GTA+, and Vintage Vice City Pack. Consejo: En las opciones, ve a la Tienda para consultar información sobre bonificaciones en el juego de la Ultimate Edition, GTA+ y el pack Vintage Vice City.
+
+Use WAiNK to learn more about landmarks, sculptures, and curiosities you find.
+
+The app will notify you if something is nearby.
+Hold [Phone] then hold [Study] to scan these locations with WAiNK.
+Tip: You can review information about WAiNK locations you've scanned in the Progress menu.
+
+You can also press [Reveal HUD] to view your cash and items you can pick up from the store.
+
+Activities 8
+
+Each stunt jump has a unique challenge. Cada salto acrobático presenta un desafío diferente.
+
+Check the Exploration section of the map via the Pause menu [Pause] for more information.
+
+Consulta la sección Exploración a través del menú de pausa [Pause] para obtener más información.
+
+Hold and release [Switch character] to ask Jason to join you for activities like mini golf. Mantén pulsado y suelta [Switch character] para pedirle a Jason que se una a actividades como jugar al minigolf.
+
+Hold and release [Switch character] to ask Lucia to join you for activities like mini golf. Mantén pulsado y suelta [Switch character] para pedirle a Lucía que se una a actividades como jugar al minigolf.
+
+Jason can sell animals you've hunted to Bret Vogel at Killtelligence Provisions for use in his food products. Jason puede vender animales que has cazado a Bret Vogel en Killtelligence Provisions para que los use en sus productos alimentarios.
+
+Most animal carcasses can be stored safely in a vehicle's trunk for transport. For larger carcasses, call Bret to arrange a pick-up.
+Tip: The quality of the carcass determines how much Bret is willing to pay.
+
+La mayoría de cadáveres animales se pueden almacenar y transportar en el maletero de un vehículo. Con piezas más grandes, llama a Bret para que vaya a recogerlas.
+Consejo: La calidad del cadáver determina cuánto está dispuesto a pagar Bret.
+
+Leonida is home to two traditional golf courses. Leónida alberga dos campos de golf.
+
+Mount Hailes Country Club has an 18-hole course in Leonard County.
+Leaf Links is an exclusive 9-hole course in Vice Beach.
+Find a club and head to the nearest tee. Play all holes in any order, taking the fewest strokes possible for the best result.
+Tip: These courses are private property. Be wary of on-site security as you play.
+
+El club de campo Mount Hailes ofrece un recorrido de 18 hoyos en el condado de Leonard.
+Leaf Links es un campo de 9 hoyos exclusivo de Vice Beach.
+Coge un palo y vete al tee más cercano. Juega todos los hoyos en cualquier orden, usando el mínimo número de golpes para obtener la mayor puntuación.
+Consejo: Estos campos son de propiedad privada. Ten cuidado con la seguridad del campo al jugar.
+
+Leonida is well-known for its popular nightlife spots from local dive bars to high-end nightclubs. Leónida es conocido por su popular vida nocturna, con una oferta que incluye desde antros de mala muerte a clubes nocturnos de alto nivel.
+
+These venues offer music and dancing. Some will also have a jukebox, pool tables arcade games and offer private services.
+Check the Activities section of the map index via the Pause menu [Pause] for clubs you've discovered.
+Tip: View regular bars and restaurants in the Food & Drink section of the map index.
+
+Estos locales ofrecen música y baile, y también tienen una gramola, mesas de billar y máquinas recreativas, además de brindar servicios privados.
+Consulta la sección Actividades del índice del mapa en el menú de pausa [Pause] para ver los clubes que has descubierto.
+Consejo: Consulta los bares y restaurantes normales en la sección Comida y bebida del índice del mapa.
+
+Slowly rotate ~INPUT_MINIGAME_FISHING_RIGHT_AXIS_X,INPUT_MINIGAME_FISHING_RIGHT_AXIS_Y|PromptId=CTX_REEL,Gutter,PromptStyle=3~ to attract fish then press when you feel a bite Gira lentamente ~INPUT_MINIGAME_FISHING_RIGHT_AXIS_X,INPUT_MINIGAME_FISHING_RIGHT_AXIS_Y|PromptId=CTX_REEL,Gutter,PromptStyle=3~ para atraer a los peces, y pulsa cuando piquen.
+
+There are basketball hoops all around Leonida. Hay canastas de baloncesto por todo Leónida.
+
+Find a ball nearby, then hold and release [Attack] to shoot. Increase your accuracy by releasing [Attack] at the right point of your shot.
+To aim your shot, hold [Aim] then hold and release [Attack] when the two reticle rings overlap.
+Shoot while running towards the hoop to do a layup.
+Tip: If you lose sight of the ball, focus [Focus] to highlight it.
+
+Encuentra un balón y mantén pulsado y luego suelta [Attack] para tirar. Para aumentar la precisión, suelta [Attack] en el punto exacto del tiro.
+Para apuntar al tirar, mantén pulsado [Aim] y luego mantén pulsado y suelta [Attack] cuando los dos anillos coincidan.
+Tira mientras corres hacia el aro para hacer una bandeja.
+Consejo: Si pierdes de vista el balón, concéntrate [Focus] para resaltarlo.
+
+Other 7
+
+Open the map in the Pause menu [Pause] then press [Right] to view the index. Abre el mapa en el menú de pausa [Pause] y luego pulsa [Right] para ver el índice.
+
+The index shows all the tasks and locations you've discovered. Explore the different sections and hover over a task or location to learn more about it.
+You can also hold [Reveal HUD] to view tasks or locations nearby.
+Tip: Check the map regularly for new opportunities. Anything new will be marked on the index.
+
+El índice muestra todas las tareas y ubicaciones que has descubierto. Explora las diferentes secciones y pasa el cursor sobre una tarea o ubicación para obtener más información.
+También puedes mantener pulsado [Reveal HUD] para ver las tareas o ubicaciones cercanas.
+Consejo: Mira el mapa regularmente para ver nuevas oportunidades. Cualquier entrada nueva se marcará como tal en el índice.
+
+Press [LT] or [RT] to swing the kettlebell up and press again at the top of the rep to lower. Pulsa [LT] o [RT] para levantar la kettlebell y pulsa otra vez en lo más alto de la repetición para bajarla.
+
+Tip: Check the Brief via the map [Pause] for any dialogue, help text, or objective text you've missed. Consejo: Consulta los informes en el mapa [Pause] para repasar diálogos, mensajes de ayuda u objetivos que no hayas podido leer.
+
+Use [Parachute brake left] [Parachute brake right] to control the left and right steering lines. Usa [Parachute brake left] [Parachute brake right] para controlar los conductores izquierdo y derecho.
+
+Use [Switch character] to switch to Jason. Usa [Switch character] para cambiar a Jason.
+
+Each character may be presented with their own opportunities as you play.
+
+A cada personaje le pueden surgir oportunidades distintas mientras juegas.
+
+Use [Switch character] to switch to Lucia. Usa [Switch character] para cambiar a Lucía.
+
+Each character may be presented with their own opportunities as you play.
+
+A cada personaje le pueden surgir oportunidades distintas mientras juegas.
+
+You can also hold and release [Reveal HUD] to view nearby locations and set a destination.
+
+Stealth and surrender hints 3
+
+Not counted in the 136 in the title. Two hints on moving quietly to stay hidden and one on slowing your vehicle down to surrender. In alphabetical order.
+
+Crouch and move quietly to stay hidden.Agáchate y muévete sin hacer ruido para que no te detecten.
+
+Move quietly and stay out of sight to avoid detection.Muévete silenciosa y sigilosamente para evitar que te detecten.
+
+Slow down the vehicle to surrender.Aminora la velocidad para entregarte.
+
+Three help topic titles 3
+
+Not counted in the 136 in the title. Titles of three help topics, on setting destinations, distracting enemies and inspecting vehicles. We didn't find the help text that goes with them. In alphabetical order.
+
+Finding & Setting DestinationsEncontrar y fijar un destino
+
+Misdirection & Distracting Enemies
+
+Scanning & Inspecting VehiclesEscaneo e inspección de vehículos
+
+Your house's main entrance 1
+
+A hint that the flashing marks the main entrance to your house. The text doesn't say which house or screen it's for. Not counted in the 136 in the title.
+
+The flashing shows the main entrance to your house.
+
+Source
+
+Names and descriptions come from the text in the game files of GTA VI (version 1.0.2.1, Xbox Series), with the Spanish (Spain) text where the game has it. Groups are ours, made from the wording.
+
+Spotted a mistake? Tell us on Discord.
+
+More lists
+
+More challengesStunt jumpsDrug labsMore placesMissing personsHome lifeRacesGarages and vehiclesMore unique carsBuckMe bankMemesPetsWellnessMore tipsCryptoFurriesMagazinesNavy ORCAsPranks and challengesBooksJournals and notesWinesComicsBurg IndustriesAhol Sniffs GlueCamila FuentesKirk and Mr MangroveAbandoned placesBeefslapValentinaKilltelligencePreppersMattia and KatPresident RussoDodos Rising1010 muralsFire tower logsHalifaxGiorgioPeeweesTyroneNavarro familyWymanKordellAbeCalRaulBrian and DonnieBoobieDunkFOILEDReal DimezBillyKentonNo FlushersCellericaPapa AudacityRules and quick tipsGangs and gang operationsGyms and fitnessCar thefts and robbery jobsSide activitiesWAiNK app descriptionsFishing guideControls: every buttonCheatsUnique cars and where to find themWildlife field guideTrading cardsNews articlesTV news broadcastsTreasure: doubloons and meteoritesRobbery targets and gang hideoutsBars, food and storesArcade perks (zombie survival)ChallengesFood and drinksActivities: races, mini golf, shooting ranges and moreShops and what they sell
+

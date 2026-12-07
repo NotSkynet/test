@@ -1,0 +1,659 @@
+PAGE: Gangs and gang operations
+Source: https://six.mics.dev/extras/gangs
+========================================================================
+GTA VI · From the game's own text
+
+Gangs and gang operations
+
+The gangs of Leonida as GTA VI's text describes them, with the operations you can raid for cash, drugs and valuables, who points you to them and the one-off guns and cars you can take.
+
+How gang operations work
+
+The game's help text on raiding gang locations.
+
+A location with high gang activity that's worth searching for cash, weapons, and valuables.Una ubicación con gran actividad de bandas que merece la pena registrar en busca de dinero, armas y objetos valiosos.
+
+Applies a pinhole camera filter. To unlock: Clear 25 gang operations with your partner.
+
+Come back when the gang regroups to hit this location for more valuables.
+
+Criminal activity isn't limited to well-established gangs. Turn over any rock in Leonida and you'll find thugs, crooks, and hoodlums trying to make their mark. Keep an eye out for their operations and be ready to take what's theirs.La actividad delictiva no se limita a las bandas con una presencia establecida. En Leónida encontrarás matones, delincuentes y maleantes intentando hacerse un hueco hasta debajo de las piedras. Estate pendiente de sus operaciones y prepárate para desplumarlos.
+
+Find and explore all the compounds operated by Kolt & Associates.Encuentra y explora todos los complejos que controlan los Kolt & Associates.
+
+Gangs temporarily cease operations after being attacked
+
+Locations operated by La Polilla Negra. Investigate for cash, weapons, and valuables.Ubicaciones controladas por La Polilla Negra. Inspecciónalas en busca de dinero, armas y objetos de valor.
+
+Locations operated by PTT Youngin$. Investigate for cash, weapons, and valuables.
+
+Locations operated by the Final Chapter. Investigate for cash, weapons, and valuables.Ubicaciones controladas por la banda de los Final Chapter. Inspecciónalas en busca de dinero, armas y objetos de valor.
+
+Locations operated by the Kingfishers. Investigate for cash, weapons, and valuables.Ubicaciones controladas por la banda de los Kingfishers. Regístralas en busca de dinero, armas y objetos de valor.
+
+Locations operated by the M7 gang. Investigate for cash, weapons, and valuables.
+
+Locations operated by the San4San gang. Investigate for cash, weapons, and valuables.
+
+Look out for illegal operations run by Leonida's criminals and gangs. They usually have a lot of valuables for the taking, but locations will be heavily guarded. Plan your approach and come properly equipped. Focus to scope out a location and find opportunities to distract enemies or gain an advantage. Check the Robberies section of the map index for a list of known operations. Tip: After you hit an illegal operation, the criminals will disperse for a while before returning.
+
+Search the clubhouse for all the unique valuables.Registra la sede del club en busca de objetos de valor.
+
+Some criminals are not affiliated with a gang, but still have valuable compounds to raid. Find and explore all these compounds across Leonida.
+
+The Kingfisher breeding camp can be hit again, but gang locations will need time to recover between attacks.
+
+You have gained Gang Heat. This gang will be more likely to be aggressive toward you now.Has recibido alerta de banda. Ahora, es más probable que esta banda se muestre agresiva hacia ti.
+
+M7
+
+A Salvadoran gang based in Hamlet, recognizable from the distinctive tattoos covering their faces and a dozen headlines on Weazel News. Their reputation is based on a proclivity for acts of extreme violence and brutal extortion. What money they have, they make dealing meth.Una banda salvadoreña, con base en Hamlet, reconocible por los peculiares tatuajes que llevan en la cara y por una docena de titulares en Weazel News. Es famosa por su propensión a los actos de violencia extrema y a sus brutales métodos de extorsión. Se financian traficando con metanfetamina.
+
+This profile doesn't name the gang; we file it under M7 because other lines place M7 in Hamlet and call it a gang with Salvadoran roots.
+
+Operations (8)
+
+A compound of hydroponic tents with a few outbuildings in the woods outside Millport where M7 grow and bag up their weed. Valuables are kept on site.Un complejo de tiendas hidropónicas y algunos edificios auxiliares situado en el bosque de las afueras de Millport, en el que la M7 cultiva y empaqueta su hierba. Hay objetos de valor.
+
+A junkyard on the edge of Hamlet used by M7 as a base of operations. Drugs and cash are kept on site.Un desguace en la periferia de Hamlet, usado por la M7 como base de operaciones. Hay drogas y dinero en efectivo.
+
+A shady looking junkyard taken over by the M7 gang.
+
+M7 have turned this isolated compound into a large-scale weed farm.
+
+M7 use the Nova Auto junkyard as a base for their meth dealing operation.La M7 usa el desguace Nova Auto como base de su operativo de venta de drogas.
+
+Run by the M7, this junkyard on the edge of town is likely processing more than just dead cars.En este desguace que tiene la M7 en la periferia de la ciudad, raro será que solo haya coches averiados.
+
+The M7 are running a junkyard on the edge of Hamlet as a front for something.
+
+This junkyard on the edge of Hamlet is a front for the M7 who are using the back to receive meth for distribution around town.Este desguace en la periferia de Hamlet es una tapadera de la M7, que en realidad lo usa de punto de recepción y distribución de metanfetamina.
+
+Who tips you off (3)
+
+A local resident gave you a tip-off that M7 operates out of this old junkyard.
+
+An M7 recruit said the gang operates out of this old junkyard.
+
+Tyrone mentioned that M7 has a drug operation in this compound.Tyrone mencionó que la M7 tiene una operación de droga en este complejo.
+
+Guns and cars taken from them (5)
+
+Custom golden assault rifle, engraved with M7 designs. Taken from a junkyard in Hamlet.
+
+Delicately engraved sawed-off shotgun, taken from a couple of M7 guys in a warehouse in Hamlet.
+
+Luxurious lowrider converted from a '77 Albany Manana and kept at a Hamlet junkyard by M7.Lowrider de lujo hecho a partir de un Albany Manana (1977), guardado en un desguace de la M7 en Hamlet.
+
+Stylish lowrider kept at an M7 weed operation near Millport. Built from a '65 Albany Buccaneer.Lowrider despampanante aparcado cerca de Millport, donde la M7 mueve marihuana. Hecho a partir de un Albany Buccaneer (1965).
+
+Unique, gold-plated machine pistol. Stolen from M7 at a large weed farm near Lake Tallaloko.
+
+PTT Youngin$
+
+A new generation of clout-chasing Vice City gangsters based out of Southside, PTT Youngin$ are as recognizable from their chaotic viral content as their street presence. What they lack in years, they make up for with sheer recklessness and an instinct for demeaning, unpredictable violence.Los PTT Youngin$ son una nueva generación de gánsteres de Southside que buscan hacerse famosos en Vice City. Gracias a su caótico contenido viral, son tan conocidos en las redes sociales como en las calles. Compensan su juventud a base de pura imprudencia y del uso de la violencia más degradante e impredecible.
+
+Operations (12)
+
+A disused storeroom in Southside where PTT Youngin$ keep a cache of stolen goods. Cash kept on site. Ultimate Edition reward.
+
+A lockup used by PTT Youngin$ to store and flaunt their stolen goods. Cash is kept on site.
+
+A number of PTT Youngin$ are hanging around this abandoned storeroom in Southside.
+
+An old community center where PTT Youngin$ hang out and store stolen goods. Cash is kept on site.
+
+PTT Youngin$ are hanging out and guarding a large cache of stolen goods at this disused storeroom in Southside.
+
+PTT Youngin$ hang out at the abandoned Kamar Devon community center and use it to stash narcotics and stolen goods.Los PTT Youngin$ quedan en el centro comunitario abandonado Kamar Devon y lo usan para guardar narcóticos y bienes robados.
+
+PTT Youngin$ hang out at this house and use it to grow weed and stash stolen goods.
+
+PTT Youngin$ have taken up residence in this abandoned community center.Los PTT Youngin$ se han instalado en este centro comunitario abandonado.
+
+PTT Youngin$ use this abandoned warehouse to store stolen goods and grow large quantities of weed.Los miembros de los PTT Youngin$ usan este almacén abandonado para guardar bienes robados y cultivar grandes cantidades de hierba.
+
+PTT Youngin$ were livestreaming themselves here while shooting an abandoned vehicle.Los PTT Youngin$ hicieron un directo aquí en el que disparaban a un vehículo abandonado.
+
+This abandoned warehouse is used by the PTT Youngin$ to store all their stolen goods.
+
+This house on PTT Youngin$ turf is in constant use by the gang, who can often be seen outside showing off their latest stolen items.
+
+Who tips you off (5)
+
+A clerk whose store got ransacked said the PTT Youngin$ responsible hang out at this community center.El personal de una tienda que robaron mencionó que los PTT Youngin$ responsables suelen quedar en este centro comunitario.
+
+A clerk whose store got ransacked said the PTT Youngin$ responsible hang out at this house.
+
+A clerk whose store got ransacked said the PTT Youngin$ responsible hang out at this warehouse.El personal de una tienda que robaron mencionó que los PTT Youngin$ responsables suelen quedar en este centro comunitario.
+
+Boobie mentioned PTT Youngin$ keep stolen goods at this community center.
+
+Boobie mentioned PTT Youngin$ keep stolen goods in this warehouse.Boobie mencionó que los PTT Youngin$ guardan bienes robados en este almacén.
+
+Guns and cars taken from them (3)
+
+Burst fire SMG with a custom Eris wrap, taken from PTT Youngin$ at a Southside warehouse. Ultimate Edition reward.Subfusil con disparo a ráfagas, con un vinilo personalizado de Eris. Obtenido de los PTT Youngin$ en un almacén de Southside. Recompensa de la Ultimate Edition.
+
+Distinctive Maibatsu Manchez, customized by PTT Youngin$ and kept at a warehouse in Southside. Ultimate Edition reward.
+
+Pistol with a unique, graffiti-inspired design. Taken from PTT Youngin$ at a community center in Southside.
+
+Guardia Brothers
+
+A multigenerational brotherhood of Cuban mobsters, the Guardia Brothers have a finger in every pie in Vice City: drugs, robberies, hijacking, extortion, kidnapping, murder, and politics - all while peacocking on every street corner in Little Cuba. If someone runs this town, it's them.
+
+Operations (13)
+
+A run-down building taken over by the Guardia Brothers.
+
+A shipping yard used by the Guardia Brothers to import large quantities of cocaine, which are loaded onto trucks for distribution. Drugs are kept on site.Un depósito de contenedores usado por los Guardia Brothers para importar grandes cantidades de cocaína y distribuirla en camiones. Hay drogas.
+
+A small industrial facility in Balsero used as a front by the Guardia Brothers, where they package and distribute drugs across Leonida. Drugs are kept on site.Una pequeña instalación industrial de Balsero, usada como fachada por los Guardia Brothers para empaquetar y distribuir droga por todo Leónida. Hay drogas.
+
+An abandoned building in Little Cuba, used by the Guardia Brothers as a stash house and meeting point. Cash is kept on site.Un edificio abandonado en Little Cuba, usado por los Guardia Brothers como narcopiso y punto de encuentro. Hay dinero en efectivo.
+
+At night, La Polilla Negra use this abandoned warehouse in Watson Bay to receive and store cocaine shipments, ready for distribution by the Guardia Brothers.
+
+Guardia Brothers trucks are making regular deliveries to this industrial facility in Balsero.Varios camiones de los Guardia Brothers están haciendo entregas regulares en una instalación industrial de Balsero.
+
+Some cops got paid off by the Guardia Brothers outside this building.Algunos policías fueron sobornados por los Guardia Brothers frente a este edificio.
+
+The Guardia Brothers use the Saber Shipping facility for their cocaine business.
+
+The Guardia Brothers use the Saber Shipping yard to move cocaine.Los Guardia Brothers usan el depósito de Saber Shipping para mover cocaína.
+
+The Guardia Brothers use this industrial facility to package and distribute large quantities of cocaine.
+
+The Guardia Brothers use this old Little Cuba landmark as a staging point for robberies.
+
+The front and back of this run-down building in Little Cuba are in constant use by Guardia Brothers affiliates, using it as a stash house and meeting point to plan operations.Los socios de los Guardia Brothers utilizan constantemente las partes delantera y trasera de este edificio destartalado en Little Cuba, usándolo como narcopiso y lugar de reunión para planear sus operaciones.
+
+This run-down building in Little Cuba often hosts groups of Guardia Brothers affiliates, seen using the front and back.
+
+Who tips you off (5)
+
+Karim mentioned the Guardia Brothers store drugs at this boatyard.Karim mencionó que los Guardia Brothers almacenan drogas en este varadero.
+
+Karim mentioned the Guardia Brothers store drugs at this shipping facility.
+
+Karim shared the locations of some Guardia Brothers operations. He said hitting them will help with Raul's plans.Karim ha compartido la ubicación de zonas controladas por la banda de los Guardia Brothers. Ha comentado que asaltarlas ayudará en los planes de Raúl.
+
+Operating locations for Guardia. Hit these spots and it'll help with what Raul's got planned. One of their boat yards.
+
+You overheard a guard talking about a shipment headed for the Guardia Brothers.Oíste a un guardia hablar de un envío destinado a los Guardia Brothers.
+
+Guns and cars taken from them (5)
+
+'65 Dundreary Chino with a modern muscle overhaul. Kept at a Little Cuba boatyard by the Guardia Brothers.Dundreary Chino (1965) con una renovación deportiva moderna. Lo guardaban los Guardia Brothers en un varadero de Little Cuba.
+
+Customized assault rifle decorated with a Guardia Brothers livery, taken from an old building in Little Cuba.
+
+Flashy burst fire pistol with an engraved gold and silver design. Taken from the Guardia Brothers at a boatyard in Little Cuba.
+
+One-of-a-kind SMG with a pink camo wrap. Stolen from a Guardia Brothers operation at a shipping facility in Balsero.Subfusil excepcional con un revestimiento de camuflaje rosa. Robado en una operación de los Guardia Brothers en un centro de distribución de Balsero.
+
+One-off Benefactor Schafter S with racing mods, kept at an old building in Little Cuba by the Guardia Brothers.Benefactor Schafter S especial con prestaciones de competición. Los Guardia Brothers lo tenían en un viejo edificio de Little Cuba.
+
+The Final Chapter
+
+Final Chapter's public image is an upstanding, family-friendly motorcycle club: deeply patriotic and law-abiding, they run charity events for veterans and the needy. Behind closed doors, they're a crew of brutally violent meth-dealers, extortionists, and racketeers.
+
+Operations (16)
+
+A Final Chapter member delivered a bag to a private room in this bar.
+
+A garage behind a car wash in Ambrosia where members of the Final Chapter launder huge sums of cash. Cash is kept on site.Un taller detrás de un autolavado en Ambrosía en el que los miembros de los Final Chapter blanquean grandes sumas de dinero. Hay dinero en efectivo.
+
+A local Final Chapter biker bar with a members-only section in the back. Valuables are kept on site.Un bar de moteros local de los Final Chapter con una sección solo para socios en la parte de atrás. Hay objetos de valor.
+
+A suspicious number of Final Chapter members are guarding this facility.Hay una sospechosa cantidad de miembros de Final Chaptervigilando estas instalaciones.
+
+A warehouse in Ambrosia used by Final Chapter as a distribution center for cocaine. Drugs are kept on site.
+
+A warehouse outside Ambrosia used by Final Chapter to manufacture meth. Drugs are kept on site.Un almacén a las afueras de Ambrosía usado por los Final Chapter para fabricar meta. Hay drogas.
+
+Beyond the vehicle graveyard of a parking lot, a Final Chapter operation is very much alive at this large compound.Pasado el aparcamiento que más bien parece un cementerio de vehículos, hay un gran complejo donde Final Chapter tiene una operación que sí que está muy viva.
+
+Final Chapter can often be seen hanging around this garage.Es habitual ver a los Final Chapter rondando por este taller.
+
+The Final Chapter have a headquarters in the Hog Stars garage behind Big Joe's Car Wash in Ambrosia.Los Final Chapter tiene una sede en el taller Hog Stars, detrás del autolavado Big Joe's Auto Glow en Ambrosía.
+
+The Final Chapter have a private clubhouse at this bar and use it to traffic crystal meth.
+
+The Final Chapter process crystal meth at this rural Farm Fix facility.
+
+The Final Chapter process meth at this rural facility.Los Final Chapter procesan meta en esta instalación rural.
+
+The Final Chapter use Irons Building Supply as a club house and hub for their cocaine distribution network.
+
+The Final Chapter uses this warehouse by day as a clubhouse and meeting point to plan jobs, and by night as a distribution center for cocaine delivered by the Kingfishers.
+
+This Final Chapter compound serves as a large-scale crystal meth manufacturing facility. Shipments are packaged and loaded onto trucks escorted by Final Chapter enforcers.Final Chapter ha convertido este complejo en una planta de fabricación de metanfetamina a nivel industrial. De ella salen cargamentos en camiones escoltados por sicarios de Final Chapter.
+
+This old factory is being occupied by the Final Chapter for some reason.
+
+Who tips you off (6)
+
+A former Final Chapter enforcer you saved mentioned there are some valuables at this warehouse.
+
+A former Final Chapter enforcer you saved said the gang has a clubhouse here.
+
+A former Final Chapter enforcer you saved said the gang moves drugs here.Un exmiembro de los Final Chapter al que salvaste mencionó que la banda mueve drogas aquí.
+
+A former Final Chapter enforcer you saved said there are valuables at this bar.
+
+Moses wants you to steal the modded Nightblade stored at this Final Chapter stronghold.
+
+Vicki mentioned the Final Chapter move drugs through this bar.
+
+Guns and cars taken from them (9)
+
+Beautifully engraved sawed-off shotgun, taken from the Final Chapter in a garage in Ambrosia.
+
+Eye-catching custom shotgun with a unique livery, stolen from a Final Chapter meth operation near Bellville.Llamativa escopeta personalizada con un diseño especial, robada en una operación de meta de los Final Chapter cerca de Bellville.
+
+Fully-automatic shotgun customized with a Final Chapter livery. Taken from a warehouse in Ambrosia.
+
+LCC Avarus bearing the flag of the Final Chapter. Parked outside a suburban home in Ambrosia.
+
+Modded Bravado Gauntlet Hellfire with a custom livery, kept at an Ambrosia garage by the Final Chapter.Bravado Gauntlet Hellfire modificado con una cubierta personalizada. Lo guardaban los Final Chapter en un taller de Ambrosía.
+
+Modified revolver with a textured finish, taken from the Final Chapter in a biker bar near Ambrosia.
+
+One-off LCC Avarus with a unique finish, belonging to the Final Chapter. Found outside a biker bar near Lake Leonida.
+
+The Final Chapter motorcycle club has a Western Nightblade in Ambrosia.
+
+Western Zombie Bobber owned by a Final Chapter enforcer. Discovered at a rural factory near Belville.Western Zombie Bobber propiedad de un matón de los Final Chapter. Descubierta en una fábrica rural cerca de Belville.
+
+Kolt & Associates
+
+A criminal clan of thugs and degenerates based out of Port Gellhorn. They're responsible for most of the illegal trade in painkillers up and down Leonida's Gulf Coast, as well as half the reports of public intoxication, indecency, and random violence in Kelly County.
+
+This profile doesn't name the gang; we file it under Kolt & Associates because every Kolt operation in the text is in Port Gellhorn.
+
+Operations (30)
+
+A Kolt & Associates van pulled into this guarded garage.
+
+A Kolt & Associates van pulled into this old bowling alley.Una furgoneta de Kolt & Associates se metió en esta bolera.
+
+A dock in Port Gellhorn used by Kolt & Associates to turn shipments of raw opioids and prescription meds into pills. Cash and pharmaceuticals are kept on site.
+
+A group of Kolt Associates arrived at this crumbling hotel.
+
+A house where Kolt members hang out.Una casa en la que los miembros de los Kolt pasan el rato.
+
+A number of Kolt & Associates can often be seen hanging around this small garage.Es habitual ver a miembros de Kolt & Associates rondando por este pequeño garaje.
+
+A small house in Port Gellhorn used by Kolt & Associates as a place to party and store drug packages for distribution. Narcotics, cash, and pharmaceuticals are kept on site.Una pequeña casa en Port Gellhorn, usada por los Kolt & Associates para hacer fiestas y guardar pequeños paquetes de droga para su distribución. Hay narcóticos, dinero en efectivo y fármacos.
+
+A small warehouse used by Kolts to store their drug vans between deliveries. Weapons are kept on site.Un pequeño almacén usado por los Kolt para guardar sus furgonetas entre envío y envío. Hay armas.
+
+A van of Kolt Associates arrived at this crumbling hotel.Una furgoneta de Kolt & Associates ha llegado a este hotel destartalado.
+
+An abandoned bowling alley at the center of Kolt & Associates' drug dealing operation, where shipments are pressed into pills for distribution. Drugs, cash, and pharmaceuticals are kept on site.
+
+An abandoned bowling alley is at the center of some heavy Kolt & Associates activity.
+
+An abandoned motel where Kolt & Associates are running a large drug dealing operation over several floors. Cash and pharmaceuticals are kept on site.
+
+An abandoned motel with Kolt presence.Un motel abandonado que frecuentan los Kolt.
+
+If you find coke or pills in Port Gellhorn, it likely came from here. Kolt & Associates sell here to referrals only.Si encuentras coca o pastillas en Port Gellhorn, lo más probable es que provengan de aquí. Kolt & Associates solo venden a los clientes que les llegan recomendados.
+
+Kolt & Associates are in a warehouse up to some shady business.Kolt & Associates están en un almacén haciendo chanchullos.
+
+Kolt & Associates are running an operation over several floors of this abandoned motel.
+
+Kolt & Associates are using several levels of this abandoned motel as a large drug dealing operation, selling opiates to customers on the first floor.
+
+Kolt & Associates bring in raw opiates and prescription meds here, before readying them for distribution.
+
+Kolt & Associates can often be seen hanging out at this small garage between deliveries.Es habitual ver a miembros de Kolt & Associates rondando por este pequeño garaje entre envíos.
+
+Kolt & Associates hang out at a warehouse where they keep the vans they use to move pills in Port Gellhorn.Kolt & Associates frecuentan un almacén donde guardan las furgonetas con las que distribuyen pastillas en Port Gellhorn.
+
+Kolt & Associates have a pill operation hidden in the abandoned Kingpin Bowling alley.Kolt & Associates tiene montada una operación de tráfico de pastillas en la bolera abandonada Kingpin.
+
+Kolt & Associates have a stash house in Port Gellhorn where they hold pills and cash.
+
+Kolt & Associates move prescription meds through the Brooks Boatworks docks.
+
+Kolt & Associates use the June Warehouse to store vans they use to move pills.Kolt & Associates usan el almacén June para guardar las furgonetas con las que distribuyen pastillas.
+
+Kolt & Associates use the abandoned La Cascara Motel as a base for a large pill dealing and weed farming operation.
+
+Kolt & Associates use this bowling alley for manufacturing pills from fentanyl shipments they receive.Kolt & Associates usa esta bolera para fabricar pastillas con los envíos de fentanilo que reciben.
+
+Kolt & Associates use this house to stash profits from their pill dealing enterprise.
+
+The bowling alley has been taken over by Kolt & Associates and could be a good next target to rob together.
+
+This abandoned bowling alley is right at the center of some heavy Kolt & Associates activity.
+
+This heavily guarded bowling alley is the center of Kolt & Associates' drug dealing operation, where regular shipments are pressed into pills for distribution.
+
+Who tips you off (9)
+
+Harper mentioned Kolt & Associates import drugs through these docks.
+
+Harper mentioned Kolt & Associates keep drugs here.
+
+Harper mentioned Kolt & Associates press pills here.
+
+Harper mentioned Kolt & Associates sell drugs here.Harper mencionó que Kolt & Associates vendían droga aquí.
+
+Harper mentioned Kolt & Associates work here.Harper mencionó que Kolt & Associates trabajan aquí.
+
+Moses mentioned that Kolt & Associates keep vans used for drug trafficking in this warehouse.
+
+Sal mentioned this bowling alley is a hangout for Kolt & Associates.Sal dijo que en esta bolera suelen reunirse los de Kolt & Associates.
+
+Saw some Kolt & Associates hanging out by this warehouse, and someone mentioned moving pills.
+
+Vicki mentioned Kolt & Associates sell drugs here.
+
+Guns and cars taken from them (11)
+
+Assault rifle stolen from Kolt & Associates at some docks in Port Gellhorn. Shortened for use in close-quarters combat.
+
+Battered SMG, decorated with stickers and graffiti. Taken from the Kolts at a garage in Port Gellhorn.Subfusil maltrecho, decorado con pegatinas y grafitis. Obtenido de los Kolt en un garaje de Port Gellhorn.
+
+Battered custom assault rifle, stolen from a home in Port Gellhorn, formerly occupied by Kolt & Associates.
+
+Custom '65 Dundreary Chino owned by elderly vigilante Sal. Gifted in return for helping out with his war against the Kolts.Dundreary Chino (1965) personalizado propiedad del vigilante anciano Sal. Un regalo por haberle ayudado en su guerra contra los Kolt.
+
+Custom Vapid Dominator found at an abandoned hotel overrun by Kolt & Associates. Supercharged for added thrust.
+
+Delivery vehicles are regularly visiting a Kolt & Associates compound in Port Gellhorn.
+
+Heavily-worn suppressed SMG covered in crude graffiti. Stolen from Kolt & Associates at a derelict hotel in Port Gellhorn.
+
+One-off Vapid Caracara 4x4, modded by the Kolts for off-roading. Discovered at some docks in Port Gellhorn.
+
+Rugged Vapid Caracara 4x4 with a star-spangled finish. Kept at a garage in Port Gellhorn by Kolt & Associates.
+
+Unique pump-action shotgun with a custom design, stolen from Kolt & Associates at a bowling alley in Port Gellhorn.
+
+Uniquely patriotic Shitzu Squalo, kept at a dock in Port Gellhorn by Kolt & Associates.
+
+San4San
+
+One of the best-established criminal presences in Vice City, San4San has been on the front lines of organized crime in the city for decades. Based out of La Perle, they're deeply integrated into the local community, and key players in Vice City's music scene and drug trade.
+
+Operations (16)
+
+A Rockridge apartment complex where San4San control one of the floors to sell cocaine. Drugs and cash are kept on site.Un complejo de apartamentos en Rockridge. Los San4San controlan una de las plantas y la utilizan para vender cocaína. Hay drogas y dinero en efectivo.
+
+A San4San house deep in their turf has members stationed outside, dealing through the windows of cars that stop by.Frente a una casa en el corazón del territorio de San4San, hay pandilleros vendiendo droga a través de las ventanillas de los coches que paran.
+
+A bunch of San4San members are seen guarding this location which indicates something illegal is going on.Se ha visto a un grupo numeroso de miembros de San4San haciendo guardia en esta ubicación, lo que indicaría algún tipo de actividad ilícita.
+
+A house in La Perle that belongs to San4San, used as part of their street-level distribution network. Drugs are kept on site.Una casa en La Perle que pertenece a los San4San. Forma parte de su red de distribución a pie de calle. Hay drogas.
+
+A recording studio run by San4San. Cash, cars, drugs, and jewelry can be found on site.
+
+A room in the back of Drip Drops, used by San4San to trade in stolen sneakers. Valuables are kept on site.
+
+An old body shop used by San4San as a front for their weed operation. Drugs are kept on site.Un viejo taller de chapa y pintura usado por los San4San como tapadera para su operación de tráfico de hierba. Hay drogas.
+
+Deep in San4San turf, gang members regularly hang out at the front of this house, openly dealing through the windows of the cars that stop by.
+
+San4San are growing their media empire out of a run-down recording studio in Stockyard.San4San está expandiendo su imperio mediático desde un estudio de grabación destartalado en Stockyard.
+
+San4San are moving rare, stolen sneakers through the back of this store.
+
+San4San are using this old auto body shop as a front for their weed operation, importing large quantities by truck for storage and distribution around Vice City.San4San usa este viejo taller de chapa y pintura como tapadera para su operación de hierba, importando grandes cantidades en camioneta para almacenarla y distribuirla por todo Vice City.
+
+San4San hang out in the Parlor Apartments building and use it to stash cocaine.Los San4San frecuentan los apartamentos Parlor y los usan para almacenar cocaína.
+
+San4San hang out in this La Perle house and move cocaine through it.Los San4San usan esta casa de La Perle para traficar con cocaína.
+
+San4San sells drugs out of a trap house. Narcotics on site.
+
+San4San use Janjak's Garage as a cover for a thriving weed operation.
+
+San4San use this studio to record tracks and move cocaine on the side.
+
+Who tips you off (5)
+
+A local mentioned that San4San use this garage as a cover for illegal operations.
+
+A local resident said San4San move a lot of money through this recording studio.Alguien de la zona mencionó que San4San mueve un montón de dinero a través de este estudio de grabación.
+
+A local said bodies keep turning up by this apartment building and San4San are rumored to be involved.Un vecino mencionó que siguen apareciendo cadáveres cerca de este bloque de apartamentos y, al parecer, San4San está involucrado.
+
+Tyrone mentioned San4San keep drugs at this garage.
+
+Tyrone mentioned San4San move a lot of money through this recording studio.Tyrone mencionó que los San4San movían mucho dinero a través de este estudio de grabación.
+
+Guns and cars taken from them (5)
+
+'72 Declasse Tulip converted into a dazzling pink donk, found at a San4San garage in La Perle.
+
+Chrome-plated, suppressed SMG taken from San4San at a suburban home in La Perle.
+
+Custom shotgun with a rose gold design, taken from San4San at an apartment building in Rockridge.Escopeta personalizada con un diseño en oro rosa, obtenida de los San4San en un edificio de apartamentos en Rockridge.
+
+Pegassi Toros with a donk conversion and a custom finish, kept at a house in La Perle by San4San.Pegassi Toros transformado en donk y con pintura especial. Lo guardaban los San4San en una casa de La Perle.
+
+Unique assault rifle stolen from San4San at a garage in La Perle. Decorated with a striking custom wrap.Fusil de asalto único sustraído a los San4San en un garaje de La Perle. Decorado con un llamativo revestimiento personalizado.
+
+La Polilla Negra
+
+La Polilla Negra is Colombia's largest and most dangerous drug cartel. Made up of ex-paramilitaries, they act as major distributors and enforcers in the global drug trafficking network. Leonida is one of their key entry points into the United States.La Polilla Negra es el cártel más grande y peligroso de Colombia. Integrado por exparamilitares, actúan como grandes distribuidores y ejecutores en la red de narcotráfico global. Leónida es uno de sus puntos de entrada principales al mercado estadounidense.
+
+Operations (9)
+
+A secluded compound used by La Polilla Negra's high-ranking members to plan their operations in Leonida. Cash is kept on site.Un complejo apartado, usado por los miembros de alto rango de La Polilla Negra para planificar sus operaciones en Leónida. Hay dinero en efectivo.
+
+A skeleton crew of Kingfishers uses these shacks to receive cocaine deliveries by seaplane from La Polilla Negra, before taking them by boat to the breeding camp on Cottonmouth Lake.Un puñado de Kingfishers usa estas cabañas para recibir entregas de cocaína por hidroavión de parte de La Polilla Negra antes de llevarlas en barco al campamento de cría del lago Cottonmouth.
+
+An abandoned warehouse in Watson Bay used by La Polilla Negra to store their shipments of cocaine. Drugs are kept on site.
+
+La Polilla Negra cartel use this warehouse for some illegal activity.
+
+La Polilla Negra use the Palmer Fishing Group warehouse to import and distribute cocaine.
+
+La Polilla Negra use this secluded house in Watson Bay to plan operations and store valuable items.
+
+One of many warehouses in Watson Bay, this one's notable as it's being run by La Polilla Negra.Es uno de los numerosos almacenes de Watson Bay, pero este es especial porque lo gestiona La Polilla Negra.
+
+Secluded and heavily fortified, this La Polilla Negra compound is used by high-ranking members to plan operations and store extremely valuable items.Este complejo de La Polilla Negra, aislado y muy bien fortificado, lo usan los miembros de alto rango para planificar operaciones y guardar artículos de gran valor.
+
+The heavy fortifications around this remote La Polilla Negra compound suggest it's housing extremely valuable goods.Las robustas fortificaciones que rodean este complejo aislado de La Polilla Negra indican que dentro hay artículos de gran valor.
+
+Who tips you off (2)
+
+Cal said La Polilla Negra have a drug operation in this warehouse.
+
+You overheard a La Polilla Negra hitman talking about a VIP's visit to this house.
+
+Guns and cars taken from them (5)
+
+Finely engraved golden assault rifle, taken from La Polilla Negra at a fish warehouse in Bobcat Key.
+
+Gold-plated assault rifle bearing the insignia of La Polilla Negra. Stolen from an isolated residence in Watson Bay.Fusil de asalto chapado en oro con la insignia de La Polilla Negra. Robado de una vivienda aislada en Watson Bay.
+
+Striking Canis Kamacho, customized by La Polilla Negra and found at a remote property in Watson Bay.
+
+Striking military truck customized by La Polilla Negra, and found at a remote property in Watson Bay.
+
+Unique shotgun discovered by a wrecked smuggler boat in Permit Keys. Decorated with a La Polilla Negra livery.Escopeta especial descubierta junto a una embarcación de contrabandistas naufragada en los Cayos Pámpano. Con diseño de La Polilla Negra.
+
+Kingfishers
+
+Born and raised in the Grassrivers, the Kingfishers are rarely seen outside of them. Their name and reputation come from their unique knowledge of the swamps, which they use to smuggle drugs and other contraband from the coast right into the heart of south Leonida.
+
+Operations (13)
+
+A dilapidated motel on the edge of the wildlife preserve, where Kingfishers meet cash buyers for their illegally-bred exotic animals. Cash is kept on site.
+
+A lakeside RV park used by the Kingfishers for illegal exotic animal breeding and drug trafficking. Cocaine and cash are kept on site.Un parque de caravanas junto al lago que usan los Kingfishers para criar animales exóticos ilegales y traficar con drogas. Hay cocaína y dinero en efectivo.
+
+A lakeside camp used by the Kingfishers for illegal exotic animal breeding and drug trafficking. Cocaine and cash are kept on site.
+
+A man being confronted by the Kingfishers mentioned they move drugs on this remote island.Un hombre que tuvo trifulca con los Kingfishers dijo que movían droga en esta isla remota.
+
+A small collection of buildings in the marshlands being used by the Kingfishers. Narcotics are kept on site.
+
+From this room in a dilapidated motel on the edge of the wildlife preserve, the Kingfishers meet cash buyers for their illegally-bred exotic animals.En esta habitación de un motel destartalado, en las afueras de la reserva natural, los Kingfishers se reúnen con compradores para vender animales exóticos de cría ilegal a cambio de dinero en efectivo.
+
+The Kingfishers are operating out of this run-down motel on the edge of the wildlife reserve.Los Kingfishers operan desde este motel destartalado en las afueras de la reserva natural.
+
+The Kingfishers are running some kind of business out of a run-down motel.
+
+The Kingfishers took Donnie captive here, and it looked like a good place to rob.Los Kingfishers secuestraron a Donnie aquí, y parecía un buen sitio donde robar.
+
+The Kingfishers traffic cocaine from the privacy of this remote fishing shack in Wetman Bay.
+
+The Kingfishers use the Sunrise RV Park to handle cocaine shipments and breed exotic animals.Los Kingfishers usan el parque de caravanas Sunrise para gestionar envíos de cocaína y criar animales exóticos.
+
+The Kingfishers use this run-down motel for their illegal exotic animal business.
+
+This small collection of buildings in the marshlands is being used by the Kingfishers.
+
+Who tips you off (2)
+
+Donnie mentioned a Kingfishers operation at this abandoned motel.
+
+Donnie mentioned a Kingfishers operation on this island.Donnie ha mencionado una operación de los Kingfishers en esta isla.
+
+Guns and cars taken from them (3)
+
+Modified tactical rifle with an uncommon swamp camo design. Stolen from the Kingfishers on a remote island in Wetman Bay.Fusil táctico modificado con un diseño de camuflaje de pantano poco común. Robado a los Kingfishers en una isla remota de la bahía de Wetman.
+
+Scoped revolver stolen from the Kingfishers at a camp in Pelican Valley. Comes with a unique swamp camo finish.
+
+Unique sniper rifle with a distinctive wrap, taken from some Kingfishers at an abandoned motel in Pelican Valley.Fusil de francotirador especial con un revestimiento distintivo, obtenido de los Kingfishers en un motel abandonado en el valle de Pelican.
+
+Operations not tied to a gang
+
+Criminal operations in the text that don't name a gang.
+
+A cocaine smuggling operation hidden in an old boathouse in Bonanza. Cash and narcotics are kept on site.
+
+A gas station in Emerald Springs used as a front for a crystal meth operation. Cash and narcotics can be found on site.Una gasolinera de Emerald Springs que sirve como tapadera para una operación de metanfetamina. Hay dinero en efectivo y narcóticos.
+
+A group of criminals are running a sophisticated illegal psychedelics operation out of a barn on Walker Farm.Un grupo de criminales dirige una sofisticada operación ilegal de psicodélicos en la granja Walker.
+
+A heavily guarded residence in Rialto Islands, and one of the first outposts in the city for a Dominican cartel. Cash and cocaine are kept on the premises.
+
+A liquor store in Key Lento with an illegal exotic animal operation hidden in the back. Cash can be found on site.
+
+A liquor store is a front for a cigar import operation.
+
+A secret operation tucked in a wooded area.Una operación secreta oculta en una zona boscosa.
+
+An illegal cigar operation hidden in the back room of a liquor store in La Perle. Cash is kept on site.
+
+Criminals are running a crystal meth operation in the back room of this convenience store.
+
+The Pro Shop at Mount Hailes Golf Club is a stash room for an illegal pill dealing operation.La tienda Pro Shop del club de golf de Mount Hailes se usa como almacén para una operación de tráfico de pastillas.
+
+This liquor store has an illegal exotic animal operation hidden in the back.Esta licorería sirve de tapadera de una operación ilegal de animales exóticos en la trastienda.
+
+This liquor store is a cover for an illegal cigar import operation.
+
+More tip-offs and messages about the gangs (15)
+
+Messages that name a gang or point you at one of their spots. The text doesn't say who sends them. In alphabetical order.
+
+And a buddy of mine said he saw a few of Kolt's boys dealin pills out of a trailer at Lost Vista. Could make some cash off that if u feel like messing with em
+
+Anyway. Dook know a couple spots yall could hit if you need some pocket change. Got some dudes out in Lil Cuba dealin acid out they crib. El Lado Soleado Apt 9. And if you out around Ocean Beach there some frat boys sellin X up on a rooftop.Total, que Dook conoce un par de sitios donde podéis dar el palo si necesitáis calderilla. Hay unos pavos trapicheando con ácido en su chabola de Little Cuba, El Lado Soleado apartamento 9. Y hay otros de una fraternidad por Ocean Beach que venden X en una azotea.
+
+Clients stiffed me when it was time to pay up. Trashed my shop, too. They wanna get in good with Kolt, so they're trying to throw their weight around, make a name for themselves. And now I gotta make my money back and then some.Unos clientes se hicieron los locos a la hora de pagar y me han destrozado el negocio. Quieren ganarse el favor de los Kolt, así que intentan mostrar su autoridad y hacerse un nombre. Ahora tengo que recuperar lo que he invertido y un poco más.
+
+Clients stiffed me when it was time to pay up. Trashed my shop, too. They wanna get in good with the Kolt boys, so they're trying to throw their weight around, make a name for themselves. Now I gotta make my money back and then some.
+
+Dook mentioned there's some heavy weaponry moving through here.
+
+Got something else for you, a bike this time. Final Chapter has a Nightblade I modded for them over at their clubhouse in Ambrosia. Thing about that is, they up and left when it was time to settle up. Need you to show em it doesn't work that way. They're right on Birch Street. You know the deal. Any gang shit, keep me far away from it.
+
+Hey, I'm down by the boatyard on Northbrook Drive. You know if this is a Guardia spot? Lot of guys, might be worth checking out. Could be worth our while.
+
+Hey, you know the boatyard down on Northbrook Drive? Checking it out right now, could be worth a look. Lot of guys, maybe Guardia? Could def be a payday.Eh, ¿sabes el astillero que hay en Northbrook Drive? Lo estoy viendo ahora mismo y podría valer la pena. Mucha gente, ¿quizá de los Guardia? Sacaríamos una pasta.
+
+I need some time before the next job. You want something to do, hit those Guardia spots.
+
+It's an open secret that San4San sells drugs here. They've nearly taken over the street.Es un secreto a voces que San4San vende droga aquí. Casi toda la calle está bajo su control.
+
+Not sure if it's Guardia but def sounds interesting. Be careful!
+
+Serisly tho fuk those Kingfishers!No, en serio, que se jodan los Kingfishers!
+
+Thinking we send Kingfishers a message. Hit em back over by the Fishing Shacks. Show em who's king out here. Gonna be some cash n stash over there to
+
+Walk away mami! You do not want to mess with M7.
+
+you guys!!! Manuel's dead over some Guardia bsgenteee!!! que Manuel la ha diñado por unas mierdas de los Guardia
+
+Tipped off about the Final Chapter (2)
+
+A text pointing you at the Final Chapter's bar, and a hint about bikers at a facility. The text doesn't name the sender, and linking the hint to the Final Chapter is our reading. In alphabetical order.
+
+A number of bikers were gathered at this facility.Un grupo de moteros se ha reunido en estas instalaciones.
+
+thanks again for everything guys. btw if you're wonderin who to hit next: the bikers from the bar are in a gang called final chapter. they run all kinds of shit through their bar in ambrosia - think it's called the 'Thirsty Wolf?' idk, just a suggestion.muchísimas gracias por todo otra vez, x cierto si tenéis ganas de más: los moteros del bar están en una banda llamada final chapter. hacen de todo en su bar de ambrosía, creo que se llama «Thirsty Wolf» o algo así? no sé, es una idea.
+
+Another wording (1)
+
+Another wording of the "I need some time before the next job" text above.
+
+Give me some time before the next job. I'll let you know.
+
+Asking for work (7)
+
+Texts asking for a job, offering one or sending a meeting place. The text doesn't say who sends them or which gang, if any, they belong to; putting them on this page is our choice. In alphabetical order.
+
+Hey man, got anything bigger you can give us? We need to step things up our end.
+
+Hey man, we're in Vice now, let us know if you've got anything cooking.
+
+Hey, free to meet up? Sending you the location now
+
+Hey. Clients like what's been coming in, so keep up the good work. Got a little more if you can handle it.
+
+Hey. Got something for you, if you interested.
+
+Yo, let's meet up over here. Here's the address. Headed there soon.Vamos a vernos. Te paso la dirección. Voy enseguida para allá.
+
+Yo, meet here in PG for that thing. Easy money, just need an extra rider that won't fuck up too bad.
+
+Sneakers in the bag (1)
+
+A text saying the sneakers come in "this bag". San4San trade stolen sneakers out of the back of Drip Drops above; that it's about them is our guess. The sender isn't named.
+
+Yo sneakers come in this bag. This what we want.
+
+Venture Apartments (1)
+
+A text saying Venture Apartments is "all over the news" and that you were smart to get out. A news article covers a raid on San4San at Venture Apartments in Rockridge; that it's that raid is our reading.
+
+They got Venture Apartments all over the news. You was smart to get out of there however you did. I'ma keep y'all in my prayers.Los apartamentos Venture salen en todas las noticias. No sé cómo lo lograsteis, pero hicisteis bien en salir de allí. Os pondré una velita.
+
+The Guardias bringing me in (1)
+
+A text to Jason celebrating that "the guardias r FINALLY bringin me in". That it's the Guardia Brothers above is our reading; the sender isn't named.
+
+Jason we did it bro!!!! I think the guardias r FINALLY bringin me in!
+
+Don't mess with FCMC (1)
+
+A line warning not to mess with "FCMC". That it means the Final Chapter motorcycle club above is our reading.
+
+big dumb fuckin balls DO NOT FUCK WITH FCMC
+
+Source
+
+Every line comes from the text in the game files of GTA VI (version 1.0.2.1, Xbox Series), with the Spanish (Spain) text where we could pair it. The sections and headings are ours, and each line is filed under the gang it names. Some places appear more than once because the game describes them in more than one way. The texts give no map positions.
+
+Spotted a mistake? Tell us on Discord.
+
+More lists
+
+More challengesStunt jumpsDrug labsMore placesMissing personsHome lifeRacesGarages and vehiclesMore unique carsBuckMe bankMemesPetsWellnessMore tipsCryptoFurriesMagazinesNavy ORCAsPranks and challengesBooksJournals and notesWinesComicsBurg IndustriesAhol Sniffs GlueCamila FuentesKirk and Mr MangroveAbandoned placesBeefslapValentinaKilltelligencePreppersMattia and KatPresident RussoDodos Rising1010 muralsFire tower logsHalifaxGiorgioPeeweesTyroneNavarro familyWymanKordellAbeCalRaulBrian and DonnieBoobieDunkFOILEDReal DimezBillyKentonNo FlushersCellericaPapa AudacityRules and quick tipsRobberiesGyms and fitnessCar thefts and robbery jobsSide activitiesWAiNK app descriptionsFishing guideControls: every buttonCheatsUnique cars and where to find themWildlife field guideTrading cardsNews articlesTV news broadcastsTreasure: doubloons and meteoritesHow to play, in the game's own wordsBars, food and storesArcade perks (zombie survival)ChallengesFood and drinksActivities: races, mini golf, shooting ranges and moreShops and what they sell
+

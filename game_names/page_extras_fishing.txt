@@ -1,0 +1,597 @@
+PAGE: Fishing guide
+Source: https://six.mics.dev/extras/fishing
+========================================================================
+GTA VI · From the game's own text
+
+Fishing guide
+
+The 35 fish that have a spot for unusually large specimens in GTA VI's text, with what Cal and the fishing magazine say about them, the lures Cal says you need, and the stores with a Fishing Lures rack.
+
+How to fish: the game's tips
+
+Fish with big-catch spots (35)
+
+American Eel Anguila americana
+
+Fishing spot for American eels, where unusually large specimens can be found.
+
+Atlantic Spadefish Paguara
+
+Fishing spot for Atlantic spadefish, where unusually large specimens can be found.
+
+Cal's catches
+
+Fishing spot mentioned by Cal, who caught a 2.7 kg Atlantic spadefish here.
+
+Fishing spot mentioned by Cal, who caught a 6 lbs Atlantic spadefish here.
+
+Caladero de pesca mencionado por Cal, que pescó aquí una paguara de 6 libras.
+
+Lure
+
+Buy a medium saltwater fishing lure that Cal said you'd need to catch an Atlantic spadefish.
+
+Cal dice que necesitas comprar un señuelo de pesca de agua salada mediano para capturar una paguara.
+
+Atlantic Spanish Mackerel
+
+Fishing spot for Atlantic Spanish mackerel, where unusually large specimens can be found.
+
+Caladero de pesca de carite atlántico, donde se pueden encontrar ejemplares de tamaño inusualmente grande.
+
+Atlantic Tarpon
+
+Fishing spot for Atlantic tarpon, where unusually large specimens can be found.
+
+Caladero de pesca de tarpón atlántico, donde se pueden encontrar ejemplares de tamaño inusualmente grande.
+
+Fishing magazine
+
+A fishing magazine said this is a good spot to catch large Atlantic tarpon.
+
+Según una revista de pesca, este es un buen sitio para pescar tarpones atlánticos grandes.
+
+Atlantic Thread Herring Machuelo hebra atlántico
+
+Fishing spot for Atlantic thread herring, where unusually large specimens can be found.
+
+Caladero de pesca de machuelo hebra atlántico, donde se pueden encontrar ejemplares de tamaño inusualmente grande.
+
+Black Drum Corvina negra
+
+Fishing spot for black drums, where unusually large specimens can be found.
+
+Caladero de pesca de corvina negra, donde se pueden encontrar ejemplares de tamaño inusualmente grande.
+
+Black Grouper Mero negro
+
+Fishing spot for black groupers, where unusually large specimens can be found.
+
+Bluegill Pez sol
+
+Fishing spot for bluegills, where unusually large specimens can be found.
+
+Field guide
+
+The bluegill is named for the vivid flashes of color on its face and gills. It can be found in nearly all bodies of fresh water in Leonida.
+
+Bluestriped Grunt Ronco amarillo
+
+Fishing spot for bluestriped grunts, where unusually large specimens can be found.
+
+Caladero de pesca de ronco amarillo, donde se pueden encontrar ejemplares de tamaño inusualmente grande.
+
+Field guide
+
+A tropical yellow fish easily identified by its electric blue stripes, the bluestriped grunt can be found in warmer waters to the south of Leonida.
+
+Candy Fish Pez golosina
+
+Fishing spot for candy fish, where unusually large specimens can be found.
+
+Fishing magazine
+
+A fishing magazine said this is a good spot to catch large candy fish.
+
+Channel Catfish
+
+Fishing spot for channel catfish, where unusually large specimens can be found.
+
+Cal's catches
+
+Fishing spot mentioned by Cal, who caught a 2.8 kg channel catfish here.
+
+Caladero de pesca mencionado por Cal, que pescó aquí un bagre americano de 2,8 kg.
+
+Fishing spot mentioned by Cal, who caught a 6 lbs 2 oz channel catfish here.
+
+Lure
+
+Buy a medium freshwater fishing lure that Cal said you'd need to catch a channel catfish.
+
+Cal dice que necesitas comprar un señuelo de pesca de agua dulce mediano para capturar un bagre americano.
+
+Cobia
+
+Fishing spot for cobias, where unusually large specimens can be found.
+
+Caladero de pesca de cobia, donde se pueden encontrar ejemplares de tamaño inusualmente grande.
+
+Cal's catches
+
+Fishing spot mentioned by Cal, who caught a 21 lbs 1 oz cobia here.
+
+Caladero de pesca mencionado por Cal, que pescó aquí una cobia de 21,1 libras.
+
+Fishing spot mentioned by Cal, who caught a 9.6 kg cobia here.
+
+Caladero de pesca mencionado por Cal, que pescó aquí una cobia de 9,6 kg.
+
+Field guide
+
+Notable for the thick brown bands running from its flat head to its forked tail, the cobia can be found in the deep ocean surrounding Leonida.
+
+Common Snook Róbalo blanco
+
+Fishing spot for common snook, where unusually large specimens can be found.
+
+Caladero de pesca de róbalo blanco, donde se pueden encontrar ejemplares de tamaño inusualmente grande.
+
+Field guide
+
+The common snook is most easily identified by the thin black line that runs from its gills to its tail. They're found off the east coast but are notable for their ability to migrate through rivers.
+
+Great Barracuda Barracuda gigante
+
+Fishing spot for great barracuda, where unusually large specimens can be found.
+
+Caladero de pesca de barracuda gigante, donde se pueden encontrar ejemplares de tamaño inusualmente grande.
+
+Fishing magazine
+
+A fishing magazine said this is a good spot to catch great barracuda of unusual size.
+
+Según una revista de pesca, este es un buen sitio para pescar barracudas gigantes de tamaño inusual.
+
+Field guide
+
+With powerful jaws and needle-like teeth, the great barracuda is a predatory, silver-blue fish that hunts off the south coast of Leonida and deeper waters to the east.
+
+Greater Amberjack Pez limón
+
+Fishing spot for greater amberjack, where unusually large specimens can be found.
+
+Field guide
+
+A predatory fish with a blue-gray body and black dorsal fin, the greater amberjack can be found in coastal and deeper waters to the east of Leonida.
+
+Green Moray Eel Morena congrio
+
+Fishing spot for green moray eels, where unusually large specimens can be found.
+
+Caladero de pesca de morena congrio, donde se pueden encontrar ejemplares de tamaño inusualmente grande.
+
+Hogfish
+
+Fishing spot for hogfish, where unusually large specimens can be found.
+
+Field guide
+
+Famed for its unusual, pig-like snout, the hogfish is also notable for its bright pink coloration and long dorsal spines. Found in warm coastal waters to the south and west.
+
+Lake Chubsucker Erimyzon sucetta
+
+Fishing spot for lake chubsuckers, where unusually large specimens can be found.
+
+Field guide
+
+The lake chubsucker can be recognized by its sucker-like mouth and green-bronze scales, and lives in the calm waters of Leonida's rivers and lakes.
+
+Largemouth Bass Perca americana
+
+Fishing spot for largemouth bass, where unusually large specimens can be found.
+
+Field guide
+
+Named for its wide, gaping jaws, the largemouth bass is an olive-colored fish often found in Leonida's northern rivers, lakes, and wetlands.
+
+Leonida Gar Catán de Leónida
+
+Fishing spot for Leonida gars, where unusually large specimens can be found.
+
+Field guide
+
+An ambush predator with an elongated, almost gator-like snout, the Leonida gar is found in wetlands and large bodies of fresh water.
+
+Littlehead Porgy Pluma jorobada
+
+Fishing spot for littlehead porgy, where unusually large specimens can be found.
+
+Mahi-Mahi Dorado
+
+Fishing spot for mahi-mahi, where unusually large specimens can be found.
+
+Caladero de pesca de dorado, donde se pueden encontrar ejemplares de tamaño inusualmente grande.
+
+Fishing magazine
+
+A fishing magazine said this is a good spot to catch large mahi-mahi.
+
+Northern Red Snapper Huachinango
+
+Fishing spot for northern red snappers, where unusually large specimens can be found.
+
+Field guide
+
+Named for its brightly-colored scales, the northern red snapper has a thick body and a short, spiny dorsal fin. It is most common in warmer waters to the west of Leonida.
+
+Permit Pámpano
+
+Fishing spot for permit, where unusually large specimens can be found.
+
+Cal's catches
+
+Fishing spot mentioned by Cal, who caught a 20 lbs 2 oz permit here.
+
+Fishing spot mentioned by Cal, who caught a 9.1 kg permit here.
+
+Caladero de pesca mencionado por Cal, que pescó aquí un pámpano de 9,1 kg.
+
+Lure
+
+Buy a large saltwater fishing lure that Cal said you'd need to catch a permit.
+
+Cal dice que necesitas comprar un señuelo de pesca de agua salada grande para capturar un pámpano.
+
+Red Lionfish Pez león
+
+Fishing spot for red lionfish, where unusually large specimens can be found.
+
+Caladero de pesca de pez león, donde se pueden encontrar ejemplares de tamaño inusualmente grande.
+
+Redbreast Sunfish Chopa de vientre colorado
+
+Fishing spot for redbreast sunfish, where unusually large specimens can be found.
+
+Field guide
+
+Recognizable by its red pigmentation and the elongated flap that covers its gills, the redbreast sunfish can be found in bodies of fresh water in the north of Leonida.
+
+Redfin Pickerel Lucio americano de aleta roja
+
+Fishing spot for redfin pickerel, where unusually large specimens can be found.
+
+Field guide
+
+Identifiable by its reddish fins and the wavy pattern on its scales, the redfin pickerel can be sighted in bodies of fresh water all over Leonida.
+
+Rock Sea Bass Lubina de roca
+
+Fishing spot for rock sea bass, where unusually large specimens can be found.
+
+Caladero de pesca de lubina de roca, donde se pueden encontrar ejemplares de tamaño inusualmente grande.
+
+Field guide
+
+The rock sea bass is smaller than many other bass species, and can be recognized by its dark stripes and the black spots that decorate its fins. It can be found in coastal waters to the north and west.
+
+Salt Fish Pez salado
+
+Fishing spot for salt fish, where unusually large specimens can be found.
+
+Spotted Moray Eel Morena manchada
+
+Fishing spot for spotted moray eels, where unusually large specimens can be found.
+
+Stoplight Parrotfish Pez loro
+
+Fishing spot for stoplight parrotfish, where unusually large specimens can be found.
+
+Cal's catches
+
+Fishing spot mentioned by Cal, who caught a 0.9 kg stoplight parrotfish here.
+
+Fishing spot mentioned by Cal, who caught a 2 lbs stoplight parrotfish here.
+
+Field guide
+
+Named for the yellow spot by its gills, the stoplight parrotfish is easily identified thanks to its brightly-colored scales. It can be found off Leonida's southern coast.
+
+Striped Bass Lubina rayada atlántica
+
+Fishing spot for striped bass, where unusually large specimens can be found.
+
+Caladero de pesca de lubina rayada atlántica, donde se pueden encontrar ejemplares de tamaño inusualmente grande.
+
+Field guide
+
+Notable for the dotted lines that run from its gills to its tail, the striped bass lives in coastal waters to the north and west.
+
+Tiger Grouper
+
+Fishing spot for tiger groupers, where unusually large specimens can be found.
+
+Field guide
+
+The tiger grouper is named for the white stripes that decorate its scales, and can be found throughout Leonida's southern and western waters.
+
+Yellowfin Tuna
+
+Fishing spot for yellowfin tuna, where unusually large specimens can be found.
+
+Caladero de pesca de atún de aleta amarilla, donde se pueden encontrar ejemplares de tamaño inusualmente grande.
+
+Fishing magazine
+
+A fishing magazine said this is a good spot to catch large yellowfin tuna.
+
+Field guide
+
+Easily recognized by the yellow coloration of its prominent dorsal fin, the yellowfin tuna can be located in deeper ocean waters to the west.
+
+Yellowtail Snapper
+
+Fishing spot for yellowtail snappers, where unusually large specimens can be found.
+
+Caladero de pesca de rabirrubia, donde se pueden encontrar ejemplares de tamaño inusualmente grande.
+
+Where to buy lures
+
+Stores whose shop data has a Fishing Lures rack. Find gun stores on the map.
+
+Biff's Gun Supply
+
+Racks: Ammo, Pistols, Fishing Lures, Shotguns, Sniper Rifles, Tactical Rifles, Assault Rifles, Ammu-Nation, Neckwear.
+
+Gellhorn Outfitters
+
+Racks: Ammo, Pistols, Revolvers, Ammu-Nation, Assault Rifles, Tactical Rifles, Sniper Rifles, Fishing Lures, Shotguns, T-Shirts, Body Armor, Eyewear, Parachute, Headwear and more.
+
+Woodhatch
+
+Racks: Shotguns, Tactical Rifles, Assault Rifles, Revolvers, Sniper Rifles, Pistols, Ammo, Fishing Lures, Ammu-Nation, Neckwear.
+
+More of the game's fishing help (34)
+
+Help text, prompts and notices about lures, reeling in, fishing spots and the eel spots. In alphabetical order. The grouping is ours.
+
+- American eel - Cottonmouth Lake - Green moray eel - Millport Basin - Spotted moray eel - Little Hardin Island- Anguila americana - lago Cottonmouth - Morena congrio - cuenca de Millport - Morena manchada - Isla Little Hardin
+
+A scribbled note said this is a good spot to fish for large American eels.
+
+A scribbled note said this is a good spot to fish for large green moray eels.
+
+A scribbled note said this is a good spot to fish for large spotted moray eels.
+
+Attracts large freshwater fish species.
+
+Attracts large saltwater fish species.Atrae a especies de peces de agua salada grandes.
+
+Attracts medium freshwater fish species.Atrae a especies de peces de agua dulce medianas.
+
+Attracts medium saltwater fish species.Atrae a especies de peces de agua salada medianas.
+
+Attracts small freshwater fish species.Atrae a especies de peces de agua dulce pequeñas.
+
+Attracts small saltwater fish species.Atrae a especies de peces de agua salada pequeñas.
+
+Catch a fish weighing 9.1 kilograms or more.
+
+Catch fish in Leonida's oceans, rivers, and lakes.
+
+Catch this fish for more details.
+
+Complete Gone Fishing to unlock.Completa Día de pesca para desbloquearlo.
+
+Control the line using to avoid fish escaping.Controla el sedal con para evitar que el pez escape.
+
+Flicking too often will temporarily scare away nearby fish.
+
+Focus to find where fish might be located.
+
+Hold and slowly rotate to attract fish. Press when you feel a bite.Mantén pulsado y gira lentamente para atraer a los peces. Pulsa cuando piquen.
+
+Lures come in various sizes for both freshwater and saltwater fish. Be sure to choose the right lure for the fish species you want to catch. You can buy fishing lures at certain Ammu-Nations Tip: Catching a fish will also add its information and its recommended lure to the Progress menu.
+
+Pull down to reel in the fish while it's tiredMueve hacia abajo y mantén para recoger el sedal mientras el pez está cansado.
+
+Pull down to reel in the fish while it's tired.
+
+Quickly press to reel in the fish while it's tired.
+
+Quickly rotate to reel in the fish while it's tired.Gira rápidamente para recoger el sedal mientras el pez está cansado.
+
+Rapidly tap to reel in the fish while it's tired
+
+Select the fishing rod and press to equip
+
+Signal is beeping near this fishing spot.
+
+Slowly rotate clockwise to attract fish.Gira lentamente en sentido horario para atraer a los peces.
+
+This isn't a suitable spot for fishing.Este sitio no es adecuado para pescar.
+
+Wait until you feel the fish take a stronger bite.
+
+You have discovered a new fishing spot for. The area is now marked on the map
+
+You were too slow trying to hook the fish.Has tardado demasiado al intentar enganchar el pez.
+
+You're in a fishing spot for large.
+
+You've discovered new fishing spots where you can catch different types of large eel.
+
+You've unlocked a new fishing tattoo design that's available at any parlorHas desbloqueado un nuevo diseño de tatuaje de pesca, disponible en cualquier salón de tatuajes.
+
+Cal's fishing challenges (15)
+
+The game's lines about beating Cal's catches. In alphabetical order.
+
+Cal challenged you to catch a channel catfish larger than 2.8 kg.
+
+Cal challenged you to catch a permit larger than 20 lbs 2 oz.
+
+Cal challenged you to catch a permit larger than 9.1 kg.
+
+Cal challenged you to catch an Atlantic spadefish larger than 2.7 kg.
+
+Cal challenged you to catch an Atlantic spadefish larger than 6 lbs.
+
+This fish doesn't beat Cal's 0.9 kg stoplight parrotfish. Try to catch another.Este pez no supera al pez loro de 0,9 kg de Cal. Intenta pescar otro.
+
+This fish doesn't beat Cal's 2 lbs stoplight parrotfish. Try to catch another.Este pez no supera al pez loro de 2 lbs de Cal. Intenta pescar otro.
+
+This fish doesn't beat Cal's 2.7 kg Atlantic spadefish. Try to catch another.Este pez no supera a la paguara de 2,7 kg de Cal. Intenta pescar otro.
+
+This fish doesn't beat Cal's 2.8 kg channel catfish. Try to catch another.Este pez no supera al bagre americano de 2,8 kg de Cal. Intenta pescar otro.
+
+This fish doesn't beat Cal's 20 lbs 2 oz permit. Try to catch another.
+
+This fish doesn't beat Cal's 21 lbs 1 oz cobia. Try to catch another.Este pez no supera a la cobia de 21 lbs y 1 oz de Cal. Intenta pescar otro.
+
+This fish doesn't beat Cal's 6 lbs 2 oz channel catfish. Try to catch another.
+
+This fish doesn't beat Cal's 6 lbs Atlantic spadefish. Try to catch another.
+
+This fish doesn't beat Cal's 9.1 kg permit. Try to catch another.
+
+This fish doesn't beat Cal's 9.6 kg cobia. Try to catch another.Este pez no supera a la cobia de 9,6 kg de Cal. Intenta pescar otro.
+
+Fishing texts (26)
+
+Messages about catches, lures and quitting drinking. The text doesn't say who sends each one; our guess is that most are between Jason and Cal during the challenges. Some come in pounds and in kilograms, as in the text. A few mention Donnie and give away part of the story. In alphabetical order.
+
+20lb 2oz permit boyyyyy! Suck it! Had to use my large saltwater lure for this big ol bitch.
+
+20lb 2oz permit boyyyyy! Suck it! Had to use my large saltwater lure for this big ol bitch. Got it at Prestige Firearms
+
+9.1 kg permit boyyyyy! Suck it! Had to use my large saltwater lure for this big ol bitch.pámpano de 9,1 kg chavalllll! Chúpate esa! Tuve que usar mi cebo de agua salada grande para este cabronazo.
+
+9.1 kg permit boyyyyy! Suck it! Had to use my large saltwater lure for this big ol bitch. Got it at Prestige Firearms
+
+Cool. I mean, kinda hard to get my juices flowing over a fish right now with what happened to Don... but yeah this is nice.Guay. A ver ahora mismo no estoy para emocionarme por un pez con lo que le ha pasado a Don... pero si, mola.
+
+Good catch. Wish Donnie was here to see it too bro
+
+Got that lure. Get ready baby boy.He pillado ese señuelo. Prepárate chavalito.
+
+Got that lure. Where'd you catch that permit?Ya tengo el cebo. Dónde pescaste ese pámpano?
+
+Got the lure. You're cooked bro.Me pillé el señuelo. Eres historia, colega.
+
+Guess you're gonna have to quit drinking. Check out this cobiaParece que vas a tener que dejar el alcohol. Mira esta cobia
+
+Had to get a medium freshwater lure from Phil's Ammu-Nation.
+
+Had to go to Chuck's and get a medium saltwater lure. Little secret of the pros for you.Tuve que ir a la tienda de Chuck y pillarme un señuelo de agua salada mediano. Secretito de pro para ti.
+
+I'll get that lure and a bigger fish. Sit tight!Pillaré ese señuelo y un pez más grande. Espera y verás!
+
+I'll get to it when I can you fucking weirdo
+
+I'll get to it when I can you fucking weirdo. Gotta get that lure.
+
+I'll get to it when I can.En cuanto pueda me pongo.
+
+NOOOOO don't make me do it lol. Damn that's a good catch!
+
+Ok here we go. Cobia. 21lbs 1oz with the large saltwater lure.
+
+Ok here we go. Cobia. 9.6kg with the large saltwater lure.
+
+Right here with my medium saltwater lure. Suck it.
+
+Rode all the way out here to get it. You beat this and I will quit drinking.
+
+The only thing you're gonna quit is fishing when I'm done with you.
+
+Try fishing around here man. Me and Donnie used to love it :'(Prueba a pescar por aqui tio. A Donnie y a mi nos flipaba :'(
+
+Used my medium freshwater lure.
+
+Weird but ok! Gotta get that lure.Suena raro pero vale! Tengo que pillarme ese señuelo.
+
+Yeah right dude I'd rather suck my own dick lol! Alright I'm done getting my ass kicked. I dub thee the Fishmaster! Lord of Lures and master of the hook! Well played!Ya claro tío prefiero hacerme una mamada a mí mismo jaja! Vale me has dado para el pelo. Yo te nombro maestro pescador! Señor de los señuelos y amo del anzuelo! Bien jugado!
+
+Fishing ads and magazine copy (6)
+
+Ads, a magazine piece and a tournament notice about fishing. In alphabetical order.
+
+GO WHERE THE BIRD FLIES Leonida's finest hotspots for a decent catch
+
+It's bass season and for folks in the bay who like the leaf, that means "goooood bass eatin' and big ass chiefin'!" Following extensive research with his buds, here are Flett's weed strains to pair with your catch: BANANA GELATO "Set sail on this skunky creamy, indica motherfunker. Its nutty notes of pineapple and coffee take your dish into tropical bass heaven!" BIG CAT MUSK "This hybrid blue cheese ammonia-flavored aphrodisiac will leave you ravenous for a piece of bass... And ass! Don't say we didn't warn you." SAN ANDREAS TOAST "Fry up some bass and your brain with this velvety violet sativa strain. No tellin' what kind of fishy flavors you'll cook up on this rocketship."
+
+Just like the Vice club scene, there are hot spots and there are not spots when fishing. In order to impress your fellow fishers, it helps to know where to sling your hook. No guarantees. Lake Leonida Beautiful Lake Leonida is one of the cleanest lakes in the county, according to our sponsor. Bring a variety of freshwater bait, and maybe something special to catch the sweetest of them all. Key Lento Powerful barracuda like cool spots to hide — try the waters east of Key Lento. Belpoint Have you ever been south of Belpoint when the yellowfin run? These trophy fish swim deep. Goose Key Beautiful mahi mahi swim near to the reefs of southwest of Goose Key. Look beyond the shallows on the ocean side. Draper Island One of the best spots for tarpon fishing is underneath Draper Island bridge. SPONSORED BY ALLIED CRYSTALComo ocurre con los clubes de la escena nocturna de Vice City, a la hora de pescar también hay puntos calientes y otros en los que no te comerás un colín. Saber dónde lanzar el anzuelo ayuda a la hora de impresionar a tus colegas pescadores, aunque tampoco te garantiza el éxito. Lago Leónida El hermoso lago Leónida es uno de los más limpios del condado, según nuestro patrocinador. Ve allí debidamente aprovisionado con cebo de agua dulce y tal vez alguna cosilla especial para pescar a los más golosos. Cayo Lento A la poderosa barracuda le encantan los sitios tranquilos y en los que puede ocultarse; prueba suerte en las aguas al este de Cayo Lento. Belpoint ¿Alguna vez has estado al sur de Belpoint durante las migraciones de los atunes de aleta amarilla? Estos trofeos del mar nadan en aguas profundas. Cayo Ganso Los hermosos mahi mahi nadan cerca de los arrecifes al suroeste de Cayo Ganso. Mira más allá de las aguas poco profundas, hacia mar abierto. Isla Draper Uno de los mejores puntos para la pesca del tarpón se encuentra bajo el puente de la Isla Draper. CONTENIDO PATROCINADO POR ALLIED CRYSTAL
+
+Serena DeBeau PROUD WINNER OF BIGGEST SNAPPER IN LAST MONTH'S SALTWATER FISHING TOURNEY "A couple of salty fish and a fine disposition is all I need to slay on the bay," jokes first-time competitor Ms. Serena DeBeau, showing off her winning pair. It was a good day all round with record size yellow snapper, hogfish, mackerel, and even blue striped grunt caught off Key Lento. Winners headed to the Rusty Anchor after for a celebration drink and live show from the Salty Dogs.
+
+THE FINBUSTER Amplify your catch rate with this awesome device Wanna try? Ask for LARRY FRY SHOCKING RESULTS GUARANTEED! Patent pending | Fish at your own risk | No refunds
+
+When going fishing, take an Action Figure with you... it will make your catch look amazing!!!
+
+Bragging about a catch (6)
+
+Texts showing off a big catch and daring the other to top it. The text doesn't name the senders. In alphabetical order.
+
+Def bigger than 6lbs! Your move Hampton!
+
+Poseidon has gifted me a spadefish! 2.7kg! Let's see what you got pretty boy!
+
+Poseidon has gifted me a spadefish! 6lbs! Let's see what you got pretty boy!
+
+Take a look at this beauty. 2.8kg of pure channel catfish. Top thatMira esta belleza de aquí. 2,8 kg de puro bagre americano. Supera eso
+
+Take a look at this beauty. 6lbs 2oz of pure channel catfish. Top that
+
+Yeah... my catfish makes yours look like a kittenfish...
+
+The littlehead porgy's field guide (1)
+
+The list above has no field guide text for the littlehead porgy; this is it.
+
+Known for its tall, flat face and blue stripes, the littlehead porgy can be sighted in coastal waters to Leonida's south and west.La pluma jorobada, discernible por una pronunciada curvatura frontal y sus franjas azuladas, se mueve por las aguas que bañan las costas del sur y el poniente de Leónida.
+
+Fishing chat (3)
+
+Not fish, and not counted above: three texts about fishing, one about a spadefish and one about parrotfish. The text doesn't say who sends them. In alphabetical order.
+
+Can't believe I'm saying this but I think I drank too much lol. I need some rnr gonna go fishingAunque me cueste reconocerlo, he bebido demasiado xD Necesito desconectar, me voy de pesca
+
+Nah that spadefish was cooked and it was gooooood. Got it around here.
+
+Parrotfish out the wazoo right here. Beat that!
+
+A reply (1)
+
+A reply to the "Poseidon has gifted me" brags above. The text doesn't name the sender.
+
+Fuck you and Poseidon. I got this!Que os follen a ti y a Poseidón. Esto es coser y cantar!
+
+One more brag (1)
+
+Another wording of the "Your move Hampton!" brag above, in kilograms.
+
+Def bigger than 2.7kg! Your move Hampton!
+
+Don't eat the candy fish (1)
+
+A warning not to eat a "toxic mutant sugar-refinery-runoff candy fish". The candy fish has its own fishing spot above, and the News articles page has the Allied Crystal sugar refinery; the text doesn't say who's talking.
+
+Dude! I don't care how sweet and delicious that looks, don't eat it! That's a toxic mutant sugar-refinery-runoff candy fish!...
+
+Casting from the shore (1)
+
+One more help line: stand very close to the water with nothing blocking your cast.
+
+Ensure you are very close to the water with nothing blocking your cast out.Asegúrate de estar muy cerca del agua y de que no haya nada que obstruya tu lanzamiento.
+
+Source
+
+All texts come from the game files of GTA VI (version 1.0.2.1, Xbox Series), with the Spanish (Spain) text of the same line where the game has it. The game's texts don't say where these spots are, so they have no map position here. Which lines belong to which fish is matched by us from the fish name in each line; field-guide texts come from our wildlife list.
+
+Spotted a mistake? Tell us on Discord.
+
+More lists
+
+More challengesStunt jumpsDrug labsMore placesMissing personsHome lifeRacesGarages and vehiclesMore unique carsBuckMe bankMemesPetsWellnessMore tipsCryptoFurriesMagazinesNavy ORCAsPranks and challengesBooksJournals and notesWinesComicsBurg IndustriesAhol Sniffs GlueCamila FuentesKirk and Mr MangroveAbandoned placesBeefslapValentinaKilltelligencePreppersMattia and KatPresident RussoDodos Rising1010 muralsFire tower logsHalifaxGiorgioPeeweesTyroneNavarro familyWymanKordellAbeCalRaulBrian and DonnieBoobieDunkFOILEDReal DimezBillyKentonNo FlushersCellericaPapa AudacityRules and quick tipsGangs and gang operationsGyms and fitnessCar thefts and robbery jobsSide activitiesWAiNK app descriptionsWildlife field guideHow to play, in the game's own wordsActivitiesShops and what they sellControls: every buttonAll guides & cheats
+
